@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-28T15:55:36.474342+00:00",
+  "generated_at": "2026-11-28T20:51:24.963039+00:00",
   "competitors": [
     {
       "channel": "Archevault Daily",
-      "subscribers": 64200,
-      "channel_views": 42473794,
+      "subscribers": 64300,
+      "channel_views": 42683857,
       "video_count": 89,
       "high_performing_recent_videos": [
         {
           "title": "Blue Babe: The 36,000-Year-Old Bison Attacked by an Ice Age Lion! 🦬",
-          "views": 853334,
-          "likes": 19207,
-          "comments": 230,
+          "views": 863038,
+          "likes": 19375,
+          "comments": 232,
           "published_at": "2026-11-19T14:35:41Z",
           "tags": [
             "Blue Babe",
@@ -29,9 +29,9 @@
         },
         {
           "title": "3,300-Year-Old Egyptian Hairstyles Still Preserved on Human Skulls! 😮",
-          "views": 691344,
-          "likes": 12502,
-          "comments": 99,
+          "views": 704296,
+          "likes": 12681,
+          "comments": 102,
           "published_at": "2026-11-21T15:12:53Z",
           "tags": [
             "ancient Egypt",
@@ -49,8 +49,8 @@
         },
         {
           "title": "Why Did the Shuar People Shrink Human Heads? The Story of Tsantsa! 😳",
-          "views": 59222,
-          "likes": 1743,
+          "views": 61129,
+          "likes": 1773,
           "comments": 19,
           "published_at": "2026-11-26T14:30:00Z",
           "tags": [
@@ -69,8 +69,8 @@
         },
         {
           "title": "These 2,000-Year-Old Roman Statues Were Stolen… Then Returned to Spain! 🏛️",
-          "views": 29745,
-          "likes": 942,
+          "views": 30072,
+          "likes": 946,
           "comments": 25,
           "published_at": "2026-11-24T14:48:22Z",
           "tags": [
@@ -89,8 +89,8 @@
         },
         {
           "title": "Ancient China's Gold-Wired Jade Burial Suits: A Quest for Immortality! 🏺",
-          "views": 22347,
-          "likes": 943,
+          "views": 26440,
+          "likes": 1032,
           "comments": 18,
           "published_at": "2026-11-27T14:25:12Z",
           "tags": [
@@ -329,34 +329,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "The 100-Year Fallacy",
-      "format": "short",
-      "metrics": {
-        "views": 154.0,
-        "estimatedMinutesWatched": 14.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 29.18,
-        "likes": 2.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Egypt's Lost Hydraulic Engineering Revealed",
-      "format": "short",
-      "metrics": {
-        "views": 651.0,
-        "estimatedMinutesWatched": 323.0,
-        "averageViewDuration": 45.0,
-        "averageViewPercentage": 85.34,
-        "likes": 15.0,
-        "comments": 2.0,
-        "shares": 1.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
       "title": "Louisiana’s Submerged 280ft Pyramid: Fact or Fabrication?",
       "format": "short",
       "metrics": {
@@ -472,7 +444,7 @@
       "title": "The Giza Megastructure: Revealed From Space",
       "format": "short",
       "metrics": {
-        "views": 13.0,
+        "views": 14.0,
         "estimatedMinutesWatched": 52.0,
         "averageViewDuration": 632.0,
         "averageViewPercentage": 1194.03,
@@ -528,7 +500,7 @@
       "title": "Göbekli Tepe: The Skull Cult Theory Debunked",
       "format": "short",
       "metrics": {
-        "views": 303.0,
+        "views": 304.0,
         "estimatedMinutesWatched": 93.0,
         "averageViewDuration": 28.0,
         "averageViewPercentage": 54.16,
@@ -556,11 +528,11 @@
       "title": "The Mystery of the Indian Ocean Gravity Hole Solved",
       "format": "short",
       "metrics": {
-        "views": 929.0,
-        "estimatedMinutesWatched": 202.0,
+        "views": 1034.0,
+        "estimatedMinutesWatched": 230.0,
         "averageViewDuration": 23.0,
-        "averageViewPercentage": 52.54,
-        "likes": 16.0,
+        "averageViewPercentage": 53.53,
+        "likes": 17.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
@@ -598,11 +570,39 @@
       "title": "Göbekli Tepe: The Impossible Temple Buried on Purpose",
       "format": "short",
       "metrics": {
-        "views": 147.0,
-        "estimatedMinutesWatched": 37.0,
+        "views": 217.0,
+        "estimatedMinutesWatched": 57.0,
         "averageViewDuration": 28.0,
-        "averageViewPercentage": 55.42,
+        "averageViewPercentage": 55.559999999999995,
+        "likes": 4.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Egypt's Lost Nile: The Hidden Key to the Pyramids",
+      "format": "short",
+      "metrics": {
+        "views": 228.0,
+        "estimatedMinutesWatched": 80.0,
+        "averageViewDuration": 41.0,
+        "averageViewPercentage": 74.97,
         "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Florida’s 100-Year Mystery Finally Solved by Archaeologists",
+      "format": "long",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 2.25,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -614,11 +614,11 @@
       "title": "The Mystery of the Indian Ocean Gravity Hole Solved",
       "format": "short",
       "metrics": {
-        "views": 929.0,
-        "estimatedMinutesWatched": 202.0,
+        "views": 1034.0,
+        "estimatedMinutesWatched": 230.0,
         "averageViewDuration": 23.0,
-        "averageViewPercentage": 52.54,
-        "likes": 16.0,
+        "averageViewPercentage": 53.53,
+        "likes": 17.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
