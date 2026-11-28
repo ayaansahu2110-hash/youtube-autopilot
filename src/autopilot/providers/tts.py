@@ -7,6 +7,47 @@ from pathlib import Path
 import edge_tts
 
 
+def _tighten_voice_pauses(
+    audio_path: Path,
+    ffmpeg_binary: str = "ffmpeg",
+    *,
+    max_pause_sec: float = 0.22,
+    threshold_db: str = "-40dB",
+) -> None:
+    """Trim dead leading/trailing air and cap mid-script sentence blanks cleanly."""
+    if not audio_path.exists() or audio_path.stat().st_size < 512:
+        return
+    tight_path = audio_path.with_name(f"{audio_path.stem}.tight{audio_path.suffix}")
+    af = (
+        f"silenceremove=start_periods=1:start_duration=0.02:start_threshold={threshold_db}:"
+        f"stop_periods=-1:stop_duration={max_pause_sec:.2f}:stop_threshold={threshold_db}"
+    )
+    try:
+        subprocess.run(
+            [
+                ffmpeg_binary,
+                "-y",
+                "-i",
+                str(audio_path),
+                "-af",
+                af,
+                "-codec:a",
+                "libmp3lame",
+                "-q:a",
+                "2",
+                str(tight_path),
+            ],
+            check=True,
+            capture_output=True,
+        )
+        if tight_path.exists() and tight_path.stat().st_size > 256:
+            tight_path.replace(audio_path)
+    except (subprocess.CalledProcessError, OSError):
+        pass
+    finally:
+        tight_path.unlink(missing_ok=True)
+
+
 # ---------------------------------------------------------------------------
 # OpenAI TTS Provider — highest quality, most human-like, used for GTA6Hub
 # ---------------------------------------------------------------------------
@@ -54,14 +95,11 @@ class OpenAITTSProvider:
 
     @staticmethod
     def _prepare_text(text: str) -> str:
-        """Clean and format text for natural speech synthesis."""
-        cleaned = re.sub(r"\s+", " ", text).strip()
-        # Add pauses after major punctuation for natural rhythm
-        cleaned = re.sub(r"([.!?])\s+", r"\1  ", cleaned)
-        # Convert em-dashes to natural pause
-        cleaned = cleaned.replace(" — ", ".  ")
-        # Remove on-screen text markers if accidentally included
-        cleaned = re.sub(r"\[.*?\]", "", cleaned).strip()
+        """Clean and format text for tight, natural speech without dead blanks."""
+        cleaned = re.sub(r"\[.*?\]", "", text)
+        cleaned = re.sub(r"\s+", " ", cleaned).strip()
+        cleaned = cleaned.replace(" — ", ", ")
+        cleaned = re.sub(r"([.!?।॥])\s+", r"\1 ", cleaned)
         return cleaned
 
     def _synthesize_openai(self, text: str, output: Path) -> None:
@@ -102,6 +140,7 @@ class OpenAITTSProvider:
         if self.openai_api_key:
             try:
                 self._synthesize_openai(text, output)
+                _tighten_voice_pauses(output, self.ffmpeg_binary)
                 return output
             except Exception as e:
                 print(f"OpenAI TTS failed ({e}), falling back to Edge TTS")
@@ -138,20 +177,19 @@ class EdgeTTSProvider:
 
     @staticmethod
     def _prepare_text(text: str) -> str:
-        # TTS sounds more human and musical when deliberate breathing room is provided.
-        # For multi-line nursery rhymes and poems, ensure each line ends with expressive punctuation.
-        lines = [line.strip() for line in text.strip().splitlines() if line.strip()]
+        # Keep natural flow across lines and sentences without injecting artificial multi-space blanks.
+        stripped = re.sub(r"\[.*?\]", "", text).replace(" — ", ", ")
+        lines = [line.strip() for line in stripped.splitlines() if line.strip()]
         if len(lines) >= 3:
             processed = []
             for line in lines:
-                if not line.endswith((".", "!", "?", ",", ";", ":", "—")):
-                    line += "!"
+                if not line.endswith((".", "!", "?", ",", ";", ":", "—", "।", "॥")):
+                    line += ","
                 processed.append(line)
-            return "  ".join(processed)
+            return " ".join(processed)
 
-        cleaned = re.sub(r"\s+", " ", text).strip()
-        cleaned = re.sub(r"([.!?])\s+", r"\1  ", cleaned)
-        cleaned = cleaned.replace(" — ", ".  ")
+        cleaned = re.sub(r"\s+", " ", stripped).strip()
+        cleaned = re.sub(r"([.!?।॥])\s+", r"\1 ", cleaned)
         return cleaned
 
     async def _save(self, text: str, output: Path) -> None:
@@ -243,4 +281,5 @@ class EdgeTTSProvider:
             # Use the configured, studio-grade Gemini TTS API rather than
             # lowering narration quality or publishing a silent video.
             self._save_with_gemini(text, output)
+        _tighten_voice_pauses(output, self.ffmpeg_binary)
         return output

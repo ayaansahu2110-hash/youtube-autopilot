@@ -500,11 +500,11 @@ class AutopilotPipeline:
         words = len(plan.script.split())
         words_per_minute = words * 60 / max(duration, 1)
         if plan.format == "short":
-            if not 28 <= duration <= 65:
-                raise RuntimeError(f"Short voice track is {duration:.1f}s; expected 28-65 seconds.")
-            if not 120 <= words_per_minute <= 210:
+            if not 25 <= duration <= 65:
+                raise RuntimeError(f"Short voice track is {duration:.1f}s; expected 25-65 seconds.")
+            if not 120 <= words_per_minute <= 220:
                 raise RuntimeError(
-                    f"Short narration pace is {words_per_minute:.0f} WPM; expected 120-210 WPM."
+                    f"Short narration pace is {words_per_minute:.0f} WPM; expected 120-220 WPM."
                 )
             return
         if not 7.5 * 60 <= duration <= 13 * 60:
