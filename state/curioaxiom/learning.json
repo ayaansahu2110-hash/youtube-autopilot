@@ -1,250 +1,321 @@
 {
-  "generated_at": "2026-11-28T19:59:57.864012+00:00",
+  "generated_at": "2026-11-28T21:03:10.477374+00:00",
   "competitors": [
     {
-      "channel": "HISTORY",
-      "subscribers": 15600000,
-      "channel_views": 5310691174,
-      "video_count": 12479,
+      "channel": "Timeline - World History Documentaries",
+      "subscribers": 5920000,
+      "channel_views": 1099563677,
+      "video_count": 1520,
       "high_performing_recent_videos": [
         {
-          "title": "Ancient Technology That Defies History *Marathon* | Ancient Aliens",
-          "views": 122785,
-          "likes": 565,
-          "comments": 25,
-          "published_at": "2026-11-27T19:59:47Z",
+          "title": "Killing King Charles I: The Execution That Forever Changed British Politics",
+          "views": 143948,
+          "likes": 737,
+          "comments": 63,
+          "published_at": "2026-11-21T22:00:00Z",
+          "tags": [
+            "Timeline World History",
+            "Timeline",
+            "Full Length Documentary",
+            "History Documentary",
+            "World History",
+            "learn history",
+            "history facts"
+          ],
+          "description_excerpt": "In January 1649, England did the unthinkable: it put its own anointed monarch on trial for treason—and executed him. Historian Lisa Hilton investigates the dramatic final weeks of King Charles I in this gripping three-part British history documentary series, Charles I: Killing a King.\n\nFollowing his devastating defeat in the English Civil War, Char"
+        },
+        {
+          "title": "Solving Ancient Egypt's Most Gruesome Cold Cases With Modern Forensics",
+          "views": 122307,
+          "likes": 894,
+          "comments": 68,
+          "published_at": "2026-11-16T22:00:02Z",
+          "tags": [
+            "Ancient Egypt",
+            "Ramesses III",
+            "Mummy DNA",
+            "Nefertiti bust",
+            "CT scans",
+            "FBI investigation",
+            "Avaris hands",
+            "Prince Pentawere",
+            "Djehutynakht",
+            "Tomb robbery"
+          ],
+          "description_excerpt": "A severed head, a royal assassination, and the most famous face in Egypt put to the test. Modern forensics reopens Egypt’s coldest cases.\n\nFrom a hidden molar to millions of DNA reads, watch how the FBI applies Next Generation Sequencing to identify a 4,000-year-old mummy from Deir el-Bersha. Then, step inside a CT suite where high-resolution scans"
+        },
+        {
+          "title": "Winchester: Inside William the Conqueror's Lost Palace, Castle and Cathedral",
+          "views": 79996,
+          "likes": 619,
+          "comments": 30,
+          "published_at": "2026-11-22T22:00:08Z",
+          "tags": [
+            "William the Conqueror",
+            "Winchester",
+            "Norman invasion",
+            "1066",
+            "Winchester Cathedral",
+            "Domesday Book",
+            "Arundel Castle",
+            "Motte and bailey",
+            "New Forest",
+            "Winchester Bible"
+          ],
+          "description_excerpt": "A lost Norman capital is hiding in plain sight. Step into Winchester to uncover the power plays that reshaped England after 1066.\nFrom a 12th-century arch tucked behind a chocolate counter to a flooded Norman crypt, we follow the clues that reveal William the Conqueror’s grand palace, a vanished fortress, and the making of England’s mightiest medie"
+        },
+        {
+          "title": "JFK Assassination: Oswald Alone or Three Shooters at Dealey Plaza?",
+          "views": 63919,
+          "likes": 437,
+          "comments": 203,
+          "published_at": "2026-11-23T23:00:31Z",
+          "tags": [
+            "JFK assassination",
+            "Dealey Plaza",
+            "Lee Harvey Oswald",
+            "Zapruder film",
+            "Grassy knoll",
+            "Jack Ruby",
+            "Warren Commission",
+            "Three shooters",
+            "JD Tippit",
+            "County Records"
+          ],
+          "description_excerpt": "Dallas, 1963. Shots echo across Dealey Plaza as President John F. Kennedy is struck down.\n\nIn this episode of Infamous Assassinations, we reconstruct November 22, 1963 from Main Street to the grassy knoll using witness accounts, the Abraham Zapruder film, and the evidence recovered in Dallas. We set the scene in the open-top Lincoln Continental, tr"
+        },
+        {
+          "title": "1981: The Assassination Attempt On President Ronald Reagan",
+          "views": 43819,
+          "likes": 223,
+          "comments": 26,
+          "published_at": "2026-11-17T22:00:03Z",
+          "tags": [
+            "Timeline World History",
+            "Timeline",
+            "Full Length Documentary",
+            "History Documentary",
+            "World History",
+            "learn history",
+            "history facts"
+          ],
+          "description_excerpt": "On March 30, 1981, just 70 days into his presidency, Ronald Reagan was shot outside a Washington, D.C. hotel. While many initially feared a Cold War conspiracy orchestrated by the Soviet Union, the truth was far stranger. Driven by a disturbing obsession with actress Jodie Foster and the film Taxi Driver, 25-year-old John Hinckley Jr. opened fire i"
+        }
+      ]
+    },
+    {
+      "channel": "Absolute History",
+      "subscribers": 3700000,
+      "channel_views": 1329439269,
+      "video_count": 1164,
+      "high_performing_recent_videos": [
+        {
+          "title": "The Most Brutal Betrayal In Tudor History",
+          "views": 36290,
+          "likes": 312,
+          "comments": 22,
+          "published_at": "2026-11-20T18:00:01Z",
+          "tags": [
+            "history documentaries",
+            "absolute history",
+            "world history",
+            "ridiculous history",
+            "quirky history",
+            "Anne Boleyn",
+            "King Henry",
+            "Tudor Court",
+            "Thomas Cromwell",
+            "Royal Scandal"
+          ],
+          "description_excerpt": "Step back into the cutthroat world of the Tudor court to explore the final, terrifying days of Queen Anne Boleyn. King Henry VIII's infamous second wife went from ruling the nation to facing the executioner's block in just seventeen days. This historical documentary exposes the ruthless political maneuvering, brutal interrogations, and shocking inc"
+        },
+        {
+          "title": "Waverley Route Reborn: Edinburgh to Tweedbank, Stobs POW Camp and Whitrope Tunnel",
+          "views": 35869,
+          "likes": 315,
+          "comments": 18,
+          "published_at": "2026-11-24T17:00:33Z",
+          "tags": [
+            "Waverley Route",
+            "Borders Railway",
+            "Newbattle Viaduct",
+            "Stobs Camp",
+            "Whitrope Tunnel",
+            "Scottish Borders",
+            "Edinburgh to Carlisle",
+            "Melrose Station",
+            "Hoik cashmere",
+            "railbus"
+          ],
+          "description_excerpt": "A lost mainline rises again. From Edinburgh’s 23-arch Newbattle Viaduct to a hidden WWI camp, we trace the Waverley Route’s past and its surprising revival.\n\nJoin the journey along the Borders Railway as it mirrors the old line to the Tweed Valley, where 4 million riders in three years stunned expectations. Step onto Newbattle’s soaring arches, see"
+        },
+        {
+          "title": "How Edric The Grasper Handed England to the Vikings",
+          "views": 21629,
+          "likes": 134,
+          "comments": 8,
+          "published_at": "2026-11-22T17:00:33Z",
+          "tags": [
+            "Vikings",
+            "Battle of Assandun",
+            "Edmund Ironside",
+            "Cnut",
+            "Edric the Grasper",
+            "Queen Emma",
+            "London siege",
+            "Sherston battle",
+            "Old St Pauls",
+            "North Sea Empire"
+          ],
+          "description_excerpt": "England hangs in the balance as two young rivals clash and a single act of treachery tilts history.\nFrom Queen Emma’s defiant stand inside London’s walls to Edmund Ironside racing through Wessex to raise a rebel army, this episode tracks the knife-edge months of 1016. Witness the brutal stalemate at Sherston, the eerie battlefield rumor that Edmund"
+        },
+        {
+          "title": "How One Lord Bankrupted His Entire Aristocratic Family",
+          "views": 18625,
+          "likes": 166,
+          "comments": 8,
+          "published_at": "2026-11-23T17:00:38Z",
+          "tags": [
+            "Attingham Hall",
+            "National Trust",
+            "Lord Berwick",
+            "Hughenden Manor",
+            "WWII maps",
+            "Ice House",
+            "textile conservation",
+            "tapestry repair",
+            "River Test",
+            "dry fly"
+          ],
+          "description_excerpt": "Behind Attingham Hall’s elegant facade lies a tale of excess, scandal and ruin. Step inside the Berwicks’ gendered rooms, where a teenage heir’s shopping spree, a controversial marriage, and a table crowned by a prized pineapple hint at fortunes slipping away.\n\nBut the biggest secret isn’t in Shropshire. At Hughenden Manor, an overheard comment unl"
+        },
+        {
+          "title": "Did Edward II Die at Barclay Castle? Red Hot Poker, Smothering, or Escape?",
+          "views": 18271,
+          "likes": 120,
+          "comments": 12,
+          "published_at": "2026-11-19T17:00:27Z",
+          "tags": [
+            "Edward II",
+            "Barclay Castle",
+            "red hot poker",
+            "medieval murder",
+            "Isabella of France",
+            "Roger Mortimer",
+            "Fieschi Letter",
+            "suffocation",
+            "Gloucester Cathedral",
+            "Hugh Despenser"
+          ],
+          "description_excerpt": "A king in chains. A death shrouded in doubt. And a story England still can’t agree on.\n\nWe return to 1327 and the shadowed rooms of Barclay Castle to examine the most infamous theories behind the demise of Edward II. Was it the legendary red hot poker guided by a cow horn, a silent suffocation beneath bedclothes, or a daring escape hidden by a stat"
+        }
+      ]
+    },
+    {
+      "channel": "Get.factual",
+      "subscribers": 866000,
+      "channel_views": 185258066,
+      "video_count": 1156,
+      "high_performing_recent_videos": [
+        {
+          "title": "The Nibelung Treasure: A Medieval Legend That Could Be Real | Full Documentary",
+          "views": 52161,
+          "likes": 207,
+          "comments": 17,
+          "published_at": "2026-11-15T16:00:27Z",
+          "tags": [
+            "Documentary",
+            "Documentary series",
+            "Full Documentary",
+            "Nature",
+            "science",
+            "history",
+            "biography",
+            "biographical documentary",
+            "historical documentary",
+            "wildlife"
+          ],
+          "description_excerpt": "https://youtu.be/3WeZfNFfaMo\n\nThe legendary Nibelung treasure, said to have been hidden in the Rhine by Hagen after the murder of dragon slayer Siegfried, remains one of Germany's greatest mysteries. Could the gold described in the medieval Nibelungenlied have really existed? Treasure hunters investigate old maps and lost river channels near Worms,"
+        },
+        {
+          "title": "The Collapse of Germany: Before Hitler, During Hitler, After Hitler | Superedit",
+          "views": 26419,
+          "likes": 166,
+          "comments": 8,
+          "published_at": "2026-11-16T16:00:14Z",
+          "tags": [
+            "Documentary",
+            "Documentary series",
+            "Full Documentary",
+            "history",
+            "historical documentary",
+            "Documentaries",
+            "get factual",
+            "get.factual",
+            "getfactual",
+            "get factual documentary"
+          ],
+          "description_excerpt": "1945: Reich in Ruins: https://youtu.be/6sOXN2aM-t8\n\nThis episode is a repost. Unfortunately, we ran into major issues on our previous upload due to YouTube's content eligibility for advertisers. In order to access some monetisation level on the video, we decided to edit minimal parts of the documentary, without altering the storyline and viewership"
+        },
+        {
+          "title": "From Alexander the Great to The Battle of Actium: How Cleopatra Lost Egypt to Rome | Documentary",
+          "views": 23259,
+          "likes": 158,
+          "comments": 6,
+          "published_at": "2026-11-18T16:00:34Z",
+          "tags": [
+            "Documentary",
+            "Full Documentary",
+            "Nature",
+            "science",
+            "history",
+            "biography",
+            "historical documentary",
+            "wildlife",
+            "wildlife documentary",
+            "science documentary"
+          ],
+          "description_excerpt": "Episode 7: https://youtu.be/FGHMz1hj6Hk\n\nHow did Egypt climb to its last period of splendor under the Ptolemies? And why did the empire nevertheless fall under their rule? Downfall tells the story of how Alexander the Great occupied Egypt in 333 AD and became Pharaoh. After his early death, Alexander's friend and general, Ptolemy, founded a new dyn"
+        },
+        {
+          "title": "The Fight to Save Sweden's Wildest Animals | Full Documentary",
+          "views": 6716,
+          "likes": 73,
+          "comments": 3,
+          "published_at": "2026-11-22T16:00:02Z",
+          "tags": [
+            "Documentary",
+            "Documentary series",
+            "Full Documentary",
+            "Nature",
+            "science",
+            "history",
+            "biography",
+            "biographical documentary",
+            "historical documentary",
+            "wildlife"
+          ],
+          "description_excerpt": "https://youtu.be/o-wTnJo3dPs\n\nSweden's nature is the great passion of multi-award-winning nature filmmaker Zoltán Török. He began capturing the wildlife from the north to the south with his camera 25 years ago. Later on he travelled the country with his wife and two daughters. \nIn addition to the zoological superstars, moose, white tailed eagles an"
+        },
+        {
+          "title": "F-35, F-22, Apache, Virginia-Class Submarines, M1 Abrams and The Sea Baby Drone | War Machines",
+          "views": 6602,
+          "likes": 58,
+          "comments": 3,
+          "published_at": "2026-11-27T16:00:10Z",
           "tags": [
             "history",
-            "history channel",
-            "history shows",
-            "history channel shows",
-            "the history channel",
-            "documentary history channel",
-            "history documentary",
+            "get.factual",
             "documentary",
-            "history channel full episodes",
-            "documentaries"
-          ],
-          "description_excerpt": "Could our ancestors have mastered electricity, flight, and even interstellar travel? Investigate the mysteries of ancient technology.\n\nStay up to date on all of your favorite shows on The HISTORY Channel website at http://history.com/schedule\n\n#AncientAliens\n\nSubscribe for more from Ancient Aliens and other great The HISTORY Channel shows:\nhttp://h"
-        },
-        {
-          "title": "Knight's Templar Clues Around The World | The Curse of Oak Island",
-          "views": 58046,
-          "likes": 551,
-          "comments": 23,
-          "published_at": "2026-11-27T18:59:53Z",
-          "tags": [
-            "the curse of oak island",
-            "knights templar",
-            "oak island mystery",
-            "templar clues",
-            "curse of oak island clips",
-            "oak island treasure",
-            "rick and marty lagina",
-            "money pit",
-            "templar treasure",
-            "oak island theories"
-          ],
-          "description_excerpt": "The crew ventures to Italy to find more information on the Knight's Templar and the connection to Oak Island. \n\nStay up to date on all of your favorite shows on The HISTORY Channel website at http://history.com/schedule.\n\n#TheCurseOfOakIsland\n\nSubscribe for more from The Curse of Oak Island and other great The HISTORY Channel shows:\nhttp://histv.co"
-        },
-        {
-          "title": "How Vices Became Big Business | The Booze, Bets and Sex That Built America | Full Episode",
-          "views": 56908,
-          "likes": 326,
-          "comments": 22,
-          "published_at": "2026-11-27T00:59:49Z",
-          "tags": [
-            "booze bets and sex that built america",
-            "how vices became big business",
-            "vices in american history",
-            "full episode",
             "history documentary",
-            "american history",
-            "prohibition history",
-            "gambling history",
-            "vice industry",
-            "sin tax history"
+            "modern warfare",
+            "military technology",
+            "military documentary",
+            "weapons technology",
+            "advanced weapons",
+            "modern weapons"
           ],
-          "description_excerpt": "Jack Daniel pioneers American whiskey; Adolphus Busch creates an iconic beer; Buck Duke innovates the modern cigarette; and Julius Schmid skirts the law selling his new condoms.\n\n#TheBoozeBetsAndSexThatBuiltAmerica\n \nSubscribe for more from other great The HISTORY Channel shows:\nhttp://histv.co/SubscribeHistoryYT\n\nCheck out exclusive The HISTORY Ch"
-        },
-        {
-          "title": "Did Nostradamus Predict Doomsday? | Countdown to Apocalypse | Full Episode",
-          "views": 48140,
-          "likes": 364,
-          "comments": 36,
-          "published_at": "2026-11-26T22:59:50Z",
-          "tags": [
-            "nostradamus",
-            "nostradamus prophecies",
-            "countdown to apocalypse",
-            "doomsday prophecies",
-            "end of the world",
-            "nostradamus full episode",
-            "apocalypse predictions",
-            "history channel",
-            "history shows",
-            "full documentary"
-          ],
-          "description_excerpt": "Centuries ago the prophet Nostradamus had visions of the end of our modern world. Now, scholars decipher his mysterious predictions and learn of terrible tragedies and catastrophic events that threaten to annihilate global populations.\n\n#CountdownApocalypse\n\nSubscribe for more from Countdown to the Apocalypse and other great The HISTORY Channel sho"
-        },
-        {
-          "title": "Rare Rock 'n' Roll Discovery | American Pickers | Full Episode",
-          "views": 33178,
-          "likes": 212,
-          "comments": 6,
-          "published_at": "2026-11-28T00:59:48Z",
-          "tags": [
-            "american pickers",
-            "american pickers full episode",
-            "rare rock n roll discovery",
-            "mike wolfe",
-            "frank fritz",
-            "antique picking",
-            "vintage collectibles",
-            "rock and roll memorabilia",
-            "rare antiques",
-            "picking treasures"
-          ],
-          "description_excerpt": "Mike and Frank are picking their way through Florida when they get a lead on a potential gold mine -- a five-acre property that's an automotive graveyard.\n\nWatch full episodes of American Pickers on The HISTORY Channel website at http://history.com/schedule.\n \n#AmericanPickers\n\nSubscribe for more from American Pickers and other great The HISTORY Ch"
-        }
-      ]
-    },
-    {
-      "channel": "Practical Engineering",
-      "subscribers": 4850000,
-      "channel_views": 579505496,
-      "video_count": 255,
-      "high_performing_recent_videos": [
-        {
-          "title": "Stopping the Unstoppable",
-          "views": 5632773,
-          "likes": 61754,
-          "comments": 2986,
-          "published_at": "2026-09-01T13:00:00Z",
-          "tags": [],
-          "description_excerpt": "Buffer stops and bumping posts are hidden in plain sight\n⚙️ Check out SendCutSend for custom parts fabricated from your CAD: http://sendcutsend.com/practicalengineering\n\nAs long as we rely on rail, the \"simple\" physics of stopping will always be a complex balancing act.\n\n📖My new book, Disasters By Design: How Engineering Failures Shaped the Modern "
-        },
-        {
-          "title": "The Hidden Engineering of Pressure Regulators",
-          "views": 2020893,
-          "likes": 30260,
-          "comments": 882,
-          "published_at": "2026-10-06T13:00:17Z",
-          "tags": [],
-          "description_excerpt": "Pressure regulators are Victorian-era mechanical computers, and I cut one in half so we can see how it works\n⚙️ Check out SendCutSend for custom parts fabricated from your CAD: http://sendcutsend.com/practicalengineering\n\nI just love that there’s stuff like this out there, pretty much anywhere you’re willing to look, doing an essential job that few"
-        },
-        {
-          "title": "Why Are There So Many Different Transmission Towers?",
-          "views": 1646751,
-          "likes": 33338,
-          "comments": 1933,
-          "published_at": "2026-11-17T14:00:10Z",
-          "tags": [],
-          "description_excerpt": "I love transmission towers!\nWant to restore the planet’s ecosystems and see your impact in monthly videos? The first 100 people to join Planet Wild with my code PRACTICAL11 will get the first month paid for by me: https://planetwild.com/r/practicalengineering/join/11\nIf you want to get to know them better first, check out their mission rewilding po"
-        },
-        {
-          "title": "Every US Electrical Outlet Explained",
-          "views": 1594337,
-          "likes": 29913,
-          "comments": 2687,
-          "published_at": "2026-09-15T13:00:35Z",
-          "tags": [],
-          "description_excerpt": "Can you collect them all?\nWant to restore the planet's ecosystems and see your impact in monthly videos? The first 100 people to join Planet Wild with my code PRACTICAL29 will get the first month paid for by me: https://planetwild.com/r/practicalengineering/join/29\nIf you want to get to know them better first, check out their mission rewilding tran"
-        },
-        {
-          "title": "Are Beavers Actually Good at Dams?",
-          "views": 1361976,
-          "likes": 35790,
-          "comments": 1942,
-          "published_at": "2026-08-18T13:00:21Z",
-          "tags": [],
-          "description_excerpt": "Want to restore the planet’s ecosystems and see your impact in monthly videos? The first 100 people to join Planet Wild with my code PRACTICAL8 will get the first month paid for by me: https://planetwild.com/r/practicalengineering/join/8\nIf you want to get to know them better first, check out their wildlife crossings mission: https://planetwild.com"
-        }
-      ]
-    },
-    {
-      "channel": "The Engineering Mindset",
-      "subscribers": 4510000,
-      "channel_views": 354833602,
-      "video_count": 319,
-      "high_performing_recent_videos": [
-        {
-          "title": "MOSFET vs Transistor vs Relay: Most People Get This Wrong",
-          "views": 876622,
-          "likes": 17343,
-          "comments": 507,
-          "published_at": "2026-06-15T18:41:01Z",
-          "tags": [
-            "Arduino MOSFET circuit",
-            "MOSFET efficiency",
-            "analog circuit",
-            "arduino mosfet",
-            "bjt transistor",
-            "circuit design",
-            "circuit diagram",
-            "circuit theory",
-            "digital logic",
-            "electronic components"
-          ],
-          "description_excerpt": "MOSFET V Transistors Try Brilliant 👉  http://brilliant.org/TheEngineeringMindset Plus our viewers 20% off an annual Premium subscription.\n\nLearn the key differences between MOSFETs, transistors and relays. This beginner-friendly electronics tutorial explains how BJTs and MOSFETs work, why they are used for switching and amplification, and how to ch"
-        },
-        {
-          "title": "How a CPU Turns 1s and 0s Into Everything You See",
-          "views": 539482,
-          "likes": 7836,
-          "comments": 189,
-          "published_at": "2026-10-05T15:00:22Z",
-          "tags": [],
-          "description_excerpt": "How do CPUs actually work? Design PCB's with Altium:  http://altium.com/yt/engineeringmindset\nHow does a CPU use billions of microscopic transistors to perform calculations and run software? In this video, we work from individual MOSFETs through logic gates, binary arithmetic and full adders to the ALU and CPU core.\nSee how processors fetch and exe"
-        },
-        {
-          "title": "Why 3 Phase Power Is So Much Better",
-          "views": 399553,
-          "likes": 3854,
-          "comments": 96,
-          "published_at": "2026-09-15T15:00:01Z",
-          "tags": [
-            "alternating current",
-            "electrical engineering",
-            "electrical",
-            "voltage",
-            "3 phase induction motor",
-            "electrician",
-            "tesla model y",
-            "three phase",
-            "physics",
-            "tesla news"
-          ],
-          "description_excerpt": "Why 3 phases? Get a 30 day free trial and 20% off an annual subscription.🎁 Click here: https://brilliant.org/TheEngineeringMindset \n\nWhat is 3 phase electricity and how does three phase power work, learn Wye Delta loads and neutral currents, how and where three phase electricity is used, why 3 phases, how the generator works to produce 3 phase sine"
-        },
-        {
-          "title": "The 1.25V Trick That Gives You Any Voltage You Want",
-          "views": 379217,
-          "likes": 9324,
-          "comments": 335,
-          "published_at": "2026-06-01T17:04:21Z",
-          "tags": [],
-          "description_excerpt": "Learn how voltage regulators actually work and how to design and build one. \nCheck out PCBWAY➡️ https://www.pcbway.com/ for PCB's, 3D printing and CNC at expectational value and design PCB's with Altium ➡️ http://altium.com/yt/engineeringmindset\nLearn how an LM317 adjustable voltage regulator turns unregulated DC into a smooth, stable output for el"
-        },
-        {
-          "title": "The Truth About Three-Phase Power: Why It Became the Standard",
-          "views": 190222,
-          "likes": 6684,
-          "comments": 628,
-          "published_at": "2026-07-28T17:13:17Z",
-          "tags": [
-            "how generators work",
-            "electrical generator basics",
-            "rotor and stator",
-            "wind turbine generator",
-            "magnetic induction basics",
-            "how generator works",
-            "electrical generator explained",
-            "stator and rotor",
-            "electromagnetic induction",
-            "how electricity is made"
-          ],
-          "description_excerpt": "Why Not 2 Phase Power? Try Brilliant 👉  http://brilliant.org/TheEngineeringMindset Plus our viewers 20% off an annual Premium subscription.\n\nDownload your Excel sheets here ➡️ https://tinyurl.com/2-Phase-Excel\nTry Brilliant Tutor for free 👉  http://brilliant.org/TheEngineeringMindset\nGet your engineers mug here:➡️ https://engineeringmindset.store/p"
+          "description_excerpt": "https://youtu.be/6sOXN2aM-t8\n\nFrom F-35 stealth fighters and Apache attack helicopters to hypersonic missiles, nuclear submarines and battle tanks, modern military technology is transforming warfare on land, at sea and in the air. This documentary examines how advanced weapons are designed, what makes them effective and where their vulnerabilities "
         }
       ]
     }
@@ -409,11 +480,11 @@
       "title": "Why Saturn's Rings Are Disappearing",
       "format": "long",
       "metrics": {
-        "views": 11.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 22.74,
-        "likes": 0.0,
+        "views": 17.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 22.22,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -451,7 +522,7 @@
       "title": "Why Webb's Mirrors Are Coated in Gold",
       "format": "short",
       "metrics": {
-        "views": 252.0,
+        "views": 255.0,
         "estimatedMinutesWatched": 30.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 32.02,
@@ -473,6 +544,34 @@
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why Does Mercury Have Ice?",
+      "format": "short",
+      "metrics": {
+        "views": 97.0,
+        "estimatedMinutesWatched": 10.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 25.91,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Earth's Core Spins Differently",
+      "format": "short",
+      "metrics": {
+        "views": 68.0,
+        "estimatedMinutesWatched": 12.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 35.91,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     }
   ],
@@ -549,7 +648,7 @@
     }
   ],
   "monetization": {
-    "subscribers": 20,
+    "subscribers": 19,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": null,
     "watch_hour_target": 4000,
