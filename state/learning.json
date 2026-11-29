@@ -1,25 +1,16 @@
 {
-  "generated_at": "2026-11-29T15:46:07.235679+00:00",
+  "generated_at": "2026-11-29T21:00:38.046006+00:00",
   "competitors": [
     {
       "channel": "Nate Herk | AI Automation",
       "subscribers": 1150000,
-      "channel_views": 71513002,
-      "video_count": 625,
+      "channel_views": 71596187,
+      "video_count": 627,
       "high_performing_recent_videos": [
         {
-          "title": "Claude Artifacts Just Got a Huge Upgrade",
-          "views": 123376,
-          "likes": 1597,
-          "comments": 86,
-          "published_at": "2026-11-25T00:23:51Z",
-          "tags": [],
-          "description_excerpt": "FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=claude-artifacts-apps&sl=yt_claude-artifacts-apps\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=claude-artifacts-apps&hcategory=youtube-videos&utm_campaign=pl"
-        },
-        {
           "title": "Claude Artifacts Just Got a HUGE Upgrade: Apps",
-          "views": 74052,
-          "likes": 1377,
+          "views": 74380,
+          "likes": 1379,
           "comments": 30,
           "published_at": "2026-11-25T00:56:52Z",
           "tags": [],
@@ -27,8 +18,8 @@
         },
         {
           "title": "I Grew a Faceless Instagram With Claude (Real Results)",
-          "views": 50794,
-          "likes": 886,
+          "views": 53777,
+          "likes": 925,
           "comments": 43,
           "published_at": "2026-11-27T13:50:49Z",
           "tags": [],
@@ -36,33 +27,42 @@
         },
         {
           "title": "I Tested 9 Ways to Use Claude Code for Free",
-          "views": 36855,
-          "likes": 476,
-          "comments": 122,
+          "views": 38438,
+          "likes": 482,
+          "comments": 124,
           "published_at": "2026-11-25T21:48:24Z",
           "tags": [],
           "description_excerpt": ""
         },
         {
           "title": "I Tested 9 Ways to Use Claude Code for Free (3 are worth it)",
-          "views": 36240,
-          "likes": 392,
+          "views": 36975,
+          "likes": 396,
           "comments": 27,
           "published_at": "2026-11-25T18:52:36Z",
           "tags": [],
           "description_excerpt": "Hostinger VPS Code NATEHERK for 10% off yearly plans: https://hostinger.com/nateherk10\nFREE setup guide: https://www.skool.com/ai-automation-society/about?el=claude-code-free&hcategory=youtube-videos&utm_campaign=free-group\n\nMy Tools💻\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.host"
+        },
+        {
+          "title": "I Tried to Make Claude Go Rogue 100 Times...",
+          "views": 19610,
+          "likes": 481,
+          "comments": 131,
+          "published_at": "2026-11-28T19:17:10Z",
+          "tags": [],
+          "description_excerpt": ""
         }
       ]
     },
     {
       "channel": "Matt Wolfe",
       "subscribers": 1040000,
-      "channel_views": 87694453,
+      "channel_views": 87708157,
       "video_count": 861,
       "high_performing_recent_videos": [
         {
           "title": "Google Cooked With This New Model!",
-          "views": 27401,
+          "views": 27479,
           "likes": 691,
           "comments": 38,
           "published_at": "2026-11-22T20:58:01Z",
@@ -82,7 +82,7 @@
         },
         {
           "title": "They built cyborg cockroaches with built-in AI...",
-          "views": 25708,
+          "views": 25755,
           "likes": 715,
           "comments": 61,
           "published_at": "2026-11-21T21:25:07Z",
@@ -102,8 +102,8 @@
         },
         {
           "title": "We know who will REALLY be using this (Not AI)",
-          "views": 16360,
-          "likes": 507,
+          "views": 16414,
+          "likes": 509,
           "comments": 41,
           "published_at": "2026-11-23T21:09:34Z",
           "tags": [
@@ -116,9 +116,9 @@
         },
         {
           "title": "Get Your Uber Eats Via Drone",
-          "views": 15082,
-          "likes": 475,
-          "comments": 50,
+          "views": 15643,
+          "likes": 488,
+          "comments": 51,
           "published_at": "2026-11-27T01:01:54Z",
           "tags": [
             "AI",
@@ -136,7 +136,7 @@
         },
         {
           "title": "What else could you use this for?",
-          "views": 11544,
+          "views": 11549,
           "likes": 337,
           "comments": 27,
           "published_at": "2026-11-21T03:42:44Z",
@@ -159,13 +159,13 @@
     {
       "channel": "Higgsfield AI",
       "subscribers": 556000,
-      "channel_views": 36422102,
+      "channel_views": 36501526,
       "video_count": 441,
       "high_performing_recent_videos": [
         {
           "title": "MAGI-2: Cheapest AI Video Model I've Ever Tested ($0.08/Second)",
-          "views": 167971,
-          "likes": 2148,
+          "views": 170247,
+          "likes": 2176,
           "comments": 73,
           "published_at": "2026-11-25T18:11:16Z",
           "tags": [
@@ -184,8 +184,8 @@
         },
         {
           "title": "How To Make VIRAL Animated Shorts Using Claude Code (Full Workflow)",
-          "views": 116078,
-          "likes": 2082,
+          "views": 123035,
+          "likes": 2168,
           "comments": 62,
           "published_at": "2026-11-27T09:55:37Z",
           "tags": [
@@ -204,8 +204,8 @@
         },
         {
           "title": "This Cheap AI Video Model Made a Cartoon From Two Pictures | Higgsfield MAGI-2",
-          "views": 15913,
-          "likes": 259,
+          "views": 16905,
+          "likes": 266,
           "comments": 0,
           "published_at": "2026-11-27T16:00:19Z",
           "tags": [
@@ -224,8 +224,8 @@
         },
         {
           "title": "This Quality for $0.08 a Second? Blender Boxes to a Car Chase | Higgsfield MAGI-2",
-          "views": 15211,
-          "likes": 358,
+          "views": 15923,
+          "likes": 360,
           "comments": 0,
           "published_at": "2026-11-27T08:00:00Z",
           "tags": [
@@ -244,8 +244,8 @@
         },
         {
           "title": "This Cheap AI Video Model Keeps Your Robot the Same in Every Shot | Higgsfield MAGI-2",
-          "views": 6519,
-          "likes": 136,
+          "views": 7948,
+          "likes": 158,
           "comments": 0,
           "published_at": "2026-11-28T16:00:15Z",
           "tags": [
@@ -267,62 +267,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Claude Code: The Hidden PC Optimizer",
-      "format": "short",
-      "metrics": {
-        "views": 28.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 38.16,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Billion-Context Hands-On: Compressing History to Fix Coding Agents",
-      "format": "long",
-      "metrics": {
-        "views": 322.0,
-        "estimatedMinutesWatched": 1395.0,
-        "averageViewDuration": 333.0,
-        "averageViewPercentage": 60.699999999999996,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 2.0
-      }
-    },
-    {
-      "title": "Migrate Custom RAG to AWS Bedrock with AI Coding Agents",
-      "format": "short",
-      "metrics": {
-        "views": 76.0,
-        "estimatedMinutesWatched": 9.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 27.18,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Stop Vibe Coding: Why Spec-Driven AI Development Works",
-      "format": "short",
-      "metrics": {
-        "views": 150.0,
-        "estimatedMinutesWatched": 22.0,
-        "averageViewDuration": 23.0,
-        "averageViewPercentage": 40.06,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
     {
       "title": "FAA AI Under Fire: Did a $1B Tool Trigger the Nationwide Ground Stop?",
       "format": "long",
@@ -425,7 +369,7 @@
       "title": "Roblox AI: Build Games With Text",
       "format": "short",
       "metrics": {
-        "views": 198.0,
+        "views": 199.0,
         "estimatedMinutesWatched": 19.0,
         "averageViewDuration": 18.0,
         "averageViewPercentage": 41.38,
@@ -453,10 +397,10 @@
       "title": "Why TickTick Beats Bloated To-Do Apps",
       "format": "short",
       "metrics": {
-        "views": 28.0,
-        "estimatedMinutesWatched": 4.0,
-        "averageViewDuration": 29.0,
-        "averageViewPercentage": 53.06999999999999,
+        "views": 32.0,
+        "estimatedMinutesWatched": 6.0,
+        "averageViewDuration": 33.0,
+        "averageViewPercentage": 60.370000000000005,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -495,10 +439,10 @@
       "title": "NVIDIA Kimodo AI vs. Manual Animation: What Changed?",
       "format": "short",
       "metrics": {
-        "views": 85.0,
+        "views": 97.0,
         "estimatedMinutesWatched": 9.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 39.93,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 36.56,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -537,11 +481,67 @@
       "title": "ARTEX: The AI Framework Automating Network Breaches",
       "format": "short",
       "metrics": {
-        "views": 60.0,
-        "estimatedMinutesWatched": 11.0,
-        "averageViewDuration": 35.0,
-        "averageViewPercentage": 72.45,
+        "views": 70.0,
+        "estimatedMinutesWatched": 12.0,
+        "averageViewDuration": 31.0,
+        "averageViewPercentage": 65.1,
         "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "AI Agents Can Now Access Your Bank: The Pizza Trial",
+      "format": "short",
+      "metrics": {
+        "views": 25.0,
+        "estimatedMinutesWatched": 10.0,
+        "averageViewDuration": 50.0,
+        "averageViewPercentage": 95.78,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Your AI Shopping Agent Is Failing To Buy Items",
+      "format": "long",
+      "metrics": {
+        "views": 8.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 8.0,
+        "averageViewPercentage": 1.8799999999999997,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why LAUSD Just Nuked Google AI",
+      "format": "short",
+      "metrics": {
+        "views": 23.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 24.9,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Is Your Data Already Decrypted?",
+      "format": "short",
+      "metrics": {
+        "views": 19.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 43.13,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -564,6 +564,20 @@
       }
     },
     {
+      "title": "Billion-Context Hands-On: Compressing History to Fix Coding Agents",
+      "format": "long",
+      "metrics": {
+        "views": 324.0,
+        "estimatedMinutesWatched": 1395.0,
+        "averageViewDuration": 331.0,
+        "averageViewPercentage": 60.47,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 2.0
+      }
+    },
+    {
       "title": "Linux Kernel: The Rise of Self-Fixing Code",
       "format": "short",
       "metrics": {
@@ -575,20 +589,6 @@
         "comments": 0.0,
         "shares": 2.0,
         "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Billion-Context Hands-On: Compressing History to Fix Coding Agents",
-      "format": "long",
-      "metrics": {
-        "views": 322.0,
-        "estimatedMinutesWatched": 1395.0,
-        "averageViewDuration": 333.0,
-        "averageViewPercentage": 60.699999999999996,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 2.0
       }
     },
     {
@@ -609,7 +609,7 @@
       "title": "Roblox AI: Build Games With Text",
       "format": "short",
       "metrics": {
-        "views": 198.0,
+        "views": 199.0,
         "estimatedMinutesWatched": 19.0,
         "averageViewDuration": 18.0,
         "averageViewPercentage": 41.38,
@@ -621,7 +621,7 @@
     }
   ],
   "monetization": {
-    "subscribers": 26,
+    "subscribers": 27,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": null,
     "watch_hour_target": 4000,
