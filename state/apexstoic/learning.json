@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T20:38:01.943624+00:00",
+  "generated_at": "2026-11-29T15:54:17.457052+00:00",
   "competitors": [
     {
       "channel": "Marcus Aurelius Way ",
       "subscribers": 34600,
-      "channel_views": 2335436,
+      "channel_views": 2336626,
       "video_count": 158,
       "high_performing_recent_videos": [
         {
           "title": "How Women Start Missing The Man They Took For Granted (Reverse Psychology) | Stoicism",
-          "views": 4070,
+          "views": 4083,
           "likes": 105,
           "comments": 14,
           "published_at": "2026-11-08T11:33:01Z",
@@ -28,7 +28,7 @@
         },
         {
           "title": "How to REACT When She IGNORES You — Make Her REGRET Losing Your Attention | Stoicism",
-          "views": 2064,
+          "views": 2069,
           "likes": 50,
           "comments": 6,
           "published_at": "2026-11-12T11:25:16Z",
@@ -37,7 +37,7 @@
         },
         {
           "title": "Why She Reached Out After IGNORING You (DON'T Fall Back Into Her Trap) | Stoicism",
-          "views": 1218,
+          "views": 1227,
           "likes": 25,
           "comments": 3,
           "published_at": "2026-11-16T11:33:07Z",
@@ -54,7 +54,7 @@
         },
         {
           "title": "How to Become a BAD BOY (She Can't Resist)|Stoicism",
-          "views": 832,
+          "views": 833,
           "likes": 23,
           "comments": 8,
           "published_at": "2026-11-06T11:28:10Z",
@@ -63,7 +63,7 @@
         },
         {
           "title": "She'll Start QUESTIONING EVERYTHING When You STOP Giving Her ATTENTION | Stoicism",
-          "views": 735,
+          "views": 736,
           "likes": 20,
           "comments": 8,
           "published_at": "2026-11-14T11:29:35Z",
@@ -75,13 +75,13 @@
     {
       "channel": "Stoic ni Marcus Aurelius",
       "subscribers": 3310,
-      "channel_views": 121678,
+      "channel_views": 121806,
       "video_count": 6,
       "high_performing_recent_videos": [
         {
           "title": "Manahimik Ka Lang Pagkatapos ng Hiwalayan—Dito Ka Talaga Lalakas | Stoicism",
-          "views": 32072,
-          "likes": 943,
+          "views": 32122,
+          "likes": 944,
           "comments": 242,
           "published_at": "2026-01-04T10:30:33Z",
           "tags": [],
@@ -89,8 +89,8 @@
         },
         {
           "title": "5 Stoic Secrets para Hindi Ka Niya Makalimutan Kahit Wala Kayong Usap 😳",
-          "views": 23432,
-          "likes": 600,
+          "views": 23567,
+          "likes": 604,
           "comments": 35,
           "published_at": "2026-04-22T10:30:38Z",
           "tags": [],
@@ -98,7 +98,7 @@
         },
         {
           "title": "Hindi Ka Na Pinapansin? Mas Lalo Ka Niyang Naaalala! | Stoic Psychology",
-          "views": 23184,
+          "views": 23223,
           "likes": 565,
           "comments": 111,
           "published_at": "2025-12-06T10:30:27Z",
@@ -118,7 +118,7 @@
         },
         {
           "title": "Wala Siyang Effort? Ito ang Move na Magpapabalik sa Kanya!” | Stoicism Trick",
-          "views": 17102,
+          "views": 17104,
           "likes": 557,
           "comments": 91,
           "published_at": "2025-11-28T09:30:12Z",
@@ -138,8 +138,8 @@
         },
         {
           "title": "Pinili Niya ang Iba? Pakawalan Mo Siya at Panoorin ang Mangyayari | Stoicism",
-          "views": 14924,
-          "likes": 487,
+          "views": 14926,
+          "likes": 488,
           "comments": 57,
           "published_at": "2025-12-29T10:30:36Z",
           "tags": [],
@@ -150,7 +150,7 @@
     {
       "channel": "Marcus Aurelius Stoic Resilience ",
       "subscribers": 996,
-      "channel_views": 102301,
+      "channel_views": 102312,
       "video_count": 384,
       "high_performing_recent_videos": [
         {
@@ -235,8 +235,8 @@
         },
         {
           "title": "Why Do People Disrespect You When You Are So Kind?",
-          "views": 5,
-          "likes": 0,
+          "views": 6,
+          "likes": 1,
           "comments": 1,
           "published_at": "2026-11-09T20:30:16Z",
           "tags": [
@@ -416,7 +416,7 @@
       "title": "Stoic Mastery: Why 'Hero Ball' Destroys Performance",
       "format": "short",
       "metrics": {
-        "views": 101.0,
+        "views": 100.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 19.0,
         "averageViewPercentage": 35.39,
@@ -612,7 +612,7 @@
     }
   ],
   "monetization": {
-    "subscribers": 3,
+    "subscribers": 4,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": null,
     "watch_hour_target": 4000,
