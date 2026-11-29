@@ -1,17 +1,70 @@
 {
-  "generated_at": "2026-11-28T20:29:34.525409+00:00",
+  "generated_at": "2026-11-29T15:46:07.235679+00:00",
   "competitors": [
+    {
+      "channel": "Nate Herk | AI Automation",
+      "subscribers": 1150000,
+      "channel_views": 71513002,
+      "video_count": 625,
+      "high_performing_recent_videos": [
+        {
+          "title": "Claude Artifacts Just Got a Huge Upgrade",
+          "views": 123376,
+          "likes": 1597,
+          "comments": 86,
+          "published_at": "2026-11-25T00:23:51Z",
+          "tags": [],
+          "description_excerpt": "FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=claude-artifacts-apps&sl=yt_claude-artifacts-apps\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=claude-artifacts-apps&hcategory=youtube-videos&utm_campaign=pl"
+        },
+        {
+          "title": "Claude Artifacts Just Got a HUGE Upgrade: Apps",
+          "views": 74052,
+          "likes": 1377,
+          "comments": 30,
+          "published_at": "2026-11-25T00:56:52Z",
+          "tags": [],
+          "description_excerpt": ""
+        },
+        {
+          "title": "I Grew a Faceless Instagram With Claude (Real Results)",
+          "views": 50794,
+          "likes": 886,
+          "comments": 43,
+          "published_at": "2026-11-27T13:50:49Z",
+          "tags": [],
+          "description_excerpt": "Code NATE30 for 30% OFF Blotato: https://blotato.com/?ref=nate\nFREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&utm_medium=organic&utm_content=blotato-instagram&sl=yt_blotato-instagram\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=blotato-instagram&hcategory=youtube-video"
+        },
+        {
+          "title": "I Tested 9 Ways to Use Claude Code for Free",
+          "views": 36855,
+          "likes": 476,
+          "comments": 122,
+          "published_at": "2026-11-25T21:48:24Z",
+          "tags": [],
+          "description_excerpt": ""
+        },
+        {
+          "title": "I Tested 9 Ways to Use Claude Code for Free (3 are worth it)",
+          "views": 36240,
+          "likes": 392,
+          "comments": 27,
+          "published_at": "2026-11-25T18:52:36Z",
+          "tags": [],
+          "description_excerpt": "Hostinger VPS Code NATEHERK for 10% off yearly plans: https://hostinger.com/nateherk10\nFREE setup guide: https://www.skool.com/ai-automation-society/about?el=claude-code-free&hcategory=youtube-videos&utm_campaign=free-group\n\nMy Tools💻\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.host"
+        }
+      ]
+    },
     {
       "channel": "Matt Wolfe",
       "subscribers": 1040000,
-      "channel_views": 87675532,
+      "channel_views": 87694453,
       "video_count": 861,
       "high_performing_recent_videos": [
         {
           "title": "Google Cooked With This New Model!",
-          "views": 26867,
-          "likes": 678,
-          "comments": 37,
+          "views": 27401,
+          "likes": 691,
+          "comments": 38,
           "published_at": "2026-11-22T20:58:01Z",
           "tags": [
             "AI",
@@ -29,8 +82,8 @@
         },
         {
           "title": "They built cyborg cockroaches with built-in AI...",
-          "views": 25569,
-          "likes": 713,
+          "views": 25708,
+          "likes": 715,
           "comments": 61,
           "published_at": "2026-11-21T21:25:07Z",
           "tags": [
@@ -49,8 +102,8 @@
         },
         {
           "title": "We know who will REALLY be using this (Not AI)",
-          "views": 16146,
-          "likes": 506,
+          "views": 16360,
+          "likes": 507,
           "comments": 41,
           "published_at": "2026-11-23T21:09:34Z",
           "tags": [
@@ -63,9 +116,9 @@
         },
         {
           "title": "Get Your Uber Eats Via Drone",
-          "views": 12783,
-          "likes": 413,
-          "comments": 40,
+          "views": 15082,
+          "likes": 475,
+          "comments": 50,
           "published_at": "2026-11-27T01:01:54Z",
           "tags": [
             "AI",
@@ -83,9 +136,9 @@
         },
         {
           "title": "What else could you use this for?",
-          "views": 11492,
-          "likes": 336,
-          "comments": 26,
+          "views": 11544,
+          "likes": 337,
+          "comments": 27,
           "published_at": "2026-11-21T03:42:44Z",
           "tags": [
             "AI",
@@ -104,214 +157,110 @@
       ]
     },
     {
-      "channel": "ICOR with Tom | AI Productivity",
-      "subscribers": 114000,
-      "channel_views": 14580957,
-      "video_count": 636,
+      "channel": "Higgsfield AI",
+      "subscribers": 556000,
+      "channel_views": 36422102,
+      "video_count": 441,
       "high_performing_recent_videos": [
         {
-          "title": "Claude Chat and Claude Code are becoming one app",
-          "views": 9162,
-          "likes": 89,
-          "comments": 24,
-          "published_at": "2026-11-26T16:31:17Z",
+          "title": "MAGI-2: Cheapest AI Video Model I've Ever Tested ($0.08/Second)",
+          "views": 167971,
+          "likes": 2148,
+          "comments": 73,
+          "published_at": "2026-11-25T18:11:16Z",
           "tags": [
-            "ai productivity tools",
-            "claude chat and claude code",
-            "claude code projects",
-            "claude code sessions",
-            "claude cowork",
-            "claude desktop",
-            "claude for work",
-            "claude nested sessions",
-            "claude pinned projects",
-            "claude projects"
+            "ai animation",
+            "free unlimited ai video generator",
+            "ai video tutorial",
+            "ai video generator free",
+            "ai filmmaking",
+            "best free ai video generators",
+            "image to video ai",
+            "ai video generator comparison",
+            "generative ai",
+            "ai video generation"
           ],
-          "description_excerpt": "Claude Chat and Claude Code are merging, and projects are the newest piece. Here is how they work now.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=0g7_e0-jCLU&utm_content=description\n\nWATCH THIS NEXT\n• Claude Teams replaced our team's AI setup. What it really costs.: https://www.youtube"
+          "description_excerpt": "🎁 Up to 75% OFF: https://higgsfield.ai/s/magi-2-higgsfieldai-QkmUDY\n👉Try MAGI-2: https://higgsfield.ai/s/magi-2-higgsfieldai-XLJdOS\n\nHiggsfield Black Friday is LIVE: up to 75% OFF.\n→ Up to 75% OFF Higgsfield plans\n→ Special plan: 20,000 credits each month for $258/month\n→ 3-day free trial for Higgsfield MCP\nThe MCP trial continues as a Higgsfield U"
         },
         {
-          "title": "Claude Teams replaced our team's AI setup. What it really costs.",
-          "views": 5564,
-          "likes": 45,
-          "comments": 12,
-          "published_at": "2026-11-25T19:57:14Z",
+          "title": "How To Make VIRAL Animated Shorts Using Claude Code (Full Workflow)",
+          "views": 116078,
+          "likes": 2082,
+          "comments": 62,
+          "published_at": "2026-11-27T09:55:37Z",
           "tags": [
-            "ai for teams",
-            "claude api token cost",
-            "claude connectors",
-            "claude design system",
-            "claude for business",
-            "claude for small business",
-            "claude projects for teams",
-            "claude slack integration",
-            "claude tag slack",
-            "claude team plan"
+            "higgsfield ai",
+            "claude code",
+            "faceless youtube channel",
+            "faceless youtube shorts",
+            "youtube automation",
+            "ai video generator",
+            "how to start a faceless youtube channel",
+            "ai faceless youtube channel",
+            "faceless shorts",
+            "ai animation"
           ],
-          "description_excerpt": "We moved our company onto Claude Teams. Here is how it works and what Claude Tag in Slack costs.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=rCh0wO-838k&utm_content=description\n\nWATCH THIS NEXT\n• You are using the wrong Claude for work! (Here is proof): https://www.youtube.com/watch?v=P"
+          "description_excerpt": "🎁 Up to 75% OFF: https://higgsfield.ai/s/faceless-shorts-higgsfieldai-tBbqBO\n👉 All Prompts + Claude Skills: https://higgsfield.ai/s/faceless-shorts-higgsfieldai-IYvYnx\n🧩 Try Higgsfield MCP: https://higgsfield.ai/s/faceless-shorts-higgsfieldai-DwyYVA\n\nHiggsfield Black Friday is LIVE: up to 75% OFF.\n→ Up to 75% OFF selected Higgsfield plans\n→ Special"
         },
         {
-          "title": "How I set up Claude Projects so they do the work",
-          "views": 5380,
-          "likes": 69,
-          "comments": 17,
-          "published_at": "2026-11-26T16:31:38Z",
+          "title": "This Cheap AI Video Model Made a Cartoon From Two Pictures | Higgsfield MAGI-2",
+          "views": 15913,
+          "likes": 259,
+          "comments": 0,
+          "published_at": "2026-11-27T16:00:19Z",
           "tags": [
-            "ai productivity",
-            "build app with claude",
-            "claude artifacts",
-            "claude desktop",
-            "claude personal plan",
-            "claude project context",
-            "claude project memory",
-            "claude projects",
-            "claude projects explained",
-            "claude scheduled tasks"
+            "1080p AI video",
+            "2D animation AI",
+            "AI animation",
+            "AI cartoon",
+            "AI video",
+            "AI video generator",
+            "AI video model",
+            "Higgsfield",
+            "Higgsfield AI",
+            "Higgsfield MAGI-2"
           ],
-          "description_excerpt": "Learn how Claude Projects work and how to build one from scratch, step by step.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=J8l8PhYYzjI&utm_content=description\n\nWATCH THIS NEXT\n• Claude just replaced every productivity app I use.: https://www.youtube.com/watch?v=Wzv_cSUvxgA\n\nABOUT THIS "
+          "description_excerpt": "Super cheap for this quality: Higgsfield MAGI-2 turned two pictures into a painted cartoon.\n\nTwo pictures went in, and a painterly animated short came out. Watch the grin when he grabs the fruit, the teammate who snaps and holds his poses like hand-drawn animation, the bush that swallows him, and the coiled-neck gag at the end.\n\nMAGI-2 is on Higgsf"
         },
         {
-          "title": "I solved object-oriented note-taking in #obsidian",
-          "views": 5347,
-          "likes": 16,
-          "comments": 3,
-          "published_at": "2026-11-20T22:47:29Z",
+          "title": "This Quality for $0.08 a Second? Blender Boxes to a Car Chase | Higgsfield MAGI-2",
+          "views": 15211,
+          "likes": 358,
+          "comments": 0,
+          "published_at": "2026-11-27T08:00:00Z",
           "tags": [
-            "obsidian",
-            "note-taking",
-            "capture notes",
-            "quick capture",
-            "object-oriented note-taking",
-            "tana",
-            "capacities"
+            "1080p AI video",
+            "AI car chase",
+            "AI filmmaking",
+            "AI previs",
+            "AI video",
+            "AI video generator",
+            "AI video model",
+            "Blender previs",
+            "Higgsfield",
+            "Higgsfield AI"
           ],
-          "description_excerpt": "Want this plugin?\nComing soon to an Obsidian Marketplace near you.\nFor free!\nGet notified at myicor.com"
+          "description_excerpt": "Super cheap for this quality: Higgsfield MAGI-2 turned a Blender previs into finished car-chase shots.\n\nOn top is a rough previs: boxes for the cars, a box for the driver's head, and the camera moves and cuts already worked out. Below is what MAGI-2 made from it. Same angle, same move, same cut, and three cars on a wet street at night in the same s"
         },
         {
-          "title": "Too many Claude sessions? Make one that watches the rest",
-          "views": 3476,
-          "likes": 71,
-          "comments": 5,
-          "published_at": "2026-11-20T20:00:08Z",
+          "title": "This Cheap AI Video Model Keeps Your Robot the Same in Every Shot | Higgsfield MAGI-2",
+          "views": 6519,
+          "likes": 136,
+          "comments": 0,
+          "published_at": "2026-11-28T16:00:15Z",
           "tags": [
-            "ai productivity system",
-            "claude artifacts",
-            "claude code agent.md",
-            "claude code desktop",
-            "claude code orchestrator",
-            "claude code sessions",
-            "claude code sidebar",
-            "claude code skills",
-            "claude code workflow",
-            "claude overseer session"
+            "1080p AI video",
+            "AI action scene",
+            "AI character consistency",
+            "AI robot",
+            "AI video",
+            "AI video generator",
+            "AI video model",
+            "Higgsfield",
+            "Higgsfield AI",
+            "Higgsfield MAGI-2"
           ],
-          "description_excerpt": "Too many Claude Code sessions? Set up one orchestrator session that lists what is waiting on you and lets you answer it all in one place.\nMore on building your system: https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=P8mxzC-nRMs&utm_content=description\n\nWATCH THIS NEXT\n• Claude can now prompt its own SESSIONS. I built the bo"
-        }
-      ]
-    },
-    {
-      "channel": "The AI Productivity Coach",
-      "subscribers": 43700,
-      "channel_views": 3973708,
-      "video_count": 257,
-      "high_performing_recent_videos": [
-        {
-          "title": "Claude vs ChatGPT: If I Could Only Keep One (2027)",
-          "views": 30500,
-          "likes": 272,
-          "comments": 29,
-          "published_at": "2026-11-22T14:45:09Z",
-          "tags": [
-            "claude vs chatgpt",
-            "chatgpt vs claude",
-            "claude vs chatgpt 2027",
-            "claude or chatgpt",
-            "claude ai vs chatgpt",
-            "Claude",
-            "ChatGPT",
-            "Claude Pro",
-            "ChatGPT Plus",
-            "AI comparison"
-          ],
-          "description_excerpt": "Claude vs ChatGPT: if I could only keep one, which would it be? I use both to run my business, and in this video I explain where each earns its place.\n\nFrom writing a newsletter to analysing a spreadsheet, the right choice depends on the work you actually do. I compare my experience of Claude Pro and ChatGPT Plus across everyday tasks, then share m"
-        },
-        {
-          "title": "ChatGPT Free vs Plus: Is It Worth $20 in 2027?",
-          "views": 4471,
-          "likes": 68,
-          "comments": 9,
-          "published_at": "2026-11-15T14:30:07Z",
-          "tags": [
-            "chatgpt plus",
-            "chatgpt free",
-            "chatgpt plus vs free",
-            "chatgpt free vs plus",
-            "is chatgpt plus worth it",
-            "chatgpt free vs paid",
-            "chatgpt plans",
-            "chatgpt pricing",
-            "chatgpt limits",
-            "chatgpt go"
-          ],
-          "description_excerpt": "ChatGPT Free vs Plus: is it worth paying $20 a month as you head into 2027? I explain five benefits of Plus, three things to know before upgrading, and how to decide which plan fits the way you use AI.\n\nIf you mainly use ChatGPT for questions and email drafts, Free may already cover what you need. If you regularly hit limits or want to do more with"
-        },
-        {
-          "title": "Me Explaining My Entire Life to Claude",
-          "views": 1829,
-          "likes": 21,
-          "comments": 2,
-          "published_at": "2026-11-23T17:30:15Z",
-          "tags": [
-            "Claude",
-            "Claude AI",
-            "AI meme",
-            "AI humour",
-            "AI privacy",
-            "AI productivity",
-            "ai productivity",
-            "artificial intelligence",
-            "claude ai for beginners"
-          ],
-          "description_excerpt": "Very concerned about my data.\nVery committed to providing context.\n\n#Claude #AIHumour"
-        },
-        {
-          "title": "Gemini Gems Are Becoming Skills: What Changes?",
-          "views": 1342,
-          "likes": 26,
-          "comments": 1,
-          "published_at": "2026-11-04T14:30:16Z",
-          "tags": [
-            "Gemini Gems",
-            "Gemini Skills",
-            "Gems vs Skills",
-            "Gems to Skills",
-            "Gems guide",
-            "Gemini Skills tutorial",
-            "Gemini",
-            "Google Gemini",
-            "Gemini tips",
-            "SKILL.md"
-          ],
-          "description_excerpt": "Gemini Skills are replacing Gems, bringing reusable instructions into your existing chats. Here's what changes, how to create a Skill and what to check when importing one from another AI tool.\n\nStart with one job you repeat, such as analysing a weekly Excel report and drafting the team update.\n\nThe transition starts on 17 November 2026 for personal"
-        },
-        {
-          "title": "AI Agents: What Should Your First Agent Do?",
-          "views": 899,
-          "likes": 27,
-          "comments": 7,
-          "published_at": "2026-11-08T14:30:17Z",
-          "tags": [
-            "AI agent",
-            "AI agents",
-            "AI agent planning",
-            "agent brief",
-            "agent design",
-            "AI workflow",
-            "AI workflows",
-            "build AI agents",
-            "AI for work",
-            "AI at work"
-          ],
-          "description_excerpt": "Before you build an AI agent, choose a job worth handing over. I’ll show you how to turn a recurring task into a clear brief, so you can build something useful for your own work.\n\nGet the free AI Agent Builder and video guide:\nhttps://aiproductivitycoach.com/how-to-plan-an-ai-agent/\n\nAttach the PDF to your preferred AI tool and use the starter prom"
+          "description_excerpt": "Super cheap for this quality: Higgsfield MAGI-2 keeps a robot identical in every shot.\n\nInstead of a picture, you give it a turnaround video: the robot rotating in a grey studio. Both mechs stay the same in every shot of the fight, and the spiked piston fist, which has its own reference video, fires just like the reference, down to the spikes.\n\nMAG"
         }
       ]
     }
@@ -672,7 +621,7 @@
     }
   ],
   "monetization": {
-    "subscribers": 27,
+    "subscribers": 26,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": null,
     "watch_hour_target": 4000,
