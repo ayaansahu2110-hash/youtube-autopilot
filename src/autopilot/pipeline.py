@@ -186,10 +186,8 @@ class AutopilotPipeline:
                 plan.script,
                 duration,
                 run_dir / "captions.srt",
-                # Keep ByteVexa captions brief; the visual canvas should carry
-                # the demo instead of becoming a text-heavy screen.
-                words_per_caption=2
-                if plan.format == "short" else 6,
+                # Two-word kinetic captions for Shorts keep mobile eyes locked above UI overlays.
+                words_per_caption=2 if plan.format == "short" else 6,
             )
 
             max_clips = (

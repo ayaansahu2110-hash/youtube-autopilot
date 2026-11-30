@@ -84,13 +84,20 @@ class FFmpegRenderer:
         output_path.parent.mkdir(parents=True, exist_ok=True)
         duration = self.probe_duration(audio_path)
 
-        # Ambient / studio BGM selector
+        # Ambient / studio BGM selector (real studio MP3s across all profiles; sine fallback only if missing)
         if not bgm_path:
             bgm_dir = Path(__file__).resolve().parents[2] / "assets" / "bgm"
             profile_bgm = {
                 "wondertales": bgm_dir / "bgm_energetic_upbeat.mp3",
                 "gta6hub": bgm_dir / "bgm_motivational_phonk.mp3",
-            }.get(channel_profile)
+                "apexstoic": bgm_dir / "bgm_motivational_phonk.mp3",
+                "empirepulse": bgm_dir / "bgm_motivational_phonk.mp3",
+                "bytevexa": bgm_dir / "bgm_motivational_phonk.mp3",
+                "mokshavani": bgm_dir / "bgm_emotional_lofi.mp3",
+                "astrapulse": bgm_dir / "bgm_emotional_lofi.mp3",
+                "chronosenigma": bgm_dir / "bgm_emotional_lofi.mp3",
+                "curioaxiom": bgm_dir / "bgm_emotional_lofi.mp3",
+            }.get(channel_profile, bgm_dir / "bgm_emotional_lofi.mp3")
             if profile_bgm and profile_bgm.exists():
                 bgm_path = profile_bgm
             else:
@@ -152,6 +159,8 @@ class FFmpegRenderer:
         # browser text and UI survive YouTube transcoding more cleanly.
         width, height = (1080, 1920) if vertical else (1920, 1080)
         timeline = self._timeline(assets, duration, scene_word_counts, clip_seconds)
+        if vertical and not facts_style:
+            timeline = self._rapid_timeline(timeline, max_seconds=max(1.6, min(2.4, clip_seconds)))
         # CurioAxiom provides one unique asset per short scene. Do not split a
         # scene into repeated copies of the same still or clip to fill time.
         segments: list[Path] = []
@@ -160,6 +169,7 @@ class FFmpegRenderer:
             segment = workdir / f"segment-{index:02d}.mp4"
             safe_duration = max(1.0, segment_seconds)
             fade_out = max(0.1, safe_duration - 0.14)
+            fade_filter = "" if vertical else f"fade=t=in:st=0:d=0.10,fade=t=out:st={fade_out:.2f}:d=0.14,"
             command = [self.ffmpeg_binary, "-y"]
 
             if asset.asset_kind == "image":
@@ -173,7 +183,7 @@ class FFmpegRenderer:
                     f"crop={width}:{height},"
                     f"zoompan=z='{zoom}':x='{x}':y='ih/2-(ih/zoom/2)':d={frames}:"
                     f"s={width}x{height}:fps=30,"
-                    f"fade=t=in:st=0:d=0.10,fade=t=out:st={fade_out:.2f}:d=0.14,"
+                    f"{fade_filter}"
                     "format=yuv420p"
                 )
             else:
@@ -186,13 +196,17 @@ class FFmpegRenderer:
                     if channel_profile == "wondertales"
                     else "eq=contrast=1.08:saturation=1.16:brightness=0.00,"
                     if channel_profile == "gta6hub"
-                    else "eq=contrast=1.04:saturation=1.05:brightness=-0.01,"
+                    else "eq=contrast=1.12:saturation=0.78:brightness=-0.04,"
+                    if channel_profile == "apexstoic"
+                    else "eq=contrast=1.07:saturation=1.12:brightness=0.01,"
+                    if channel_profile == "mokshavani"
+                    else "eq=contrast=1.06:saturation=1.08:brightness=-0.01,"
                 )
                 vf = (
                     f"scale={width}:{height}:force_original_aspect_ratio=increase:flags=lanczos,"
                     f"crop={width}:{height},"
                     f"{color_eq}"
-                    f"fade=t=in:st=0:d=0.10,fade=t=out:st={fade_out:.2f}:d=0.14,"
+                    f"{fade_filter}"
                     "fps=30,format=yuv420p"
                 )
 
@@ -289,9 +303,9 @@ class FFmpegRenderer:
                 font_spec = f"fontfile='{escaped_path}'"
                 break
         return (
-            ",drawbox=x=0:y=120:w=iw:h=116:color=0xF6C90E@0.96:t=fill"
-            f",drawtext=text='{safe}':fontcolor=0x111111:fontsize=52:{font_spec}:"
-            "x=(w-text_w)/2:y=151:borderw=1:bordercolor=0x111111"
+            f",drawtext=text='{safe}':fontcolor=0xF6C90E:fontsize=46:{font_spec}:"
+            "x=(w-text_w)/2:y=150:box=1:boxcolor=0x0B1020@0.82:boxborderw=18:"
+            "borderw=2:bordercolor=0x000000"
         )
 
     def _caption_filter(
@@ -304,25 +318,25 @@ class FFmpegRenderer:
         if channel_profile == "wondertales":
             primary = "&H004CEBFF"  # Bright sunny yellow
             outline = "&H00481414"  # Deep storybook navy outline
-            font_size = 62 if vertical else 46
-            outline_w = 6 if vertical else 5
+            font_size = 68 if vertical else 46
+            outline_w = 7 if vertical else 5
         elif channel_profile == "gta6hub":
             primary = "&H0038EEFF"  # Punchy neon gold-yellow
             outline = "&H00000000"
-            font_size = 60 if vertical else 44
-            outline_w = 6 if vertical else 5
+            font_size = 66 if vertical else 44
+            outline_w = 7 if vertical else 5
         else:
-            primary = "&H00FFFFFF"
+            primary = "&H0026EAFF" if vertical else "&H00FFFFFF"  # High-contrast golden yellow on Shorts
             outline = "&H00000000"
-            font_size = 56 if vertical else 42
-            outline_w = 5 if vertical else 4
+            font_size = 64 if vertical else 42
+            outline_w = 6 if vertical else 4
 
         if vertical:
             style = (
                 f"PlayResX=1080,PlayResY=1920,FontName=Segoe UI,FontSize={font_size},Bold=1,"
                 f"PrimaryColour={primary},OutlineColour={outline},"
-                f"BorderStyle=1,Outline={outline_w},Shadow=1,Alignment=2,MarginV=380,"
-                "MarginL=80,MarginR=80"
+                f"BorderStyle=1,Outline={outline_w},Shadow=2,Alignment=2,MarginV=560,"
+                "MarginL=70,MarginR=70"
             )
         else:
             style = (

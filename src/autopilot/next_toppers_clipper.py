@@ -15,6 +15,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -1017,9 +1018,9 @@ class NextToppersTrioPipeline:
             if not local_p or self._is_vertical_video(local_p):
                 continue
             peaks = _fetch_heatmap_peaks(c["url"], max_peaks=2)
-            seg_dur = 13.8
+            seg_dur = 7.8
             s_ms, e_ms, ratio, _ = find_best_face_window(
-                local_p, target_sec=seg_dur, scan_step_sec=30.0, preferred_peaks=peaks
+                local_p, target_sec=seg_dur, scan_step_sec=24.0, preferred_peaks=peaks
             )
             fcx, fcy, fw_frac = _face_focus_box(local_p, s_ms, e_ms)
             if ratio < 0.55 or fw_frac < 0.09:
@@ -1151,7 +1152,7 @@ class NextToppersTrioPipeline:
 
                 is_vert = self._is_vertical_video(local_src)
                 layout = "crop" if is_vert else "face-zoom"
-                target_len = float(duration_sec_override or 26)
+                target_len = float(duration_sec_override or 22)
 
                 if start_sec_override is not None:
                     s_ms = int(start_sec_override * 1000)
@@ -1181,7 +1182,7 @@ class NextToppersTrioPipeline:
                 if not use_clipflow:
                     tmp_s_mp4 = self.artifacts_dir / "_tmp_collage" / f"standalone_{src['video_id']}_{i}.mp4"
                     s_start = 0 if s_ms is None else s_ms
-                    s_end = int(min(58.0, self._probe_duration_sec(local_src)) * 1000) if e_ms is None else e_ms
+                    s_end = int(min(38.0, self._probe_duration_sec(local_src)) * 1000) if e_ms is None else e_ms
                     out0 = self._standalone_render_short(
                         local_src=local_src,
                         start_ms=s_start,
@@ -1203,7 +1204,7 @@ class NextToppersTrioPipeline:
                         ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", str(local_src)],
                         capture_output=True, text=True,
                     )
-                    dur_ms = int(min(58.0, float(probe.stdout.strip() or 25.0)) * 1000)
+                    dur_ms = int(min(38.0, float(probe.stdout.strip() or 25.0)) * 1000)
                     job = self.clipflow.clip_video(
                         file_path=local_src,
                         aspect_ratio="9:16",
@@ -1277,15 +1278,22 @@ class NextToppersTrioPipeline:
             if src_mp4.exists():
                 final_mp4.write_bytes(src_mp4.read_bytes())
 
+            used_titles = {
+                str(r.get("title") or "").strip().lower()
+                for r in history.get("produced_clips", [])[-40:]
+            }
             raw_src_title = " ".join(str(src.get("title") or "").split())
-            if chosen_style == "roast-remix" and raw_src_title and raw_src_title != "Manual Comedy Source":
-                yt_title = raw_src_title[:100]
-            else:
-                yt_title = hook_cfg["title"][:100]
+            yt_title = self._unique_roast_title(
+                raw_src_title=raw_src_title,
+                hook_title=hook_cfg["title"],
+                chosen_style=chosen_style,
+                used_titles=used_titles,
+                seq=len(history.get("produced_clips", [])) + i,
+            )
             desc = (
                 f"{yt_title}\n\n"
                 f"Credits: @ExpHub @ShobhitNirwan17 @DigrajSinghRajput214 @NextToppers23\n"
-                f"#nexttoppers #prashantkirad #funny #relatable #studentlife #2026"
+                f"#nexttoppers #prashantkirad #shobhitnirwan #digrajsir #shorts"
             )
             tags = [
                 "next toppers",
@@ -1351,6 +1359,68 @@ class NextToppersTrioPipeline:
 
         self.cleanup_storage()
         return outputs
+
+    def _unique_roast_title(
+        self,
+        *,
+        raw_src_title: str,
+        hook_title: str,
+        chosen_style: str,
+        used_titles: set[str],
+        seq: int,
+    ) -> str:
+        """Build a fresh non-duplicate Hinglish roast title (eliminates 0-view duplicate suppression)."""
+        cleaned_src = re.sub(r"#\S+", "", raw_src_title or "").strip(" |-:")
+        api_key = (self.settings.gemini_api_key or os.environ.get("GEMINI_API_KEY") or "").strip()
+        if api_key and cleaned_src and cleaned_src != "Manual Comedy Source":
+            try:
+                resp = requests.post(
+                    "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
+                    headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+                    json={
+                        "contents": [{"parts": [{"text": (
+                            f"Rewrite this Next Toppers comedy video topic into ONE fresh, catchy Hindi/Hinglish YouTube Shorts title "
+                            f"under 68 characters with 1-2 emojis and end with #nexttoppers #shorts.\n"
+                            f"Source topic: {cleaned_src}\n"
+                            f"DO NOT reuse any of these recent titles: {list(used_titles)[-10:]}\n"
+                            f"Return ONLY the title text, no quotes."
+                        )}]}],
+                        "generationConfig": {"temperature": 0.9},
+                    },
+                    timeout=15,
+                )
+                if resp.status_code == 200:
+                    cand = (
+                        resp.json().get("candidates", [{}])[0]
+                        .get("content", {}).get("parts", [{}])[0].get("text", "")
+                    ).strip().strip('"').splitlines()[0]
+                    if cand and cand.lower() not in used_titles and len(cand) >= 12:
+                        return cand[:95]
+            except Exception:
+                pass
+
+        # Clean diverse fallback pool — strip hashtag spam from titles and guarantee uniqueness
+        candidates = []
+        if cleaned_src and cleaned_src != "Manual Comedy Source":
+            candidates.append(f"{cleaned_src[:72]} 😭🔥 #nexttoppers #shorts")
+        variants = [
+            "Prashant Bhaiya Ne Poori Class Ko Roast Kar Diya 💀😂 #nexttoppers #shorts",
+            "Shobhit Sir Ka Savage Reply Dekh Student Shocked 😱🔥 #nexttoppers #shorts",
+            "Digraj Sir Ne Class Mein Lagayi Sabki Class 🤣⚡ #nexttoppers #shorts",
+            "Live Class Mein Ho Gaya Bada Kand 😜💀 #nexttoppers #shorts",
+            "Wait For Prashant Bhaiya's Unfiltered Comeback 😭🔥 #nexttoppers #shorts",
+            "Shobhit & Prashant Bhaiya Non-Stop Comedy Duo 😂⚡ #nexttoppers #shorts",
+            "Jab Sir Ne Pakda Student Ka Bahana 💀🤣 #nexttoppers #shorts",
+            "Next Toppers Trio Full Roasting Mode On 🔥😂 #nexttoppers #shorts",
+            "Class 10 Students Relate Max To This Roast 😭💯 #nexttoppers #shorts",
+            "Sir Ne Bola Kuch Aisa Sab Haste Reh Gaye 😂💀 #nexttoppers #shorts",
+        ]
+        candidates.extend(variants)
+        candidates.append(re.sub(r"(#\S+\s*){3,}$", "#nexttoppers #shorts", hook_title).strip())
+        for title in candidates:
+            if title.lower().strip() not in used_titles:
+                return title[:95]
+        return f"{variants[seq % len(variants)].split('#')[0].strip()} ({seq + 1}) #nexttoppers #shorts"[:95]
 
     @staticmethod
     def _probe_duration_sec(video_path: Path) -> float:

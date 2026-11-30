@@ -522,6 +522,11 @@ class TopicDiscovery:
                 }
 
         recent = [self._normalize(item) for item in self.state.recent_topics()]
+        very_recent_tokens = set(" ".join(recent[-4:]).split()) - {
+            "the", "and", "for", "why", "how", "with", "that", "this", "from", "into",
+            "what", "your", "are", "you", "new", "secret", "secrets", "hidden", "truth",
+            "gta", "zodiac", "sign", "signs", "stoic", "mantra", "kids", "story",
+        }
         preferred = set(self.state.performance_terms())
         candidates: list[TopicCandidate] = []
 
@@ -529,6 +534,9 @@ class TopicDiscovery:
             if self.settings.channel_profile != "curioaxiom" and not self.editorial.is_relevant_topic(signal["title"]):
                 continue
             if any(self._similar(key, old) for old in recent if old):
+                continue
+            # Prevent same-subject back-to-back clusters (e.g. 3 Pyramid or 3 Aries videos in 24h)
+            if very_recent_tokens and len(set(key.split()) & very_recent_tokens) >= 2:
                 continue
 
             overlap = len(preferred.intersection(key.split()))

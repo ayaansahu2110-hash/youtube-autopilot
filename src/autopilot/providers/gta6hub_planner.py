@@ -64,14 +64,14 @@ Research evidence:
 {learned_block}
 
 MANDATORY GAMING SHORT FORMAT:
-- Total spoken words: exactly 115-145 words (45-55 seconds at gaming pace)
-- Structure: HOOK (5 words max, no intro) → REVEAL → 3 PUNCHY FACTS/DETAILS → SUBSCRIBE CTA
+- Total spoken words: exactly 85-108 words (tight 28-36 seconds at fast gaming pace)
+- Structure: SHOCK HOOK (5 words max, no intro) → REVEAL → 2-3 REAL VERIFIED DETAILS → LOOPING PAYOFF
 - Voice: Energetic, fast, authoritative gaming commentator — NOT a robot, NOT a news anchor
-- Tone: Like the best GTA YouTubers (think SunsetDrive, Typical Gamer energy — fast, excited, specific)
+- Tone: Like top GTA YouTubers (T5G / CaptainGlack breakdown energy — fast, concrete, verifiable)
+- STRICT ANTI-HALLUCINATION RULE: NEVER invent fake collectibles, made-up quest numbers, or fake unlockables (NEVER write "ALL 23 ... LOCATED", "How To Unlock Tommy Vercetti's Outfit" unless explicitly stated in Research evidence!). Focus ONLY on real Vice City / Leonida details, GTA 5 vs GTA 6 comparisons, RAGE engine physics, Jason & Lucia analysis, and official trailers/confirmations!
 - NEVER start with: "Hey guys", "Welcome back", "Did you know", "In today's video", "Imagine"
-- MUST start with the most shocking/interesting thing immediately
-- Every sentence is SHORT (5-12 words). No long winding sentences.
-- Include EXACTLY one clear call to action at the end (subscribe / follow for more)
+- MUST start with the most shocking verifiable detail immediately
+- Every sentence is SHORT (5-12 words). End with a clean loop or question asking viewers to drop their favorite detail in comments!
 
 GAMING SHORT SCENES: Create exactly 10-12 fast-cut scenes.
 Every scene narration = 10-15 words max (one punchy sentence per scene)

@@ -136,7 +136,10 @@ class WonderTalesEditorialSystem:
 
     @staticmethod
     def is_relevant_topic(title: str) -> bool:
-        return True
+        return not bool(re.search(
+            r"\b(?:science|biology|physics|literacy|crisis|alternatives|history|research|study|university|economics|market)\b",
+            title, re.IGNORECASE,
+        ))
 
     def enrich(self, candidate: TopicCandidate, research: ResearchPack, video_format: str = "short") -> ResearchPack:
         brief = self.brief_for(candidate, research, video_format=video_format)
@@ -191,7 +194,11 @@ class MokshaVaniEditorialSystem:
 
     @staticmethod
     def is_relevant_topic(title: str) -> bool:
-        return True
+        return not bool(re.search(
+            r"\b(?:high court|supreme court|court|judge|election|minister|parliament|petition|bail|arrest|ban|lawsuit)\b"
+            r"|हाई कोर्ट|सुप्रीम कोर्ट|अदालत|चुनाव|सरकार|राजनीति",
+            title, re.IGNORECASE,
+        ))
 
     def enrich(self, candidate: TopicCandidate, research: ResearchPack, video_format: str = "short") -> ResearchPack:
         brief = self.brief_for(candidate, research, video_format=video_format)
@@ -416,6 +423,20 @@ class AstraPulseEditorialSystem:
 
     @staticmethod
     def is_relevant_topic(title: str) -> bool:
+        from datetime import datetime, timezone
+        now = datetime.now(timezone.utc)
+        # Reject outdated years like 2020-2025 or stale prior months in horoscopes
+        for year_match in re.findall(r"\b(20\d{2})\b", title):
+            if int(year_match) < now.year:
+                return False
+        months = (
+            "january", "february", "march", "april", "may", "june",
+            "july", "august", "september", "october", "november", "december",
+        )
+        if "horoscope" in title.lower():
+            for idx, m_name in enumerate(months, start=1):
+                if re.search(rf"\b{m_name}\b", title, re.IGNORECASE) and abs(idx - now.month) > 1:
+                    return False
         return bool(re.search(
             r"\b(?:aries|taurus|gemini|cancer|leo|virgo|libra|scorpio|sagittarius|capricorn|aquarius|pisces|"
             r"zodiac|horoscope|astrology|natal chart|birth chart|sun sign|moon sign|rising sign|ascendant|"

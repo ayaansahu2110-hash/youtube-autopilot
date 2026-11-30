@@ -3072,7 +3072,7 @@ class FactScriptPlanner(PremiumScriptPlanner):
             return max(candidates, key=lambda item: item.score)
 
     def _draft_prompt(self, research: ResearchPack, video_format: str) -> str:
-        words = "105-145" if video_format == "short" else "1,200-1,650"
+        words = "95-115 (punchy ~32s pace)" if video_format == "short" else "1,200-1,650"
         scenes = "20-24" if video_format == "short" else "28-38"
         return f"""You are the senior researcher, writer and visual director for CurioAxiom.
 Create an original cinematic YouTube {video_format} about: {research.topic}
@@ -3135,8 +3135,9 @@ camera_and_lighting, generator_prompt, shot_type_camera_movement, sfx_audio_cue.
     def _improve_plan(self, research: ResearchPack, video_format: str, draft: dict) -> dict | None:
         words = "95-145" if video_format == "short" else "1,200-1,650"
         scenes = "20-24" if video_format == "short" else "30-38"
+        pace_note = " Keep Shorts tight (~95-115 words, ~30-36s) without losing verified facts." if video_format == "short" else ""
         prompt = f"""Act as CurioAxiom's fact-checking executive editor. Rewrite the draft JSON.
-FINAL FORMAT: {video_format}. Preserve {words} spoken words and {scenes} distinct scenes.
+FINAL FORMAT: {video_format}. Preserve {words} spoken words and {scenes} distinct scenes.{pace_note}
 The scenes are the source of truth: their complete narration must match the script.
 Do not replace a long documentary with a Short, summary, outline, or truncated draft.
 Develop each section using supported research, mechanisms and caveats; never pad or invent facts.

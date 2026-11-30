@@ -344,7 +344,7 @@ class ScriptPlanner:
         return "\n".join(rows)
 
     def _draft_prompt(self, research: ResearchPack, video_format: str) -> str:
-        target = "105-145 words" if video_format == "short" else "1200-1650 words"
+        target = "85-110 words" if video_format == "short" else "1200-1650 words"
         scene_count = "8-11" if video_format == "short" else "32-42"
         source_text = research.research_notes[:18000]
         source_catalog = self._source_catalog(research)
@@ -424,12 +424,13 @@ Approved public source pages:
 {source_catalog}
 {learned_block}
 CONTENT STANDARD
-- Script target: {target}.
+- Script target: {target} (keep Shorts to a punchy, fast-paced 28-38 seconds with ZERO wasted words).
 - Cover ONE clear idea. Do not cram unrelated concepts together.
 - The viewer must learn at least 2 concrete, memorable points supported by research.
-- The first sentence must hook the viewer instantly within 3 seconds.
+- PATTERN-INTERRUPT HOOK: The very first sentence (under 10 words) MUST create instant tension, shock, or curiosity in the first 2 seconds.
+- SEAMLESS LOOP: End with a sharp final thought that ties naturally back to the opening curiosity without saying "subscribe" or "like this video".
 - Never begin with 'Everyone is talking about', 'Did you know', 'In today's video', 'Imagine this', 'Here's the thing', or 'This changes everything'.
-- Build one clean narrative: hook -> core story/insight -> mechanisms/meaning -> life takeaway.
+- Build one clean narrative: pattern-interrupt hook -> concrete twist/mechanism -> payoff/loop.
 - Remove filler, generic praise, repeated conclusions and vague advice.
 - Write for spoken delivery with natural sentence rhythm.
 - Do not imitate another creator or invent fake facts.
@@ -465,7 +466,7 @@ narration, visual_query, purpose, visual_mode, source_url, on_screen_text.
         source_text = research.research_notes[:15000]
         source_catalog = self._source_catalog(research)
         format_rules = (
-            "For Shorts, keep 105-145 total spoken words and 8-11 scene beats."
+            "For Shorts, keep 85-110 total spoken words (tight 28-38s pace) and 8-11 scene beats."
             if video_format == "short"
             else (
                 "For long-form, keep 1200-1650 spoken words and 32-42 scene beats, targeting an actual "
