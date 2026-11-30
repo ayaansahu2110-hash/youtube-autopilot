@@ -4,10 +4,6 @@ import sys
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
-for _stream in (sys.stdout, sys.stderr):
-    if hasattr(_stream, "reconfigure"):
-        _stream.reconfigure(encoding="utf-8", errors="replace")
-
 import typer
 from apscheduler.schedulers.blocking import BlockingScheduler
 from rich.console import Console
@@ -20,6 +16,10 @@ from autopilot.pipeline import AutopilotPipeline
 from autopilot.state import StateStore
 from autopilot.youtube import YouTubeAuth
 from autopilot.youtube import YouTubeUploader
+
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8", errors="replace")
 
 app = typer.Typer(no_args_is_help=True, help="YouTube Autopilot control CLI")
 console = Console()
