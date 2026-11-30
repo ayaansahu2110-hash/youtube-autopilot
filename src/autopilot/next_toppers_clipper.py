@@ -23,6 +23,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import cv2
+import requests
 
 from autopilot.config import Settings
 from autopilot.models import VideoPlan
@@ -691,6 +692,76 @@ class NextToppersTrioPipeline:
             api_key=self.settings.clipflow_api_key,
             enabled=self.settings.clipflow_enabled,
         )
+        self._vault_repo = (os.environ.get("NEXTTOPPERS_VAULT_REPO") or "").strip()
+        self._vault_token = (os.environ.get("NEXTTOPPERS_VAULT_TOKEN") or "").strip()
+        self._vault_tag = (os.environ.get("NEXTTOPPERS_VAULT_TAG") or "v1-pool").strip()
+        self._vault_assets: dict[str, str] | None = None
+        self._vault_items: list[dict] | None = None
+        self._ytdlp_bot_blocked: bool = False
+
+    def _load_vault(self) -> tuple[dict[str, str], list[dict]]:
+        """Load private GitHub Release asset URLs and manifest when configured for cloud runs."""
+        if self._vault_assets is not None and self._vault_items is not None:
+            return self._vault_assets, self._vault_items
+        if not (self._vault_repo and self._vault_token):
+            self._vault_assets, self._vault_items = {}, []
+            return self._vault_assets, self._vault_items
+        headers = {
+            "Authorization": f"Bearer {self._vault_token}",
+            "Accept": "application/vnd.github+json",
+        }
+        try:
+            resp = requests.get(
+                f"https://api.github.com/repos/{self._vault_repo}/releases/tags/{self._vault_tag}",
+                headers=headers,
+                timeout=30,
+            )
+            if resp.status_code != 200:
+                logger.warning("Vault release lookup returned HTTP %s", resp.status_code)
+                self._vault_assets, self._vault_items = {}, []
+                return self._vault_assets, self._vault_items
+            assets = {a["name"]: a["url"] for a in resp.json().get("assets", []) if a.get("name") and a.get("url")}
+            items: list[dict] = []
+            if "manifest.json" in assets:
+                mresp = requests.get(
+                    assets["manifest.json"],
+                    headers={"Authorization": f"Bearer {self._vault_token}", "Accept": "application/octet-stream"},
+                    timeout=30,
+                )
+                if mresp.status_code == 200:
+                    items = mresp.json().get("items", []) or []
+            self._vault_assets, self._vault_items = assets, items
+        except Exception as exc:
+            logger.warning("Failed to load private vault manifest: %s", exc)
+            self._vault_assets, self._vault_items = {}, []
+        return self._vault_assets, self._vault_items
+
+    def _download_from_vault(self, video_id: str, dest: Path) -> Path | None:
+        assets, _ = self._load_vault()
+        asset_url = assets.get(f"yt_{video_id}.mp4")
+        if not asset_url:
+            return None
+        try:
+            with requests.get(
+                asset_url,
+                headers={"Authorization": f"Bearer {self._vault_token}", "Accept": "application/octet-stream"},
+                stream=True,
+                timeout=120,
+            ) as r:
+                if r.status_code != 200:
+                    logger.warning("Vault download failed for %s: HTTP %s", video_id, r.status_code)
+                    return None
+                tmp = dest.with_suffix(".part")
+                with open(tmp, "wb") as f:
+                    for chunk in r.iter_content(chunk_size=1024 * 1024):
+                        if chunk:
+                            f.write(chunk)
+                tmp.replace(dest)
+            if dest.exists() and dest.stat().st_size > 20000:
+                return dest
+        except Exception as exc:
+            logger.warning("Vault stream error for %s: %s", video_id, exc)
+        return None
 
     def _load_history(self) -> dict:
         if self.history_file.exists():
@@ -710,6 +781,8 @@ class NextToppersTrioPipeline:
         cached = cache_dir / f"yt_{video_id}.mp4"
         if cached.exists() and cached.stat().st_size > 20000:
             return cached
+        if self._ytdlp_bot_blocked:
+            return self._download_from_vault(video_id, cached)
         yt_dlp = _yt_dlp_bin()
         cookie_args = _yt_dlp_cookie_args()
         strategies: list[list[str]] = [
@@ -750,6 +823,12 @@ class NextToppersTrioPipeline:
             if proc.returncode == 0 and cached.exists() and cached.stat().st_size > 20000:
                 return cached
             last_err = (proc.stderr or proc.stdout or "").strip()[-240:]
+            if "not a bot" in last_err.lower() or "confirm you're not a bot" in last_err.lower():
+                self._ytdlp_bot_blocked = True
+                break
+        vault_hit = self._download_from_vault(video_id, cached)
+        if vault_hit:
+            return vault_hit
         logger.warning("Download failed for %s: %s", video_id, last_err or "unknown error")
         return None
 
@@ -924,11 +1003,15 @@ class NextToppersTrioPipeline:
         used_sources: list[dict] = []
         cursor = start_cursor
         checked = 0
-        while cursor < len(candidates) and len(segs) < 4 and checked < 14:
+        while cursor < len(candidates) and len(segs) < 4 and checked < 20:
             c = candidates[cursor]
             cursor += 1
             if c.get("is_short_remix") or c.get("video_id") in ZOOM_CONFERENCE_IDS:
                 continue
+            if self._ytdlp_bot_blocked:
+                vault_assets, _ = self._load_vault()
+                if vault_assets and f"yt_{c['video_id']}.mp4" not in vault_assets:
+                    continue
             checked += 1
             local_p = self._download_to_cache(c["url"], c["video_id"])
             if not local_p or self._is_vertical_video(local_p):
@@ -1001,6 +1084,23 @@ class NextToppersTrioPipeline:
             }]
         else:
             all_cands = fetch_comedy_candidates(self.source_channel_ids, limit_per_source=8, include_live_search=True)
+            vault_assets, vault_items = self._load_vault()
+            if vault_items:
+                by_id = {c["video_id"]: c for c in all_cands}
+                for vit in vault_items:
+                    vid = vit.get("video_id")
+                    if vid and vid not in by_id:
+                        all_cands.append(vit)
+                        by_id[vid] = vit
+                if not _yt_dlp_cookie_args():
+                    # On cloud runners without cookies, still allow vault-backed sources immediately after live fallback
+                    all_cands.sort(
+                        key=lambda c: (
+                            c["video_id"] in used_ids,
+                            f"yt_{c['video_id']}.mp4" not in vault_assets,
+                            -int(c.get("priority_score", 0)),
+                        )
+                    )
             fresh = [c for c in all_cands if c["video_id"] not in used_ids]
             candidates = fresh if fresh else all_cands
 
@@ -1040,6 +1140,11 @@ class NextToppersTrioPipeline:
                     continue
 
                 attempts += 1
+                if self._ytdlp_bot_blocked:
+                    vault_assets, _ = self._load_vault()
+                    if vault_assets and f"yt_{src['video_id']}.mp4" not in vault_assets:
+                        attempts -= 1
+                        continue
                 local_src = self._download_to_cache(src["url"], src["video_id"])
                 if not local_src:
                     continue
@@ -1429,11 +1534,7 @@ class NextToppersTrioPipeline:
             except Exception:
                 pass
         else:
-            # Wait until we have accumulated enough uncompiled Shorts (~4 days / >=8 Shorts) unless invoked manually
-            avail = [
-                r for r in history.get("produced_clips", [])
-                if not r.get("compiled_in_long") and r.get("file_path") and Path(r["file_path"]).exists()
-            ]
-            if len(avail) < 8:
+            # Wait until enough Shorts are recorded (~4 days / >=8 Shorts) before first compilation
+            if len(history.get("produced_clips", [])) < 8:
                 return None
         return self.build_long_compilation(upload=upload)

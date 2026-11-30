@@ -41,6 +41,8 @@ jobs:
       YOUTUBE_CLIENT_SECRETS_B64: ${{ secrets.YOUTUBE_CLIENT_SECRETS_B64 }}
       YOUTUBE_TOKEN_B64: ${{ secrets.NEXTTOPPERS_YOUTUBE_TOKEN_B64 }}
       YOUTUBE_COOKIES_B64: ${{ secrets.YOUTUBE_COOKIES_B64 }}
+      NEXTTOPPERS_VAULT_REPO: ${{ secrets.NEXTTOPPERS_VAULT_REPO }}
+      NEXTTOPPERS_VAULT_TOKEN: ${{ secrets.NEXTTOPPERS_VAULT_TOKEN }}
       YOUTUBE_TOKEN_FILE: secrets/youtube_token_nexttoppers.json
       YOUTUBE_COOKIES_FILE: secrets/youtube_cookies.txt
       ENABLE_UPLOADS: "true"
