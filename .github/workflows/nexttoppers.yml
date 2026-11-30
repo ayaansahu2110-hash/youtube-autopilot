@@ -40,7 +40,9 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       YOUTUBE_CLIENT_SECRETS_B64: ${{ secrets.YOUTUBE_CLIENT_SECRETS_B64 }}
       YOUTUBE_TOKEN_B64: ${{ secrets.NEXTTOPPERS_YOUTUBE_TOKEN_B64 }}
+      YOUTUBE_COOKIES_B64: ${{ secrets.YOUTUBE_COOKIES_B64 }}
       YOUTUBE_TOKEN_FILE: secrets/youtube_token_nexttoppers.json
+      YOUTUBE_COOKIES_FILE: secrets/youtube_cookies.txt
       ENABLE_UPLOADS: "true"
       UPLOAD_PRIVACY_STATUS: "public"
       ALLOW_PUBLIC_UPLOADS: "true"
@@ -75,6 +77,9 @@ jobs:
           mkdir -p secrets state/nexttoppers artifacts/nexttoppers
           echo "$YOUTUBE_CLIENT_SECRETS_B64" | base64 -d > secrets/client_secret.json
           echo "$YOUTUBE_TOKEN_B64" | base64 -d > secrets/youtube_token_nexttoppers.json
+          if [ -n "${YOUTUBE_COOKIES_B64:-}" ]; then
+            echo "$YOUTUBE_COOKIES_B64" | base64 -d > secrets/youtube_cookies.txt
+          fi
 
       - name: Produce & upload NextToppers Roast Shorts (+ 4-Day Long check)
         shell: bash

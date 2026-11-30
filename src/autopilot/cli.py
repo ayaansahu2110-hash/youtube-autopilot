@@ -539,11 +539,17 @@ def clip_trio(
     upload: bool = typer.Option(False, "--upload/--no-upload", help="Upload to YouTube using nexttoppers token"),
 ) -> None:
     """Cut & collage viral Next Toppers Trio (Prashant, Shobhit, Digraj) roasting & comedy Shorts."""
+    import logging
+
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
     from autopilot.next_toppers_clipper import NextToppersTrioPipeline
 
     src_list = [x.strip() for x in sources.split(",") if x.strip()] if sources else None
     pipe = NextToppersTrioPipeline(source_channel_ids=src_list, watermark=watermark)
     results = pipe.run_batch(count=count, style=style, video_url_override=url, upload=upload)
+    if not results:
+        console.print("[bold red]NextToppers pipeline produced 0 Shorts (check download/face-filter logs above).[/bold red]")
+        raise typer.Exit(code=1)
     for idx, r in enumerate(results, start=1):
         console.print(f"[bold green][{idx}] {r['style'].upper()} Ready:[/bold green] {r['title']}")
         console.print(f"  File: {r['file_path']}")

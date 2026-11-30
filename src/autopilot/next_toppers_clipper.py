@@ -97,6 +97,21 @@ def _yt_dlp_bin() -> str:
     return shutil.which("yt-dlp") or "yt-dlp"
 
 
+def _yt_dlp_cookie_args() -> list[str]:
+    """Return --cookies args when a YouTube cookies file is present locally or restored in CI."""
+    candidates = [
+        os.environ.get("YOUTUBE_COOKIES_FILE", "").strip(),
+        "secrets/youtube_cookies.txt",
+        "secrets/cookies.txt",
+    ]
+    for raw in candidates:
+        if raw:
+            p = Path(raw)
+            if p.exists() and p.stat().st_size > 20:
+                return ["--cookies", str(p)]
+    return []
+
+
 def _resolve_render_overlay_script() -> Path:
     candidates = [
         Path(__file__).resolve().parents[2] / "scripts" / "render_overlay.py",
@@ -241,6 +256,7 @@ def _fetch_heatmap_peaks(url: str, max_peaks: int = 3) -> list[tuple[float, floa
             yt_dlp,
             "--dump-single-json",
             "--no-playlist",
+            *_yt_dlp_cookie_args(),
             "--js-runtimes", "node",
             "--remote-components", "ejs:github",
             url,
@@ -360,11 +376,19 @@ def fetch_comedy_candidates(
 
     for url, label in urls_to_fetch:
         proc = subprocess.run(
-            [yt_dlp, "--flat-playlist", "--dump-single-json", "--playlist-end", str(limit_per_source), url],
+            [
+                yt_dlp,
+                "--flat-playlist",
+                "--dump-single-json",
+                "--playlist-end", str(limit_per_source),
+                *_yt_dlp_cookie_args(),
+                url,
+            ],
             capture_output=True,
             text=True,
         )
         if proc.returncode != 0 or not proc.stdout.strip():
+            logger.debug("Candidate fetch failed for %s: %s", label, (proc.stderr or "")[-200:])
             continue
         try:
             data = json.loads(proc.stdout)
@@ -687,23 +711,46 @@ class NextToppersTrioPipeline:
         if cached.exists() and cached.stat().st_size > 20000:
             return cached
         yt_dlp = _yt_dlp_bin()
-        proc = subprocess.run(
+        cookie_args = _yt_dlp_cookie_args()
+        strategies: list[list[str]] = [
             [
-                yt_dlp,
-                "--no-playlist",
-                "--no-part",
                 "--js-runtimes", "node",
                 "--remote-components", "ejs:github",
-                "--merge-output-format", "mp4",
                 "-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/mp4/best",
-                "-o", str(cached),
-                url,
             ],
-            capture_output=True,
-            text=True,
-        )
-        if proc.returncode == 0 and cached.exists() and cached.stat().st_size > 20000:
-            return cached
+            [
+                "--extractor-args", "youtube:player_client=android_vr,tv_simply,web",
+                "--js-runtimes", "node",
+                "--remote-components", "ejs:github",
+                "-f", "bv*[height<=720]+ba/b[height<=720]/b",
+            ],
+            [
+                "--extractor-args", "youtube:player_client=tv,ios,mweb",
+                "-f", "b/bv*+ba",
+            ],
+        ]
+        last_err = ""
+        for extra in strategies:
+            if cached.exists():
+                cached.unlink(missing_ok=True)
+            proc = subprocess.run(
+                [
+                    yt_dlp,
+                    "--no-playlist",
+                    "--no-part",
+                    *cookie_args,
+                    *extra,
+                    "--merge-output-format", "mp4",
+                    "-o", str(cached),
+                    url,
+                ],
+                capture_output=True,
+                text=True,
+            )
+            if proc.returncode == 0 and cached.exists() and cached.stat().st_size > 20000:
+                return cached
+            last_err = (proc.stderr or proc.stdout or "").strip()[-240:]
+        logger.warning("Download failed for %s: %s", video_id, last_err or "unknown error")
         return None
 
     def _standalone_render_short(
