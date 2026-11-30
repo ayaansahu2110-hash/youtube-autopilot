@@ -1,7 +1,12 @@
 from pathlib import Path
 import shutil
+import sys
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
+
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8", errors="replace")
 
 import typer
 from apscheduler.schedulers.blocking import BlockingScheduler
@@ -408,6 +413,24 @@ def run_all(
     slot = slot.strip().lower()
     dry_run = not live
     for profile, display_name, expected_id, token_path in ALL_CHANNELS:
+        if profile == "nexttoppers":
+            try:
+                from autopilot.next_toppers_clipper import NextToppersTrioPipeline
+
+                console.print(f"\n[bold cyan]=== Running {display_name} [{profile}] ({slot}) ===[/bold cyan]")
+                pipe = NextToppersTrioPipeline()
+                trio_count = 1 if slot == "morning" else 2
+                should_upload = (not dry_run) and token_path.exists()
+                trio_results = pipe.run_batch(count=trio_count, style="both", upload=should_upload)
+                for idx, r in enumerate(trio_results, start=1):
+                    console.print(f"[bold green][{idx}] NextToppers {r.get('style', '')}:[/bold green] {r.get('title', '')}")
+                    if r.get("uploaded_url"):
+                        console.print(f"  YouTube URL: {r['uploaded_url']}")
+                if slot in {"evening", "all"}:
+                    pipe.run_long_compilation_if_due(every_days=4, upload=should_upload)
+            except Exception as exc:
+                console.print(f"[bold red]Error in automated slot for {display_name}: {exc}[/bold red]")
+            continue
         try:
             console.print(f"\n[bold cyan]=== Running {display_name} [{profile}] ({slot}) ===[/bold cyan]")
             s = Settings(
