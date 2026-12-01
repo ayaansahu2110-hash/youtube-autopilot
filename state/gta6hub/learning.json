@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T05:59:41.777745+00:00",
+  "generated_at": "2026-12-01T17:41:07.624756+00:00",
   "competitors": [
     {
       "channel": "GTA 6 Diaries",
-      "subscribers": 283,
+      "subscribers": 284,
       "channel_views": 8492,
       "video_count": 45,
       "high_performing_recent_videos": [
@@ -101,7 +101,7 @@
     {
       "channel": "GTA 6 Hidden Details",
       "subscribers": 48,
-      "channel_views": 3023,
+      "channel_views": 3024,
       "video_count": 24,
       "high_performing_recent_videos": [
         {
@@ -123,6 +123,26 @@
             "GTA 6 funny"
           ],
           "description_excerpt": "Pure gameplay chaos in Vice City! 🚓🔥 Cops, explosions and zero rules in GTA 6. What's the wildest thing you've done? Tell me in the comments! 👇\n\nℹ️ Fan-made video. Not affiliated with Rockstar Games.\n🔔 Subscribe for daily GTA 6 hidden details!\n\n#GTA6 #GTA6HiddenDetails #GTAVI #ViceCity #GTA6Gameplay"
+        },
+        {
+          "title": "GTA 6 - Double Trailer! How Many More Can You Tow? 🚛🔥 #GTA6 #Shorts",
+          "views": 34,
+          "likes": 1,
+          "comments": 0,
+          "published_at": "2026-11-29T20:00:13Z",
+          "tags": [
+            "GTA 6",
+            "GTA6",
+            "GTA 6 shorts",
+            "GTA 6 hidden details",
+            "GTA VI",
+            "GTA 6 trailer",
+            "GTA 6 gameplay",
+            "GTA 6 news",
+            "GTA 6 leaks",
+            "GTA 6 physics"
+          ],
+          "description_excerpt": "How many trailers can you really tow in GTA 6? 🚛🔥 A double trailer rig, and the question is how many more the game can handle. Could a full road train be possible? Tell us in the comments! 👇\n\n⚠️ Fan-made video. \n🔔 Follow for more GTA 6 hidden details!\n\n#GTA6 #GTA6HiddenDetails #GTAVI #GTA6Trailer #GTA6Gameplay #GTA6News #GTA6Leaks #GTA6Physics #Roa"
         },
         {
           "title": "GTA 6 - Hidden Firebird in a Garage 🔥🚗 #GTA6 #Shorts",
@@ -182,33 +202,13 @@
             "GTA 6 news"
           ],
           "description_excerpt": "A Norwegian retailer, Komplett, offered a free copy of GTA 6 to families whose baby was born on the game's launch date, November 19, 2026. 🍼🎮\nThis is a retailer promo, not an official Rockstar promotion.\nWould you do it for a free copy? Tell me in the comments! 👇\nImage credit: @grandtheftauto6 on Instagram.\nℹ️ Fan-made video. \n🔔 Follow for more GTA"
-        },
-        {
-          "title": "GTA 6 - This NPC Thinks His Life Is a Simulation 🤯🔥 #GTA6 #Shorts",
-          "views": 1,
-          "likes": 0,
-          "comments": 0,
-          "published_at": "2026-11-27T08:00:26Z",
-          "tags": [
-            "GTA 6",
-            "GTA 6 NPC",
-            "GTA 6 simulation",
-            "GTA 6 hidden details",
-            "GTA VI",
-            "Rockstar Games",
-            "Shorts",
-            "GTA 6 gameplay",
-            "GTA 6 easter eggs",
-            "GTA 6 NPCs"
-          ],
-          "description_excerpt": "A GTA 6 NPC with a wall full of notes, convinced his whole life is a simulation. 🤯\n\nDo you think GTA 6 NPCs know something we don't? Tell me in the comments! 👇\n\nℹ️ Fan-made video. \n🎵 Music: \"Tension\" by Fellinis (original, unreleased)\n\n🔔 Follow for more GTA 6 hidden details!\n\n#GTA6 #GTA6HiddenDetails #GTAVI #NPC #Shorts"
         }
       ]
     },
     {
       "channel": "Gta VI Universe",
       "subscribers": 44,
-      "channel_views": 23407,
+      "channel_views": 23422,
       "video_count": 26,
       "high_performing_recent_videos": [
         {
@@ -250,7 +250,7 @@
         },
         {
           "title": "WHERE TO FIND THE KRAKEN IN GTA 6",
-          "views": 413,
+          "views": 415,
           "likes": 6,
           "comments": 5,
           "published_at": "2026-11-20T09:55:33Z",
@@ -634,7 +634,7 @@
     }
   ],
   "monetization": {
-    "subscribers": 8,
+    "subscribers": 11,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": null,
     "watch_hour_target": 4000,
