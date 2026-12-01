@@ -1018,9 +1018,9 @@ class NextToppersTrioPipeline:
             if not local_p or self._is_vertical_video(local_p):
                 continue
             peaks = _fetch_heatmap_peaks(c["url"], max_peaks=2)
-            seg_dur = 7.8
+            seg_dur = 13.8
             s_ms, e_ms, ratio, _ = find_best_face_window(
-                local_p, target_sec=seg_dur, scan_step_sec=24.0, preferred_peaks=peaks
+                local_p, target_sec=seg_dur, scan_step_sec=30.0, preferred_peaks=peaks
             )
             fcx, fcy, fw_frac = _face_focus_box(local_p, s_ms, e_ms)
             if ratio < 0.55 or fw_frac < 0.09:
@@ -1152,7 +1152,7 @@ class NextToppersTrioPipeline:
 
                 is_vert = self._is_vertical_video(local_src)
                 layout = "crop" if is_vert else "face-zoom"
-                target_len = float(duration_sec_override or 22)
+                target_len = float(duration_sec_override or 26)
 
                 if start_sec_override is not None:
                     s_ms = int(start_sec_override * 1000)
@@ -1182,7 +1182,7 @@ class NextToppersTrioPipeline:
                 if not use_clipflow:
                     tmp_s_mp4 = self.artifacts_dir / "_tmp_collage" / f"standalone_{src['video_id']}_{i}.mp4"
                     s_start = 0 if s_ms is None else s_ms
-                    s_end = int(min(38.0, self._probe_duration_sec(local_src)) * 1000) if e_ms is None else e_ms
+                    s_end = int(min(59.0, self._probe_duration_sec(local_src)) * 1000) if e_ms is None else e_ms
                     out0 = self._standalone_render_short(
                         local_src=local_src,
                         start_ms=s_start,
@@ -1204,7 +1204,7 @@ class NextToppersTrioPipeline:
                         ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", str(local_src)],
                         capture_output=True, text=True,
                     )
-                    dur_ms = int(min(38.0, float(probe.stdout.strip() or 25.0)) * 1000)
+                    dur_ms = int(min(59.0, float(probe.stdout.strip() or 25.0)) * 1000)
                     job = self.clipflow.clip_video(
                         file_path=local_src,
                         aspect_ratio="9:16",
