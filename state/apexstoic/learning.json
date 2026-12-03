@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T11:23:45.914387+00:00",
+  "generated_at": "2026-12-03T08:22:17.239996+00:00",
   "competitors": [
     {
       "channel": "Stoic Journal",
       "subscribers": 401000,
-      "channel_views": 30784754,
+      "channel_views": 30844714,
       "video_count": 743,
       "high_performing_recent_videos": [
         {
           "title": "7 Stoic Habits to Become Mentally Strong Without Turning Cold",
-          "views": 23743,
-          "likes": 339,
+          "views": 23886,
+          "likes": 342,
           "comments": 7,
           "published_at": "2026-11-16T13:30:09Z",
           "tags": [
@@ -29,8 +29,8 @@
         },
         {
           "title": "Give Me 37 Minutes to Help You Take Back Control of Your Life | STOICISM",
-          "views": 21818,
-          "likes": 281,
+          "views": 22625,
+          "likes": 296,
           "comments": 10,
           "published_at": "2026-11-20T15:00:09Z",
           "tags": [
@@ -49,8 +49,8 @@
         },
         {
           "title": "Before You React, Ask Yourself These 3 Stoic Questions | STOICISM",
-          "views": 21257,
-          "likes": 267,
+          "views": 21330,
+          "likes": 269,
           "comments": 13,
           "published_at": "2026-11-13T11:45:08Z",
           "tags": [
@@ -69,8 +69,8 @@
         },
         {
           "title": "Why Being “Too Nice” Costs You Your Self Respect | STOICISM",
-          "views": 17924,
-          "likes": 198,
+          "views": 18306,
+          "likes": 202,
           "comments": 6,
           "published_at": "2026-11-18T13:30:17Z",
           "tags": [
@@ -89,8 +89,8 @@
         },
         {
           "title": "STOP DOUBTING YOURSELF: The Stoic Habit That Helps You See Your Worth | STOICISM",
-          "views": 16166,
-          "likes": 264,
+          "views": 16229,
+          "likes": 265,
           "comments": 9,
           "published_at": "2026-11-11T11:00:09Z",
           "tags": [
@@ -112,13 +112,13 @@
     {
       "channel": "Marcus Aurelius Way ",
       "subscribers": 34600,
-      "channel_views": 2343276,
+      "channel_views": 2344378,
       "video_count": 158,
       "high_performing_recent_videos": [
         {
           "title": "How Women Start Missing The Man They Took For Granted (Reverse Psychology) | Stoicism",
-          "views": 4153,
-          "likes": 108,
+          "views": 4188,
+          "likes": 109,
           "comments": 14,
           "published_at": "2026-11-08T11:33:01Z",
           "tags": [
@@ -136,7 +136,7 @@
         },
         {
           "title": "How to REACT When She IGNORES You — Make Her REGRET Losing Your Attention | Stoicism",
-          "views": 2107,
+          "views": 2121,
           "likes": 55,
           "comments": 6,
           "published_at": "2026-11-12T11:25:16Z",
@@ -145,7 +145,7 @@
         },
         {
           "title": "Why She Reached Out After IGNORING You (DON'T Fall Back Into Her Trap) | Stoicism",
-          "views": 1259,
+          "views": 1265,
           "likes": 26,
           "comments": 3,
           "published_at": "2026-11-16T11:33:07Z",
@@ -162,7 +162,7 @@
         },
         {
           "title": "How to Become a BAD BOY (She Can't Resist)|Stoicism",
-          "views": 837,
+          "views": 840,
           "likes": 23,
           "comments": 8,
           "published_at": "2026-11-06T11:28:10Z",
@@ -171,7 +171,7 @@
         },
         {
           "title": "5 Stoic Principles That Make Women Value & Appreciate You More",
-          "views": 791,
+          "views": 816,
           "likes": 27,
           "comments": 3,
           "published_at": "2026-11-18T11:28:10Z",
@@ -292,48 +292,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Stoic Professionalism: Dominate Without Emotion",
-      "format": "short",
-      "metrics": {
-        "views": 86.0,
-        "estimatedMinutesWatched": 15.0,
-        "averageViewDuration": 17.0,
-        "averageViewPercentage": 31.03,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "The Stoic Brain: Seize the 40ms Gap",
-      "format": "short",
-      "metrics": {
-        "views": 127.0,
-        "estimatedMinutesWatched": 65.0,
-        "averageViewDuration": 59.0,
-        "averageViewPercentage": 103.98,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The Imperial Law: Marcus Aurelius on Unyielding Mind Control",
-      "format": "short",
-      "metrics": {
-        "views": 7.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 25.0,
-        "averageViewPercentage": 43.44,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Stoicism Is Not A Life Hack",
       "format": "short",
       "metrics": {
@@ -449,10 +407,10 @@
       "title": "Control Your Emotions: The Stoic Framework",
       "format": "short",
       "metrics": {
-        "views": 145.0,
+        "views": 146.0,
         "estimatedMinutesWatched": 41.0,
         "averageViewDuration": 36.0,
-        "averageViewPercentage": 65.59,
+        "averageViewPercentage": 65.7,
         "likes": 4.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -491,7 +449,7 @@
       "title": "Why You Abandoned Stoicism (And Why You're Wrong)",
       "format": "short",
       "metrics": {
-        "views": 206.0,
+        "views": 207.0,
         "estimatedMinutesWatched": 64.0,
         "averageViewDuration": 35.0,
         "averageViewPercentage": 62.27,
@@ -519,10 +477,10 @@
       "title": "Why Jerry Seinfeld Lives by Marcus Aurelius",
       "format": "short",
       "metrics": {
-        "views": 212.0,
-        "estimatedMinutesWatched": 64.0,
-        "averageViewDuration": 31.0,
-        "averageViewPercentage": 66.04,
+        "views": 233.0,
+        "estimatedMinutesWatched": 70.0,
+        "averageViewDuration": 30.0,
+        "averageViewPercentage": 64.02,
         "likes": 7.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -533,11 +491,11 @@
       "title": "Stop Begging for Attention: The Ryan Holiday Method",
       "format": "short",
       "metrics": {
-        "views": 136.0,
-        "estimatedMinutesWatched": 16.0,
-        "averageViewDuration": 30.0,
-        "averageViewPercentage": 70.11,
-        "likes": 1.0,
+        "views": 145.0,
+        "estimatedMinutesWatched": 18.0,
+        "averageViewDuration": 27.0,
+        "averageViewPercentage": 63.32,
+        "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -547,10 +505,10 @@
       "title": "Kill Negative Thinking: The Stoic Strategy",
       "format": "short",
       "metrics": {
-        "views": 143.0,
-        "estimatedMinutesWatched": 26.0,
-        "averageViewDuration": 27.0,
-        "averageViewPercentage": 56.93,
+        "views": 168.0,
+        "estimatedMinutesWatched": 33.0,
+        "averageViewDuration": 30.0,
+        "averageViewPercentage": 61.25000000000001,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 1.0,
@@ -561,11 +519,53 @@
       "title": "Seneca’s Lockdown Protocol: The Stoic Mindset",
       "format": "short",
       "metrics": {
-        "views": 4.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 35.0,
-        "averageViewPercentage": 73.23,
-        "likes": 0.0,
+        "views": 103.0,
+        "estimatedMinutesWatched": 32.0,
+        "averageViewDuration": 44.0,
+        "averageViewPercentage": 91.84,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Your Anxiety Controls You (And How To Fix It)",
+      "format": "short",
+      "metrics": {
+        "views": 104.0,
+        "estimatedMinutesWatched": 9.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 39.6,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why You Are Returning to Stoicism",
+      "format": "short",
+      "metrics": {
+        "views": 116.0,
+        "estimatedMinutesWatched": 23.0,
+        "averageViewDuration": 25.0,
+        "averageViewPercentage": 61.6,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Stoic Precision: Stop The Panic",
+      "format": "short",
+      "metrics": {
+        "views": 171.0,
+        "estimatedMinutesWatched": 15.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 29.909999999999997,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -591,10 +591,10 @@
       "title": "Why Jerry Seinfeld Lives by Marcus Aurelius",
       "format": "short",
       "metrics": {
-        "views": 212.0,
-        "estimatedMinutesWatched": 64.0,
-        "averageViewDuration": 31.0,
-        "averageViewPercentage": 66.04,
+        "views": 233.0,
+        "estimatedMinutesWatched": 70.0,
+        "averageViewDuration": 30.0,
+        "averageViewPercentage": 64.02,
         "likes": 7.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -605,12 +605,26 @@
       "title": "Why You Abandoned Stoicism (And Why You're Wrong)",
       "format": "short",
       "metrics": {
-        "views": 206.0,
+        "views": 207.0,
         "estimatedMinutesWatched": 64.0,
         "averageViewDuration": 35.0,
         "averageViewPercentage": 62.27,
         "likes": 7.0,
         "comments": 1.0,
+        "shares": 1.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Kill Negative Thinking: The Stoic Strategy",
+      "format": "short",
+      "metrics": {
+        "views": 168.0,
+        "estimatedMinutesWatched": 33.0,
+        "averageViewDuration": 30.0,
+        "averageViewPercentage": 61.25000000000001,
+        "likes": 1.0,
+        "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 0.0
       }
@@ -628,24 +642,10 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
-    },
-    {
-      "title": "Control Your Emotions: The Stoic Framework",
-      "format": "short",
-      "metrics": {
-        "views": 145.0,
-        "estimatedMinutesWatched": 41.0,
-        "averageViewDuration": 36.0,
-        "averageViewPercentage": 65.59,
-        "likes": 4.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
     }
   ],
   "monetization": {
-    "subscribers": 5,
+    "subscribers": 6,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": null,
     "watch_hour_target": 4000,
