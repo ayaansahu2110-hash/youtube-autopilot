@@ -17,7 +17,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.524349+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.028096+00:00"
     },
     {
       "video_id": "081RA5ynfgA",
@@ -36,7 +36,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.527500+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.031168+00:00"
     },
     {
       "video_id": "_aUXHfTgXBs",
@@ -56,7 +56,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T16:10:55.571365+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.078596+00:00"
     },
     {
       "video_id": "wv9Ave0iSgQ",
@@ -75,7 +75,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.566786+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.072322+00:00"
     },
     {
       "video_id": "NWHT9sjYmnU",
@@ -95,7 +95,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T16:10:55.568332+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.073872+00:00"
     },
     {
       "video_id": "BxyiVY5mMiA",
@@ -114,7 +114,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.562145+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.067710+00:00"
     },
     {
       "video_id": "y1MPohd9Dlc",
@@ -133,7 +133,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.555862+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.061277+00:00"
     },
     {
       "video_id": "6SUjjU0QqZ8",
@@ -152,7 +152,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.587059+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.092542+00:00"
     },
     {
       "video_id": "w_MKhr2NiUs",
@@ -171,7 +171,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.559081+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.064552+00:00"
     },
     {
       "video_id": "YIKhH8HJrbc",
@@ -190,7 +190,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.594970+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.100354+00:00"
     },
     {
       "video_id": "PxwtUsxs1Wc",
@@ -209,7 +209,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.569860+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.075405+00:00"
     },
     {
       "video_id": "xi8Y7H-cq3c",
@@ -228,7 +228,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.602877+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.108100+00:00"
     },
     {
       "video_id": "aSZqOJsMy7A",
@@ -247,7 +247,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.577483+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.083307+00:00"
     },
     {
       "video_id": "kUd1pCKfOBs",
@@ -266,7 +266,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.563709+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.069219+00:00"
     },
     {
       "video_id": "yotNkzxZN1M",
@@ -285,17 +285,17 @@
       "script_preview": "",
       "created_at": "2026-11-13T20:11:57Z",
       "analytics": {
-        "views": 7.0,
+        "views": 8.0,
         "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 56.0,
-        "averageViewPercentage": 99.61,
+        "averageViewDuration": 29.0,
+        "averageViewPercentage": 51.27,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T16:10:55.560590+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.066138+00:00"
     },
     {
       "video_id": "9xN_nhuxwm0",
@@ -315,7 +315,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T16:10:55.590278+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.095668+00:00"
     },
     {
       "video_id": "1QLCYuHrrC8",
@@ -335,7 +335,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T16:10:55.582328+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.087931+00:00"
     },
     {
       "video_id": "s6-fVC7U9-I",
@@ -355,7 +355,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T16:10:55.529134+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.032778+00:00"
     },
     {
       "video_id": "96r13SVmTiM",
@@ -375,7 +375,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T16:10:55.588688+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.094102+00:00"
     },
     {
       "video_id": "SR58TncbbR4",
@@ -395,7 +395,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T16:10:55.554300+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.059735+00:00"
     },
     {
       "video_id": "F_Fu5Wyra8A",
@@ -415,7 +415,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T16:10:55.535489+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.045600+00:00"
     },
     {
       "video_id": "9C3Xj-B7eq8",
@@ -434,7 +434,7 @@
         "shares": 1.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.522788+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.026544+00:00"
     },
     {
       "video_id": "cLo2VkLPf7k",
@@ -453,7 +453,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.579150+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.084837+00:00"
     },
     {
       "video_id": "qFiRagDujW4",
@@ -472,7 +472,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.599803+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.104999+00:00"
     },
     {
       "video_id": "2KxeTX8K0P0",
@@ -491,7 +491,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.583894+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.089419+00:00"
     },
     {
       "video_id": "sOSHtc_QSV8",
@@ -510,7 +510,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.549726+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.056623+00:00"
     },
     {
       "video_id": "im2RLIqwneE",
@@ -529,7 +529,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.546656+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.053541+00:00"
     },
     {
       "video_id": "OQQa6J37aqA",
@@ -548,7 +548,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.593411+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.098805+00:00"
     },
     {
       "video_id": "q7txmrFj_fU",
@@ -567,7 +567,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.557429+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.062842+00:00"
     },
     {
       "video_id": "PChIMCDqUvQ",
@@ -586,7 +586,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.551257+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.058125+00:00"
     },
     {
       "video_id": "8L6uVd2-T8Y",
@@ -605,7 +605,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.548225+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.055090+00:00"
     },
     {
       "video_id": "HTDrxiK7t28",
@@ -615,7 +615,7 @@
       "script_preview": "At eleven thousand feet in Montana's frozen Beartooth Mountains, archaeologists uncovered a prehistoric site that defies human survival. Scattered across windswept alpine tundra lie engineered stone structures built to withstand sub-zero blasts and hurricane-force winds. Mainstream history claims prehistoric tribes only visited these oxygen-starved summits during brief summer hunting trips. Yet physical evidence reveals long-term habitation layers spanning thousands of years, high above the tree line. To survive here without modern thermal technology required unprecedented alpine engineering a",
       "created_at": "2026-11-22T20:06:17.939349+00:00",
       "analytics": {
-        "views": 50.0,
+        "views": 51.0,
         "estimatedMinutesWatched": 25.0,
         "averageViewDuration": 53.0,
         "averageViewPercentage": 96.39,
@@ -624,7 +624,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.538645+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.048706+00:00"
     },
     {
       "video_id": "TvF53MseQz8",
@@ -643,7 +643,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.525941+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.029654+00:00"
     },
     {
       "video_id": "RjdMhjB-bEw",
@@ -662,7 +662,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.574498+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.081739+00:00"
     },
     {
       "video_id": "Yg9Br0FkYIM",
@@ -681,7 +681,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.532263+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.042390+00:00"
     },
     {
       "video_id": "x9uext7eHto",
@@ -700,7 +700,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.601348+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.106600+00:00"
     },
     {
       "video_id": "MejrN-9L-ng",
@@ -719,7 +719,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.518873+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.020976+00:00"
     },
     {
       "video_id": "YKmiXmWleRE",
@@ -738,7 +738,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.596519+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.101903+00:00"
     },
     {
       "video_id": "uPh_s2bYQSs",
@@ -757,7 +757,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.572977+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.080149+00:00"
     },
     {
       "video_id": "fdjdrmZif30",
@@ -776,7 +776,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.533793+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.044067+00:00"
     },
     {
       "video_id": "AMv9jJ5lLNU",
@@ -795,7 +795,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.591857+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.097223+00:00"
     },
     {
       "video_id": "r2xmhrPAg6o",
@@ -814,7 +814,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.530718+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.040755+00:00"
     },
     {
       "video_id": "bp3JoUGiR6Q",
@@ -842,7 +842,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.580785+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.086388+00:00"
     },
     {
       "video_id": "xBPM-3u3Njg",
@@ -861,7 +861,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.543264+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.050330+00:00"
     },
     {
       "video_id": "kpSKV5E76kE",
@@ -880,7 +880,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.585481+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.091002+00:00"
     },
     {
       "video_id": "RmpvsXBjchc",
@@ -890,7 +890,7 @@
       "script_preview": "Archaeologists have spent 2,000 years hunting Alexander the Great in Alexandria. They are looking in the wrong place. New data from Amphipolis reveals a massive, 20-ton limestone tomb. It was a blueprint for a royal funeral monument commissioned by the King. Meanwhile, remote sensing at a forgotten Iraqi temple has identified deep-subsurface structural anomalies. We are looking at deliberate, non-local engineering. These anomalies force a choice: is this a hidden fortress or a masterfully complex decoy tomb? If Alexander was not buried in his capital, he was hidden in a deliberate, permanent v",
       "created_at": "2026-11-28T20:41:54.296008+00:00",
       "analytics": {
-        "views": 3.0,
+        "views": 4.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 40.29,
@@ -899,7 +899,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.576001+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.077032+00:00"
     },
     {
       "video_id": "BTeefAQs-wc",
@@ -918,7 +918,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.565236+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.070800+00:00"
     },
     {
       "video_id": "l3_-EaPPzUM",
@@ -937,7 +937,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.598188+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.103469+00:00"
     },
     {
       "video_id": "0bb6qOoPbyI",
@@ -965,17 +965,17 @@
       "script_preview": "",
       "created_at": "2026-11-30T07:12:02Z",
       "analytics": {
-        "views": 12.0,
-        "estimatedMinutesWatched": 3.0,
-        "averageViewDuration": 29.0,
-        "averageViewPercentage": 64.63,
+        "views": 33.0,
+        "estimatedMinutesWatched": 12.0,
+        "averageViewDuration": 43.0,
+        "averageViewPercentage": 95.22,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T16:10:55.552793+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.051929+00:00"
     },
     {
       "video_id": "Gz0eVZCScqg",
@@ -985,17 +985,17 @@
       "script_preview": "",
       "created_at": "2026-11-30T13:43:26Z",
       "analytics": {
-        "views": 756.0,
-        "estimatedMinutesWatched": 207.0,
-        "averageViewDuration": 26.0,
-        "averageViewPercentage": 65.4,
-        "likes": 17.0,
+        "views": 919.0,
+        "estimatedMinutesWatched": 243.0,
+        "averageViewDuration": 25.0,
+        "averageViewPercentage": 63.13999999999999,
+        "likes": 18.0,
         "comments": 1.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T16:10:55.521068+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.025001+00:00"
     },
     {
       "video_id": "7QLLNWqSDHE",
@@ -1014,16 +1014,16 @@
       "script_preview": "A superpower of the ancient world vanished from history, leaving only mounds of earth behind. The Yuezhi nomadic empire once dominated the trade corridors between China and the Roman world. Now, in the windswept Kazakh steppe, modern archaeologists are excavating massive royal burial mounds called kurgans to uncover their physical footprint. Orthodox historical theory insists this civilization migrated south, yet the chilling reality is the complete absence of elite burial remains expected from such a powerful nomadic society. Why does the physical evidence defy the established timeline? Close",
       "created_at": "2026-12-01T03:21:23.551446+00:00",
       "analytics": {
-        "views": 63.0,
+        "views": 69.0,
         "estimatedMinutesWatched": 47.0,
-        "averageViewDuration": 91.0,
-        "averageViewPercentage": 189.7,
+        "averageViewDuration": 88.0,
+        "averageViewPercentage": 184.12,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T16:10:55.537059+00:00"
+      "analytics_updated_at": "2026-12-04T15:36:29.047127+00:00"
     },
     {
       "video_id": "yXkr39h6WkU",
@@ -1041,7 +1041,17 @@
       "format": "short",
       "script_preview": "Archaeologists just hit a dead end in Jerusalem—and it’s not because they found nothing, it’s because they found the impossible. Deep under the bedrock near Ramat Rachel, they’ve unearthed a massive, rock-hewn tunnel. Here’s the paradox: the craftsmanship suggests high-level engineering, yet the walls bear no tool marks. It isn't a drainage pipe, and it isn't a tomb. It is completely devoid of pottery or structural remains, making it impossible to date. This void is the mystery. Why carve a vast, subterranean corridor into solid stone only to leave it perfectly empty? History isn't just missin",
       "created_at": "2026-12-02T03:55:15.076344+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 1020.0,
+        "estimatedMinutesWatched": 280.0,
+        "averageViewDuration": 30.0,
+        "averageViewPercentage": 91.98,
+        "likes": 21.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      },
+      "analytics_updated_at": "2026-12-04T15:36:29.023359+00:00"
     },
     {
       "video_id": "Uf5FAu2Fdbc",
@@ -1077,6 +1087,15 @@
       "format": "short",
       "script_preview": "Why hasn't the Great Pyramid of Giza collapsed from millennia of massive tectonic trauma? Standing at towering heights with millions of interlocking stone blocks, mainstream history claims simple stacking. Yet archaeological structural analysis reveals an ingenious base pad and socket architecture. The pavement and core masonry isolate seismic waves, protecting the monument from resonant frequencies. This design prevents the destructive shaking that regularly levels modern skyscrapers. Science News reports that researchers have finally solved this mystery of longevity. Ancient builders enginee",
       "created_at": "2026-12-03T16:15:05.649339+00:00",
+      "analytics": {}
+    },
+    {
+      "video_id": "C4NLbycAqvk",
+      "topic": "Archaeologists find ancient clues that may unlock a major Stonehenge mystery",
+      "title": "Stonehenge Mystery: 450-Mile Scottish Origin Discovered",
+      "format": "short",
+      "script_preview": "For a century, history books claimed Stonehenge's central Altar Stone came from nearby Wales. Chemical fingerprinting just shattered that narrative. This six-ton sandstone monolith actually originated in northern Scotland—over four hundred and fifty miles away. Transporting a six-ton megalith across dense forests and open sea five thousand years ago defies standard physics. Orthodox academics insisted Neolithic humans were primitive, isolated hunter-gatherers. Yet moving this stone proves they commanded high-seas navigation and pre-historic logistics. If pre-literate tribes possessed complex m",
+      "created_at": "2026-12-04T15:44:03.659968+00:00",
       "analytics": {}
     }
   ],
@@ -1463,6 +1482,12 @@
       "title": "The Hidden Physics That Saved the Great Pyramid",
       "format": "short",
       "created_at": "2026-12-03T16:15:05.649339+00:00"
+    },
+    {
+      "topic": "Archaeologists find ancient clues that may unlock a major Stonehenge mystery",
+      "title": "Stonehenge Mystery: 450-Mile Scottish Origin Discovered",
+      "format": "short",
+      "created_at": "2026-12-04T15:44:03.659968+00:00"
     }
   ]
 }
