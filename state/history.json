@@ -273,7 +273,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.154220+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.551959+00:00"
     },
     {
       "video_id": "2sOeY_bE8Mc",
@@ -333,7 +333,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.147192+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.545574+00:00"
     },
     {
       "video_id": "R2cvIjrKgno",
@@ -413,7 +413,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.134480+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.531168+00:00"
     },
     {
       "video_id": "SM2_ai8JuuE",
@@ -493,7 +493,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.151403+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.548770+00:00"
     },
     {
       "video_id": "0UqXZiNdc0A",
@@ -523,17 +523,17 @@
       "script_preview": "",
       "created_at": "2026-10-04T14:00:09Z",
       "analytics": {
-        "views": 1.0,
+        "views": 2.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 22.92,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.155628+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.537563+00:00"
     },
     {
       "video_id": "4J8a1M_LOnY",
@@ -553,7 +553,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.157589+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.553545+00:00"
     },
     {
       "video_id": "NpcTI_Budv8",
@@ -573,7 +573,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.144432+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.542359+00:00"
     },
     {
       "video_id": "mUs6u5Ur7yg",
@@ -593,7 +593,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.111737+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.511964+00:00"
     },
     {
       "video_id": "WDTWgea0I78",
@@ -633,7 +633,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.122219+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.521493+00:00"
     },
     {
       "video_id": "KVFqKsYLfW0",
@@ -673,7 +673,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.132684+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.529461+00:00"
     },
     {
       "video_id": "Kf6vZN5CHAA",
@@ -693,7 +693,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.143042+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.540746+00:00"
     },
     {
       "video_id": "xecd0eVo1fk",
@@ -793,7 +793,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.141595+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.539155+00:00"
     },
     {
       "video_id": "U0fuwALpesI",
@@ -873,7 +873,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.152789+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.550359+00:00"
     },
     {
       "video_id": "WE1y-ytiBYs",
@@ -893,7 +893,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.126512+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.524692+00:00"
     },
     {
       "video_id": "DnlI23stQlM",
@@ -913,7 +913,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.115109+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.515140+00:00"
     },
     {
       "video_id": "TkuF3hCJ3yQ",
@@ -993,7 +993,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.145820+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.543979+00:00"
     },
     {
       "video_id": "BlNs3G51JVk",
@@ -1032,7 +1032,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.071208+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.483009+00:00"
     },
     {
       "video_id": "mVAkxYCL1Xs",
@@ -1051,7 +1051,7 @@
         "shares": 2.0,
         "subscribersGained": 2.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.044381+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.458796+00:00"
     },
     {
       "video_id": "VIxIb88nFE8",
@@ -1070,7 +1070,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.116858+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.516722+00:00"
     },
     {
       "video_id": "eIi0hBh9bUQ",
@@ -1089,7 +1089,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.062832+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.475006+00:00"
     },
     {
       "video_id": "btGrCa9GSDY",
@@ -1099,16 +1099,16 @@
       "script_preview": "Most users currently rely on opaque SaaS platforms that process sensitive data in the cloud, risking significant information exposure. By shifting to a local-first architecture, we regain absolute control over our digital privacy and sensitive workflows without relying on external entities. Today, we map out the specific stack required to build your own private AI agents using Ollama and Open WebUI. This guide ensures you understand every layer of the architecture, from local model hosting to creating robust, autonomous agentic interfaces for productivity. The foundation of this setup is Ollam",
       "created_at": "2026-11-08T12:16:48.437896+00:00",
       "analytics": {
-        "views": 49.0,
-        "estimatedMinutesWatched": 33.0,
-        "averageViewDuration": 73.0,
-        "averageViewPercentage": 13.81,
+        "views": 51.0,
+        "estimatedMinutesWatched": 34.0,
+        "averageViewDuration": 71.0,
+        "averageViewPercentage": 13.41,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 2.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.079949+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.489399+00:00"
     },
     {
       "video_id": "WE1y-ytiBYs",
@@ -1194,7 +1194,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.136416+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.532788+00:00"
     },
     {
       "video_id": "e2ltwbdZZsI",
@@ -1214,7 +1214,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.130714+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.527872+00:00"
     },
     {
       "video_id": "TyhfJ6HJnYQ",
@@ -1234,7 +1234,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.149999+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.547178+00:00"
     },
     {
       "video_id": "tUPTEapaLYw",
@@ -1254,7 +1254,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.140139+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.535989+00:00"
     },
     {
       "video_id": "yknAuovRzH8",
@@ -1293,7 +1293,7 @@
         "shares": 1.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.098985+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.507164+00:00"
     },
     {
       "video_id": "7R_SEuwyUiQ",
@@ -1312,7 +1312,7 @@
         "shares": 1.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.058566+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.471804+00:00"
     },
     {
       "video_id": "5q-fBWIzGS8",
@@ -1331,7 +1331,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.056442+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.470179+00:00"
     },
     {
       "video_id": "PmSkGh8xeLQ",
@@ -1351,7 +1351,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.060762+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.473392+00:00"
     },
     {
       "video_id": "0FecNH-i2eg",
@@ -1370,7 +1370,7 @@
         "shares": 2.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.041279+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.455538+00:00"
     },
     {
       "video_id": "914eGdEzFxY",
@@ -1389,7 +1389,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.077779+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.492663+00:00"
     },
     {
       "video_id": "oAziI9Sb_io",
@@ -1408,7 +1408,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.093134+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.504000+00:00"
     },
     {
       "video_id": "iRx6t2_O0Dw",
@@ -1418,16 +1418,16 @@
       "script_preview": "The biggest lie in modern AI is that context window size is the only metric that matters for developers. Even with million-token capacities, your coding agents suffer from context degradation, where massive history logs cause the model to lose track of instructions. We are diving into billion-context, an open-source project that reached over five thousand GitHub stars just months after launch. It acts as a local proxy called bili that sits directly between your coding agent and your model API to manage memory intelligently. This isn't just a simple summarizer; it is a structural architectural ",
       "created_at": "2026-11-12T16:08:55.909200+00:00",
       "analytics": {
-        "views": 334.0,
-        "estimatedMinutesWatched": 1401.0,
-        "averageViewDuration": 327.0,
-        "averageViewPercentage": 59.73,
+        "views": 336.0,
+        "estimatedMinutesWatched": 1405.0,
+        "averageViewDuration": 326.0,
+        "averageViewPercentage": 59.43000000000001,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 2.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.042811+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.457162+00:00"
     },
     {
       "video_id": "2psjTFwyamI",
@@ -1446,7 +1446,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.064610+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.478227+00:00"
     },
     {
       "video_id": "24ojEojRXa4",
@@ -1466,7 +1466,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.048933+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.465356+00:00"
     },
     {
       "video_id": "V0NFg4TFWII",
@@ -1486,7 +1486,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.095124+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.505573+00:00"
     },
     {
       "video_id": "Y9XEGZVVgpI",
@@ -1506,7 +1506,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.073995+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.486202+00:00"
     },
     {
       "video_id": "Fe95_7u7JQo",
@@ -1526,7 +1526,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.037521+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.451700+00:00"
     },
     {
       "video_id": "yQyoif2Q8Y4",
@@ -1546,7 +1546,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.085201+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.497541+00:00"
     },
     {
       "video_id": "NYOBKri86DQ",
@@ -1566,7 +1566,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.118585+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.518292+00:00"
     },
     {
       "video_id": "ENmhvGYPU_Q",
@@ -1586,7 +1586,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.075873+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.491021+00:00"
     },
     {
       "video_id": "1o2SG9_EZwY",
@@ -1606,7 +1606,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.109800+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.510355+00:00"
     },
     {
       "video_id": "K8qUqcB_41Q",
@@ -1616,17 +1616,17 @@
       "script_preview": "",
       "created_at": "2026-11-22T15:04:28Z",
       "analytics": {
-        "views": 200.0,
+        "views": 201.0,
         "estimatedMinutesWatched": 19.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 41.38,
+        "averageViewPercentage": 40.67,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.045862+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.460406+00:00"
     },
     {
       "video_id": "M8Pnl8bdZbU",
@@ -1646,7 +1646,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.120254+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.519895+00:00"
     },
     {
       "video_id": "j4gHgkHY-G0",
@@ -1656,7 +1656,7 @@
       "script_preview": "",
       "created_at": "2026-11-22T20:02:49Z",
       "analytics": {
-        "views": 47.0,
+        "views": 49.0,
         "estimatedMinutesWatched": 8.0,
         "averageViewDuration": 28.0,
         "averageViewPercentage": 51.34000000000001,
@@ -1666,7 +1666,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.081688+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.494264+00:00"
     },
     {
       "video_id": "BiLd3S8Tc8k",
@@ -1686,7 +1686,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.107786+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.508767+00:00"
     },
     {
       "video_id": "d4f5c9j6O9Q",
@@ -1696,7 +1696,7 @@
       "script_preview": "",
       "created_at": "2026-11-24T22:53:31Z",
       "analytics": {
-        "views": 4.0,
+        "views": 5.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -1706,7 +1706,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.128459+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.526261+00:00"
     },
     {
       "video_id": "exwg5lgejL8",
@@ -1716,17 +1716,17 @@
       "script_preview": "",
       "created_at": "2026-11-25T09:17:25Z",
       "analytics": {
-        "views": 133.0,
-        "estimatedMinutesWatched": 20.0,
-        "averageViewDuration": 26.0,
-        "averageViewPercentage": 57.4,
+        "views": 141.0,
+        "estimatedMinutesWatched": 21.0,
+        "averageViewDuration": 25.0,
+        "averageViewPercentage": 56.36,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.054490+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.468559+00:00"
     },
     {
       "video_id": "ieky0ZG0wAs",
@@ -1746,7 +1746,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.124304+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.523080+00:00"
     },
     {
       "video_id": "eq4cRfdjla0",
@@ -1765,7 +1765,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.138438+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.534381+00:00"
     },
     {
       "video_id": "Q2uzjVkii10",
@@ -1775,7 +1775,7 @@
       "script_preview": "Hackers aren't using new exploits; they’re using ARTEX to turn your own network's security posture against you in minutes. Since mid-2026, threat actors like Onyx Sleet have weaponized this agentic framework to automate the entire attack lifecycle. Unlike traditional malware, ARTEX acts like a red-teaming engineer: it scans, identifies exposed secrets, maps internal nodes, and reports findings back to the attacker instantly. It doesn't rely on zero-days; it exploits the sheer speed of common reconnaissance. Because ARTEX chains pre-existing tools, you cannot block it with simple firewall rules",
       "created_at": "2026-11-25T22:09:51.954542+00:00",
       "analytics": {
-        "views": 72.0,
+        "views": 74.0,
         "estimatedMinutesWatched": 12.0,
         "averageViewDuration": 29.0,
         "averageViewPercentage": 60.17,
@@ -1784,7 +1784,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.067593+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.481410+00:00"
     },
     {
       "video_id": "MxWxCYADxfg",
@@ -1803,7 +1803,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.083459+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.495946+00:00"
     },
     {
       "video_id": "6jbCqROgl4k",
@@ -1822,7 +1822,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.113513+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.513536+00:00"
     },
     {
       "video_id": "Wqa3NTKH0zs",
@@ -1841,7 +1841,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.089209+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.502390+00:00"
     },
     {
       "video_id": "16Ij2du26OA",
@@ -1860,7 +1860,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.087269+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.499163+00:00"
     },
     {
       "video_id": "KlCVcUwkkWA",
@@ -1870,7 +1870,7 @@
       "script_preview": "Your AI assistant is writing code that works today but will break your production environment tomorrow. It creates functional prototypes, but lacks the architectural rigor required for long-term maintenance. This is the Prototype Paradox: you get speed now, but pay for it with non-deterministic, unreadable technical debt. To fix this, stop treating LLM outputs as final. First, isolate every generated module. Second, pass them through a strict, deterministic test suite. If the module output deviates by even a single byte from your requirements, reject it. Don't let speed compromise stability; u",
       "created_at": "2026-11-28T19:30:00.562411+00:00",
       "analytics": {
-        "views": 167.0,
+        "views": 168.0,
         "estimatedMinutesWatched": 23.0,
         "averageViewDuration": 15.0,
         "averageViewPercentage": 36.83,
@@ -1879,7 +1879,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.047405+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.462123+00:00"
     },
     {
       "video_id": "tClmRDETOJ0",
@@ -1898,7 +1898,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.052647+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.466965+00:00"
     },
     {
       "video_id": "iorTfkzBqAU",
@@ -1908,16 +1908,16 @@
       "script_preview": "Your public GitHub contributions may no longer land you an engineering job at OpenAI. What changed? AI agents now generate syntax flawlessly, making raw code commits noise rather than proof of skill. Charlie Marsh, whose startup Astral was acquired by OpenAI, notes that AI usage makes evaluating open-source contributions harder. To stand out, an engineer defines system constraints as input before executing code generation. Tools like Codex handle the raw syntax, while the engineer audits edge cases and logic. This action produces a verified production output guided by human intent rather than ",
       "created_at": "2026-11-30T03:49:57.502238+00:00",
       "analytics": {
-        "views": 74.0,
-        "estimatedMinutesWatched": 17.0,
+        "views": 78.0,
+        "estimatedMinutesWatched": 18.0,
         "averageViewDuration": 33.0,
-        "averageViewPercentage": 63.21,
+        "averageViewPercentage": 63.55,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.066108+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.476601+00:00"
     },
     {
       "video_id": "4128M8odOlw",
@@ -1927,16 +1927,16 @@
       "script_preview": "The Atari Homebrew Awards just hit the kill switch, and it's a warning for every creative community online. Organizers suspended the 2026 event entirely because AI tools made it impossible to verify human effort. Some bad actors were spamming dozens of AI-coded entries every week, drowning out genuine hobbyists. When the barrier to entry drops to zero, the signal-to-noise ratio becomes fatal to the community. You can’t just submit a final binary anymore. Future-proof your work by documenting your Git history, recording timelapse screen captures, and maintaining a public dev-log. If you aren't ",
       "created_at": "2026-11-30T04:16:13.824671+00:00",
       "analytics": {
-        "views": 356.0,
-        "estimatedMinutesWatched": 77.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 47.14,
+        "views": 407.0,
+        "estimatedMinutesWatched": 93.0,
+        "averageViewDuration": 23.0,
+        "averageViewPercentage": 51.46999999999999,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.039667+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.453857+00:00"
     },
     {
       "video_id": "b3wEUlzOjOA",
@@ -1946,17 +1946,17 @@
       "script_preview": "",
       "created_at": "2026-11-30T04:49:30Z",
       "analytics": {
-        "views": 69.0,
-        "estimatedMinutesWatched": 37.0,
-        "averageViewDuration": 50.0,
-        "averageViewPercentage": 8.87,
+        "views": 76.0,
+        "estimatedMinutesWatched": 39.0,
+        "averageViewDuration": 48.0,
+        "averageViewPercentage": 8.56,
         "likes": 0.0,
         "comments": 2.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.069096+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.479829+00:00"
     },
     {
       "video_id": "TJysSLJd3Is",
@@ -1966,17 +1966,17 @@
       "script_preview": "",
       "created_at": "2026-11-30T12:48:31Z",
       "analytics": {
-        "views": 23.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 8.0,
-        "averageViewPercentage": 17.91,
+        "views": 36.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 22.81,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-03T15:46:35.103512+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.500770+00:00"
     },
     {
       "video_id": "np0kNco-ogY",
@@ -1986,16 +1986,16 @@
       "script_preview": "Stop manually formatting slides and start prompting them. Amazon is betting the future of productivity isn't a feature update, but an AI-native rebuild. AWS just launched Quick—Docs, Sheets, and Slides built from the ground up to challenge Microsoft and Google. The core engine is Kiro, an integrated AI assistant. Instead of hunting for layouts, you type 'Create a quarterly growth report,' and Kiro generates the full deck. If your infrastructure is already AWS-based, this aims to kill tab-switching friction. It is currently in early access—log in to your AWS dashboard to check your account's el",
       "created_at": "2026-11-30T19:40:28.101227+00:00",
       "analytics": {
-        "views": 28.0,
-        "estimatedMinutesWatched": 3.0,
-        "averageViewDuration": 10.0,
-        "averageViewPercentage": 23.08,
+        "views": 65.0,
+        "estimatedMinutesWatched": 7.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 31.620000000000005,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.091135+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.484602+00:00"
     },
     {
       "video_id": "w8z_qw0wISw",
@@ -2005,16 +2005,16 @@
       "script_preview": "Your local water supply is facing a new, automated threat. Hackers are deploying AI to write malicious scripts that specifically exploit Siemens S7 industrial controllers. These are the devices running critical water infrastructure across seven states. The FBI, CISA, and NSA have formally warned that this is now an active, real-world campaign. By automating the discovery of vulnerabilities, attackers are bypassing traditional static defenses faster than human admins can respond. The result is a shift where standard firewalls are no longer sufficient against generative cyber-threats. If you man",
       "created_at": "2026-12-01T03:03:41.263585+00:00",
       "analytics": {
-        "views": 26.0,
-        "estimatedMinutesWatched": 4.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 34.61,
+        "views": 161.0,
+        "estimatedMinutesWatched": 39.0,
+        "averageViewDuration": 25.0,
+        "averageViewPercentage": 52.47999999999999,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:46:35.097144+00:00"
+      "analytics_updated_at": "2026-12-04T15:39:39.463751+00:00"
     },
     {
       "video_id": "Wl-NHAUhLHY",
@@ -2023,7 +2023,17 @@
       "format": "short",
       "script_preview": "Stop manually updating your CAD assemblies when a single spec changes. PTC just injected AI directly into their Creo and Onshape platforms. When a requirement shifts, Onshape Agents propagate geometry changes across your model automatically. In Creo, the AI assistant handles validation math and predictive workflows for you. It uses an MCP server for FeatureScript, turning design intent into geometry. This is an audit-trailed workflow, ensuring every AI action remains documented. The catch? You must be using the modern cloud stack; legacy files require migration. You maintain final say. Let the",
       "created_at": "2026-12-02T03:33:42.492290+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 53.0,
+        "estimatedMinutesWatched": 6.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 40.96,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      },
+      "analytics_updated_at": "2026-12-04T15:39:39.487813+00:00"
     },
     {
       "video_id": "DkjUAIYIK20",
@@ -2059,6 +2069,24 @@
       "format": "long",
       "script_preview": "The world's leading deepfake expert recently admitted he no longer trusts his own eyes when looking at synthetic video. As generative AI forgery quality accelerates, traditional digital detection pipelines are buckling under immense computational weight across every major platform. Conventional detectors evaluate video frames sequentially using heavy digital hardware. A single high-definition analysis can demand hundreds of billions of floating-point operations, creating a severe throughput bottleneck when screening massive volumes of real-time digital media feeds. This architectural limitatio",
       "created_at": "2026-12-03T16:07:42.663602+00:00",
+      "analytics": {}
+    },
+    {
+      "video_id": "HMzFc-x0h0c",
+      "topic": "‘AI-proof’ font launched by Australian university",
+      "title": "Stop AI Scrapers With Sans AI",
+      "format": "short",
+      "script_preview": "Your written work is being scraped to train AI models without consent. Now, there is a design-based defense. Your blog posts and articles are being vacuumed up by AI crawlers the second you hit publish. To fight back, researchers at RMIT and TBWA launched Sans AI. This typeface looks like standard text to humans, but features microscopic jagged distortions. These perturbations disrupt optical character recognition, effectively masking your content from automated scrapers. It isn't a total firewall, but it forces bots to ingest garbage data, polluting the model's training set. For writers and c",
+      "created_at": "2026-12-04T15:46:24.950500+00:00",
+      "analytics": {}
+    },
+    {
+      "video_id": "TP1D_16iaVQ",
+      "topic": "AI agents can save you money — but this is what you have to give up",
+      "title": "The Hidden Cost of AI Shopping Agents",
+      "format": "short",
+      "script_preview": "AI shopping agents scan your browser history to find deals, but they are actually mapping your financial identity. These tools operate on a value-exchange: you trade sensitive metadata like your spending limits for automated discounts. The risk? Retailer algorithms use this telemetry to optimize margins, often targeting you with dynamic pricing once they know your budget. Before you link your email or bank account, look for the 'Data Sharing' toggle in the agent's privacy policy. If it’s 'On' by default, you are the product. Disable tracking or use a burner email. This keeps the savings withou",
+      "created_at": "2026-12-04T15:52:52.155605+00:00",
       "analytics": {}
     }
   ],
@@ -2748,6 +2776,18 @@
       "title": "Why Deepfake Detectors Are Shifting From Silicon to Light",
       "format": "long",
       "created_at": "2026-12-03T16:07:42.663602+00:00"
+    },
+    {
+      "topic": "‘AI-proof’ font launched by Australian university",
+      "title": "Stop AI Scrapers With Sans AI",
+      "format": "short",
+      "created_at": "2026-12-04T15:46:24.950500+00:00"
+    },
+    {
+      "topic": "AI agents can save you money — but this is what you have to give up",
+      "title": "The Hidden Cost of AI Shopping Agents",
+      "format": "short",
+      "created_at": "2026-12-04T15:52:52.155605+00:00"
     }
   ]
 }
