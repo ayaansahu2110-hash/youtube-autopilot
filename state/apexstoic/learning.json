@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T15:27:46.968947+00:00",
+  "generated_at": "2026-12-04T21:15:30.568677+00:00",
   "competitors": [
     {
       "channel": "Stoic Journal",
       "subscribers": 402000,
-      "channel_views": 30900229,
+      "channel_views": 30931248,
       "video_count": 743,
       "high_performing_recent_videos": [
         {
           "title": "Give Me 37 Minutes to Help You Take Back Control of Your Life | STOICISM",
-          "views": 24093,
-          "likes": 309,
+          "views": 24536,
+          "likes": 310,
           "comments": 11,
           "published_at": "2026-11-20T15:00:09Z",
           "tags": [
@@ -29,8 +29,8 @@
         },
         {
           "title": "7 Stoic Habits to Become Mentally Strong Without Turning Cold",
-          "views": 24083,
-          "likes": 344,
+          "views": 24147,
+          "likes": 343,
           "comments": 7,
           "published_at": "2026-11-16T13:30:09Z",
           "tags": [
@@ -49,7 +49,7 @@
         },
         {
           "title": "Before You React, Ask Yourself These 3 Stoic Questions | STOICISM",
-          "views": 21441,
+          "views": 21467,
           "likes": 270,
           "comments": 13,
           "published_at": "2026-11-13T11:45:08Z",
@@ -69,8 +69,8 @@
         },
         {
           "title": "Why Being “Too Nice” Costs You Your Self Respect | STOICISM",
-          "views": 18939,
-          "likes": 205,
+          "views": 19112,
+          "likes": 208,
           "comments": 6,
           "published_at": "2026-11-18T13:30:17Z",
           "tags": [
@@ -89,8 +89,8 @@
         },
         {
           "title": "STOP DOUBTING YOURSELF: The Stoic Habit That Helps You See Your Worth | STOICISM",
-          "views": 16342,
-          "likes": 268,
+          "views": 16361,
+          "likes": 269,
           "comments": 9,
           "published_at": "2026-11-11T11:00:09Z",
           "tags": [
@@ -112,12 +112,12 @@
     {
       "channel": "Marcus Aurelius Way ",
       "subscribers": 34600,
-      "channel_views": 2347589,
+      "channel_views": 2348767,
       "video_count": 158,
       "high_performing_recent_videos": [
         {
           "title": "How Women Start Missing The Man They Took For Granted (Reverse Psychology) | Stoicism",
-          "views": 4281,
+          "views": 4313,
           "likes": 116,
           "comments": 14,
           "published_at": "2026-11-08T11:33:01Z",
@@ -136,7 +136,7 @@
         },
         {
           "title": "How to REACT When She IGNORES You — Make Her REGRET Losing Your Attention | Stoicism",
-          "views": 2133,
+          "views": 2135,
           "likes": 55,
           "comments": 6,
           "published_at": "2026-11-12T11:25:16Z",
@@ -145,7 +145,7 @@
         },
         {
           "title": "Why She Reached Out After IGNORING You (DON'T Fall Back Into Her Trap) | Stoicism",
-          "views": 1276,
+          "views": 1280,
           "likes": 26,
           "comments": 3,
           "published_at": "2026-11-16T11:33:07Z",
@@ -162,7 +162,7 @@
         },
         {
           "title": "5 Stoic Principles That Make Women Value & Appreciate You More",
-          "views": 853,
+          "views": 858,
           "likes": 28,
           "comments": 3,
           "published_at": "2026-11-18T11:28:10Z",
@@ -171,7 +171,7 @@
         },
         {
           "title": "How to Become a BAD BOY (She Can't Resist)|Stoicism",
-          "views": 844,
+          "views": 845,
           "likes": 23,
           "comments": 8,
           "published_at": "2026-11-06T11:28:10Z",
@@ -292,20 +292,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Stoic Mastery: Why 'Hero Ball' Destroys Performance",
-      "format": "short",
-      "metrics": {
-        "views": 101.0,
-        "estimatedMinutesWatched": 13.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 35.39,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 2.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Act As If It Is Your Last Breath | Brutal Stoic Rule",
       "format": "short",
       "metrics": {
@@ -337,7 +323,7 @@
       "title": "Chrysippus: The Stoic Architect of Your Rational Mind",
       "format": "long",
       "metrics": {
-        "views": 4.0,
+        "views": 5.0,
         "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 46.0,
         "averageViewPercentage": 9.33,
@@ -421,7 +407,7 @@
       "title": "Why You Abandoned Stoicism (And Why You're Wrong)",
       "format": "short",
       "metrics": {
-        "views": 208.0,
+        "views": 209.0,
         "estimatedMinutesWatched": 64.0,
         "averageViewDuration": 35.0,
         "averageViewPercentage": 62.27,
@@ -449,10 +435,10 @@
       "title": "Why Jerry Seinfeld Lives by Marcus Aurelius",
       "format": "short",
       "metrics": {
-        "views": 232.0,
+        "views": 233.0,
         "estimatedMinutesWatched": 70.0,
         "averageViewDuration": 30.0,
-        "averageViewPercentage": 64.02,
+        "averageViewPercentage": 63.66,
         "likes": 7.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -505,10 +491,10 @@
       "title": "Why Your Anxiety Controls You (And How To Fix It)",
       "format": "short",
       "metrics": {
-        "views": 127.0,
-        "estimatedMinutesWatched": 12.0,
+        "views": 131.0,
+        "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 46.0,
+        "averageViewPercentage": 46.98,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -519,10 +505,10 @@
       "title": "Why You Are Returning to Stoicism",
       "format": "short",
       "metrics": {
-        "views": 136.0,
-        "estimatedMinutesWatched": 25.0,
+        "views": 149.0,
+        "estimatedMinutesWatched": 28.0,
         "averageViewDuration": 24.0,
-        "averageViewPercentage": 59.24,
+        "averageViewPercentage": 58.93000000000001,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -533,10 +519,10 @@
       "title": "Stoic Precision: Stop The Panic",
       "format": "short",
       "metrics": {
-        "views": 279.0,
-        "estimatedMinutesWatched": 23.0,
+        "views": 302.0,
+        "estimatedMinutesWatched": 26.0,
         "averageViewDuration": 10.0,
-        "averageViewPercentage": 30.740000000000002,
+        "averageViewPercentage": 30.630000000000003,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -561,18 +547,46 @@
       "title": "Acedia: The Stoic Cure for Lockdown",
       "format": "short",
       "metrics": {
-        "views": 215.0,
-        "estimatedMinutesWatched": 35.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 57.04,
-        "likes": 1.0,
+        "views": 402.0,
+        "estimatedMinutesWatched": 64.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 58.39,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Why Weak Minds Abandon Stoicism",
+      "format": "short",
+      "metrics": {
+        "views": 308.0,
+        "estimatedMinutesWatched": 29.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 33.05,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 1.0,
+        "subscribersGained": 1.0
+      }
     }
   ],
   "own_winners": [
+    {
+      "title": "Acedia: The Stoic Cure for Lockdown",
+      "format": "short",
+      "metrics": {
+        "views": 402.0,
+        "estimatedMinutesWatched": 64.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 58.39,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
     {
       "title": "Casualties: Unknown — The 97%-Rated Game That Exposes Your Mortality",
       "format": "short",
@@ -588,27 +602,27 @@
       }
     },
     {
-      "title": "Why Jerry Seinfeld Lives by Marcus Aurelius",
+      "title": "Why Weak Minds Abandon Stoicism",
       "format": "short",
       "metrics": {
-        "views": 232.0,
-        "estimatedMinutesWatched": 70.0,
-        "averageViewDuration": 30.0,
-        "averageViewPercentage": 64.02,
-        "likes": 7.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 3.0
+        "views": 308.0,
+        "estimatedMinutesWatched": 29.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 33.05,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 1.0,
+        "subscribersGained": 1.0
       }
     },
     {
       "title": "Stoic Precision: Stop The Panic",
       "format": "short",
       "metrics": {
-        "views": 279.0,
-        "estimatedMinutesWatched": 23.0,
+        "views": 302.0,
+        "estimatedMinutesWatched": 26.0,
         "averageViewDuration": 10.0,
-        "averageViewPercentage": 30.740000000000002,
+        "averageViewPercentage": 30.630000000000003,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -616,31 +630,17 @@
       }
     },
     {
-      "title": "Why You Abandoned Stoicism (And Why You're Wrong)",
+      "title": "Why Jerry Seinfeld Lives by Marcus Aurelius",
       "format": "short",
       "metrics": {
-        "views": 208.0,
-        "estimatedMinutesWatched": 64.0,
-        "averageViewDuration": 35.0,
-        "averageViewPercentage": 62.27,
+        "views": 233.0,
+        "estimatedMinutesWatched": 70.0,
+        "averageViewDuration": 30.0,
+        "averageViewPercentage": 63.66,
         "likes": 7.0,
         "comments": 1.0,
-        "shares": 1.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Acedia: The Stoic Cure for Lockdown",
-      "format": "short",
-      "metrics": {
-        "views": 215.0,
-        "estimatedMinutesWatched": 35.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 57.04,
-        "likes": 1.0,
-        "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 0.0
+        "subscribersGained": 3.0
       }
     }
   ],
