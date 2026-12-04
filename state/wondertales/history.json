@@ -17,7 +17,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.621094+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.216676+00:00"
     },
     {
       "video_id": "NXwh5O6kQ7o",
@@ -36,7 +36,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.663231+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.265354+00:00"
     },
     {
       "video_id": "-g4L3jo5Kss",
@@ -55,7 +55,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.655650+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.257611+00:00"
     },
     {
       "video_id": "_tS6qVweLhU",
@@ -74,7 +74,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.664460+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.266631+00:00"
     },
     {
       "video_id": "IHJ43Gs1dK8",
@@ -93,7 +93,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.661962+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.264073+00:00"
     },
     {
       "video_id": "0gkxPDpRNgg",
@@ -112,7 +112,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.656897+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.258918+00:00"
     },
     {
       "video_id": "4clzO505QVo",
@@ -131,7 +131,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.643981+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.240155+00:00"
     },
     {
       "video_id": "q8VpV9avtOw",
@@ -150,7 +150,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.641447+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.237536+00:00"
     },
     {
       "video_id": "RNbdDj_tmoM",
@@ -189,7 +189,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.622384+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.218013+00:00"
     },
     {
       "video_id": "mYo-jv9VVKw",
@@ -198,7 +198,17 @@
       "format": "short",
       "script_preview": "Five little ducklings went swimming one day, over the hills in a musical way!\nMummy duck said with a quack-quack-quack, but only four ducklings came paddling back.\nFour little ducklings splash-splash in the sun, hopping on lily pads, having such fun!\nThree little ducklings wiggle their feet, finding some grass that is yummy and sweet.\nTwo little ducklings dance on the shore, flapping their wings as they chirp out for more.\nThe sad mummy duck cried a quack-quack-quack, and all of her babies came swimming right back!\nThey snuggle together so cozy and tight, happy and safe for a sleepy goodnight.",
       "created_at": "2026-11-10T15:25:54.337494+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 17.38,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      },
+      "analytics_updated_at": "2026-12-04T21:12:24.256282+00:00"
     },
     {
       "video_id": "wi4J--62_e0",
@@ -245,7 +255,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.626181+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.221873+00:00"
     },
     {
       "video_id": "NBDSFl91Ix0",
@@ -283,7 +293,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.651793+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.252279+00:00"
     },
     {
       "video_id": "dpoGIzVxX8A",
@@ -302,7 +312,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.619828+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.215283+00:00"
     },
     {
       "video_id": "VFLYZaUS6UY",
@@ -350,7 +360,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.617151+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.191164+00:00"
     },
     {
       "video_id": "R4p3DzbWxwQ",
@@ -380,7 +390,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.647979+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.243971+00:00"
     },
     {
       "video_id": "OX1rTX3nWrQ",
@@ -400,7 +410,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.623665+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.219315+00:00"
     },
     {
       "video_id": "Bs0UcmyqSM4",
@@ -438,7 +448,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.628813+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.224623+00:00"
     },
     {
       "video_id": "yYDT-0TF8EE",
@@ -468,7 +478,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.645211+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.241445+00:00"
     },
     {
       "video_id": "sGHpzXcPXz4",
@@ -518,7 +528,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.637700+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.233608+00:00"
     },
     {
       "video_id": "HCHS7unEXpA",
@@ -578,7 +588,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.642731+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.238888+00:00"
     },
     {
       "video_id": "zo5DEUhJer8",
@@ -598,7 +608,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.624891+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.220569+00:00"
     },
     {
       "video_id": "anMnvANjP_E",
@@ -618,7 +628,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.627567+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.223310+00:00"
     },
     {
       "video_id": "ovxHzVe81HI",
@@ -638,7 +648,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.630102+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.225927+00:00"
     },
     {
       "video_id": "_62Af5KFz4g",
@@ -658,7 +668,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.633897+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.229784+00:00"
     },
     {
       "video_id": "lriWMUF_irY",
@@ -678,7 +688,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.618546+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.210266+00:00"
     },
     {
       "video_id": "Fq31YhPx-LY",
@@ -707,7 +717,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.640187+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.236250+00:00"
     },
     {
       "video_id": "geJ7loKXjG4",
@@ -727,7 +737,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.638957+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.234926+00:00"
     },
     {
       "video_id": "5G0y1dLCvbQ",
@@ -746,7 +756,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.659440+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.261513+00:00"
     },
     {
       "video_id": "8DviDGQGXsQ",
@@ -765,7 +775,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.646474+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.242698+00:00"
     },
     {
       "video_id": "tYYp5qmIwJY",
@@ -784,7 +794,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.667027+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.269198+00:00"
     },
     {
       "video_id": "StaxG7RVbeA",
@@ -803,7 +813,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.615324+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.189350+00:00"
     },
     {
       "video_id": "hbI-xDJqdaQ",
@@ -822,7 +832,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.665755+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.267920+00:00"
     },
     {
       "video_id": "ysPDgRyFYus",
@@ -841,7 +851,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.668286+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.270485+00:00"
     },
     {
       "video_id": "4mZcYDFp4yk",
@@ -861,7 +871,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.658179+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.260220+00:00"
     },
     {
       "video_id": "GdEZRyPDFjA",
@@ -880,7 +890,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.660691+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.262788+00:00"
     },
     {
       "video_id": "kbdQUJ8imYU",
@@ -899,7 +909,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.654298+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.254897+00:00"
     },
     {
       "video_id": "YwdEzI8Ky88",
@@ -918,7 +928,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.632618+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.228485+00:00"
     },
     {
       "video_id": "V1V_AVkiRV0",
@@ -938,7 +948,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.649268+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.247600+00:00"
     },
     {
       "video_id": "VwBq31kHamI",
@@ -958,7 +968,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.650520+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.250968+00:00"
     },
     {
       "video_id": "jh8jjy-RDHM",
@@ -977,7 +987,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.653020+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.253586+00:00"
     },
     {
       "video_id": "mEXiqgRaJGM",
@@ -1006,7 +1016,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T15:20:50.635170+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.231069+00:00"
     },
     {
       "video_id": "mLWwHK4OenI",
@@ -1073,7 +1083,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.631378+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.227196+00:00"
     },
     {
       "video_id": "QW4XBQierAQ",
@@ -1101,7 +1111,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-04T15:20:50.636416+00:00"
+      "analytics_updated_at": "2026-12-04T21:12:24.232316+00:00"
     },
     {
       "video_id": "0i6_Tr-TDSQ",
@@ -1155,6 +1165,33 @@
       "format": "short",
       "script_preview": "Big Bear had a tail long, long ago! He swished it around in the sparkling snow!\nSly Fox giggled loud with a sneaky grin! \"Come fish in the lake! Let the fun begin!\"\nBear sat on the ice with his tail in deep! Splash-splash! went the water as he fell asleep!\nThe icy cold frost made a snap-crack sound! Thick ice froze his tail to the slippery ground!\nBear woke with a start and he gave a huge tug! \"Oh my!\" squeaked a tiny blue woodland bug!\nPOP! went his long tail, snapping off short! Bear blinked with surprise at his funny winter sport!\nNow Bear wears a cute fluffy button stub! Hop-hop! Wiggle-wi",
       "created_at": "2026-12-04T15:26:15.505316+00:00",
+      "analytics": {}
+    },
+    {
+      "video_id": "L6uAiyFaKIE",
+      "topic": "Poet Huynh Mai Lien: Expanding the world of children's poetry",
+      "title": "Little Fox's Poetry Magic! 🦊✨",
+      "format": "short",
+      "script_preview": "Little Fox shares his special song, to help the forest dance along!\nA tiny rhyme begins to play, to start a bright and happy day.\nHe scribbles lines upon a leaf, with joy that goes beyond belief.\nHe speaks his words so loud and clear, for all his forest friends to hear.\nA rabbit jumps and hops with glee, beneath the shade of every tree.\nThe words take flight like golden wings, as every little creature sings.\nA poem grows like flowers tall, to answer nature's gentle call.\nSo share your thoughts and speak your light, and make the world feel warm and bright!",
+      "created_at": "2026-12-04T21:15:11.386468+00:00",
+      "analytics": {}
+    },
+    {
+      "video_id": "CRO0NK64IMw",
+      "topic": "The Wolf and the Shepherd Boy | Moral Story for Kids. #kidsstorybedtime #aivideo #cocomelon",
+      "title": "The Shepherd Boy and the Truth | Moral Story for Kids",
+      "format": "short",
+      "script_preview": "A shepherd boy watched sheep so white, Beneath the sun so warm and bright.\nHe cried out WOLF with a silly grin, To trick the folks and pull them in!\nThe farmers ran with heavy feet, To save the lambs and make it sweet.\nBut when they found it was a play, They huffed and puffed and walked away.\nThen came a wolf with hungry eyes, No one came to hear his cries!\nThe boy shouted loudly, please help me today,\nHe learned the truth is best for all, To never lie and stand up tall.\nBe honest friend, in all you do, So friends will always trust in you!",
+      "created_at": "2026-12-04T21:17:21.687903+00:00",
+      "analytics": {}
+    },
+    {
+      "video_id": "FPkyVMUxmhQ",
+      "topic": "The Quiet Night Before the Holidays 🎄 | Bedtime Stories for Toddlers | Holiday Story for Kids",
+      "title": "The Science of Holiday Bedtime: Calm Kids, Better Sleep",
+      "format": "long",
+      "script_preview": "Have you ever noticed that the sheer joy of the holiday season makes bedtime feel like a marathon? Children struggle to wind down because their nervous systems are flooded with external stimulation, making it hard to transition from high energy into a peaceful, restful state for the night.\nResearch indicates that Christmas Eve is often the trickiest night for sleep because of the anticipation of upcoming events. When the environment is filled with new decorations, the brain remains on high alert, which suppresses the natural release of melatonin needed for the deep, restorative sleep cycles.\nT",
+      "created_at": "2026-12-04T21:36:24.236162+00:00",
       "analytics": {}
     }
   ],
@@ -1654,6 +1691,24 @@
       "title": "How the Bear Lost His Tail! 🐻❄️ #shorts",
       "format": "short",
       "created_at": "2026-12-04T15:26:15.505316+00:00"
+    },
+    {
+      "topic": "Poet Huynh Mai Lien: Expanding the world of children's poetry",
+      "title": "Little Fox's Poetry Magic! 🦊✨",
+      "format": "short",
+      "created_at": "2026-12-04T21:15:11.386468+00:00"
+    },
+    {
+      "topic": "The Wolf and the Shepherd Boy | Moral Story for Kids. #kidsstorybedtime #aivideo #cocomelon",
+      "title": "The Shepherd Boy and the Truth | Moral Story for Kids",
+      "format": "short",
+      "created_at": "2026-12-04T21:17:21.687903+00:00"
+    },
+    {
+      "topic": "The Quiet Night Before the Holidays 🎄 | Bedtime Stories for Toddlers | Holiday Story for Kids",
+      "title": "The Science of Holiday Bedtime: Calm Kids, Better Sleep",
+      "format": "long",
+      "created_at": "2026-12-04T21:36:24.236162+00:00"
     }
   ]
 }
