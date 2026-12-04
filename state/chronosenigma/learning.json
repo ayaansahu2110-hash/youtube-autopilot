@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T15:36:29.109657+00:00",
+  "generated_at": "2026-12-04T21:16:18.336132+00:00",
   "competitors": [
     {
       "channel": "Archaeological finds",
       "subscribers": 4910,
-      "channel_views": 3342889,
+      "channel_views": 3343141,
       "video_count": 326,
       "high_performing_recent_videos": [
         {
@@ -117,8 +117,8 @@
       "high_performing_recent_videos": [
         {
           "title": "Why the Parthenon Has No Straight Lines",
-          "views": 2391,
-          "likes": 21,
+          "views": 2641,
+          "likes": 22,
           "comments": 1,
           "published_at": "2026-12-03T10:45:11Z",
           "tags": [
@@ -137,7 +137,7 @@
         },
         {
           "title": "Why Machu PICCHU Never Slid Off This Cliff",
-          "views": 1379,
+          "views": 1383,
           "likes": 43,
           "comments": 4,
           "published_at": "2026-12-01T10:45:26Z",
@@ -157,7 +157,7 @@
         },
         {
           "title": "Mount Nemrut: Where Was King Antiochos Buried?",
-          "views": 606,
+          "views": 608,
           "likes": 6,
           "comments": 0,
           "published_at": "2026-11-28T10:45:30Z",
@@ -196,8 +196,8 @@
         },
         {
           "title": "They Sawed an Egyptian Temple Into Pieces",
-          "views": 101,
-          "likes": 4,
+          "views": 103,
+          "likes": 5,
           "comments": 1,
           "published_at": "2026-11-20T11:00:32Z",
           "tags": [
@@ -304,7 +304,7 @@
         },
         {
           "title": "What They Don't Tell You About Mughal Empire's Origins",
-          "views": 144,
+          "views": 145,
           "likes": 4,
           "comments": 0,
           "published_at": "2025-11-24T16:04:17Z",
@@ -327,20 +327,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Göbeklitepe: 10,000-Year-Old Graves Shatter History",
-      "format": "short",
-      "metrics": {
-        "views": 428.0,
-        "estimatedMinutesWatched": 137.0,
-        "averageViewDuration": 35.0,
-        "averageViewPercentage": 66.39,
-        "likes": 6.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Amazonia Revealed: How Lasers Are Rewriting Ancient History",
       "format": "long",
@@ -387,10 +373,10 @@
       "title": "The Mystery of the Indian Ocean Gravity Hole Solved",
       "format": "short",
       "metrics": {
-        "views": 1035.0,
+        "views": 1037.0,
         "estimatedMinutesWatched": 230.0,
         "averageViewDuration": 23.0,
-        "averageViewPercentage": 53.53,
+        "averageViewPercentage": 53.36,
         "likes": 17.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -569,11 +555,11 @@
       "title": "Göbekli Tepe: The Impossible Stone Age Megaliths",
       "format": "short",
       "metrics": {
-        "views": 919.0,
-        "estimatedMinutesWatched": 243.0,
-        "averageViewDuration": 25.0,
-        "averageViewPercentage": 63.13999999999999,
-        "likes": 18.0,
+        "views": 961.0,
+        "estimatedMinutesWatched": 250.0,
+        "averageViewDuration": 24.0,
+        "averageViewPercentage": 62.21,
+        "likes": 19.0,
         "comments": 1.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -597,14 +583,28 @@
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1020.0,
-        "estimatedMinutesWatched": 280.0,
+        "views": 1131.0,
+        "estimatedMinutesWatched": 313.0,
         "averageViewDuration": 30.0,
-        "averageViewPercentage": 91.98,
-        "likes": 21.0,
+        "averageViewPercentage": 91.45,
+        "likes": 22.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Australia’s Sunken 'Atlantis' Revealed",
+      "format": "short",
+      "metrics": {
+        "views": 1051.0,
+        "estimatedMinutesWatched": 403.0,
+        "averageViewDuration": 38.0,
+        "averageViewPercentage": 89.67,
+        "likes": 26.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 3.0
       }
     }
   ],
@@ -613,24 +613,38 @@
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1020.0,
-        "estimatedMinutesWatched": 280.0,
+        "views": 1131.0,
+        "estimatedMinutesWatched": 313.0,
         "averageViewDuration": 30.0,
-        "averageViewPercentage": 91.98,
-        "likes": 21.0,
+        "averageViewPercentage": 91.45,
+        "likes": 22.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
       }
     },
     {
+      "title": "Australia’s Sunken 'Atlantis' Revealed",
+      "format": "short",
+      "metrics": {
+        "views": 1051.0,
+        "estimatedMinutesWatched": 403.0,
+        "averageViewDuration": 38.0,
+        "averageViewPercentage": 89.67,
+        "likes": 26.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 3.0
+      }
+    },
+    {
       "title": "The Mystery of the Indian Ocean Gravity Hole Solved",
       "format": "short",
       "metrics": {
-        "views": 1035.0,
+        "views": 1037.0,
         "estimatedMinutesWatched": 230.0,
         "averageViewDuration": 23.0,
-        "averageViewPercentage": 53.53,
+        "averageViewPercentage": 53.36,
         "likes": 17.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -641,11 +655,11 @@
       "title": "Göbekli Tepe: The Impossible Stone Age Megaliths",
       "format": "short",
       "metrics": {
-        "views": 919.0,
-        "estimatedMinutesWatched": 243.0,
-        "averageViewDuration": 25.0,
-        "averageViewPercentage": 63.13999999999999,
-        "likes": 18.0,
+        "views": 961.0,
+        "estimatedMinutesWatched": 250.0,
+        "averageViewDuration": 24.0,
+        "averageViewPercentage": 62.21,
+        "likes": 19.0,
         "comments": 1.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -663,20 +677,6 @@
         "comments": 2.0,
         "shares": 1.0,
         "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Göbeklitepe: 10,000-Year-Old Graves Shatter History",
-      "format": "short",
-      "metrics": {
-        "views": 428.0,
-        "estimatedMinutesWatched": 137.0,
-        "averageViewDuration": 35.0,
-        "averageViewPercentage": 66.39,
-        "likes": 6.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
       }
     }
   ],
