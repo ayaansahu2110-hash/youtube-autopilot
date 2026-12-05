@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T16:02:26.447398+00:00",
+  "generated_at": "2026-12-05T21:04:37.791564+00:00",
   "competitors": [
     {
       "channel": "Global Decline Explained",
       "subscribers": 10300,
-      "channel_views": 3109498,
+      "channel_views": 3109555,
       "video_count": 129,
       "high_performing_recent_videos": [
         {
           "title": "Nobody Shops in Singapore Anymore — 10 Mega Malls Are Turning Into Ghost Malls",
-          "views": 265933,
+          "views": 265939,
           "likes": 1603,
           "comments": 355,
           "published_at": "2026-05-31T14:39:54Z",
@@ -112,7 +112,7 @@
     {
       "channel": "Billy Economics",
       "subscribers": 596,
-      "channel_views": 79788,
+      "channel_views": 79794,
       "video_count": 21,
       "high_performing_recent_videos": [
         {
@@ -225,8 +225,8 @@
       "high_performing_recent_videos": [
         {
           "title": "Inside Kenya’s $345M Megastadium: The Billion-Shilling Gamble Behind AFCON 2027",
-          "views": 34476,
-          "likes": 135,
+          "views": 34480,
+          "likes": 136,
           "comments": 16,
           "published_at": "2026-11-01T17:00:24Z",
           "tags": [
@@ -245,7 +245,7 @@
         },
         {
           "title": "Rwanda's 5 Mega Projects That Could Transform the Country",
-          "views": 2555,
+          "views": 2556,
           "likes": 67,
           "comments": 4,
           "published_at": "2026-09-15T19:00:36Z",
@@ -285,7 +285,7 @@
         },
         {
           "title": "Kenya vs Tanzania: Who Will Become East Africa’s Trade Superpower?",
-          "views": 1194,
+          "views": 1196,
           "likes": 23,
           "comments": 12,
           "published_at": "2026-11-27T17:30:54Z",
@@ -305,7 +305,7 @@
         },
         {
           "title": "Burkina Faso's New Mega Airport—Can It Transform the Nation?",
-          "views": 1040,
+          "views": 1041,
           "likes": 16,
           "comments": 2,
           "published_at": "2026-09-04T14:00:37Z",
@@ -402,7 +402,7 @@
       "title": "Norway’s €2T U-Turn: Why They're Funding Nukes",
       "format": "short",
       "metrics": {
-        "views": 39.0,
+        "views": 40.0,
         "estimatedMinutesWatched": 11.0,
         "averageViewDuration": 26.0,
         "averageViewPercentage": 48.24,
@@ -472,7 +472,7 @@
       "title": "Why Zuckerberg's $400M Yacht is Powerless in the Galapagos",
       "format": "short",
       "metrics": {
-        "views": 1076.0,
+        "views": 1078.0,
         "estimatedMinutesWatched": 196.0,
         "averageViewDuration": 18.0,
         "averageViewPercentage": 40.75,
@@ -528,7 +528,7 @@
       "title": "Abu Dhabi: The Trillion-Dollar AI Machine",
       "format": "short",
       "metrics": {
-        "views": 69.0,
+        "views": 70.0,
         "estimatedMinutesWatched": 11.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 61.65999999999999,
@@ -542,7 +542,7 @@
       "title": "Why Singapore’s Secretive Trillions Are Going Public",
       "format": "short",
       "metrics": {
-        "views": 67.0,
+        "views": 70.0,
         "estimatedMinutesWatched": 10.0,
         "averageViewDuration": 18.0,
         "averageViewPercentage": 54.78999999999999,
@@ -556,11 +556,11 @@
       "title": "The Polish Pivot: Europe’s New Security Anchor",
       "format": "short",
       "metrics": {
-        "views": 203.0,
-        "estimatedMinutesWatched": 47.0,
-        "averageViewDuration": 26.0,
-        "averageViewPercentage": 61.31999999999999,
-        "likes": 2.0,
+        "views": 213.0,
+        "estimatedMinutesWatched": 50.0,
+        "averageViewDuration": 27.0,
+        "averageViewPercentage": 61.56,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -570,10 +570,38 @@
       "title": "Why Liechtenstein’s Secret Vaults Are Cracking",
       "format": "short",
       "metrics": {
-        "views": 97.0,
-        "estimatedMinutesWatched": 26.0,
-        "averageViewDuration": 36.0,
-        "averageViewPercentage": 80.5,
+        "views": 108.0,
+        "estimatedMinutesWatched": 30.0,
+        "averageViewDuration": 37.0,
+        "averageViewPercentage": 83.63,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Dutch Food Myth: Trade or Production?",
+      "format": "short",
+      "metrics": {
+        "views": 605.0,
+        "estimatedMinutesWatched": 174.0,
+        "averageViewDuration": 25.0,
+        "averageViewPercentage": 52.01,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why $29 Trillion in Sovereign Wealth Is Abandoning the Dollar",
+      "format": "short",
+      "metrics": {
+        "views": 57.0,
+        "estimatedMinutesWatched": 9.0,
+        "averageViewDuration": 23.0,
+        "averageViewPercentage": 63.96000000000001,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -586,11 +614,25 @@
       "title": "Why Zuckerberg's $400M Yacht is Powerless in the Galapagos",
       "format": "short",
       "metrics": {
-        "views": 1076.0,
+        "views": 1078.0,
         "estimatedMinutesWatched": 196.0,
         "averageViewDuration": 18.0,
         "averageViewPercentage": 40.75,
         "likes": 8.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Dutch Food Myth: Trade or Production?",
+      "format": "short",
+      "metrics": {
+        "views": 605.0,
+        "estimatedMinutesWatched": 174.0,
+        "averageViewDuration": 25.0,
+        "averageViewPercentage": 52.01,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -614,11 +656,11 @@
       "title": "The Polish Pivot: Europe’s New Security Anchor",
       "format": "short",
       "metrics": {
-        "views": 203.0,
-        "estimatedMinutesWatched": 47.0,
-        "averageViewDuration": 26.0,
-        "averageViewPercentage": 61.31999999999999,
-        "likes": 2.0,
+        "views": 213.0,
+        "estimatedMinutesWatched": 50.0,
+        "averageViewDuration": 27.0,
+        "averageViewPercentage": 61.56,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -628,25 +670,11 @@
       "title": "Why Liechtenstein’s Secret Vaults Are Cracking",
       "format": "short",
       "metrics": {
-        "views": 97.0,
-        "estimatedMinutesWatched": 26.0,
-        "averageViewDuration": 36.0,
-        "averageViewPercentage": 80.5,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "How Switzerland Engineered a $90K Per Capita Fortress",
-      "format": "short",
-      "metrics": {
-        "views": 104.0,
-        "estimatedMinutesWatched": 21.0,
-        "averageViewDuration": 32.0,
-        "averageViewPercentage": 51.24999999999999,
-        "likes": 4.0,
+        "views": 108.0,
+        "estimatedMinutesWatched": 30.0,
+        "averageViewDuration": 37.0,
+        "averageViewPercentage": 83.63,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
