@@ -1,69 +1,146 @@
 {
-  "generated_at": "2026-12-04T21:14:07.853240+00:00",
+  "generated_at": "2026-12-05T16:30:18.556109+00:00",
   "competitors": [
+    {
+      "channel": "Dan Martell",
+      "subscribers": 3190000,
+      "channel_views": 434037766,
+      "video_count": 3910,
+      "high_performing_recent_videos": [
+        {
+          "title": "End of the year AI Tools ranked",
+          "views": 73113,
+          "likes": 1508,
+          "comments": 32,
+          "published_at": "2026-12-03T15:04:55Z",
+          "tags": [],
+          "description_excerpt": "End of the year AI Tools ranked"
+        },
+        {
+          "title": "If you only watch one business video, make it this one",
+          "views": 58691,
+          "likes": 1265,
+          "comments": 63,
+          "published_at": "2026-12-02T13:00:16Z",
+          "tags": [
+            "personal growth",
+            "business",
+            "leadership"
+          ],
+          "description_excerpt": "✅ Get your FREE CEO Scorecard: https://go.danmartell.com/ceo-scorecard-lf-739\n\nI spent about 30 years learning business the slow way, mostly by getting things wrong.\n\nIn this video, I answer the questions business owners ask me most, from landing your first customers to building a team that runs without you.\n\nEach answer is the short version of wha"
+        },
+        {
+          "title": "You NEED to set these Grok Bots up",
+          "views": 39095,
+          "likes": 1345,
+          "comments": 24,
+          "published_at": "2026-12-02T15:03:19Z",
+          "tags": [],
+          "description_excerpt": "You NEED to set these Grok Bots up"
+        },
+        {
+          "title": "3 AI Tools to make $1M",
+          "views": 17060,
+          "likes": 812,
+          "comments": 15,
+          "published_at": "2026-12-04T15:03:26Z",
+          "tags": [],
+          "description_excerpt": "3 AI Tools to make $1M"
+        },
+        {
+          "title": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
+          "views": 13978,
+          "likes": 633,
+          "comments": 11,
+          "published_at": "2026-12-02T21:02:36Z",
+          "tags": [],
+          "description_excerpt": "Matters, Doesn't Matter, or HURTFUL: Success Habits"
+        }
+      ]
+    },
     {
       "channel": "Nate Herk | AI Automation",
       "subscribers": 1160000,
-      "channel_views": 72628726,
-      "video_count": 639,
+      "channel_views": 72812210,
+      "video_count": 640,
       "high_performing_recent_videos": [
         {
           "title": "Unfortunately, Never Hitting Your Claude Limit is Too Easy",
-          "views": 93843,
-          "likes": 1216,
-          "comments": 79,
+          "views": 99524,
+          "likes": 1279,
+          "comments": 81,
           "published_at": "2026-12-02T14:44:02Z",
           "tags": [],
           "description_excerpt": "FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=never-hit-claude-usage-limit&sl=yt_never-hit-claude-usage-limit\nHow I built an AI agency from 0 to over 5 million per year: https://www.skool.com/ai-automation-society-plus/about?el=never-hit-claude-usage-limit&hcategory=youtube-vi"
         },
         {
           "title": "AI Just Changed the Rules of the Internet.",
-          "views": 56900,
-          "likes": 754,
-          "comments": 75,
+          "views": 62249,
+          "likes": 793,
+          "comments": 66,
           "published_at": "2026-12-03T14:04:42Z",
           "tags": [],
           "description_excerpt": "Official statement: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\nFREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=post-quantum-crypto&sl=yt_post-quantum-crypto\nHow I built an AI agency from 0 to over the millio"
         },
         {
           "title": "39 Essential Claude Code Tricks in Just 17 Minutes",
-          "views": 16087,
-          "likes": 339,
-          "comments": 28,
+          "views": 33102,
+          "likes": 624,
+          "comments": 43,
           "published_at": "2026-12-04T13:00:47Z",
           "tags": [],
           "description_excerpt": "500 Free Clay Leads: http://clay.link/l00nE7F\nFREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=39-claude-code-tricks&sl=yt_39-claude-code-tricks\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=39-claude-code-tricks&hcategory=youtube-videos&utm_campaign=fre"
         },
         {
           "title": "Unfortunately, Never HItting Your Claude Limit is Too Easy",
-          "views": 13584,
-          "likes": 664,
-          "comments": 65,
+          "views": 17619,
+          "likes": 885,
+          "comments": 78,
           "published_at": "2026-12-03T12:00:38Z",
           "tags": [],
           "description_excerpt": ""
         },
         {
-          "title": "An entire outbound campaign with one prompt",
-          "views": 12838,
-          "likes": 541,
-          "comments": 78,
-          "published_at": "2026-12-01T22:05:25Z",
+          "title": "How to Get Your Claude Wrapped 2026",
+          "views": 7958,
+          "likes": 179,
+          "comments": 3,
+          "published_at": "2026-12-02T14:15:09Z",
           "tags": [],
-          "description_excerpt": "Comment CAMPAIGN or visit https://dub.sh/Tidi5y0 to get this same kind of outbound campaign built for you in minutes (100% free)\n\nClay sponsored this Short."
+          "description_excerpt": ""
         }
       ]
     },
     {
       "channel": "Matt Wolfe",
       "subscribers": 1040000,
-      "channel_views": 87868596,
-      "video_count": 864,
+      "channel_views": 87974641,
+      "video_count": 865,
       "high_performing_recent_videos": [
         {
+          "title": "AI News: Did AI Just Break The Entire Internet?",
+          "views": 104176,
+          "likes": 1668,
+          "comments": 139,
+          "published_at": "2026-12-04T20:20:12Z",
+          "tags": [
+            "AI",
+            "Artificial Intelligence",
+            "FutureTools",
+            "Futurism",
+            "Machine Learning",
+            "Deep Learning",
+            "Future Tools",
+            "Matt Wolfe",
+            "AI News",
+            "AI Tools"
+          ],
+          "description_excerpt": "Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/docs/models/gpt-live-1.1\n\nDid AI just put internet security at risk? The NSA issues an urgent encryption warning, Bitcoin plunges, and major tech companies rush to respond. Plus, Jensen Huang returns as NVIDIA CEO and faces a Senate hearing, I test Google's new Gemini 4 L"
+        },
+        {
           "title": "3D Printing in OPEN SPACE?!",
-          "views": 48393,
-          "likes": 1284,
+          "views": 48779,
+          "likes": 1289,
           "comments": 61,
           "published_at": "2026-11-30T16:02:33Z",
           "tags": [
@@ -81,23 +158,9 @@
           "description_excerpt": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-w"
         },
         {
-          "title": "We know who will REALLY be using this (Not AI)",
-          "views": 18248,
-          "likes": 542,
-          "comments": 44,
-          "published_at": "2026-11-23T21:09:34Z",
-          "tags": [
-            "#ai",
-            "#cooltech",
-            "#futuretech",
-            "#robotics"
-          ],
-          "description_excerpt": "I've never seen a robot look THIS realistic before...\n\n#AI #futuretech"
-        },
-        {
           "title": "Get Your Uber Eats Via Drone",
-          "views": 17463,
-          "likes": 533,
+          "views": 17533,
+          "likes": 535,
           "comments": 57,
           "published_at": "2026-11-27T01:01:54Z",
           "tags": [
@@ -116,8 +179,8 @@
         },
         {
           "title": "They're Making Robot Bees Now?",
-          "views": 15092,
-          "likes": 469,
+          "views": 15069,
+          "likes": 472,
           "comments": 31,
           "published_at": "2026-11-28T06:28:30Z",
           "tags": [
@@ -136,8 +199,8 @@
         },
         {
           "title": "I've never seen a drone do this...",
-          "views": 12843,
-          "likes": 435,
+          "views": 12928,
+          "likes": 437,
           "comments": 18,
           "published_at": "2026-11-25T16:37:45Z",
           "tags": [
@@ -146,111 +209,6 @@
             "robotics"
           ],
           "description_excerpt": "This shape-shifting drone can bend, bounce off walls, and squeeze through spaces other drones could never fit through!\n\n#ai #futuretech #artificialintelligence"
-        }
-      ]
-    },
-    {
-      "channel": "ICOR with Tom | AI Productivity",
-      "subscribers": 114000,
-      "channel_views": 14606403,
-      "video_count": 636,
-      "high_performing_recent_videos": [
-        {
-          "title": "Claude Chat and Claude Code are becoming one app",
-          "views": 11881,
-          "likes": 106,
-          "comments": 26,
-          "published_at": "2026-11-26T16:31:17Z",
-          "tags": [
-            "ai productivity tools",
-            "claude chat and claude code",
-            "claude code projects",
-            "claude code sessions",
-            "claude cowork",
-            "claude desktop",
-            "claude for work",
-            "claude nested sessions",
-            "claude pinned projects",
-            "claude projects"
-          ],
-          "description_excerpt": "Claude Chat and Claude Code are merging, and projects are the newest piece. Here is how they work now.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=0g7_e0-jCLU&utm_content=description\n\nWATCH THIS NEXT\n• Claude Teams replaced our team's AI setup. What it really costs.: https://www.youtube"
-        },
-        {
-          "title": "Claude Teams replaced our team's AI setup. What it really costs.",
-          "views": 8005,
-          "likes": 57,
-          "comments": 13,
-          "published_at": "2026-11-25T19:57:14Z",
-          "tags": [
-            "ai for teams",
-            "claude api token cost",
-            "claude connectors",
-            "claude design system",
-            "claude for business",
-            "claude for small business",
-            "claude projects for teams",
-            "claude slack integration",
-            "claude tag slack",
-            "claude team plan"
-          ],
-          "description_excerpt": "We moved our company onto Claude Teams. Here is how it works and what Claude Tag in Slack costs.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=rCh0wO-838k&utm_content=description\n\nWATCH THIS NEXT\n• You are using the wrong Claude for work! (Here is proof): https://www.youtube.com/watch?v=P"
-        },
-        {
-          "title": "How I set up Claude Projects so they do the work",
-          "views": 7974,
-          "likes": 90,
-          "comments": 20,
-          "published_at": "2026-11-26T16:31:38Z",
-          "tags": [
-            "ai productivity",
-            "build app with claude",
-            "claude artifacts",
-            "claude desktop",
-            "claude personal plan",
-            "claude project context",
-            "claude project memory",
-            "claude projects",
-            "claude projects explained",
-            "claude scheduled tasks"
-          ],
-          "description_excerpt": "Learn how Claude Projects work and how to build one from scratch, step by step.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=J8l8PhYYzjI&utm_content=description\n\nWATCH THIS NEXT\n• Claude just replaced every productivity app I use.: https://www.youtube.com/watch?v=Wzv_cSUvxgA\n\nABOUT THIS "
-        },
-        {
-          "title": "I solved object-oriented note-taking in #obsidian",
-          "views": 5399,
-          "likes": 16,
-          "comments": 3,
-          "published_at": "2026-11-20T22:47:29Z",
-          "tags": [
-            "obsidian",
-            "note-taking",
-            "capture notes",
-            "quick capture",
-            "object-oriented note-taking",
-            "tana",
-            "capacities"
-          ],
-          "description_excerpt": "Want this plugin?\nComing soon to an Obsidian Marketplace near you.\nFor free!\nGet notified at myicor.com"
-        },
-        {
-          "title": "Connect ALL Your Email Accounts to Claude (Gmail + Outlook)",
-          "views": 5304,
-          "likes": 33,
-          "comments": 9,
-          "published_at": "2026-11-28T19:45:15Z",
-          "tags": [
-            "add more accounts superhuman claude",
-            "automate invoice collection with ai",
-            "claude desktop email integration",
-            "claude email automation",
-            "claude for business",
-            "claude outlook and gmail",
-            "claude teams email",
-            "connect multiple gmail accounts to claude",
-            "download invoices from email with ai",
-            "superhuman claude connector"
-          ],
-          "description_excerpt": "Connect several Gmail and Outlook accounts to Claude with Superhuman.\n🚀 Start your ICOR Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=zZeoi2b-1C4&utm_content=description\n\nWATCH THIS NEXT\n• Claude Teams replaced our team's AI setup. What it really costs.: https://www.youtube.com/watch?v=rCh0wO-838k\n\nABOUT TH"
         }
       ]
     }
