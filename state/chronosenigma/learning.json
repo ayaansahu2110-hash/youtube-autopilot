@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:02:43.754255+00:00",
+  "generated_at": "2026-12-05T20:58:43.489790+00:00",
   "competitors": [
     {
       "channel": "Archaeological finds",
@@ -117,7 +117,7 @@
       "high_performing_recent_videos": [
         {
           "title": "Why the Parthenon Has No Straight Lines",
-          "views": 3068,
+          "views": 3087,
           "likes": 23,
           "comments": 1,
           "published_at": "2026-12-03T10:45:11Z",
@@ -137,7 +137,7 @@
         },
         {
           "title": "Why Machu PICCHU Never Slid Off This Cliff",
-          "views": 1391,
+          "views": 1394,
           "likes": 44,
           "comments": 4,
           "published_at": "2026-12-01T10:45:26Z",
@@ -176,8 +176,8 @@
         },
         {
           "title": "How EGYPT Built Karnak With Zero Cranes",
-          "views": 240,
-          "likes": 7,
+          "views": 355,
+          "likes": 10,
           "comments": 0,
           "published_at": "2026-12-05T10:45:04Z",
           "tags": [
@@ -518,10 +518,10 @@
       "title": "Göbekli Tepe: The Impossible Stone Age Megaliths",
       "format": "short",
       "metrics": {
-        "views": 961.0,
-        "estimatedMinutesWatched": 250.0,
+        "views": 974.0,
+        "estimatedMinutesWatched": 251.0,
         "averageViewDuration": 24.0,
-        "averageViewPercentage": 62.21,
+        "averageViewPercentage": 62.09,
         "likes": 19.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -546,10 +546,10 @@
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1131.0,
-        "estimatedMinutesWatched": 313.0,
+        "views": 1170.0,
+        "estimatedMinutesWatched": 328.0,
         "averageViewDuration": 30.0,
-        "averageViewPercentage": 91.45,
+        "averageViewPercentage": 92.64,
         "likes": 22.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -560,14 +560,42 @@
       "title": "Australia’s Sunken 'Atlantis' Revealed",
       "format": "short",
       "metrics": {
-        "views": 1051.0,
-        "estimatedMinutesWatched": 403.0,
+        "views": 1058.0,
+        "estimatedMinutesWatched": 404.0,
         "averageViewDuration": 38.0,
-        "averageViewPercentage": 89.67,
+        "averageViewPercentage": 89.46,
         "likes": 26.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 3.0
+      }
+    },
+    {
+      "title": "Stone Age Temple Mystery: The 11,500-Year-Old Megaliths",
+      "format": "long",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 81.0,
+        "averageViewPercentage": 17.37,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Hidden Physics That Saved the Great Pyramid",
+      "format": "short",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     }
   ],
@@ -576,10 +604,10 @@
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1131.0,
-        "estimatedMinutesWatched": 313.0,
+        "views": 1170.0,
+        "estimatedMinutesWatched": 328.0,
         "averageViewDuration": 30.0,
-        "averageViewPercentage": 91.45,
+        "averageViewPercentage": 92.64,
         "likes": 22.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -590,10 +618,10 @@
       "title": "Australia’s Sunken 'Atlantis' Revealed",
       "format": "short",
       "metrics": {
-        "views": 1051.0,
-        "estimatedMinutesWatched": 403.0,
+        "views": 1058.0,
+        "estimatedMinutesWatched": 404.0,
         "averageViewDuration": 38.0,
-        "averageViewPercentage": 89.67,
+        "averageViewPercentage": 89.46,
         "likes": 26.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -618,10 +646,10 @@
       "title": "Göbekli Tepe: The Impossible Stone Age Megaliths",
       "format": "short",
       "metrics": {
-        "views": 961.0,
-        "estimatedMinutesWatched": 250.0,
+        "views": 974.0,
+        "estimatedMinutesWatched": 251.0,
         "averageViewDuration": 24.0,
-        "averageViewPercentage": 62.21,
+        "averageViewPercentage": 62.09,
         "likes": 19.0,
         "comments": 1.0,
         "shares": 0.0,
