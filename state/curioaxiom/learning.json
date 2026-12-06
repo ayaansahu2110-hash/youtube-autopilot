@@ -1,25 +1,164 @@
 {
-  "generated_at": "2026-12-05T21:12:47.290943+00:00",
+  "generated_at": "2026-12-06T16:15:41.725594+00:00",
   "competitors": [
+    {
+      "channel": "Practical Engineering",
+      "subscribers": 4850000,
+      "channel_views": 582156478,
+      "video_count": 256,
+      "high_performing_recent_videos": [
+        {
+          "title": "Stopping the Unstoppable",
+          "views": 5663185,
+          "likes": 61994,
+          "comments": 3000,
+          "published_at": "2026-09-01T13:00:00Z",
+          "tags": [],
+          "description_excerpt": "Buffer stops and bumping posts are hidden in plain sight\n⚙️ Check out SendCutSend for custom parts fabricated from your CAD: http://sendcutsend.com/practicalengineering\n\nAs long as we rely on rail, the \"simple\" physics of stopping will always be a complex balancing act.\n\n📖My new book, Disasters By Design: How Engineering Failures Shaped the Modern "
+        },
+        {
+          "title": "The Hidden Engineering of Pressure Regulators",
+          "views": 2034340,
+          "likes": 30431,
+          "comments": 877,
+          "published_at": "2026-10-06T13:00:17Z",
+          "tags": [],
+          "description_excerpt": "Pressure regulators are Victorian-era mechanical computers, and I cut one in half so we can see how it works\n⚙️ Check out SendCutSend for custom parts fabricated from your CAD: http://sendcutsend.com/practicalengineering\n\nI just love that there’s stuff like this out there, pretty much anywhere you’re willing to look, doing an essential job that few"
+        },
+        {
+          "title": "Runaway Truck Ramps Are Weird",
+          "views": 1922520,
+          "likes": 31610,
+          "comments": 1896,
+          "published_at": "2026-12-01T14:00:09Z",
+          "tags": [],
+          "description_excerpt": "The engineering behind runaway truck ramps\n🥑Take back your personal data with Incogni! Use code PRACTICALENGINEERING at the link below and get 60% off annual plans: https://incogni.com/practicalengineering\n\nState engineers have put a lot of thought, effort, and math into making what might be the most terrifying day of a truck driver’s life a lot le"
+        },
+        {
+          "title": "Why Are There So Many Different Transmission Towers?",
+          "views": 1861425,
+          "likes": 35873,
+          "comments": 2053,
+          "published_at": "2026-11-17T14:00:10Z",
+          "tags": [],
+          "description_excerpt": "I love transmission towers!\nWant to restore the planet’s ecosystems and see your impact in monthly videos? The first 100 people to join Planet Wild with my code PRACTICAL11 will get the first month paid for by me: https://planetwild.com/r/practicalengineering/join/11\nIf you want to get to know them better first, check out their mission rewilding po"
+        },
+        {
+          "title": "Every US Electrical Outlet Explained",
+          "views": 1605766,
+          "likes": 30080,
+          "comments": 2697,
+          "published_at": "2026-09-15T13:00:35Z",
+          "tags": [],
+          "description_excerpt": "Can you collect them all?\nWant to restore the planet's ecosystems and see your impact in monthly videos? The first 100 people to join Planet Wild with my code PRACTICAL29 will get the first month paid for by me: https://planetwild.com/r/practicalengineering/join/29\nIf you want to get to know them better first, check out their mission rewilding tran"
+        }
+      ]
+    },
+    {
+      "channel": "The Engineering Mindset",
+      "subscribers": 4510000,
+      "channel_views": 355664853,
+      "video_count": 319,
+      "high_performing_recent_videos": [
+        {
+          "title": "MOSFET vs Transistor vs Relay: Most People Get This Wrong",
+          "views": 913935,
+          "likes": 17622,
+          "comments": 512,
+          "published_at": "2026-06-15T18:41:01Z",
+          "tags": [
+            "Arduino MOSFET circuit",
+            "MOSFET efficiency",
+            "analog circuit",
+            "arduino mosfet",
+            "bjt transistor",
+            "circuit design",
+            "circuit diagram",
+            "circuit theory",
+            "digital logic",
+            "electronic components"
+          ],
+          "description_excerpt": "MOSFET V Transistors Try Brilliant 👉  http://brilliant.org/TheEngineeringMindset Plus our viewers 20% off an annual Premium subscription.\n\nLearn the key differences between MOSFETs, transistors and relays. This beginner-friendly electronics tutorial explains how BJTs and MOSFETs work, why they are used for switching and amplification, and how to ch"
+        },
+        {
+          "title": "How a CPU Turns 1s and 0s Into Everything You See",
+          "views": 567572,
+          "likes": 8246,
+          "comments": 194,
+          "published_at": "2026-10-05T15:00:22Z",
+          "tags": [],
+          "description_excerpt": "How do CPUs actually work? Design PCB's with Altium:  http://altium.com/yt/engineeringmindset\nHow does a CPU use billions of microscopic transistors to perform calculations and run software? In this video, we work from individual MOSFETs through logic gates, binary arithmetic and full adders to the ALU and CPU core.\nSee how processors fetch and exe"
+        },
+        {
+          "title": "Why 3 Phase Power Is So Much Better",
+          "views": 407266,
+          "likes": 3943,
+          "comments": 97,
+          "published_at": "2026-09-15T15:00:01Z",
+          "tags": [
+            "alternating current",
+            "electrical engineering",
+            "electrical",
+            "voltage",
+            "3 phase induction motor",
+            "electrician",
+            "tesla model y",
+            "three phase",
+            "physics",
+            "tesla news"
+          ],
+          "description_excerpt": "Why 3 phases? Get a 30 day free trial and 20% off an annual subscription.🎁 Click here: https://brilliant.org/TheEngineeringMindset \n\nWhat is 3 phase electricity and how does three phase power work, learn Wye Delta loads and neutral currents, how and where three phase electricity is used, why 3 phases, how the generator works to produce 3 phase sine"
+        },
+        {
+          "title": "The 1.25V Trick That Gives You Any Voltage You Want",
+          "views": 382001,
+          "likes": 9345,
+          "comments": 336,
+          "published_at": "2026-06-01T17:04:21Z",
+          "tags": [],
+          "description_excerpt": "Learn how voltage regulators actually work and how to design and build one. \nCheck out PCBWAY➡️ https://www.pcbway.com/ for PCB's, 3D printing and CNC at expectational value and design PCB's with Altium ➡️ http://altium.com/yt/engineeringmindset\nLearn how an LM317 adjustable voltage regulator turns unregulated DC into a smooth, stable output for el"
+        },
+        {
+          "title": "Why Does the US Have Two Voltages? 120V vs 240V Explained",
+          "views": 223670,
+          "likes": 1786,
+          "comments": 158,
+          "published_at": "2026-11-16T16:00:02Z",
+          "tags": [
+            "how to make electricity",
+            "tesla",
+            "split phase",
+            "load center",
+            "alternating current",
+            "electrical panel installation",
+            "hot wire",
+            "panel",
+            "ohm's law",
+            "single phase"
+          ],
+          "description_excerpt": "Why 120V? Try Brilliant 👉  http://brilliant.org/TheEngineeringMindset Plus our viewers get 20% off an annual Premium subscription.\n\nWhy does America use 120V instead of 230V? And how can two 120V electrical outlets produce either 0V or 240V when measured between them?\nIn this video, we explain how the US 120V/240V split-phase electrical system work"
+        }
+      ]
+    },
     {
       "channel": "Engineering Explained",
       "subscribers": 4240000,
-      "channel_views": 1076947577,
+      "channel_views": 1077264671,
       "video_count": 1075,
       "high_performing_recent_videos": [
         {
           "title": "I Fact-Checked Every Stunt in the Tesla Roadster Reveal",
-          "views": 2942321,
-          "likes": 46928,
-          "comments": 8417,
+          "views": 2942850,
+          "likes": 46937,
+          "comments": 8416,
           "published_at": "2026-10-23T14:00:00Z",
           "tags": [],
           "description_excerpt": "Tesla Roadster Revealed: It Flies, It Kickflips, It Rockets! Right?\nMath From 6 Years Ago - https://youtu.be/4PRi4B1APj0\nSubscribe to Engineering Explained for more videos! - https://goo.gl/VZstk7\n\nTesla has unveiled the new Roadster, and in classic Tesla fashion, they have some wild marketing stunts to go along with it. I love marketing stunts, be"
         },
         {
           "title": "No, The Tesla Roadster Won’t Refill Its Air Tanks (Bet)",
-          "views": 1794881,
-          "likes": 29181,
+          "views": 1798725,
+          "likes": 29217,
           "comments": 6313,
           "published_at": "2026-11-13T15:00:02Z",
           "tags": [],
@@ -27,244 +166,30 @@
         },
         {
           "title": "Are You Buying The Wrong Tires?",
-          "views": 983683,
-          "likes": 14507,
-          "comments": 1271,
+          "views": 985485,
+          "likes": 14527,
+          "comments": 1273,
           "published_at": "2026-09-25T14:00:36Z",
           "tags": [],
           "description_excerpt": "Summer, All-Season, All-Weather, Winter, All-Terrain – What Tires Should You Buy?\nFind the right tires for your car: https://continentaltire.com/tire-search\nBig thanks to Continental for sponsoring this video! \n\nNothing impacts the performance of your car more than tires. But when you’re buying tires, it can be overwhelming trying to figure out wha"
         },
         {
           "title": "Lucid Bought My Car Back, So I Bought A Mach-E",
-          "views": 909118,
-          "likes": 21414,
-          "comments": 3755,
+          "views": 909968,
+          "likes": 21427,
+          "comments": 3757,
           "published_at": "2026-10-09T14:00:42Z",
           "tags": [],
           "description_excerpt": "Lucid bought back my Air, so I bought a Ford Mustang Mach-E GT\nCheck out Continental's ECS02 Tires! - https://bit.ly/3Ulidu1\nSponsored by Continental \n\nGenuinely this was some of the most fun I’ve ever had car shopping because the criteria was very open: pretty much anything electric, except for three brands. I’ve already had a long term Nissan Lea"
         },
         {
-          "title": "How To Easily Ruin Your Turbocharged Car",
-          "views": 495482,
-          "likes": 15225,
-          "comments": 599,
-          "published_at": "2026-09-11T14:00:36Z",
+          "title": "SuperTurbo – The Ultimate Evolution of the Turbocharger?",
+          "views": 505682,
+          "likes": 10449,
+          "comments": 1002,
+          "published_at": "2026-12-04T15:00:11Z",
           "tags": [],
-          "description_excerpt": "If you want to ruin your turbocharged car, it’s easy. All you have to do is drive your car hard, then immediately shut it off. You see, turbos are one of the hottest parts of your car, since all of the exhaust gases are routed through it. To help enable high turbo speeds, and to help cool it, engine oil pass through the insides of the turbocharger,"
-        }
-      ]
-    },
-    {
-      "channel": "Absolute History",
-      "subscribers": 3700000,
-      "channel_views": 1330749083,
-      "video_count": 1170,
-      "high_performing_recent_videos": [
-        {
-          "title": "Stane Street Uncovered: Londinium’s Bridge to Portchester via Bignor’s Lost Mosaics",
-          "views": 19238,
-          "likes": 141,
-          "comments": 7,
-          "published_at": "2026-12-01T17:00:03Z",
-          "tags": [
-            "Stane Street",
-            "Roman Britain",
-            "Roman roads",
-            "Londinium",
-            "Portchester Castle",
-            "Bignor Villa",
-            "Chichester Roman",
-            "Great Conspiracy",
-            "Mudlarking",
-            "Roman wine"
-          ],
-          "description_excerpt": "What if Britain’s straightest road also told the story of Rome’s last stand? Join Dan Jones on Stane Street, the 67-mile Roman highway from London to Chichester, to trace the empire’s dramatic retreat.\n\nFrom the Barbican’s legionary fort and a 1st-century timber by London Bridge, to mudlarkers revealing amphorae and oil lamps on the Thames foreshor"
-        },
-        {
-          "title": "Top-Secret Covert Mission: 80 Airmen Launch Impossible Bomber Raid On Tokyo",
-          "views": 17850,
-          "likes": 56,
-          "comments": 6,
-          "published_at": "2026-11-27T18:00:21Z",
-          "tags": [
-            "history documentaries",
-            "absolute history",
-            "world history",
-            "ridiculous history",
-            "quirky history",
-            "WWII aircraft",
-            "aerial combat",
-            "fighter pilots",
-            "military history",
-            "war documentary"
-          ],
-          "description_excerpt": "When World War II erupted, the sky became the most unforgiving battlefield on earth. This full-length documentary follows the real pilots, gunners, and engineers who pushed human courage and military aviation to the absolute limit across Europe and the Pacific. From 19-year-old Royal Air Force recruits scrambling in Hawker Hurricanes and Supermarin"
-        },
-        {
-          "title": "Inside Ermin Way: Silchester’s Walls, Cunetio’s 55,000 Coins & Gloucester’s Buried Wall",
-          "views": 16437,
-          "likes": 92,
-          "comments": 13,
-          "published_at": "2026-11-26T17:00:11Z",
-          "tags": [
-            "Ermin Way",
-            "Roman roads",
-            "Roman Britain",
-            "Silchester",
-            "Cunetio hoard",
-            "Roman coins",
-            "Gloucester walls",
-            "Great Witcombe",
-            "Clearwell Caves",
-            "Forest of Dean"
-          ],
-          "description_excerpt": "What powered Rome’s grip on Britain? Dan Jones follows Ermin Way – the M4 of its day – to uncover the industrial engine behind conquest and culture.\n\nFrom Silchester’s colossal walls and a 55,000-coin hoard at Cunetio to a hidden city wall beneath a Gloucester shopping mall, this journey reveals roads built to move stone, metal and money at scale. "
-        },
-        {
-          "title": "Mary Tudor at Framlingham: The Orwell Haven Mutiny That Outgunned Jane Grey",
-          "views": 16127,
-          "likes": 110,
-          "comments": 4,
-          "published_at": "2026-11-30T17:00:16Z",
-          "tags": [
-            "Tudor history",
-            "Mary Tudor",
-            "Lady Jane Grey",
-            "Framlingham Castle",
-            "Duke Northumberland",
-            "Orwell Haven mutiny",
-            "Royal Navy",
-            "Privy Council",
-            "Tower of London",
-            "Henry Jerningham"
-          ],
-          "description_excerpt": "A lone claimant rides for a medieval fortress. A navy changes sides in a storm. And the Tower’s keys land in the wrong hands. This is the five-day pivot in 1553 that decides England’s queen — and its faith.\n\nFollow Helen Castor from Kenninghall to Framlingham as Mary Tudor gambles everything, while Jane Grey signs “Jane the Queen” behind the Tower "
-        },
-        {
-          "title": "How They Built Wolf Rock Lighthouse - The Howling Beacon off Land's End",
-          "views": 14712,
-          "likes": 88,
-          "comments": 6,
-          "published_at": "2026-11-29T17:00:36Z",
-          "tags": [
-            "Wolf Rock Lighthouse",
-            "Cornwall lighthouses",
-            "Trinity House",
-            "Rob Bell",
-            "Shipwrecks Cornwall",
-            "The Boyne wreck",
-            "Bosun's chair",
-            "Land's End",
-            "Victorian engineering",
-            "Maritime history"
-          ],
-          "description_excerpt": "An Atlantic rock that howls, a lighthouse men dreaded, and a treasure lost for 150 years.\n\nJoin Rob Bell at Cornwall’s Wolf Rock Lighthouse, a 41-metre Victorian marvel battered by 3,000 miles of Atlantic swell. Discover the failed bronze wolf’s head that once howled in the wind, the agonizing years when builders tallied only 83 working hours, and "
-        }
-      ]
-    },
-    {
-      "channel": "Driver61",
-      "subscribers": 1520000,
-      "channel_views": 386843427,
-      "video_count": 390,
-      "high_performing_recent_videos": [
-        {
-          "title": "0 to 345mph in 3.7 Seconds",
-          "views": 4538778,
-          "likes": 50284,
-          "comments": 2577,
-          "published_at": "2026-08-02T10:53:54Z",
-          "tags": [
-            "Formula 1",
-            "Motorsport",
-            "Engineering",
-            "F1",
-            "Racing",
-            "Incredible Motorsport",
-            "Driver61",
-            "Scott Mansell",
-            "Drag",
-            "Dragster"
-          ],
-          "description_excerpt": "🚀 Grab your free seat to the 2-Day AI Mastermind: https://links.outskill.com/DRIVER61AUG2\n⏱️10:00AM-7:00 PM EST\n\n🎟 100% Discount for the first 1000 people\n🔥 Dive deep into AI and Learn Automations, Build AI Agents, Make videos & images — all for free!\n\n🎁 Bonuses worth $5100+ if you join and attend\n\nThis video is sponsored by Outskill.\n\n\n🏎️💨 Looking"
-        },
-        {
-          "title": "The Insane Engineering of the World's Fastest Car",
-          "views": 4160910,
-          "likes": 33393,
-          "comments": 1984,
-          "published_at": "2026-09-10T14:09:57Z",
-          "tags": [
-            "Formula 1",
-            "Motorsport",
-            "Engineering",
-            "F1",
-            "Racing",
-            "Incredible Motorsport",
-            "Driver61",
-            "Scott Mansell",
-            "Upside down",
-            "McMurtry"
-          ],
-          "description_excerpt": "🔒 Get 20% off DeleteMe by going to https://joindeleteme.com/DRIVER61 and use code DRIVER61 to protect your privacy! \n\n🏎️ Want to engineer cars like this for a living? Take the next step towards your dream career:  https://www.skool.com/driver61\n\nA massive thank you to McMurtry Automotive - https://mcmurtry.com and Jay at https://fancarexperience.co"
-        },
-        {
-          "title": "Why This Formula 1 Car Was Impossible to Beat",
-          "views": 1908769,
-          "likes": 18420,
-          "comments": 610,
-          "published_at": "2026-11-11T14:07:17Z",
-          "tags": [
-            "Formula 1",
-            "Motorsport",
-            "Engineering",
-            "F1",
-            "Racing",
-            "Incredible Motorsport",
-            "Driver61",
-            "Scott Mansell",
-            "Diffuser",
-            "Brawn GP"
-          ],
-          "description_excerpt": "🖨️ Check out Bambu Lab's lineup and find the 3D printer that suits you the most: https://tidd.ly/4sQLxIC\n\nThank you to everyone I interviewed for this film:\n\nPeter Hodgkinson, Lets Torque Leadership\nNicole Bearne, The Comms Exchange: https://comms-exchange.com/\nWillem Toet: https://www.linkedin.com/in/willemtoet1/\nBarney Garrood, Aerosensor: https:"
-        },
-        {
-          "title": "I Want To Talk About My Health",
-          "views": 778474,
-          "likes": 40857,
-          "comments": 3051,
-          "published_at": "2026-06-12T11:08:14Z",
-          "tags": [
-            "Formula 1",
-            "Motorsport",
-            "Engineering",
-            "F1",
-            "Racing",
-            "Incredible Motorsport",
-            "Driver61",
-            "Scott Mansell",
-            "Health",
-            "Lymes"
-          ],
-          "description_excerpt": "👉 My other socials:\n- Instagram - @official_driver61 - https://bit.ly/D61Insta\n- Facebook - OfficialDriver61 - https://bit.ly/D61Facebook\n- TikTok - @official_driver61 - https://bit.ly/D61TikTok\n- Twitter - https://twitter.com/scottkmansell\n\n#Health #LymeDisease"
-        },
-        {
-          "title": "$300,000 Formula 1 Gearbox",
-          "views": 320890,
-          "likes": 6476,
-          "comments": 100,
-          "published_at": "2026-06-24T12:44:48Z",
-          "tags": [
-            "Formula 1",
-            "Motorsport",
-            "Engineering",
-            "F1",
-            "Racing",
-            "Incredible Motorsport",
-            "Driver61",
-            "Scott Mansell"
-          ],
-          "description_excerpt": "How $300,000 F1 gearboxes actually work.\n\n💨 🏎️  Join our Engineering Newsletter: http://bit.ly/4kofUR5\n\n#f1 #formula1 #gearbox"
+          "description_excerpt": "Combining a Turbocharger, Supercharger, and Turbo-Compounder!\nCheck out the SecureContact AW - https://continentaltire.com/tires/securecontact-aw\nSponsored by Continental \n\nA SuperTurbo is a fascinating forced-induction technology. It combines the functions of a turbocharger, supercharger, and turbo-compounder all in a single device. While it can o"
         }
       ]
     }
@@ -557,10 +482,10 @@
       "title": "Why Heat Shields Must Burn",
       "format": "short",
       "metrics": {
-        "views": 1288.0,
-        "estimatedMinutesWatched": 211.0,
+        "views": 1279.0,
+        "estimatedMinutesWatched": 210.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 43.98,
+        "averageViewPercentage": 44.03,
         "likes": 15.0,
         "comments": 0.0,
         "shares": 0.0,
