@@ -1,142 +1,111 @@
 {
-  "generated_at": "2026-12-06T16:15:41.725594+00:00",
+  "generated_at": "2026-12-06T21:11:46.625961+00:00",
   "competitors": [
     {
-      "channel": "Practical Engineering",
-      "subscribers": 4850000,
-      "channel_views": 582156478,
-      "video_count": 256,
+      "channel": "HISTORY",
+      "subscribers": 15600000,
+      "channel_views": 5329742952,
+      "video_count": 12525,
       "high_performing_recent_videos": [
         {
-          "title": "Stopping the Unstoppable",
-          "views": 5663185,
-          "likes": 61994,
-          "comments": 3000,
-          "published_at": "2026-09-01T13:00:00Z",
-          "tags": [],
-          "description_excerpt": "Buffer stops and bumping posts are hidden in plain sight\n⚙️ Check out SendCutSend for custom parts fabricated from your CAD: http://sendcutsend.com/practicalengineering\n\nAs long as we rely on rail, the \"simple\" physics of stopping will always be a complex balancing act.\n\n📖My new book, Disasters By Design: How Engineering Failures Shaped the Modern "
-        },
-        {
-          "title": "The Hidden Engineering of Pressure Regulators",
-          "views": 2034340,
-          "likes": 30431,
-          "comments": 877,
-          "published_at": "2026-10-06T13:00:17Z",
-          "tags": [],
-          "description_excerpt": "Pressure regulators are Victorian-era mechanical computers, and I cut one in half so we can see how it works\n⚙️ Check out SendCutSend for custom parts fabricated from your CAD: http://sendcutsend.com/practicalengineering\n\nI just love that there’s stuff like this out there, pretty much anywhere you’re willing to look, doing an essential job that few"
-        },
-        {
-          "title": "Runaway Truck Ramps Are Weird",
-          "views": 1922520,
-          "likes": 31610,
-          "comments": 1896,
-          "published_at": "2026-12-01T14:00:09Z",
-          "tags": [],
-          "description_excerpt": "The engineering behind runaway truck ramps\n🥑Take back your personal data with Incogni! Use code PRACTICALENGINEERING at the link below and get 60% off annual plans: https://incogni.com/practicalengineering\n\nState engineers have put a lot of thought, effort, and math into making what might be the most terrifying day of a truck driver’s life a lot le"
-        },
-        {
-          "title": "Why Are There So Many Different Transmission Towers?",
-          "views": 1861425,
-          "likes": 35873,
-          "comments": 2053,
-          "published_at": "2026-11-17T14:00:10Z",
-          "tags": [],
-          "description_excerpt": "I love transmission towers!\nWant to restore the planet’s ecosystems and see your impact in monthly videos? The first 100 people to join Planet Wild with my code PRACTICAL11 will get the first month paid for by me: https://planetwild.com/r/practicalengineering/join/11\nIf you want to get to know them better first, check out their mission rewilding po"
-        },
-        {
-          "title": "Every US Electrical Outlet Explained",
-          "views": 1605766,
-          "likes": 30080,
-          "comments": 2697,
-          "published_at": "2026-09-15T13:00:35Z",
-          "tags": [],
-          "description_excerpt": "Can you collect them all?\nWant to restore the planet's ecosystems and see your impact in monthly videos? The first 100 people to join Planet Wild with my code PRACTICAL29 will get the first month paid for by me: https://planetwild.com/r/practicalengineering/join/29\nIf you want to get to know them better first, check out their mission rewilding tran"
-        }
-      ]
-    },
-    {
-      "channel": "The Engineering Mindset",
-      "subscribers": 4510000,
-      "channel_views": 355664853,
-      "video_count": 319,
-      "high_performing_recent_videos": [
-        {
-          "title": "MOSFET vs Transistor vs Relay: Most People Get This Wrong",
-          "views": 913935,
-          "likes": 17622,
-          "comments": 512,
-          "published_at": "2026-06-15T18:41:01Z",
+          "title": "Most SHOCKING Alien Finds of 2026 | Ancient Aliens | Part 2",
+          "views": 340696,
+          "likes": 2138,
+          "comments": 87,
+          "published_at": "2026-12-05T19:00:37Z",
           "tags": [
-            "Arduino MOSFET circuit",
-            "MOSFET efficiency",
-            "analog circuit",
-            "arduino mosfet",
-            "bjt transistor",
-            "circuit design",
-            "circuit diagram",
-            "circuit theory",
-            "digital logic",
-            "electronic components"
+            "history",
+            "history channel",
+            "history shows",
+            "history channel full episodes",
+            "documentaries",
+            "ancient aliens",
+            "ancient aliens 2026",
+            "shocking alien finds",
+            "alien abductions",
+            "alien plague"
           ],
-          "description_excerpt": "MOSFET V Transistors Try Brilliant 👉  http://brilliant.org/TheEngineeringMindset Plus our viewers 20% off an annual Premium subscription.\n\nLearn the key differences between MOSFETs, transistors and relays. This beginner-friendly electronics tutorial explains how BJTs and MOSFETs work, why they are used for switching and amplification, and how to ch"
+          "description_excerpt": "From collective alien abductions to an alien plague, re-live this year’s most-watched Ancient Aliens moments in this special compilation.\n\nStay up to date on all of your favorite shows on The HISTORY Channel website at http://history.com/schedule\n\n#AncientAliens\n\nSubscribe for more from Ancient Aliens and other great The HISTORY Channel shows:\nhttp"
         },
         {
-          "title": "How a CPU Turns 1s and 0s Into Everything You See",
-          "views": 567572,
-          "likes": 8246,
-          "comments": 194,
-          "published_at": "2026-10-05T15:00:22Z",
-          "tags": [],
-          "description_excerpt": "How do CPUs actually work? Design PCB's with Altium:  http://altium.com/yt/engineeringmindset\nHow does a CPU use billions of microscopic transistors to perform calculations and run software? In this video, we work from individual MOSFETs through logic gates, binary arithmetic and full adders to the ALU and CPU core.\nSee how processors fetch and exe"
-        },
-        {
-          "title": "Why 3 Phase Power Is So Much Better",
-          "views": 407266,
-          "likes": 3943,
-          "comments": 97,
-          "published_at": "2026-09-15T15:00:01Z",
+          "title": "Alien Tech Behind Deadly Weapons? | Ancient Aliens (S3, E9) | Full Episode",
+          "views": 50987,
+          "likes": 367,
+          "comments": 33,
+          "published_at": "2026-12-06T01:00:30Z",
           "tags": [
-            "alternating current",
-            "electrical engineering",
-            "electrical",
-            "voltage",
-            "3 phase induction motor",
-            "electrician",
-            "tesla model y",
-            "three phase",
-            "physics",
-            "tesla news"
+            "history",
+            "history channel",
+            "history shows",
+            "history channel shows",
+            "ancient aliens",
+            "ancient aliens full episodes",
+            "ancient aliens clips",
+            "aliens",
+            "aliens video",
+            "extra terrestrials"
           ],
-          "description_excerpt": "Why 3 phases? Get a 30 day free trial and 20% off an annual subscription.🎁 Click here: https://brilliant.org/TheEngineeringMindset \n\nWhat is 3 phase electricity and how does three phase power work, learn Wye Delta loads and neutral currents, how and where three phase electricity is used, why 3 phases, how the generator works to produce 3 phase sine"
+          "description_excerpt": "Iron swords forged in blazing hot fires... Gunpowder with the power to tear apart human flesh... And rockets capable of destroying entire cities...\n\nStay up to date on all of your favorite shows on The HISTORY Channel website at http://history.com/schedule\n \n#AncientAliens\n\nSubscribe for more from Ancient Aliens and other great The HISTORY Channel "
         },
         {
-          "title": "The 1.25V Trick That Gives You Any Voltage You Want",
-          "views": 382001,
-          "likes": 9345,
-          "comments": 336,
-          "published_at": "2026-06-01T17:04:21Z",
-          "tags": [],
-          "description_excerpt": "Learn how voltage regulators actually work and how to design and build one. \nCheck out PCBWAY➡️ https://www.pcbway.com/ for PCB's, 3D printing and CNC at expectational value and design PCB's with Altium ➡️ http://altium.com/yt/engineeringmindset\nLearn how an LM317 adjustable voltage regulator turns unregulated DC into a smooth, stable output for el"
-        },
-        {
-          "title": "Why Does the US Have Two Voltages? 120V vs 240V Explained",
-          "views": 223670,
-          "likes": 1786,
-          "comments": 158,
-          "published_at": "2026-11-16T16:00:02Z",
+          "title": "The Pickers Face Their Toughest Negotiations *Marathon* | American Pickers",
+          "views": 49517,
+          "likes": 192,
+          "comments": 26,
+          "published_at": "2026-12-05T21:00:19Z",
           "tags": [
-            "how to make electricity",
-            "tesla",
-            "split phase",
-            "load center",
-            "alternating current",
-            "electrical panel installation",
-            "hot wire",
-            "panel",
-            "ohm's law",
-            "single phase"
+            "history",
+            "history channel",
+            "history shows",
+            "history channel shows",
+            "the history channel",
+            "documentary history channel",
+            "history documentary",
+            "documentary",
+            "history channel full episodes",
+            "history channel documentaries"
           ],
-          "description_excerpt": "Why 120V? Try Brilliant 👉  http://brilliant.org/TheEngineeringMindset Plus our viewers get 20% off an annual Premium subscription.\n\nWhy does America use 120V instead of 230V? And how can two 120V electrical outlets produce either 0V or 240V when measured between them?\nIn this video, we explain how the US 120V/240V split-phase electrical system work"
+          "description_excerpt": "The art of picking is all about knowing when to buy, when to bargain, and when to walk away. Follow the hunt through tricky negotiations, unexpected obstacles, and promising collections where landing the right deal is half the challenge. See more in this marathon from American Pickers. \n\nWatch full episodes of American Pickers on The HISTORY Channe"
+        },
+        {
+          "title": "Sightings in the Renaissance Era | Ancient Aliens",
+          "views": 28237,
+          "likes": 240,
+          "comments": 11,
+          "published_at": "2026-12-05T19:00:37Z",
+          "tags": [
+            "Ancient Aliens",
+            "Ancient Aliens Full Episodes",
+            "Ancient Aliens plague",
+            "Alien Plague",
+            "extraterrestrial diseases",
+            "ancient plagues",
+            "Giorgio A Tsoukalos",
+            "History Channel",
+            "History Channel documentary",
+            "ancient astronaut theory"
+          ],
+          "description_excerpt": "Explore the strange recorded sightings from the Renaissance Era that are truly unexplainable.\n\nStay up to date on all of your favorite shows on The HISTORY Channel website at http://history.com/schedule\n\n#AncientAliens\n\nSubscribe for more from Ancient Aliens and other great The HISTORY Channel shows:\nhttp://histv.co/SubscribeHistoryYT\n\nFind out mor"
+        },
+        {
+          "title": "Why Do Grey Aliens Look Like Humans? | Ancient Aliens",
+          "views": 25299,
+          "likes": 268,
+          "comments": 41,
+          "published_at": "2026-12-06T17:00:13Z",
+          "tags": [
+            "Ancient Aliens",
+            "Ancient Aliens Full Episodes",
+            "Ancient Aliens plague",
+            "Alien Plague",
+            "extraterrestrial diseases",
+            "ancient plagues",
+            "Giorgio A Tsoukalos",
+            "History Channel",
+            "History Channel documentary",
+            "ancient astronaut theory"
+          ],
+          "description_excerpt": "Could the Greys be our future selves? Discover theories connecting Roswell, ancient legends, and human evolution in this Ancient Aliens compilation.\n\nStay up to date on all of your favorite shows on The HISTORY Channel website at http://history.com/schedule\n\n#AncientAliens\n\nSubscribe for more from Ancient Aliens and other great The HISTORY Channel "
         }
       ]
     },
@@ -148,17 +117,17 @@
       "high_performing_recent_videos": [
         {
           "title": "I Fact-Checked Every Stunt in the Tesla Roadster Reveal",
-          "views": 2942850,
-          "likes": 46937,
-          "comments": 8416,
+          "views": 2943028,
+          "likes": 46939,
+          "comments": 8415,
           "published_at": "2026-10-23T14:00:00Z",
           "tags": [],
           "description_excerpt": "Tesla Roadster Revealed: It Flies, It Kickflips, It Rockets! Right?\nMath From 6 Years Ago - https://youtu.be/4PRi4B1APj0\nSubscribe to Engineering Explained for more videos! - https://goo.gl/VZstk7\n\nTesla has unveiled the new Roadster, and in classic Tesla fashion, they have some wild marketing stunts to go along with it. I love marketing stunts, be"
         },
         {
           "title": "No, The Tesla Roadster Won’t Refill Its Air Tanks (Bet)",
-          "views": 1798725,
-          "likes": 29217,
+          "views": 1799451,
+          "likes": 29226,
           "comments": 6313,
           "published_at": "2026-11-13T15:00:02Z",
           "tags": [],
@@ -166,8 +135,8 @@
         },
         {
           "title": "Are You Buying The Wrong Tires?",
-          "views": 985485,
-          "likes": 14527,
+          "views": 985992,
+          "likes": 14536,
           "comments": 1273,
           "published_at": "2026-09-25T14:00:36Z",
           "tags": [],
@@ -175,8 +144,8 @@
         },
         {
           "title": "Lucid Bought My Car Back, So I Bought A Mach-E",
-          "views": 909968,
-          "likes": 21427,
+          "views": 910220,
+          "likes": 21429,
           "comments": 3757,
           "published_at": "2026-10-09T14:00:42Z",
           "tags": [],
@@ -184,12 +153,120 @@
         },
         {
           "title": "SuperTurbo – The Ultimate Evolution of the Turbocharger?",
-          "views": 505682,
-          "likes": 10449,
-          "comments": 1002,
+          "views": 528457,
+          "likes": 10822,
+          "comments": 1052,
           "published_at": "2026-12-04T15:00:11Z",
           "tags": [],
           "description_excerpt": "Combining a Turbocharger, Supercharger, and Turbo-Compounder!\nCheck out the SecureContact AW - https://continentaltire.com/tires/securecontact-aw\nSponsored by Continental \n\nA SuperTurbo is a fascinating forced-induction technology. It combines the functions of a turbocharger, supercharger, and turbo-compounder all in a single device. While it can o"
+        }
+      ]
+    },
+    {
+      "channel": "Absolute History",
+      "subscribers": 3700000,
+      "channel_views": 1330942018,
+      "video_count": 1171,
+      "high_performing_recent_videos": [
+        {
+          "title": "History’s Most Humiliating Downfall: Mussolini’s Final Hour",
+          "views": 21792,
+          "likes": 159,
+          "comments": 16,
+          "published_at": "2026-12-04T18:00:02Z",
+          "tags": [
+            "history documentaries",
+            "absolute history",
+            "world history",
+            "ridiculous history",
+            "quirky history",
+            "Benito Mussolini",
+            "Fascist Italy",
+            "Absolute History",
+            "History Documentary",
+            "Il Duce"
+          ],
+          "description_excerpt": "Benito Mussolini ruled Italy through scandal, terror, and a bizarre cult of personality that ended with his body hanging upside down in a Milan square. Long before his disastrous alliance with Adolf Hitler, the man known as Il Duce lived a volatile life that few history books fully capture. As a young socialist agitator turned ruthless nationalist,"
+        },
+        {
+          "title": "Stane Street Uncovered: Londinium’s Bridge to Portchester via Bignor’s Lost Mosaics",
+          "views": 19790,
+          "likes": 149,
+          "comments": 7,
+          "published_at": "2026-12-01T17:00:03Z",
+          "tags": [
+            "Stane Street",
+            "Roman Britain",
+            "Roman roads",
+            "Londinium",
+            "Portchester Castle",
+            "Bignor Villa",
+            "Chichester Roman",
+            "Great Conspiracy",
+            "Mudlarking",
+            "Roman wine"
+          ],
+          "description_excerpt": "What if Britain’s straightest road also told the story of Rome’s last stand? Join Dan Jones on Stane Street, the 67-mile Roman highway from London to Chichester, to trace the empire’s dramatic retreat.\n\nFrom the Barbican’s legionary fort and a 1st-century timber by London Bridge, to mudlarkers revealing amphorae and oil lamps on the Thames foreshor"
+        },
+        {
+          "title": "Top-Secret Covert Mission: 80 Airmen Launch Impossible Bomber Raid On Tokyo",
+          "views": 17986,
+          "likes": 59,
+          "comments": 6,
+          "published_at": "2026-11-27T18:00:21Z",
+          "tags": [
+            "history documentaries",
+            "absolute history",
+            "world history",
+            "ridiculous history",
+            "quirky history",
+            "WWII aircraft",
+            "aerial combat",
+            "fighter pilots",
+            "military history",
+            "war documentary"
+          ],
+          "description_excerpt": "When World War II erupted, the sky became the most unforgiving battlefield on earth. This full-length documentary follows the real pilots, gunners, and engineers who pushed human courage and military aviation to the absolute limit across Europe and the Pacific. From 19-year-old Royal Air Force recruits scrambling in Hawker Hurricanes and Supermarin"
+        },
+        {
+          "title": "Mary Tudor at Framlingham: The Orwell Haven Mutiny That Outgunned Jane Grey",
+          "views": 16531,
+          "likes": 111,
+          "comments": 4,
+          "published_at": "2026-11-30T17:00:16Z",
+          "tags": [
+            "Tudor history",
+            "Mary Tudor",
+            "Lady Jane Grey",
+            "Framlingham Castle",
+            "Duke Northumberland",
+            "Orwell Haven mutiny",
+            "Royal Navy",
+            "Privy Council",
+            "Tower of London",
+            "Henry Jerningham"
+          ],
+          "description_excerpt": "A lone claimant rides for a medieval fortress. A navy changes sides in a storm. And the Tower’s keys land in the wrong hands. This is the five-day pivot in 1553 that decides England’s queen — and its faith.\n\nFollow Helen Castor from Kenninghall to Framlingham as Mary Tudor gambles everything, while Jane Grey signs “Jane the Queen” behind the Tower "
+        },
+        {
+          "title": "How They Built Wolf Rock Lighthouse - The Howling Beacon off Land's End",
+          "views": 14919,
+          "likes": 90,
+          "comments": 6,
+          "published_at": "2026-11-29T17:00:36Z",
+          "tags": [
+            "Wolf Rock Lighthouse",
+            "Cornwall lighthouses",
+            "Trinity House",
+            "Rob Bell",
+            "Shipwrecks Cornwall",
+            "The Boyne wreck",
+            "Bosun's chair",
+            "Land's End",
+            "Victorian engineering",
+            "Maritime history"
+          ],
+          "description_excerpt": "An Atlantic rock that howls, a lighthouse men dreaded, and a treasure lost for 150 years.\n\nJoin Rob Bell at Cornwall’s Wolf Rock Lighthouse, a 41-metre Victorian marvel battered by 3,000 miles of Atlantic swell. Discover the failed bronze wolf’s head that once howled in the wind, the agonizing years when builders tallied only 83 working hours, and "
         }
       ]
     }
@@ -368,10 +445,10 @@
       "title": "Why Underground Coal Fires Never Die",
       "format": "short",
       "metrics": {
-        "views": 301.0,
-        "estimatedMinutesWatched": 48.0,
+        "views": 303.0,
+        "estimatedMinutesWatched": 49.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 59.12,
+        "averageViewPercentage": 59.160000000000004,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -466,10 +543,10 @@
       "title": "NASA's Ohalo III: Farming on Mars",
       "format": "short",
       "metrics": {
-        "views": 29.0,
+        "views": 30.0,
         "estimatedMinutesWatched": 10.0,
-        "averageViewDuration": 43.0,
-        "averageViewPercentage": 76.33,
+        "averageViewDuration": 40.0,
+        "averageViewPercentage": 71.59,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -482,7 +559,7 @@
       "title": "Why Heat Shields Must Burn",
       "format": "short",
       "metrics": {
-        "views": 1279.0,
+        "views": 1280.0,
         "estimatedMinutesWatched": 210.0,
         "averageViewDuration": 18.0,
         "averageViewPercentage": 44.03,
@@ -524,10 +601,10 @@
       "title": "Why Underground Coal Fires Never Die",
       "format": "short",
       "metrics": {
-        "views": 301.0,
-        "estimatedMinutesWatched": 48.0,
+        "views": 303.0,
+        "estimatedMinutesWatched": 49.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 59.12,
+        "averageViewPercentage": 59.160000000000004,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
