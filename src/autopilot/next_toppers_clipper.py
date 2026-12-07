@@ -1350,7 +1350,15 @@ class NextToppersTrioPipeline:
                         thumbnail_brief="Bold teacher reaction close-up with white rounded hook pill",
                         thumbnail_text=hook_cfg["pill"][:30],
                     )
-                    video_id = uploader.upload(final_mp4, plan, thumbnail_path=None)
+                    first_comment = "Kaunsa roast moment sabse savage tha? Comment mein batao! 👇🔥"
+                    if recent_watch:
+                        first_comment += "\n\nWatch next:\n" + "\n".join(recent_watch)
+                    video_id = uploader.upload(
+                        final_mp4,
+                        plan,
+                        thumbnail_path=None,
+                        first_comment=first_comment,
+                    )
                     meta_record["uploaded_video_id"] = video_id
                     if video_id and video_id != "UPLOAD_LIMIT_EXCEEDED":
                         meta_record["uploaded_url"] = f"https://youtube.com/shorts/{video_id}"
@@ -1589,7 +1597,12 @@ class NextToppersTrioPipeline:
                     thumbnail_brief="All three Next Toppers teachers laughing and roasting in bold gaming style",
                     thumbnail_text="NEXTTOPPERS ROAST",
                 )
-                video_id = uploader.upload(long_mp4, plan, thumbnail_path=None)
+                video_id = uploader.upload(
+                    long_mp4,
+                    plan,
+                    thumbnail_path=None,
+                    first_comment="Kaunsa timestamp sabse funny tha? Comment karo! 👇🔥 #nexttoppers",
+                )
                 long_record["uploaded_video_id"] = video_id
                 if video_id and video_id != "UPLOAD_LIMIT_EXCEEDED":
                     long_record["uploaded_url"] = f"https://www.youtube.com/watch?v={video_id}"

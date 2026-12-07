@@ -169,3 +169,90 @@ def test_discovery_queries_surface_winner_topics(tmp_path: Path) -> None:
     settings = Settings(channel_profile="chronosenigma", state_file=state_file)
     queries = TopicDiscovery(settings, state)._queries()
     assert any("Jerusalem Impossible Tunnel" in q for q in queries)
+
+
+def test_force_ssl_compat_and_captions_comments_branding(tmp_path: Path) -> None:
+    import json
+    from autopilot.youtube import BASE_YOUTUBE_SCOPES, FORCE_SSL_SCOPE, YOUTUBE_SCOPES
+
+    base_token = tmp_path / "base_token.json"
+    base_token.write_text(
+        json.dumps(
+            {
+                "token": "abc",
+                "refresh_token": "ref",
+                "token_uri": "https://oauth2.googleapis.com/token",
+                "client_id": "cid",
+                "client_secret": "csec",
+                "scopes": BASE_YOUTUBE_SCOPES,
+            }
+        ),
+        encoding="utf-8",
+    )
+    base_settings = Settings(youtube_token_file=base_token)
+    uploader_base = YouTubeUploader(base_settings)
+    assert uploader_base.auth.has_force_ssl() is False
+
+    full_token = tmp_path / "full_token.json"
+    full_token.write_text(
+        json.dumps(
+            {
+                "token": "abc",
+                "refresh_token": "ref",
+                "token_uri": "https://oauth2.googleapis.com/token",
+                "client_id": "cid",
+                "client_secret": "csec",
+                "scopes": YOUTUBE_SCOPES,
+            }
+        ),
+        encoding="utf-8",
+    )
+    full_settings = Settings(
+        youtube_token_file=full_token,
+        enable_uploads=True,
+        upload_privacy_status="public",
+        allow_public_uploads=True,
+    )
+    uploader_full = YouTubeUploader(full_settings)
+    assert FORCE_SSL_SCOPE in YOUTUBE_SCOPES
+    assert uploader_full.auth.has_force_ssl() is True
+
+    video = tmp_path / "clip.mp4"
+    video.write_bytes(b"mp4")
+    srt = tmp_path / "captions.srt"
+    srt.write_text("1\n00:00:00,000 --> 00:00:02,000\nHello world\n", encoding="utf-8")
+    plan = VideoPlan(
+        topic="Topic",
+        angle="Angle",
+        format="short",
+        hook="Hook",
+        script="Word " * 75,
+        title="Title",
+        description="Desc",
+        tags=["tag"],
+        thumbnail_brief="Brief",
+        thumbnail_text="TEXT",
+        visual_queries=["q"],
+    )
+
+    service = MagicMock()
+    service.videos.return_value.insert.return_value.next_chunk.return_value = (None, {"id": "vid999"})
+    service.channels.return_value.list.return_value.execute.return_value = {
+        "items": [{"id": "ch1", "brandingSettings": {"channel": {}}}]
+    }
+    with patch("autopilot.youtube.build", return_value=service), patch.object(
+        uploader_full.auth, "credentials", return_value=MagicMock()
+    ):
+        vid = uploader_full.upload(video, plan, captions_path=srt, first_comment="What do you think?")
+        assert vid == "vid999"
+        service.captions.return_value.insert.assert_called_once()
+        service.commentThreads.return_value.insert.assert_called_once()
+
+        res = uploader_full.apply_channel_branding(
+            keywords=["AI tools", "Tech"],
+            description="Channel desc",
+            country="US",
+            trailer_video_id="vid999",
+        )
+        assert res["country"] == "US"
+        service.channels.return_value.update.assert_called_once()

@@ -175,6 +175,144 @@ def verify_all() -> None:
             console.print(f"[bold red]✗ {display_name}[/bold red] ({profile}) verification notice: {exc}")
 
 
+@app.command("reauth-all")
+def reauth_all(
+    force: bool = typer.Option(False, "--force", help="Re-authorize even channels that already have youtube.force-ssl"),
+    profile: str | None = typer.Option(None, "--profile", "-p", help="Optional single channel profile to re-authorize"),
+) -> None:
+    """Re-authorize channels with youtube.force-ssl scope (keeps upload + analytics + management)."""
+    from autopilot.config import PROFILE_CONFIGS
+
+    targets = [row for row in ALL_CHANNELS if not profile or row[0] == profile.strip().lower()]
+    if not targets:
+        raise typer.BadParameter(f"Unknown profile: {profile}")
+
+    for prof, display_name, expected_id, token_path in targets:
+        cfg = PROFILE_CONFIGS.get(prof, {})
+        s = Settings(
+            channel_profile=prof,
+            channel_display_name=display_name,
+            expected_youtube_channel_id=expected_id,
+            youtube_token_file=token_path,
+            channel_niche=cfg.get("niche", ""),
+        )
+        auth = YouTubeAuth(s)
+        if not force and auth.has_force_ssl():
+            console.print(f"[green]✓ {display_name}[/green] ({prof}): already has youtube.force-ssl")
+            continue
+        console.print(f"\n[bold cyan]Authorizing {display_name} ({prof})[/bold cyan] — select channel [bold]{display_name}[/bold] in browser...")
+        auth.authorize()
+        try:
+            YouTubeUploader(s).verify_channel()
+            console.print(f"[bold green]✓ {display_name}[/bold green] ({prof}) verified with youtube.force-ssl!")
+        except Exception as exc:
+            console.print(f"[bold red]✗ {display_name}[/bold red] ({prof}) mismatch/error: {exc}")
+
+
+def _build_subscribe_watermark_png(output_path: Path) -> Path:
+    from PIL import Image, ImageDraw, ImageFont
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    img = Image.new("RGBA", (150, 150), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(img)
+    draw.rounded_rectangle((8, 42, 142, 108), radius=24, fill=(225, 22, 22, 235), outline=(255, 255, 255, 230), width=4)
+    try:
+        font = ImageFont.truetype("C:/Windows/Fonts/arialbd.ttf", 22)
+    except OSError:
+        font = ImageFont.load_default()
+    draw.text((20, 62), "SUBSCRIBE", font=font, fill=(255, 255, 255, 255))
+    img.save(output_path, format="PNG")
+    return output_path
+
+
+@app.command("optimize-channels")
+def optimize_channels(
+    profile: str | None = typer.Option(None, "--profile", "-p", help="Optional single channel profile"),
+    reoptimize_videos: bool = typer.Option(True, "--reoptimize-videos/--no-reoptimize-videos", help="Update existing video descriptions/tags"),
+    video_limit: int = typer.Option(15, "--video-limit", help="Max recent videos to check per channel"),
+) -> None:
+    """Apply channel keywords, description, country, trailer, playlist, watermark, and video SEO via API."""
+    from autopilot.config import PROFILE_CONFIGS
+
+    targets = [row for row in ALL_CHANNELS if not profile or row[0] == profile.strip().lower()]
+    if not targets:
+        raise typer.BadParameter(f"Unknown profile: {profile}")
+
+    watermark_path = _build_subscribe_watermark_png(Path("assets/subscribe_watermark.png"))
+
+    for prof, display_name, expected_id, token_path in targets:
+        if not token_path.exists():
+            console.print(f"[yellow]○ {display_name}[/yellow] ({prof}): token missing, skipped")
+            continue
+        cfg = PROFILE_CONFIGS.get(prof, {})
+        s = Settings(
+            channel_profile=prof,
+            channel_display_name=display_name,
+            expected_youtube_channel_id=expected_id,
+            youtube_token_file=token_path,
+        )
+        uploader = YouTubeUploader(s)
+        if not uploader.auth.has_force_ssl():
+            console.print(f"[yellow]○ {display_name}[/yellow] ({prof}): missing youtube.force-ssl — run `python -m autopilot.cli reauth-all` first")
+            continue
+
+        state = StateStore(s.state_file)
+        winners = state.top_performers(limit=3)
+        recent = list(reversed(state.load().get("videos", [])))
+        trailer_id = str((winners[0] if winners else (recent[0] if recent else {})).get("video_id") or "") or None
+        raw_queries = [q.strip() for q in str(cfg.get("topic_queries") or s.topic_queries).split(",") if q.strip()]
+        keywords = list(dict.fromkeys([display_name, *raw_queries[:8]]))
+        niche = str(cfg.get("niche") or s.channel_niche)
+        ch_desc = (
+            f"Welcome to {display_name}! Dedicated to {niche}.\n\n"
+            f"New high-retention Shorts and deep-dive breakdowns uploaded daily.\n"
+            f"Subscribe and hit the bell so you never miss the next episode!"
+        )
+        country = "IN" if prof in {"mokshavani", "nexttoppers"} else "US"
+        try:
+            uploader.apply_channel_branding(
+                keywords=keywords,
+                description=ch_desc,
+                country=country,
+                trailer_video_id=trailer_id,
+            )
+            wm_ok = uploader.upload_subscribe_watermark(watermark_path)
+            playlist_ids = [
+                str(v.get("video_id"))
+                for v in (winners + recent)
+                if v.get("video_id")
+            ]
+            pl_id = uploader.ensure_best_playlist(
+                title=f"Best of {display_name}",
+                description=f"Top videos and Shorts from {display_name}: {niche}",
+                video_ids=list(dict.fromkeys(playlist_ids))[:20],
+            )
+            updated_count = 0
+            if reoptimize_videos:
+                watch_lines = [
+                    f"- {str(v.get('title') or '').strip()}: https://youtube.com/watch?v={v.get('video_id')}"
+                    for v in (winners + recent)[:3]
+                    if v.get("video_id") and v.get("title")
+                ]
+                cta = (
+                    f"Subscribe to {display_name} for more!"
+                    if s.youtube_made_for_kids
+                    else f"What did you think? Drop a comment below and subscribe to {display_name}!"
+                )
+                updated_count = uploader.optimize_existing_videos(
+                    watch_next_lines=list(dict.fromkeys(watch_lines))[:3],
+                    cta_line=cta,
+                    default_tags=keywords[:8],
+                    limit=video_limit,
+                )
+            console.print(
+                f"[bold green]✓ {display_name}[/bold green] ({prof}): branding={country}, "
+                f"watermark={'ok' if wm_ok else 'skip'}, playlist={pl_id or 'none'}, videos_updated={updated_count}"
+            )
+        except Exception as exc:
+            console.print(f"[bold red]✗ {display_name}[/bold red] ({prof}): {exc}")
+
+
 @app.command("run")
 def run_once(
     topic: str | None = typer.Option(None, help="Optional topic override"),

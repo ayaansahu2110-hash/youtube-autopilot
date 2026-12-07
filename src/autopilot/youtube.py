@@ -13,28 +13,47 @@ from autopilot.config import Settings
 from autopilot.models import VideoPlan
 
 
-YOUTUBE_SCOPES = [
+BASE_YOUTUBE_SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube.readonly",
     "https://www.googleapis.com/auth/yt-analytics.readonly",
 ]
+FORCE_SSL_SCOPE = "https://www.googleapis.com/auth/youtube.force-ssl"
+YOUTUBE_SCOPES = [*BASE_YOUTUBE_SCOPES, FORCE_SSL_SCOPE]
 
 
 class YouTubeAuth:
     def __init__(self, settings: Settings):
         self.settings = settings
 
+    def has_force_ssl(self) -> bool:
+        """Return True if the stored OAuth token already grants youtube.force-ssl."""
+        token_path = self.settings.youtube_token_file
+        if not token_path.exists():
+            return False
+        try:
+            creds = Credentials.from_authorized_user_file(str(token_path))
+        except (ValueError, OSError):
+            return False
+        scopes = set(creds.scopes or [])
+        return FORCE_SSL_SCOPE in scopes or bool(creds.has_scopes(YOUTUBE_SCOPES))
+
     def credentials(self, *, interactive: bool) -> Credentials:
         token_path = self.settings.youtube_token_file
         credentials: Credentials | None = None
         if token_path.exists():
             try:
-                credentials = Credentials.from_authorized_user_file(str(token_path), YOUTUBE_SCOPES)
+                credentials = Credentials.from_authorized_user_file(str(token_path))
             except (ValueError, OSError):
                 credentials = None
 
-        if credentials and not credentials.has_scopes(YOUTUBE_SCOPES):
-            credentials = None
+        if credentials:
+            if interactive and not credentials.has_scopes(YOUTUBE_SCOPES):
+                credentials = None
+            elif not interactive and not (
+                credentials.has_scopes(YOUTUBE_SCOPES) or credentials.has_scopes(BASE_YOUTUBE_SCOPES)
+            ):
+                credentials = None
         if credentials and credentials.expired and credentials.refresh_token:
             try:
                 credentials.refresh(Request())
@@ -190,7 +209,15 @@ class YouTubeUploader:
             raise ValueError("video_id is required")
         self._service().videos().delete(id=video_id).execute()
 
-    def upload(self, video_path: Path, plan: VideoPlan, thumbnail_path: Path | None = None) -> str:
+    def upload(
+        self,
+        video_path: Path,
+        plan: VideoPlan,
+        thumbnail_path: Path | None = None,
+        *,
+        captions_path: Path | None = None,
+        first_comment: str | None = None,
+    ) -> str:
         if not self.settings.enable_uploads:
             raise RuntimeError("Uploads are disabled. Set ENABLE_UPLOADS=true only after testing.")
         if self.settings.upload_privacy_status == "public" and not self.settings.allow_public_uploads:
@@ -248,4 +275,202 @@ class YouTubeUploader:
                 # by treating this optional packaging step as an upload failure.
                 if exc.resp.status != 403:
                     raise
+
+        if self.auth.has_force_ssl():
+            if captions_path and captions_path.exists() and captions_path.stat().st_size > 0:
+                lang = "hi" if self.settings.channel_profile in {"mokshavani", "nexttoppers"} else "en"
+                self.upload_captions(video_id, captions_path, language=lang, youtube=youtube)
+            if first_comment and not self.settings.youtube_made_for_kids:
+                self.post_first_comment(video_id, first_comment, youtube=youtube)
         return video_id
+
+    def upload_captions(
+        self,
+        video_id: str,
+        captions_path: Path,
+        *,
+        language: str = "en",
+        name: str = "Subtitles",
+        youtube=None,
+    ) -> bool:
+        """Upload an .srt caption track using youtube.force-ssl (best-effort)."""
+        if not captions_path.exists() or captions_path.stat().st_size == 0:
+            return False
+        client = youtube or self._service()
+        try:
+            client.captions().insert(
+                part="snippet",
+                body={"snippet": {"videoId": video_id, "language": language, "name": name, "isDraft": False}},
+                media_body=MediaFileUpload(str(captions_path), mimetype="application/octet-stream", resumable=False),
+            ).execute(num_retries=2)
+            return True
+        except HttpError:
+            return False
+
+    def post_first_comment(self, video_id: str, text: str, *, youtube=None) -> bool:
+        """Post an engagement/Watch-Next comment thread on a new upload (best-effort)."""
+        cleaned = (text or "").strip()[:2000]
+        if not cleaned or self.settings.youtube_made_for_kids:
+            return False
+        client = youtube or self._service()
+        try:
+            client.commentThreads().insert(
+                part="snippet",
+                body={
+                    "snippet": {
+                        "videoId": video_id,
+                        "topLevelComment": {"snippet": {"textOriginal": cleaned}},
+                    }
+                },
+            ).execute(num_retries=2)
+            return True
+        except HttpError:
+            return False
+
+    def apply_channel_branding(
+        self,
+        *,
+        keywords: list[str],
+        description: str,
+        country: str = "US",
+        trailer_video_id: str | None = None,
+    ) -> dict[str, str]:
+        """Update channel keywords, description, country, and trailer via brandingSettings."""
+        youtube = self._service()
+        resp = youtube.channels().list(part="id,brandingSettings", mine=True).execute(num_retries=3)
+        items = resp.get("items", []) or []
+        if not items:
+            raise RuntimeError("No YouTube channel found for active token.")
+        channel = items[0]
+        channel_id = str(channel["id"])
+        branding = channel.get("brandingSettings") or {}
+        ch_settings = dict(branding.get("channel") or {})
+        formatted_kw = " ".join(f'"{k}"' if " " in k else k for k in keywords if k.strip())
+        ch_settings["keywords"] = formatted_kw[:500]
+        ch_settings["description"] = description.strip()[:1000]
+        ch_settings["country"] = country.upper()[:2]
+        if trailer_video_id:
+            ch_settings["unsubscribedTrailer"] = trailer_video_id
+        youtube.channels().update(
+            part="brandingSettings",
+            body={"id": channel_id, "brandingSettings": {"channel": ch_settings}},
+        ).execute(num_retries=3)
+        return {"channel_id": channel_id, "country": ch_settings["country"], "keywords": ch_settings["keywords"]}
+
+    def upload_subscribe_watermark(self, image_path: Path) -> bool:
+        """Set a persistent Subscribe branding watermark across channel videos."""
+        if not image_path.exists():
+            return False
+        youtube = self._service()
+        items = youtube.channels().list(part="id", mine=True).execute(num_retries=3).get("items", [])
+        if not items:
+            return False
+        channel_id = str(items[0]["id"])
+        try:
+            youtube.watermarks().set(
+                channelId=channel_id,
+                invideoBranding={
+                    "timing": {"type": "offsetFromStart", "offsetMs": "5000"},
+                    "position": {"type": "corner", "cornerPosition": "bottomRight"},
+                },
+                media_body=MediaFileUpload(str(image_path), mimetype="image/png", resumable=False),
+            ).execute(num_retries=2)
+            return True
+        except HttpError:
+            return False
+
+    def ensure_best_playlist(
+        self,
+        *,
+        title: str,
+        description: str,
+        video_ids: list[str],
+    ) -> str | None:
+        """Create or update a featured playlist with top/recent videos to boost session depth."""
+        if not video_ids:
+            return None
+        youtube = self._service()
+        existing = youtube.playlists().list(part="id,snippet", mine=True, maxResults=25).execute(num_retries=3)
+        playlist_id: str | None = None
+        for item in existing.get("items", []) or []:
+            if str(item.get("snippet", {}).get("title") or "").strip().lower() == title.strip().lower():
+                playlist_id = str(item["id"])
+                break
+        if not playlist_id:
+            created = youtube.playlists().insert(
+                part="snippet,status",
+                body={
+                    "snippet": {"title": title[:150], "description": description[:5000]},
+                    "status": {"privacyStatus": "public"},
+                },
+            ).execute(num_retries=3)
+            playlist_id = str(created["id"])
+
+        current_items = youtube.playlistItems().list(
+            part="snippet", playlistId=playlist_id, maxResults=50
+        ).execute(num_retries=3).get("items", []) or []
+        present = {
+            str(it.get("snippet", {}).get("resourceId", {}).get("videoId") or "")
+            for it in current_items
+        }
+        for vid in video_ids[:20]:
+            if vid and vid not in present:
+                try:
+                    youtube.playlistItems().insert(
+                        part="snippet",
+                        body={
+                            "snippet": {
+                                "playlistId": playlist_id,
+                                "resourceId": {"kind": "youtube#video", "videoId": vid},
+                            }
+                        },
+                    ).execute(num_retries=2)
+                    present.add(vid)
+                except HttpError:
+                    continue
+        return playlist_id
+
+    def optimize_existing_videos(
+        self,
+        *,
+        watch_next_lines: list[str],
+        cta_line: str,
+        default_tags: list[str],
+        limit: int = 15,
+    ) -> int:
+        """Retroactively add Watch-Next links, CTA, and tags to recent uploads missing them."""
+        uploads = self.recent_uploads(limit=limit)
+        ids = [u["video_id"] for u in uploads if u.get("video_id")]
+        if not ids:
+            return 0
+        youtube = self._service()
+        updated = 0
+        watch_block = ("Watch next:\n" + "\n".join(watch_next_lines)) if watch_next_lines else ""
+        details = youtube.videos().list(part="id,snippet", id=",".join(ids[:50])).execute(num_retries=3).get("items", [])
+        for item in details:
+            vid = str(item.get("id") or "")
+            sn = dict(item.get("snippet") or {})
+            desc = str(sn.get("description") or "")
+            tags = list(sn.get("tags") or [])
+            changed = False
+            if watch_block and "watch next:" not in desc.lower():
+                desc = (desc.rstrip() + "\n\n" + watch_block).strip()
+                changed = True
+            if cta_line and cta_line.lower() not in desc.lower():
+                desc = (desc.rstrip() + "\n\n" + cta_line).strip()
+                changed = True
+            for t in default_tags:
+                if t and t.lower() not in {x.lower() for x in tags} and len(tags) < 25:
+                    tags.append(t)
+                    changed = True
+            if not changed:
+                continue
+            sn["description"] = desc[:5000]
+            sn["tags"] = tags[:30]
+            sn["categoryId"] = str(sn.get("categoryId") or self.settings.youtube_category_id)
+            try:
+                youtube.videos().update(part="snippet", body={"id": vid, "snippet": sn}).execute(num_retries=2)
+                updated += 1
+            except HttpError:
+                continue
+        return updated

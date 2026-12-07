@@ -73,7 +73,7 @@ $clientPath = "secrets/client_secret.json"
 if (-not (Test-Path $clientPath)) { throw "$clientPath is missing." }
 $clientB64 = [Convert]::ToBase64String([IO.File]::ReadAllBytes((Resolve-Path $clientPath)))
 
-Step "Checking all 7 Channel OAuth Tokens"
+Step "Checking all 10 Channel OAuth Tokens"
 $channels = @(
     @{ Profile = "bytevexa"; Secret = "YOUTUBE_TOKEN_B64"; File = "secrets/youtube_token.json"; DisplayName = "ByteVexa" },
     @{ Profile = "curioaxiom"; Secret = "CURIOAXIOM_YOUTUBE_TOKEN_B64"; File = "secrets/youtube_token_curioaxiom.json"; DisplayName = "CurioAxiom" },
@@ -82,7 +82,9 @@ $channels = @(
     @{ Profile = "apexstoic"; Secret = "APEXSTOIC_YOUTUBE_TOKEN_B64"; File = "secrets/youtube_token_apexstoic.json"; DisplayName = "ApexStoic" },
     @{ Profile = "chronosenigma"; Secret = "CHRONOSENIGMA_YOUTUBE_TOKEN_B64"; File = "secrets/youtube_token_chronosenigma.json"; DisplayName = "ChronosEnigma" },
     @{ Profile = "empirepulse"; Secret = "EMPIREPULSE_YOUTUBE_TOKEN_B64"; File = "secrets/youtube_token_empirepulse.json"; DisplayName = "EmpirePulse" },
-    @{ Profile = "astrapulse"; Secret = "ASTRAPULSE_YOUTUBE_TOKEN_B64"; File = "secrets/youtube_token_astrapulse.json"; DisplayName = "AstraPulse" }
+    @{ Profile = "astrapulse"; Secret = "ASTRAPULSE_YOUTUBE_TOKEN_B64"; File = "secrets/youtube_token_astrapulse.json"; DisplayName = "AstraPulse" },
+    @{ Profile = "gta6hub"; Secret = "GTA6HUB_YOUTUBE_TOKEN_B64"; File = "secrets/youtube_token_gta6hub.json"; DisplayName = "GTA6Hub" },
+    @{ Profile = "nexttoppers"; Secret = "NEXTTOPPERS_YOUTUBE_TOKEN_B64"; File = "secrets/youtube_token_nexttoppers.json"; DisplayName = "NextToppers Roast" }
 )
 
 foreach ($ch in $channels) {
@@ -116,5 +118,5 @@ Set-RepoVariable "SHORTS_PUBLIC" "true" $gh
 Set-RepoVariable "ENABLE_UPLOADS" "true" $gh
 Set-RepoVariable "SCHEDULE_TIMEZONE" "Asia/Kolkata" $gh
 
-Write-Host "`nAll 7 channels' secrets and production variables have been uploaded successfully to GitHub Actions!" -ForegroundColor Green
+Write-Host "`nAll 10 channels' secrets and production variables have been uploaded successfully to GitHub Actions!" -ForegroundColor Green
 

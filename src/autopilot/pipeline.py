@@ -304,7 +304,14 @@ class AutopilotPipeline:
             result.status = "rendered"
 
             if self.settings.enable_uploads and self.settings.youtube_token_file.exists():
-                upload_res = self.uploader.upload(video_path, plan, thumbnail_path)
+                first_comment = self._build_first_comment(plan, watch_next)
+                upload_res = self.uploader.upload(
+                    video_path,
+                    plan,
+                    thumbnail_path,
+                    captions_path=captions_path,
+                    first_comment=first_comment,
+                )
                 if upload_res == "UPLOAD_LIMIT_EXCEEDED":
                     result.status = "quota_paused"
                     result.notes.append("YouTube daily upload limit reached for this channel. Production paused safely until quota resets.")
@@ -748,6 +755,14 @@ class AutopilotPipeline:
             if vid and vtitle:
                 lines.append(f"- {vtitle}: https://youtube.com/watch?v={vid}")
         return ("Watch next:\n" + "\n".join(lines)) if lines else ""
+
+    def _build_first_comment(self, plan: VideoPlan, watch_next: str) -> str:
+        if self.settings.youtube_made_for_kids:
+            return ""
+        hook_q = f"What surprised you most about {plan.title}? Drop your take below!"
+        if watch_next:
+            return f"{hook_q}\n\n{watch_next}"
+        return hook_q
 
     @staticmethod
     def _build_chapters_section(plan: VideoPlan, duration: float) -> str:
