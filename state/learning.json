@@ -1,36 +1,177 @@
 {
-  "generated_at": "2026-12-07T18:43:07.399514+00:00",
-  "competitors": [],
+  "generated_at": "2026-12-07T20:01:33.334403+00:00",
+  "competitors": [
+    {
+      "channel": "Dan Martell",
+      "subscribers": 3190000,
+      "channel_views": 434585990,
+      "video_count": 3914,
+      "high_performing_recent_videos": [
+        {
+          "title": "3 AI Tools to make $1M",
+          "views": 23592,
+          "likes": 1055,
+          "comments": 17,
+          "published_at": "2026-12-04T15:03:26Z",
+          "tags": [],
+          "description_excerpt": "3 AI Tools to make $1M"
+        },
+        {
+          "title": "You won't get replaced by AI (if you build these skills)",
+          "views": 21598,
+          "likes": 1491,
+          "comments": 12,
+          "published_at": "2026-12-06T21:02:03Z",
+          "tags": [],
+          "description_excerpt": "You won't get replaced by AI (if you build these skills)"
+        },
+        {
+          "title": "3 Prompts that find you money",
+          "views": 21097,
+          "likes": 1033,
+          "comments": 4,
+          "published_at": "2026-12-05T15:04:23Z",
+          "tags": [],
+          "description_excerpt": "3 Prompts that find you money"
+        },
+        {
+          "title": "What Is A Man's Greatest Flex",
+          "views": 16912,
+          "likes": 874,
+          "comments": 9,
+          "published_at": "2026-12-04T21:03:09Z",
+          "tags": [],
+          "description_excerpt": "The people in my life will forever be my biggest flex"
+        },
+        {
+          "title": "AI just killed Virtual Assistants",
+          "views": 16744,
+          "likes": 543,
+          "comments": 9,
+          "published_at": "2026-12-06T15:03:24Z",
+          "tags": [],
+          "description_excerpt": "AI just killed Virtual Assistants"
+        }
+      ]
+    },
+    {
+      "channel": "Jeff Su",
+      "subscribers": 1970000,
+      "channel_views": 109755613,
+      "video_count": 321,
+      "high_performing_recent_videos": [
+        {
+          "title": "Personal Agents, Clearly Explained",
+          "views": 390636,
+          "likes": 4073,
+          "comments": 377,
+          "published_at": "2026-10-13T13:00:11Z",
+          "tags": [
+            "Jeff Su",
+            "Jeff Su AI",
+            "personal AI agents",
+            "AI agents explained",
+            "personal AI assistant",
+            "AI agents for beginners",
+            "proactive AI agents",
+            "AI memory",
+            "AI workspace",
+            "DIY AI agents"
+          ],
+          "description_excerpt": "📧 Join my free AI Essentials newsletter - https://www.jeffsu.org/newsletter/?utm_source=youtube&utm_medium=video&utm_campaign=v212\n\nAlready using #ChatGPT, Claude, or Gemini and wondering whether personal AI agents are worth your time? A chatbot can summarize one health report, a do-it-yourself agent can compare it with your history, and personal a"
+        },
+        {
+          "title": "Write a Killer Résumé in the AI Era: 5 New Rules!",
+          "views": 284649,
+          "likes": 4287,
+          "comments": 172,
+          "published_at": "2026-09-15T13:00:20Z",
+          "tags": [
+            "Jeff Su",
+            "Jeff Su resume",
+            "resume tips",
+            "how to write a resume",
+            "AI resume",
+            "ATS friendly resume",
+            "tailor resume to job description",
+            "resume bullet points",
+            "quantify resume achievements",
+            "AI skills on resume"
+          ],
+          "description_excerpt": "📨 Get 1% better at AI every week - https://www.jeffsu.org/newsletter/?utm_source=youtube&utm_medium=video&utm_campaign=v210\n\nFinding reliable #résumé advice was already hard enough, and now employers use #AI to screen applications. I break down research covering more than 4,000 hiring managers and nearly 2 million applications to show which résumé "
+        },
+        {
+          "title": "Stop Organizing Files Yourself.",
+          "views": 225358,
+          "likes": 2584,
+          "comments": 171,
+          "published_at": "2026-09-29T13:00:30Z",
+          "tags": [
+            "Jeff Su",
+            "Jeff Su AI",
+            "AI file management",
+            "organize files with AI",
+            "AI file organizer",
+            "ChatGPT Work file management",
+            "Claude Cowork file management",
+            "Google Drive organization",
+            "Dropbox ChatGPT",
+            "automate file management"
+          ],
+          "description_excerpt": "📦 Try Dropbox in ChatGPT with your team: https://bit.ly/jeffsudropbox \n\nEvery downloaded PDF becomes another file to rename and another folder to choose. In this video, I show you how to give #AI a file management rulebook so it can name and organize your files using the folder structure and preferences that make sense to you.\n\nSpecifically, you’ll"
+        },
+        {
+          "title": "6 Insanely Practical AI Tips (in 18 minutes)",
+          "views": 185617,
+          "likes": 2496,
+          "comments": 159,
+          "published_at": "2026-11-10T13:00:14Z",
+          "tags": [
+            "Jeff Su",
+            "Jeff Su AI",
+            "AI productivity tips",
+            "AI tips for work",
+            "how to use AI at work",
+            "how to save AI tokens",
+            "ChatGPT Markdown files",
+            "Claude prompt shortcuts",
+            "AI folder index",
+            "AI agent instructions"
+          ],
+          "description_excerpt": "✅ Get HubSpot’s free guide, Use Claude like an AI Expert - https://clickhubspot.com/89c42f\n\nTired of AI tips that go out of date as soon as a new model comes out? These six AI productivity tips help you waste fewer tokens, do less manual work, and teach #ChatGPT, Claude, and Gemini how you like to work.\n\nI’ll show you how to turn a dense PDF into a"
+        },
+        {
+          "title": "I knew AI + Notion would be good, but this... wow.",
+          "views": 133142,
+          "likes": 1140,
+          "comments": 137,
+          "published_at": "2026-10-27T13:02:29Z",
+          "tags": [
+            "Jeff Su",
+            "Jeff Su AI",
+            "Notion AI",
+            "ChatGPT Notion",
+            "Claude Notion",
+            "how to use AI with Notion",
+            "automate Notion tasks",
+            "Notion workflow automation",
+            "AI project management",
+            "Claude Cowork Notion"
+          ],
+          "description_excerpt": "Grab my free Cowork Toolkit: https://coworkacademy.ai/toolkit?utm_source=youtube&utm_medium=video&utm_campaign=v213\n\nIf your #AI keeps creating Notion pages you have to fix, it needs to learn how YOU work. In this video, I’ll show you how to teach Claude and #ChatGPT your database, template, and formatting preferences so they can handle the tedious"
+        }
+      ]
+    },
+    {
+      "channel": "Nate Herk | AI Automation",
+      "subscribers": 1160000,
+      "channel_views": 73426507,
+      "video_count": 643,
+      "high_performing_recent_videos": []
+    }
+  ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "AI Agents Can Now Access Your Bank: The Pizza Trial",
-      "format": "short",
-      "metrics": {
-        "views": 40.0,
-        "estimatedMinutesWatched": 12.0,
-        "averageViewDuration": 45.0,
-        "averageViewPercentage": 86.36,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Your AI Shopping Agent Is Failing To Buy Items",
-      "format": "long",
-      "metrics": {
-        "views": 12.0,
-        "estimatedMinutesWatched": 8.0,
-        "averageViewDuration": 57.0,
-        "averageViewPercentage": 12.42,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Why LAUSD Just Nuked Google AI",
       "format": "short",
@@ -161,7 +302,7 @@
       "title": "FBI vs AI: The War for Critical Infrastructure",
       "format": "short",
       "metrics": {
-        "views": 177.0,
+        "views": 178.0,
         "estimatedMinutesWatched": 43.0,
         "averageViewDuration": 25.0,
         "averageViewPercentage": 51.68000000000001,
@@ -217,10 +358,10 @@
       "title": "Why 600 Writers Are Testing This New AI Screenwriting Tool",
       "format": "short",
       "metrics": {
-        "views": 66.0,
+        "views": 67.0,
         "estimatedMinutesWatched": 12.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 48.84,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 48.32,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -245,10 +386,10 @@
       "title": "Stop AI Scrapers With Sans AI",
       "format": "short",
       "metrics": {
-        "views": 82.0,
-        "estimatedMinutesWatched": 14.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 45.8,
+        "views": 97.0,
+        "estimatedMinutesWatched": 39.0,
+        "averageViewDuration": 60.0,
+        "averageViewPercentage": 128.77,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -259,10 +400,10 @@
       "title": "The Hidden Cost of AI Shopping Agents",
       "format": "short",
       "metrics": {
-        "views": 20.0,
+        "views": 27.0,
         "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 45.28,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 60.83,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -273,11 +414,39 @@
       "title": "AI Agents Finally Get a Physical Reality",
       "format": "short",
       "metrics": {
-        "views": 72.0,
-        "estimatedMinutesWatched": 6.0,
-        "averageViewDuration": 10.0,
-        "averageViewPercentage": 29.59,
-        "likes": 0.0,
+        "views": 104.0,
+        "estimatedMinutesWatched": 8.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 31.379999999999995,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Turn Claude Into Your Productivity Command Center",
+      "format": "short",
+      "metrics": {
+        "views": 28.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 23.08,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Lawyers Are Suing Over Your AI Notetaker",
+      "format": "short",
+      "metrics": {
+        "views": 21.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 6.0,
+        "averageViewPercentage": 18.83,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -317,7 +486,7 @@
       "title": "Billion-Context Hands-On: Compressing History to Fix Coding Agents",
       "format": "long",
       "metrics": {
-        "views": 343.0,
+        "views": 345.0,
         "estimatedMinutesWatched": 1412.0,
         "averageViewDuration": 326.0,
         "averageViewPercentage": 59.5,
@@ -356,5 +525,14 @@
       }
     }
   ],
-  "monetization": {}
+  "monetization": {
+    "subscribers": 0,
+    "subscriber_target": 1000,
+    "estimated_long_watch_hours_365d": null,
+    "watch_hour_target": 4000,
+    "estimated_shorts_views_90d": null,
+    "shorts_view_target": 10000000,
+    "bottleneck": "unknown",
+    "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
+  }
 }
