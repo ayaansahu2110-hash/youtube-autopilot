@@ -1093,8 +1093,8 @@ class NextToppersTrioPipeline:
                     if vid and vid not in by_id:
                         all_cands.append(vit)
                         by_id[vid] = vit
-                if not _yt_dlp_cookie_args():
-                    # On cloud runners without cookies, still allow vault-backed sources immediately after live fallback
+                if not _yt_dlp_cookie_args() or os.environ.get("GITHUB_ACTIONS") == "true":
+                    # On cloud runners (even with stale cookies), prioritize vault-backed sources so bot-blocks don't exhaust attempts
                     all_cands.sort(
                         key=lambda c: (
                             c["video_id"] in used_ids,

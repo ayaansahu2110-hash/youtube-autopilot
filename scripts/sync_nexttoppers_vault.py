@@ -103,9 +103,16 @@ def sync_vault(*, target_horizontal: int = 12, target_vertical: int = 14) -> Non
                 existing_items = []
 
         existing_map = {item["video_id"]: item for item in existing_items if item.get("video_id")}
-        horiz_count = sum(1 for it in existing_map.values() if not it.get("is_short_remix"))
-        vert_count = sum(1 for it in existing_map.values() if it.get("is_short_remix"))
-        print(f"Existing vault items: {len(existing_map)} (horiz={horiz_count}, vert={vert_count})")
+        horiz_count = sum(
+            1 for vid, it in existing_map.items() if vid not in used_ids and not it.get("is_short_remix")
+        )
+        vert_count = sum(
+            1 for vid, it in existing_map.items() if vid not in used_ids and it.get("is_short_remix")
+        )
+        print(
+            f"Existing vault items: {len(existing_map)} "
+            f"(unused horiz={horiz_count}, unused vert={vert_count})"
+        )
 
         candidates = fetch_comedy_candidates(limit_per_source=10, include_live_search=True)
         # Prioritize fresh unseen candidates first

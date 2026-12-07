@@ -12,15 +12,22 @@ from autopilot.providers.premium_planner import PremiumScriptPlanner
 
 AUTHORITATIVE_DOMAINS = {
     "science": (
-        "nasa.gov", "noaa.gov", "weather.gov", "esa.int", "nih.gov", "nature.com", "science.org"
+        "nasa.gov", "noaa.gov", "weather.gov", "esa.int", "nih.gov", "nature.com", "science.org",
+        "nist.gov", "usgs.gov", "ieee.org", "who.int",
     ),
-    "history": ("si.edu", "loc.gov", "archives.gov", "britishmuseum.org"),
-    "geography": ("un.org", "worldbank.org", "usgs.gov", "noaa.gov", "whoi.edu", "nps.gov", "fs.usda.gov"),
-    "mathematics": ("ams.org", "maa.org", "mathworld.wolfram.com", "edu"),
+    "history": ("si.edu", "loc.gov", "archives.gov", "britishmuseum.org", "nature.com", "usgs.gov"),
+    "geography": (
+        "un.org", "worldbank.org", "usgs.gov", "noaa.gov", "whoi.edu", "nps.gov", "fs.usda.gov",
+        "nasa.gov", "weather.gov", "si.edu", "nature.com",
+    ),
+    "mathematics": ("ams.org", "maa.org", "mathworld.wolfram.com", "nist.gov", "edu"),
     # NOAA is authoritative for Earth-Moon tide interactions that cross the
     # space and ocean-science lanes.
     "space": ("nasa.gov", "noaa.gov", "esa.int", "jpl.nasa.gov", "noirlab.edu"),
-    "engineering": ("nist.gov", "ieee.org", "asme.org", "sae.org", "faa.gov", "nasa.gov", "edu"),
+    "engineering": (
+        "nist.gov", "ieee.org", "asme.org", "sae.org", "faa.gov", "nasa.gov",
+        "dot.gov", "uscg.gov", "energy.gov", "edu",
+    ),
     "f1_automotive": ("fia.com", "formula1.com", "sae.org", "nhtsa.gov"),
 }
 
@@ -2677,9 +2684,17 @@ def verified_curio_seed(
             f"SOURCE: {source.publisher} — {source.title}\nURL: {source.url}\nEVIDENCE: {source.snippet}"
             for source in sources
         )
+        pack = ResearchPack(topic=title, sources=list(sources), research_notes=notes, category=category)
+        verified = FactVerifier().verify(pack)
+        has_auth = any(
+            note.endswith("category-authoritative source(s)") and not note.startswith("0 ")
+            for note in verified.verification_notes
+        )
+        if not requested and (verified.confidence_score < 65 or not has_auth):
+            continue
         return (
             TopicCandidate(title=title, score=72, reason=reason, source_urls=[source.url for source in sources]),
-            ResearchPack(topic=title, sources=list(sources), research_notes=notes, category=category),
+            pack,
         )
     return None
 

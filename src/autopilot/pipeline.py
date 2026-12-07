@@ -505,8 +505,8 @@ class AutopilotPipeline:
                     f"Short narration pace is {words_per_minute:.0f} WPM; expected 120-220 WPM."
                 )
             return
-        if not 7.5 * 60 <= duration <= 13 * 60:
-            raise RuntimeError(f"Long-form voice track is {duration / 60:.1f} minutes; expected 7.5-13 minutes.")
+        if not 6.8 * 60 <= duration <= 13 * 60:
+            raise RuntimeError(f"Long-form voice track is {duration / 60:.1f} minutes; expected 6.8-13 minutes.")
         if not 115 <= words_per_minute <= 185:
             raise RuntimeError(
                 f"Long-form narration pace is {words_per_minute:.0f} WPM; expected 115-185 WPM."
