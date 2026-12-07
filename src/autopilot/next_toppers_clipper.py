@@ -1274,10 +1274,6 @@ class NextToppersTrioPipeline:
             clip_out_dir.mkdir(parents=True, exist_ok=True)
 
             src_mp4 = Path(out0["filePath"])
-            final_mp4 = clip_out_dir / f"{chosen_style}.mp4"
-            if src_mp4.exists():
-                final_mp4.write_bytes(src_mp4.read_bytes())
-
             used_titles = {
                 str(r.get("title") or "").strip().lower()
                 for r in history.get("produced_clips", [])[-40:]
@@ -1290,8 +1286,21 @@ class NextToppersTrioPipeline:
                 used_titles=used_titles,
                 seq=len(history.get("produced_clips", [])) + i,
             )
+            slug = re.sub(r"[^a-z0-9]+", "-", yt_title.lower()).strip("-")[:60].strip("-") or chosen_style
+            final_mp4 = clip_out_dir / f"{slug}.mp4"
+            if src_mp4.exists():
+                final_mp4.write_bytes(src_mp4.read_bytes())
+
+            recent_watch = [
+                f"- {r.get('title', '')[:60]}: {r.get('uploaded_url')}"
+                for r in reversed(history.get("produced_clips", []))
+                if r.get("uploaded_url")
+            ][:2]
+            watch_block = ("\n\nWatch next:\n" + "\n".join(recent_watch)) if recent_watch else ""
             desc = (
                 f"{yt_title}\n\n"
+                f"Kaunsa roast moment sabse savage tha? Comment mein batao aur subscribe karo NextToppers Roast ko! 👇🔥"
+                f"{watch_block}\n\n"
                 f"Credits: @ExpHub @ShobhitNirwan17 @DigrajSinghRajput214 @NextToppers23\n"
                 f"#nexttoppers #prashantkirad #shobhitnirwan #digrajsir #shorts"
             )
@@ -1516,10 +1525,25 @@ class NextToppersTrioPipeline:
 
         final_dur = self._probe_duration_sec(long_mp4)
         yt_title = "NextToppers Roast Compilation 🔥 Non-Stop Prashant, Shobhit & Digraj Funny Moments! 😂"[:100]
+        slug = re.sub(r"[^a-z0-9]+", "-", yt_title.lower()).strip("-")[:60].strip("-") or "nexttoppers-roast-compilation"
+        slug_long_mp4 = long_dir / f"{slug}.mp4"
+        if long_mp4.exists():
+            long_mp4.replace(slug_long_mp4)
+            long_mp4 = slug_long_mp4
         source_links = "\n".join(f"- {r.get('source_url')}" for r in chosen_recs[:10] if r.get("source_url"))
+        chapters: list[str] = []
+        cursor_s = 0.0
+        for idx, rec in enumerate(chosen_recs):
+            mm, ss = divmod(int(cursor_s), 60)
+            ctitle = " ".join(str(rec.get("title") or f"Roast Clip {idx + 1}").split())[:50]
+            chapters.append(f"{mm:02d}:{ss:02d} {ctitle}")
+            cursor_s += max(10.0, float(rec.get("duration_ms") or 30000) / 1000.0)
+        chapters_block = ("Chapters:\n" + "\n".join(chapters) + "\n\n") if len(chapters) >= 3 else ""
         desc = (
             f"{yt_title}\n\n"
             f"Best Next Toppers Trio (Prashant Kirad, Shobhit Nirwan, Digraj Singh Rajput) roasting & dark comedy moments clubbed together!\n\n"
+            f"Kaunsa part sabse funny tha? Comment timestamp + subscribe karo daily roast Shorts ke liye! 👇🔥\n\n"
+            f"{chapters_block}"
             f"Credits & Official Channels:\n"
             f"@ExpHub @ShobhitNirwan17 @DigrajSinghRajput214 @NextToppers23 @PrashantKiradvlogs\n\n"
             f"Featured Clips:\n{source_links}\n\n"

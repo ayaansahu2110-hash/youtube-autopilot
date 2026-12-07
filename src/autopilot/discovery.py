@@ -597,8 +597,15 @@ class TopicDiscovery:
         elif profile == "gta6hub":
             terms.extend(["GTA 6 hidden secrets", "GTA 6 Leonida map guide", "GTA 6 tips and tricks", "GTA 6 Easter eggs", "GTA 6 gameplay mechanics"])
 
-        terms.extend(self.state.performance_terms(limit=6))
-        return list(dict.fromkeys(terms))[:6]
+        winner_queries: list[str] = []
+        for winner in self.state.top_performers(limit=2):
+            wtitle = re.sub(r"[^a-zA-Z0-9\s]", " ", str(winner.get("title") or "")).strip()
+            words = [w for w in wtitle.split() if len(w) >= 3][:4]
+            if len(words) >= 2:
+                winner_queries.append(" ".join(words))
+        perf_terms = self.state.performance_terms(limit=4)
+        combined = winner_queries[:2] + terms[:4] + perf_terms[:2] + terms[4:]
+        return list(dict.fromkeys(q for q in combined if q))[:8]
 
     def _news_search(self, query: str) -> list[dict]:
         items = self._rss_search(

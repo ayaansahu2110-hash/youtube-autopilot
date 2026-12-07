@@ -150,21 +150,23 @@ Each scenes item: narration, visual_query, purpose, visual_mode, source_url, on_
         draft_json = json.dumps(draft, ensure_ascii=False)
 
         if video_format == "short":
-            format_rules = "Keep 115-145 total spoken words, 10-12 scene beats, every narration 10-15 words."
-            quality_check = """- Weak, slow, or generic hook (must PUNCH in the first 5 words)
-- Any scene narration over 15 words (keep it short and fast)
+            format_rules = "Keep 75-105 total spoken words, 9-12 scene beats, every narration 8-12 words, holding the payoff until the end with a comment-bait loop."
+            quality_check = """- Weak, slow, or generic hook (must open a Zeigarnik curiosity loop in the first 5 words and mention GTA 6 early)
+- Bloated narration over 105 words total (keep it tight 24-33s so viewers finish and loop)
 - Generic visual queries like "person talking" or "city footage" (must be GTA-aesthetic specific)
-- Weak title (must include "GTA 6" and be viral-formatted)
-- Thumbnail text that's boring (must be ALL CAPS and provocative)
+- Weak title (must put "GTA 6" keyword near the front + viral curiosity hook, under 65 chars)
+- Missing comment/subscribe micro-trigger at the payoff
+- Thumbnail text that's boring (must be ALL CAPS, 2-4 words)
 - Missing #GTA6 hashtags in description"""
         else:
-            format_rules = "Keep 1,200-1,550 total spoken words, 30-36 scenes, 35-50 words per narration."
-            quality_check = """- Slow opening — must explode with the most shocking GTA 6 fact immediately
+            format_rules = "Keep 950-1,350 total spoken words, 28-34 scenes, 30-45 words per narration, zero filler."
+            quality_check = """- Slow opening — must explode with the most shocking GTA 6 fact immediately and open a curiosity loop
 - Generic visual queries — every query must evoke GTA 6 / Vice City aesthetic
-- Academic language — rewrite as energetic gaming commentary
-- Narrations that are under 35 words (expand with specific GTA 6 details)
+- Academic language or filler — rewrite as energetic, conversational gaming commentary with open-loop transitions every 45-60s
+- Narrations that are under 30 words (expand with specific GTA 6 details, never generic filler)
+- Missing value-earned subscribe CTA in the second half and Watch-Next bridge at the end
 - Missing GTA5 comparison section
-- Boring title — must be viral gaming format"""
+- Boring title — must put "GTA 6" keyword first + viral curiosity hook"""
 
         return_prompt = f"""You are the executive editor for GTA6Hub, the #1 GTA 6 YouTube channel.
 Rewrite this draft to be the BEST GTA 6 video on the internet.

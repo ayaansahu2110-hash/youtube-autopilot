@@ -1,3 +1,4 @@
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import re
 
@@ -70,6 +71,28 @@ class YouTubeAuth:
         token_path.parent.mkdir(parents=True, exist_ok=True)
         token_path.write_text(credentials.to_json(), encoding="utf-8")
         return token_path
+
+
+def compute_next_publish_at(channel_profile: str, now_utc: datetime | None = None) -> str:
+    """Return an ISO-8601 UTC publishAt timestamp aligned to peak viewer hours.
+
+    Scheduling public uploads at least ~2 hours ahead gives YouTube time to index
+    title, description, tags, and spoken transcript before pushing to viewers.
+    """
+    now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    min_ready = now + timedelta(minutes=90)
+    india_slots = ((2, 30), (7, 30), (12, 30), (15, 0))   # 08:00, 13:00, 18:00, 20:30 IST
+    global_slots = ((2, 30), (13, 30), (17, 30), (22, 0))  # 08:00 IST / 08:30 EST / 12:30 EST / 17:00 EST
+    slots = india_slots if channel_profile in {"mokshavani", "nexttoppers"} else global_slots
+    candidates: list[datetime] = []
+    for day_offset in (0, 1):
+        day = (now + timedelta(days=day_offset)).date()
+        for hour, minute in slots:
+            dt = datetime(day.year, day.month, day.day, hour, minute, 0, tzinfo=timezone.utc)
+            if dt >= min_ready:
+                candidates.append(dt)
+    chosen = min(candidates) if candidates else (now + timedelta(hours=2))
+    return chosen.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 class YouTubeUploader:
@@ -175,6 +198,18 @@ class YouTubeUploader:
         if not video_path.exists():
             raise FileNotFoundError(video_path)
 
+        status_body: dict[str, object] = {
+            "privacyStatus": self.settings.upload_privacy_status,
+            "selfDeclaredMadeForKids": self.settings.youtube_made_for_kids,
+        }
+        if (
+            self.settings.upload_privacy_status == "public"
+            and getattr(self.settings, "publish_peak_scheduling", True)
+        ):
+            # Schedule via private + publishAt so YouTube finishes indexing metadata & transcript first.
+            status_body["privacyStatus"] = "private"
+            status_body["publishAt"] = compute_next_publish_at(self.settings.channel_profile)
+
         youtube = self._service()
         request = youtube.videos().insert(
             part="snippet,status",
@@ -185,10 +220,7 @@ class YouTubeUploader:
                     "tags": plan.tags[:30],
                     "categoryId": self.settings.youtube_category_id,
                 },
-                "status": {
-                    "privacyStatus": self.settings.upload_privacy_status,
-                    "selfDeclaredMadeForKids": self.settings.youtube_made_for_kids,
-                },
+                "status": status_body,
             },
             media_body=MediaFileUpload(str(video_path), chunksize=-1, resumable=True),
         )

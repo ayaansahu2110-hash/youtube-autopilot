@@ -352,12 +352,11 @@ def learning_context(settings: Settings, max_chars: int = 9000) -> str:
         )
     else:
         lines.append(
-            "Editorial experiment: open each Short with a concrete visual question or surprising result, "
-            "show the evidence or mechanism before the viewer has to wait through an introduction, "
-            "and end with the truthful answer. Keep the next video original; do not lengthen a weak idea "
-            "to meet a posting target. Review Studio's 'stayed to watch' and video retention after publishing "
-            "before repeating a format. Those metrics are not available in this stored report, so do not "
-            "claim an experiment improved them without fresh data."
+            "Growth & retention rules: open each Short with a 0-2s Zeigarnik open loop (speak main keyword early), "
+            "re-hook every 3-5s, hold the payoff until the final 4-6s, and end with a tight value-earned "
+            "comment/subscribe trigger that loops cleanly into the opening line. For long-form, skip preambles, "
+            "chain open loops every 45-60s with simple analogies, earn ONE subscribe CTA after 60s+ of value, "
+            "and never stretch a tight video with filler."
         )
     monetization = data.get("monetization") or {}
     if monetization:
@@ -445,7 +444,9 @@ def learning_context(settings: Settings, max_chars: int = 9000) -> str:
 
     winners = data.get("own_winners", [])[:5]
     if winners:
-        lines.append("Our best-performing baselines — reuse only the winning topic, hook, pacing and retention patterns; never copy wording:")
+        lines.append(
+            "OUTLIER WINNERS TO REPEAT (double down on these winning formats/topics with fresh angles & twists; never copy wording):"
+        )
         for item in winners:
             lines.append(f"- {item.get('title', '')} ({item.get('format', 'unknown')}): {json.dumps(item.get('metrics', {}), ensure_ascii=False)}")
     recent_analytics = analytics[-10:]

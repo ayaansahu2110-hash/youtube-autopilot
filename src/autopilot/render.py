@@ -160,7 +160,7 @@ class FFmpegRenderer:
         width, height = (1080, 1920) if vertical else (1920, 1080)
         timeline = self._timeline(assets, duration, scene_word_counts, clip_seconds)
         if vertical and not facts_style:
-            timeline = self._rapid_timeline(timeline, max_seconds=max(1.6, min(2.4, clip_seconds)))
+            timeline = self._rapid_timeline(timeline, max_seconds=max(1.4, min(1.9, clip_seconds)))
         # CurioAxiom provides one unique asset per short scene. Do not split a
         # scene into repeated copies of the same still or clip to fill time.
         segments: list[Path] = []
@@ -333,9 +333,9 @@ class FFmpegRenderer:
 
         if vertical:
             style = (
-                f"PlayResX=1080,PlayResY=1920,FontName=Segoe UI,FontSize={font_size},Bold=1,"
+                f"PlayResX=1080,PlayResY=1920,FontName=DejaVu Sans,FontSize={font_size},Bold=1,"
                 f"PrimaryColour={primary},OutlineColour={outline},"
-                f"BorderStyle=1,Outline={outline_w},Shadow=2,Alignment=2,MarginV=560,"
+                f"BorderStyle=1,Outline={outline_w},Shadow=2,Alignment=2,MarginV=520,"
                 "MarginL=70,MarginR=70"
             )
         else:

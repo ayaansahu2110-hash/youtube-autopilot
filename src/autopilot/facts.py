@@ -3087,8 +3087,8 @@ class FactScriptPlanner(PremiumScriptPlanner):
             return max(candidates, key=lambda item: item.score)
 
     def _draft_prompt(self, research: ResearchPack, video_format: str) -> str:
-        words = "95-115 (punchy ~32s pace)" if video_format == "short" else "1,200-1,650"
-        scenes = "20-24" if video_format == "short" else "28-38"
+        words = "85-105 (punchy ~28-33s pace)" if video_format == "short" else "1,000-1,400"
+        scenes = "20-24" if video_format == "short" else "28-36"
         return f"""You are the senior researcher, writer and visual director for CurioAxiom.
 Create an original cinematic YouTube {video_format} about: {research.topic}
 Brand promise: One fascinating question. One cinematic story. One verified answer.
@@ -3099,7 +3099,7 @@ VERIFIED RESEARCH
 
 RULES
 - Write {words} spoken words and {scenes} scenes in exact narration order.
-- Tell one micro-documentary: question/mystery -> escalation -> mechanism/context -> reveal -> why it matters.
+- Tell one micro-documentary: Zeigarnik open-loop question (0-2s, speak main topic keyword early) -> escalation -> mechanism/context -> reveal (held to the final 4-6s) -> why it matters + tight engagement loop.
 - Every factual claim must be supported by the evidence. Never invent precision.
 - Qualify estimates, debated interpretations, simulations and theoretical scenarios.
 - Open with a specific contradiction or consequence; never start with 'Did you know?' or a list.
@@ -3115,7 +3115,7 @@ RULES
 - Rotate shot grammar deliberately across scenes: slow push-in -> dynamic tracking/pan -> 90-degree
   top-down -> physically accurate 3D cross-section/cutaway, then continue with new focal lengths and axes.
 - Include two concrete verified facts, an explanation of the mechanism or cause, and a caveat.
-- End on the meaning of the answer, not generic engagement bait.
+- For Shorts, end with ONE crisp 4-6 word curiosity/comment trigger that loops seamlessly back to the opening hook; for long-form, place ONE natural value-earned subscribe CTA in the second half (never at 0s) and end with a Watch-Next curiosity bridge.
 - Choose visual_mode motion or stock (ui only for an essential authoritative source page).
 - Make 70-85% of scenes stock: real, cinematic, physically relevant moving footage. Write short searchable
   queries describing footage that plausibly exists, such as "space capsule reentry", "arc jet heat

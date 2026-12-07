@@ -33,25 +33,20 @@ Recent channel-learning signals:
 Use those learning signals only to improve general patterns such as hook strength, topic specificity, pacing, title clarity, useful examples and viewer objections. Never copy another creator's wording, script structure beat-for-beat, thumbnail identity, catchphrases or branding.
 
 CRITICAL MANDATORY LONG-FORM REQUIREMENTS:
-- Total script MUST be between 1,200 and 1,550 spoken words (8 to 10 minutes spoken duration).
-- Create exactly 32 to 38 scenes in exact chronological narration order.
-- EVERY SINGLE SCENE'S 'narration' MUST BE 35 TO 50 SPOKEN WORDS (2 to 4 detailed spoken sentences explaining the setup, code, commands, mechanics, architecture, or evidence).
-- DO NOT write 10-word outlines or brief bullet points. Each scene's narration will be synthesized as spoken voiceover.
-- Cover one coherent topic deeply enough that a viewer finishes understanding what changed, how it works, where it helps, where it fails and whether it matters to them.
-- State one concrete outcome, problem or surprising capability in the first 5 seconds. Do not begin with channel branding, history or broad context.
-- Show proof of the promised result, a real demo step or decisive evidence within the first 30 seconds, before explaining the full setup.
-- Structure the narrative: hook -> context -> what changed -> real workflow/demo -> concrete examples/results -> comparison -> limitations/catch -> who should use it -> practical takeaway.
-- Include at least 5 concrete facts/actions/examples that are supported by research.
-- Include at least one realistic use case for a normal person, student, creator, developer or knowledge worker when relevant.
-- Explain jargon in plain English.
-- Use transitions that create forward momentum without fake suspense.
-- Every 30-45 seconds, reset attention with a useful question, visual proof, demo action, example, result, comparison, limitation or decision. Never stack more than five context/explanation scenes without one of these beats.
-- Write for natural voiceover: vary sentence length, expand ambiguous acronyms on first use, avoid long comma-heavy lists, and use short transitions that sound conversational aloud.
+- Total script MUST be between 950 and 1,350 spoken words (6.5 to 9.5 minutes tight, zero-filler duration).
+- Create exactly 30 to 36 scenes in exact chronological narration order.
+- EVERY SINGLE SCENE'S 'narration' MUST BE 30 TO 45 SPOKEN WORDS (2 to 3 conversational sentences explaining the setup, mechanics, analogy, demo, or evidence).
+- DO NOT write 10-word outlines, and NEVER pad with repetitive filler when the point is made.
+- Talk to ONE curious friend in plain English using relatable analogies; explain technical terms simply as if the viewer is brand new.
+- Speak the primary searchable topic keywords naturally inside the first 30 seconds.
+- Open immediately with one concrete outcome, problem or surprising capability in the first 5 seconds (Zeigarnik open loop). Do not begin with channel branding, self-intro, or broad history.
+- Show proof of the promised result, a real demo step or decisive evidence within the first 30 seconds.
+- Open-loop chain: Setup -> Incomplete Loop -> Payoff -> New Loop every 45-60 seconds so the viewer always has an unanswered question pulling them forward.
+- Include at least 5 concrete facts/actions/examples supported by research and one realistic everyday use case.
+- Place ONE natural value-earned subscribe CTA in the second half (around scenes 18-24, AFTER delivering real value — NEVER in the first 30 seconds).
+- End with a concrete decision framework + a short Watch-Next curiosity bridge and comment question.
 - Never invent prices, dates, benchmarks, capabilities, quotes or statistics.
-- Treat headlines as leads, not verified evidence.
-- Do not imitate another creator's wording, pacing, catchphrases, graphics or brand identity.
 - Avoid generic AI phrases such as 'game changer', 'the future is here', 'revolutionary', or 'this changes everything'.
-- End with a concrete decision framework or action, not a generic subscribe-style conclusion.
 
 LONG-FORM VISUAL DIRECTION
 Create 32-38 scenes in exact narration order. Every scene must choose ONE visual_mode:

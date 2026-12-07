@@ -262,20 +262,20 @@ class ScriptPlanner:
 
     def _fit_long_narration(self, scenes: list[SceneBeat], research: ResearchPack) -> list[SceneBeat]:
         total_words = sum(len(s.narration.split()) for s in scenes)
-        if total_words >= 1050:
+        if total_words >= 860:
             return scenes
 
         prompt = (
             f"You are the senior technical scriptwriter for {self.settings.channel_display_name}.\n"
             f"Topic: {research.topic}\n"
             f"Research Evidence:\n{research.research_notes[:10000]}\n\n"
-            f"We have {len(scenes)} visual scene beats for an 8-12 minute video, but current narrations are too brief ({total_words} words total).\n"
-            f"Expand EVERY scene's narration into 35-45 spoken words (2-3 complete, informative sentences explaining the mechanics, code, architecture, steps, tradeoffs, or facts).\n"
-            f"The total words across all scenes MUST be between 1,150 and 1,500 words.\n"
+            f"We have {len(scenes)} visual scene beats for a tight 6-9 minute video, but current narrations are too brief ({total_words} words total).\n"
+            f"Expand EVERY scene's narration into 30-42 spoken words using concrete examples, clear analogies, mechanics, and tradeoffs (zero fluff or repetition).\n"
+            f"The total words across all scenes MUST be between 900 and 1,350 words.\n"
             f"Keep the exact same number of scenes ({len(scenes)}) and same order and meaning.\n"
             "Current scenes:\n"
             + json.dumps([{"index": i, "purpose": s.purpose, "visual_query": s.visual_query, "draft": s.narration} for i, s in enumerate(scenes)])
-            + "\n\nReturn JSON ONLY as an object: {\"scenes\": [{\"index\": integer, \"narration\": \"expanded 35-45 word spoken text...\"}]}"
+            + "\n\nReturn JSON ONLY as an object: {\"scenes\": [{\"index\": integer, \"narration\": \"expanded 30-42 word spoken text...\"}]}"
         )
         try:
             expansions = self._generate_json(prompt)
@@ -290,47 +290,6 @@ class ScriptPlanner:
         except Exception as exc:
             print(f"Long narration expansion note: {exc}")
 
-        total_words = sum(len(s.narration.split()) for s in scenes)
-        if total_words < 980:
-            profile = getattr(self.settings, "channel_profile", "bytevexa")
-            if profile == "astrapulse":
-                filler_extensions = (
-                    "Understanding these planetary alignments gives profound clarity into how personal strengths manifest in everyday life.",
-                    "When celestial cycles shift, aligning conscious intention with astrological wisdom opens unexpected doors.",
-                    "Every zodiac placement reflects a unique psychological blueprint that reveals hidden talents and evolutionary lessons.",
-                    "Observing how planetary energies interact allows for greater emotional balance and harmonious relationships.",
-                    "By tuning into these astrological truths, you gain a deeper understanding of your soul journey and true purpose.",
-                )
-            elif profile == "mokshavani":
-                filler_extensions = (
-                    "यह दिव्य श्लोक और वैदिक मंत्र मन को असीम शांति और आत्मिक ऊर्जा प्रदान करते हैं।",
-                    "सनातन संस्कृति के अनुसार, इस मंत्र का नियमित स्मरण जीवन के सभी संशयों को समाप्त करता है।",
-                    "आध्यात्मिक चेतना के जागरण के लिए इन पवित्र ध्वनियों का श्रवण अत्यंत कल्याणकारी माना गया है।",
-                )
-            elif profile == "gta6hub":
-                filler_extensions = (
-                    "Rockstar's attention to detail here is genuinely unmatched — no other open world game has pulled this off at this scale.",
-                    "What makes this discovery wild is that most players will spend hundreds of hours in GTA 6 and never notice it.",
-                    "The RAGE engine powering GTA 6 runs physics simulations at a level that completely breaks what we thought was possible in gaming.",
-                    "If you explore this area carefully, you'll find even more hidden details that the GTA 6 community hasn't fully documented yet.",
-                    "This is exactly why GTA 6 is a generational game — Rockstar has layered secrets inside secrets inside secrets.",
-                )
-            else:
-                filler_extensions = (
-                    "This architecture ensures the execution pipeline remains reliable and responsive across demanding workloads.",
-                    "In practical workflows, this approach minimizes overhead and avoids the latency penalties introduced by remote cloud dependencies.",
-                    "Deploying this configuration gives users complete operational independence and transparent, predictable execution.",
-                    "By decoupling the core processing layer from third-party services, data remains private, local, and fully auditable.",
-                    "The key advantage is verifiable determinism and reproducible results across diverse hardware configurations.",
-                )
-            for idx, scene in enumerate(scenes):
-                if len(scene.narration.split()) < 35:
-                    ext = filler_extensions[idx % len(filler_extensions)]
-                    scene.narration = f"{scene.narration} {ext}"
-                    total_words = sum(len(s.narration.split()) for s in scenes)
-                    if total_words >= 1050:
-                        break
-
         return scenes
 
     def _source_catalog(self, research: ResearchPack) -> str:
@@ -344,20 +303,19 @@ class ScriptPlanner:
         return "\n".join(rows)
 
     def _draft_prompt(self, research: ResearchPack, video_format: str) -> str:
-        target = "85-110 words" if video_format == "short" else "1200-1650 words"
-        scene_count = "8-11" if video_format == "short" else "32-42"
+        target = "75-100 words" if video_format == "short" else "950-1350 words"
+        scene_count = "8-10" if video_format == "short" else "30-36"
         source_text = research.research_notes[:18000]
         source_catalog = self._source_catalog(research)
         longform_rules = ""
         if video_format == "long":
             longform_rules = """
 LONG-FORM STANDARD
-- Target an actual 8-12 minute spoken video, not an extended Short.
-- Organize the story into clear invisible chapters: hook/context -> what changed -> how it works -> real demo/workflow -> best use cases -> limitations/risks -> comparison or alternatives -> verdict/takeaway.
-- Add depth through concrete examples, workflow steps, tradeoffs and evidence; never pad with repetition.
-- Include at least 3 distinct practical examples or user scenarios when the research supports them.
-- Include at least 2 meaningful limitations, conditions or caveats.
-- Re-hook the viewer naturally every 60-90 seconds with a new question, result, contrast or demonstration.
+- Target a tight 6.5-9.5 minute spoken video with ZERO filler or padding.
+- Speak like you are talking to ONE curious friend — explain every concept simply with everyday analogies so a beginner follows effortlessly.
+- Speak the primary searchable topic keywords naturally inside the first 30 seconds.
+- Open-loop chain (Zeigarnik Effect): Setup -> Incomplete Loop -> Payoff -> New Loop every 45-60 seconds so viewers stay until the end.
+- Place ONE natural value-earned subscribe CTA in the second half (after delivering real value, NEVER in the first 30 seconds), and end with a quick Watch-Next curiosity bridge.
 - Vary visuals throughout the video: product UI, examples/results, motion explainers, comparisons and limited literal B-roll.
 """
         brand = self.settings.channel_display_name
@@ -424,13 +382,14 @@ Approved public source pages:
 {source_catalog}
 {learned_block}
 CONTENT STANDARD
-- Script target: {target} (keep Shorts to a punchy, fast-paced 28-38 seconds with ZERO wasted words).
+- Script target: {target} (keep Shorts to a punchy, high-completion 24-33 seconds with ZERO wasted words).
 - Cover ONE clear idea. Do not cram unrelated concepts together.
 - The viewer must learn at least 2 concrete, memorable points supported by research.
-- PATTERN-INTERRUPT HOOK: The very first sentence (under 10 words) MUST create instant tension, shock, or curiosity in the first 2 seconds.
-- SEAMLESS LOOP: End with a sharp final thought that ties naturally back to the opening curiosity without saying "subscribe" or "like this video".
-- Never begin with 'Everyone is talking about', 'Did you know', 'In today's video', 'Imagine this', 'Here's the thing', or 'This changes everything'.
-- Build one clean narrative: pattern-interrupt hook -> concrete twist/mechanism -> payoff/loop.
+- ZEIGARNIK OPEN-LOOP HOOK (0-2s): The very first sentence (under 8 words) MUST open an unresolved question, contradiction, or shock while naturally speaking the topic keyword.
+- RE-HOOK & PAYOFF: Drop a quick re-hook mid-way ("Wait — here's the real twist"), and hold the final payoff until the last 4-6 seconds.
+- ENGAGEMENT + SEAMLESS LOOP: After delivering the payoff, end with ONE crisp 4-7 word line (for non-kids channels: a specific comment-provoking question or value-earned "Subscribe for daily X" micro-CTA; for kids: a joyful sing-along replay cue) that loops naturally back to the opening hook!
+- Never ask to subscribe in the first half, and never begin with 'Everyone is talking about', 'Did you know', 'In today's video', 'Imagine this', 'Here's the thing', or 'This changes everything'.
+- Build one clean narrative: open-loop hook -> concrete twist/mechanism -> payoff + engagement loop.
 - Remove filler, generic praise, repeated conclusions and vague advice.
 - Write for spoken delivery with natural sentence rhythm.
 - Do not imitate another creator or invent fake facts.
@@ -446,15 +405,15 @@ Rules:
 - {visual_guidance}
 - Each scene narration should be a spoken beat holding one visual idea.
 - visual_query: 3-8 concrete words describing physical, literal moving real-world video footage directly matching what is being spoken. NEVER use words like 'split screen', 'animated diagram', 'text graphic', 'typography', or 'graphic'. Always describe real people, sacred temples, nature, animals, places, or objects directly attached to the voiceover.
-- on_screen_text: 2-7 useful words reinforcing the narration.
+- on_screen_text: 2-3 bold, high-contrast visual emphasis words (NEVER a full sentence).
 - purpose: short label (hook, core, wisdom, evidence, takeaway).
 
 PACKAGING
-- title: compelling, specific, curiosity-driven, under 65 characters.
-- description: concise summary with relevant keywords.
+- title: "Cricket Strategy" — primary searchable keyword FIRST, followed by a curiosity/emotion hook, under 65 characters.
+- description: concise summary with relevant keywords and 4-6 focused niche hashtags (include #Shorts for Shorts).
 - tags: 6-10 relevant tags.
-- thumbnail_text: 2-4 punchy words.
-- thumbnail_brief: one simple focal visual idea.
+- thumbnail_text: 2-4 punchy words containing a topic keyword (not repeating the full title).
+- thumbnail_brief: one high-contrast, mobile-readable focal visual idea (max 3 visual elements, anticipatory emotion or comparison).
 
 Return JSON only with exactly these top-level keys:
 angle, content_mode, hook, script, title, description, tags, thumbnail_brief, thumbnail_text, visual_queries, scenes.

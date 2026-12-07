@@ -43,7 +43,7 @@ PROFILE_CONFIGS: dict[str, dict] = {
         "token_file": "secrets/youtube_token.json",
         "max_clips_short": 12,
         "min_clips_short": 5,
-        "clip_seconds": 2.0,
+        "clip_seconds": 1.8,
         "shorts_per_day": 2,
     },
     "curioaxiom": {
@@ -73,7 +73,7 @@ PROFILE_CONFIGS: dict[str, dict] = {
         "token_file": "secrets/youtube_token_wondertales.json",
         "max_clips_short": 16,
         "min_clips_short": 6,
-        "clip_seconds": 1.8,
+        "clip_seconds": 1.6,
         "shorts_per_day": 2,
         "min_research_sources": 1,
     },
@@ -89,7 +89,7 @@ PROFILE_CONFIGS: dict[str, dict] = {
         "token_file": "secrets/youtube_token_mokshavani.json",
         "max_clips_short": 20,
         "min_clips_short": 6,
-        "clip_seconds": 2.1,
+        "clip_seconds": 1.9,
         "shorts_per_day": 2,
         "min_research_sources": 1,
     },
@@ -105,7 +105,7 @@ PROFILE_CONFIGS: dict[str, dict] = {
         "token_file": "secrets/youtube_token_apexstoic.json",
         "max_clips_short": 18,
         "min_clips_short": 6,
-        "clip_seconds": 2.0,
+        "clip_seconds": 1.8,
         "shorts_per_day": 2,
         "min_research_sources": 1,
     },
@@ -121,7 +121,7 @@ PROFILE_CONFIGS: dict[str, dict] = {
         "token_file": "secrets/youtube_token_chronosenigma.json",
         "max_clips_short": 20,
         "min_clips_short": 6,
-        "clip_seconds": 2.0,
+        "clip_seconds": 1.8,
         "shorts_per_day": 2,
         "min_research_sources": 1,
     },
@@ -137,7 +137,7 @@ PROFILE_CONFIGS: dict[str, dict] = {
         "token_file": "secrets/youtube_token_empirepulse.json",
         "max_clips_short": 18,
         "min_clips_short": 6,
-        "clip_seconds": 2.0,
+        "clip_seconds": 1.8,
         "shorts_per_day": 2,
         "min_research_sources": 1,
     },
@@ -153,7 +153,7 @@ PROFILE_CONFIGS: dict[str, dict] = {
         "token_file": "secrets/youtube_token_astrapulse.json",
         "max_clips_short": 18,
         "min_clips_short": 6,
-        "clip_seconds": 1.9,
+        "clip_seconds": 1.7,
         "shorts_per_day": 2,
         "min_research_sources": 1,
     },
@@ -179,7 +179,7 @@ PROFILE_CONFIGS: dict[str, dict] = {
         "token_file": "secrets/youtube_token_gta6hub.json",
         "max_clips_short": 20,
         "min_clips_short": 8,
-        "clip_seconds": 2.5,
+        "clip_seconds": 1.8,
         "shorts_per_day": 5,
         "min_research_sources": 1,
         "longform_every_days": 1,
@@ -234,6 +234,7 @@ class Settings(BaseSettings):
     upload_privacy_status: Literal["private", "unlisted", "public"] = "private"
     allow_public_uploads: bool = False
     shorts_public: bool = False
+    publish_peak_scheduling: bool = True
     youtube_category_id: str = "28"
     youtube_made_for_kids: bool = False
 

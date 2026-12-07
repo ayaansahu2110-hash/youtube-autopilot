@@ -1,3 +1,4 @@
+import re
 import uuid
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -12,7 +13,7 @@ from autopilot.facts import (
     FactVerifier,
     verified_curio_seed,
 )
-from autopilot.models import PipelineRun, ResearchPack, ResearchSource, TopicCandidate
+from autopilot.models import PipelineRun, ResearchPack, ResearchSource, TopicCandidate, VideoPlan
 from autopilot.providers.clipflow import ClipflowProvider
 from autopilot.providers.hybrid_visuals import HybridVisualDirector
 from autopilot.providers.premium_planner import PremiumScriptPlanner
@@ -255,14 +256,30 @@ class AutopilotPipeline:
             if attribution:
                 plan.description = self._append_section(plan.description, "Visual credits", attribution)
 
+            if plan.format == "long" and plan.scenes:
+                chapters_block = self._build_chapters_section(plan, duration)
+                if chapters_block:
+                    plan.description = (plan.description.rstrip() + "\n\n" + chapters_block).strip()[:5000]
+            watch_next = self._build_watch_next_section(limit=3)
+            if watch_next:
+                plan.description = (plan.description.rstrip() + "\n\n" + watch_next).strip()[:5000]
+            cta_line = (
+                f"Subscribe to {self.settings.channel_display_name} for more!"
+                if self.settings.youtube_made_for_kids
+                else f"What did you think? Drop a comment below and subscribe to {self.settings.channel_display_name}!"
+            )
+            if cta_line.lower() not in plan.description.lower():
+                plan.description = (plan.description.rstrip() + "\n\n" + cta_line).strip()[:5000]
+
             scene_word_counts = (
                 [len(scene.narration.split()) for scene in plan.scenes]
                 if plan.scenes
                 else None
             )
+            file_slug = self._slugify_filename(plan.title, fallback="video")
             video_path = self.renderer.render(
                 audio_path,
-                run_dir / "video.mp4",
+                run_dir / f"{file_slug}.mp4",
                 vertical=plan.format == "short",
                 captions_path=captions_path,
                 visual_assets=assets,
@@ -275,7 +292,7 @@ class AutopilotPipeline:
             thumbnail_feature = self._extract_feature_frame(assets, run_dir)
             thumbnail_path = self.thumbnail.create(
                 plan.thumbnail_text,
-                run_dir / "thumbnail.jpg",
+                run_dir / f"{file_slug}.jpg",
                 title=plan.title,
                 brief=plan.thumbnail_brief,
                 brand_name=self.settings.channel_display_name,
@@ -396,10 +413,10 @@ class AutopilotPipeline:
                 cand_words = set(title.split())
                 for previous in all_excluded:
                     prev_low = previous.lower().strip()
-                    if SequenceMatcher(None, title, prev_low).ratio() >= 0.70:
+                    if SequenceMatcher(None, title, prev_low).ratio() >= 0.78:
                         return False
                     prev_words = set(prev_low.split())
-                    if cand_words and prev_words and len(cand_words & prev_words) / len(cand_words | prev_words) >= 0.50:
+                    if cand_words and prev_words and len(cand_words & prev_words) / len(cand_words | prev_words) >= 0.68:
                         return False
                 return True
 
@@ -498,15 +515,15 @@ class AutopilotPipeline:
         words = len(plan.script.split())
         words_per_minute = words * 60 / max(duration, 1)
         if plan.format == "short":
-            if not 25 <= duration <= 65:
-                raise RuntimeError(f"Short voice track is {duration:.1f}s; expected 25-65 seconds.")
+            if not 20 <= duration <= 65:
+                raise RuntimeError(f"Short voice track is {duration:.1f}s; expected 20-65 seconds.")
             if not 120 <= words_per_minute <= 220:
                 raise RuntimeError(
                     f"Short narration pace is {words_per_minute:.0f} WPM; expected 120-220 WPM."
                 )
             return
-        if not 6.8 * 60 <= duration <= 13 * 60:
-            raise RuntimeError(f"Long-form voice track is {duration / 60:.1f} minutes; expected 6.8-13 minutes.")
+        if not 5.5 * 60 <= duration <= 13 * 60:
+            raise RuntimeError(f"Long-form voice track is {duration / 60:.1f} minutes; expected 5.5-13 minutes.")
         if not 115 <= words_per_minute <= 185:
             raise RuntimeError(
                 f"Long-form narration pace is {words_per_minute:.0f} WPM; expected 115-185 WPM."
@@ -707,6 +724,55 @@ class AutopilotPipeline:
             for index in candidates[:minimum_explanatory - len(explanatory)]:
                 plan.scenes[index].visual_mode = "motion"
                 plan.scenes[index].source_url = ""
+
+    @staticmethod
+    def _slugify_filename(title: str, *, fallback: str = "video") -> str:
+        slug = re.sub(r"[^a-z0-9]+", "-", (title or "").lower()).strip("-")[:70].strip("-")
+        return slug or fallback
+
+    def _build_watch_next_section(self, *, limit: int = 3) -> str:
+        winners = self.state.top_performers(limit=limit)
+        candidates = list(winners)
+        seen_ids = {str(item.get("video_id") or "") for item in candidates if item.get("video_id")}
+        for item in reversed(self.state.load().get("videos", [])):
+            vid = str(item.get("video_id") or "")
+            if vid and vid not in seen_ids:
+                candidates.append(item)
+                seen_ids.add(vid)
+            if len(candidates) >= limit:
+                break
+        lines: list[str] = []
+        for item in candidates[:limit]:
+            vid = str(item.get("video_id") or "").strip()
+            vtitle = str(item.get("title") or "").strip()
+            if vid and vtitle:
+                lines.append(f"- {vtitle}: https://youtube.com/watch?v={vid}")
+        return ("Watch next:\n" + "\n".join(lines)) if lines else ""
+
+    @staticmethod
+    def _build_chapters_section(plan: VideoPlan, duration: float) -> str:
+        scenes = plan.scenes or []
+        if len(scenes) < 6 or duration < 60:
+            return ""
+        total_words = max(1, sum(max(1, len(s.narration.split())) for s in scenes))
+        chapters: list[tuple[int, str]] = []
+        cursor = 0.0
+        last_stamp = -20
+        for idx, scene in enumerate(scenes):
+            stamp = int(cursor)
+            label = " ".join((scene.on_screen_text or scene.purpose or f"Part {idx + 1}").split())[:55]
+            if idx == 0:
+                chapters.append((0, label or "Introduction"))
+                last_stamp = 0
+            elif stamp - last_stamp >= 28 and len(chapters) < 10:
+                if label and label.lower() != chapters[-1][1].lower():
+                    chapters.append((stamp, label))
+                    last_stamp = stamp
+            cursor += duration * max(1, len(scene.narration.split())) / total_words
+        if len(chapters) < 3:
+            return ""
+        rows = [f"{sec // 60:02d}:{sec % 60:02d} {title}" for sec, title in chapters]
+        return "Chapters:\n" + "\n".join(rows)
 
     @staticmethod
     def _append_section(description: str, heading: str, lines: list[str]) -> str:
