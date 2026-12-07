@@ -256,3 +256,9 @@ def test_force_ssl_compat_and_captions_comments_branding(tmp_path: Path) -> None
         )
         assert res["country"] == "US"
         service.channels.return_value.update.assert_called_once()
+
+        wm_png = tmp_path / "wm.png"
+        wm_png.write_bytes(b"png")
+        assert uploader_full.upload_subscribe_watermark(wm_png) is True
+        wm_kwargs = service.watermarks.return_value.set.call_args.kwargs
+        assert "body" in wm_kwargs and "invideoBranding" not in wm_kwargs

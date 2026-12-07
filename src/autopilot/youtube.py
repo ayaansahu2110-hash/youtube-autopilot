@@ -369,7 +369,7 @@ class YouTubeUploader:
         try:
             youtube.watermarks().set(
                 channelId=channel_id,
-                invideoBranding={
+                body={
                     "timing": {"type": "offsetFromStart", "offsetMs": "5000"},
                     "position": {"type": "corner", "cornerPosition": "bottomRight"},
                 },
