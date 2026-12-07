@@ -183,7 +183,8 @@ def reauth_all(
     """Re-authorize channels with youtube.force-ssl scope (keeps upload + analytics + management)."""
     from autopilot.config import PROFILE_CONFIGS
 
-    targets = [row for row in ALL_CHANNELS if not profile or row[0] == profile.strip().lower()]
+    requested = {p.strip().lower() for p in profile.split(",") if p.strip()} if profile else set()
+    targets = [row for row in ALL_CHANNELS if not requested or row[0] in requested]
     if not targets:
         raise typer.BadParameter(f"Unknown profile: {profile}")
 
@@ -234,7 +235,8 @@ def optimize_channels(
     """Apply channel keywords, description, country, trailer, playlist, watermark, and video SEO via API."""
     from autopilot.config import PROFILE_CONFIGS
 
-    targets = [row for row in ALL_CHANNELS if not profile or row[0] == profile.strip().lower()]
+    requested = {p.strip().lower() for p in profile.split(",") if p.strip()} if profile else set()
+    targets = [row for row in ALL_CHANNELS if not requested or row[0] in requested]
     if not targets:
         raise typer.BadParameter(f"Unknown profile: {profile}")
 
