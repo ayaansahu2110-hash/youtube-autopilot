@@ -259,7 +259,6 @@ def optimize_channels(
         state = StateStore(s.state_file)
         winners = state.top_performers(limit=3)
         recent = list(reversed(state.load().get("videos", [])))
-        trailer_id = str((winners[0] if winners else (recent[0] if recent else {})).get("video_id") or "") or None
         raw_queries = [q.strip() for q in str(cfg.get("topic_queries") or s.topic_queries).split(",") if q.strip()]
         keywords = list(dict.fromkeys([display_name, *raw_queries[:8]]))
         niche = str(cfg.get("niche") or s.channel_niche)
@@ -270,6 +269,9 @@ def optimize_channels(
         )
         country = "IN" if prof in {"mokshavani", "nexttoppers"} else "US"
         try:
+            if not recent:
+                recent = uploader.recent_uploads(limit=20)
+            trailer_id = str((winners[0] if winners else (recent[0] if recent else {})).get("video_id") or "") or None
             uploader.apply_channel_branding(
                 keywords=keywords,
                 description=ch_desc,
@@ -285,7 +287,7 @@ def optimize_channels(
             pl_id = uploader.ensure_best_playlist(
                 title=f"Best of {display_name}",
                 description=f"Top videos and Shorts from {display_name}: {niche}",
-                video_ids=list(dict.fromkeys(playlist_ids))[:20],
+                video_ids=list(dict.fromkeys(playlist_ids))[:10],
             )
             updated_count = 0
             if reoptimize_videos:

@@ -1,6 +1,7 @@
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import re
+import time
 
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
@@ -367,16 +368,19 @@ class YouTubeUploader:
             return False
         channel_id = str(items[0]["id"])
         try:
-            youtube.watermarks().set(
+            req = youtube.watermarks().set(
                 channelId=channel_id,
                 body={
                     "timing": {"type": "offsetFromStart", "offsetMs": "5000"},
                     "position": {"type": "corner", "cornerPosition": "bottomRight"},
                 },
                 media_body=MediaFileUpload(str(image_path), mimetype="image/png", resumable=False),
-            ).execute(num_retries=2)
+            )
+            if isinstance(getattr(req, "headers", None), dict):
+                req.headers["accept-encoding"] = "identity"
+            req.execute(num_retries=2)
             return True
-        except HttpError:
+        except (HttpError, ValueError):
             return False
 
     def ensure_best_playlist(
@@ -396,6 +400,7 @@ class YouTubeUploader:
             if str(item.get("snippet", {}).get("title") or "").strip().lower() == title.strip().lower():
                 playlist_id = str(item["id"])
                 break
+        created_new = False
         if not playlist_id:
             created = youtube.playlists().insert(
                 part="snippet,status",
@@ -405,29 +410,41 @@ class YouTubeUploader:
                 },
             ).execute(num_retries=3)
             playlist_id = str(created["id"])
+            created_new = True
+            time.sleep(2.0)
 
-        current_items = youtube.playlistItems().list(
-            part="snippet", playlistId=playlist_id, maxResults=50
-        ).execute(num_retries=3).get("items", []) or []
+        current_items: list[dict] = []
+        if not created_new:
+            try:
+                current_items = youtube.playlistItems().list(
+                    part="snippet", playlistId=playlist_id, maxResults=50
+                ).execute(num_retries=3).get("items", []) or []
+            except HttpError:
+                current_items = []
         present = {
             str(it.get("snippet", {}).get("resourceId", {}).get("videoId") or "")
             for it in current_items
         }
         for vid in video_ids[:20]:
             if vid and vid not in present:
-                try:
-                    youtube.playlistItems().insert(
-                        part="snippet",
-                        body={
-                            "snippet": {
-                                "playlistId": playlist_id,
-                                "resourceId": {"kind": "youtube#video", "videoId": vid},
-                            }
-                        },
-                    ).execute(num_retries=2)
-                    present.add(vid)
-                except HttpError:
-                    continue
+                for attempt in (1, 2):
+                    try:
+                        youtube.playlistItems().insert(
+                            part="snippet",
+                            body={
+                                "snippet": {
+                                    "playlistId": playlist_id,
+                                    "resourceId": {"kind": "youtube#video", "videoId": vid},
+                                }
+                            },
+                        ).execute(num_retries=2)
+                        present.add(vid)
+                        break
+                    except HttpError as exc:
+                        if attempt == 1 and exc.resp.status == 404:
+                            time.sleep(2.0)
+                            continue
+                        break
         return playlist_id
 
     def optimize_existing_videos(
