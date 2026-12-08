@@ -84,7 +84,7 @@ PROFILE_CONFIGS: dict[str, dict] = {
         "voice": "hi-IN-MadhurNeural",
         "rate": "+1%",
         "pitch": "-1Hz",
-        "category_id": "23",
+        "category_id": "22",
         "made_for_kids": False,
         "token_file": "secrets/youtube_token_mokshavani.json",
         "max_clips_short": 20,
