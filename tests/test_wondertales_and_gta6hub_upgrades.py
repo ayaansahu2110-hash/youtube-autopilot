@@ -11,7 +11,6 @@ from autopilot.providers.hybrid_visuals import HybridVisualDirector
 from autopilot.providers.llm import ScriptPlanner
 from autopilot.providers.visuals import PexelsVideoProvider
 from autopilot.render import FFmpegRenderer
-from autopilot.state import StateStore
 from autopilot.thumbnail import ThumbnailGenerator
 
 
@@ -97,7 +96,7 @@ def test_clipflow_prompt_style_matches_channel(tmp_path: Path) -> None:
             out_path.write_bytes(b"video")
             return out_path
 
-    for profile, expected_token in (
+    for profile, _expected_token in (
         ("wondertales", "Pixar-style cartoon"),
         ("gta6hub", "Vice City neon Miami sunset"),
     ):

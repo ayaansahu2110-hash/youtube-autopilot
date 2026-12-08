@@ -238,6 +238,9 @@ class YouTubeUploader:
             status_body["privacyStatus"] = "private"
             status_body["publishAt"] = compute_next_publish_at(self.settings.channel_profile)
 
+        audio_lang = getattr(self.settings, "default_audio_language", None) or (
+            "hi" if self.settings.channel_profile in {"mokshavani", "nexttoppers"} else "en"
+        )
         youtube = self._service()
         request = youtube.videos().insert(
             part="snippet,status",
@@ -247,6 +250,8 @@ class YouTubeUploader:
                     "description": plan.description[:5000],
                     "tags": plan.tags[:30],
                     "categoryId": self.settings.youtube_category_id,
+                    "defaultLanguage": audio_lang,
+                    "defaultAudioLanguage": audio_lang,
                 },
                 "status": status_body,
             },
@@ -278,9 +283,11 @@ class YouTubeUploader:
                     raise
 
         if self.auth.has_force_ssl():
-            if captions_path and captions_path.exists() and captions_path.stat().st_size > 0:
-                lang = "hi" if self.settings.channel_profile in {"mokshavani", "nexttoppers"} else "en"
-                self.upload_captions(video_id, captions_path, language=lang, youtube=youtube)
+            should_upload_captions = plan.format == "long" or bool(
+                getattr(self.settings, "upload_captions_for_shorts", False)
+            )
+            if should_upload_captions and captions_path and captions_path.exists() and captions_path.stat().st_size > 0:
+                self.upload_captions(video_id, captions_path, language=audio_lang, youtube=youtube)
             if first_comment and not self.settings.youtube_made_for_kids:
                 self.post_first_comment(video_id, first_comment, youtube=youtube)
         return video_id
@@ -464,6 +471,9 @@ class YouTubeUploader:
         updated = 0
         watch_block = ("Watch next:\n" + "\n".join(watch_next_lines)) if watch_next_lines else ""
         details = youtube.videos().list(part="id,snippet", id=",".join(ids[:50])).execute(num_retries=3).get("items", [])
+        audio_lang = getattr(self.settings, "default_audio_language", None) or (
+            "hi" if self.settings.channel_profile in {"mokshavani", "nexttoppers"} else "en"
+        )
         for item in details:
             vid = str(item.get("id") or "")
             sn = dict(item.get("snippet") or {})
@@ -475,6 +485,12 @@ class YouTubeUploader:
                 changed = True
             if cta_line and cta_line.lower() not in desc.lower():
                 desc = (desc.rstrip() + "\n\n" + cta_line).strip()
+                changed = True
+            if sn.get("defaultLanguage") != audio_lang:
+                sn["defaultLanguage"] = audio_lang
+                changed = True
+            if sn.get("defaultAudioLanguage") != audio_lang:
+                sn["defaultAudioLanguage"] = audio_lang
                 changed = True
             for t in default_tags:
                 if t and t.lower() not in {x.lower() for x in tags} and len(tags) < 25:

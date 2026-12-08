@@ -1,25 +1,8 @@
 name: CurioAxiom Facts Pipeline
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/curioaxiom.yml"
-      - "src/autopilot/facts.py"
-      - "src/autopilot/pipeline.py"
-      - "src/autopilot/cli.py"
-      - "src/autopilot/config.py"
-      - "src/autopilot/models.py"
-      - "src/autopilot/quality.py"
-      - "src/autopilot/discovery.py"
-      - "src/autopilot/research.py"
-      - "src/autopilot/render.py"
-      - "src/autopilot/providers/llm.py"
-      - "src/autopilot/providers/premium_planner.py"
-      - "src/autopilot/providers/tts.py"
   schedule:
-    - cron: "35 6 * * *"   # 12:05 Asia/Kolkata (Noon slot)
-    - cron: "35 12 * * *"  # 18:05 Asia/Kolkata (Evening slot)
+    - cron: "30 8 * * *"   # 14:00 Asia/Kolkata (after 08:00 UTC quota reset)
   workflow_dispatch:
     inputs:
       slot:
@@ -65,6 +48,8 @@ jobs:
       SHORTS_PUBLIC: "true"
       AUTOPILOT_ENV: production
       SCHEDULE_TIMEZONE: Asia/Kolkata
+      SHORTS_PER_DAY: "1"
+      LONGFORM_EVERY_DAYS: "4"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -76,10 +61,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "RUN_SLOT=${{ inputs.slot }}" >> "$GITHUB_ENV"
-          elif [ "${{ github.event.schedule }}" = "35 6 * * *" ]; then
-            echo "RUN_SLOT=morning" >> "$GITHUB_ENV"
           else
-            # Safe recovery for a reviewed push: quota checks prevent duplicates.
             echo "RUN_SLOT=evening" >> "$GITHUB_ENV"
           fi
           # User-approved October 10 recovery; normal daily limits resume afterward.

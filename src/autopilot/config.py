@@ -84,7 +84,7 @@ PROFILE_CONFIGS: dict[str, dict] = {
         "voice": "hi-IN-MadhurNeural",
         "rate": "+1%",
         "pitch": "-1Hz",
-        "category_id": "22",
+        "category_id": "23",
         "made_for_kids": False,
         "token_file": "secrets/youtube_token_mokshavani.json",
         "max_clips_short": 20,
@@ -192,7 +192,7 @@ PROFILE_CONFIGS: dict[str, dict] = {
         "voice": "en-US-AndrewNeural",
         "rate": "+2%",
         "pitch": "-2Hz",
-        "category_id": "22",
+        "category_id": "23",
         "made_for_kids": False,
         "token_file": "secrets/youtube_token_nexttoppers.json",
         "max_clips_short": 10,
@@ -235,6 +235,7 @@ class Settings(BaseSettings):
     allow_public_uploads: bool = False
     shorts_public: bool = False
     publish_peak_scheduling: bool = True
+    upload_captions_for_shorts: bool = False
     youtube_category_id: str = "28"
     youtube_made_for_kids: bool = False
 
@@ -322,6 +323,10 @@ class Settings(BaseSettings):
                 self.longform_every_days = cfg["longform_every_days"]
             if "expected_channel_id" in cfg and not self.expected_youtube_channel_id:
                 self.expected_youtube_channel_id = cfg["expected_channel_id"]
+
+    @property
+    def default_audio_language(self) -> str:
+        return "hi" if self.channel_profile in {"mokshavani", "nexttoppers"} else "en"
 
     @property
     def topic_query_list(self) -> list[str]:

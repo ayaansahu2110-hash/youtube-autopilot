@@ -71,49 +71,85 @@ class DailyLearningLoop:
         ),
     }
 
+    _COMPETITOR_CACHE_HOURS = 48
+
     def __init__(self, settings: Settings, state: StateStore):
         self.settings = settings
         self.state = state
         self.auth = YouTubeAuth(settings)
 
+    def _load_cached(self) -> dict:
+        path = self.settings.learning_file
+        if not path.exists():
+            return {}
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            return data if isinstance(data, dict) else {}
+        except Exception:
+            return {}
+
+    @classmethod
+    def _is_recent(cls, iso_ts: str | None, *, hours: int) -> bool:
+        if not iso_ts:
+            return False
+        try:
+            parsed = datetime.fromisoformat(str(iso_ts).replace("Z", "+00:00"))
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=timezone.utc)
+            return (datetime.now(timezone.utc) - parsed) < timedelta(hours=hours)
+        except Exception:
+            return False
+
     def refresh(self) -> dict:
+        cached = self._load_cached()
         AnalyticsClient(self.settings, self.state).refresh()
+        cached_competitors = list(cached.get("competitors") or [])
+        cache_fresh = self._is_recent(cached.get("competitors_refreshed_at") or cached.get("generated_at"), hours=self._COMPETITOR_CACHE_HOURS)
         report = {
             "generated_at": datetime.now(timezone.utc).isoformat(),
-            "competitors": [],
-            "own_comments": [],
+            "competitors_refreshed_at": cached.get("competitors_refreshed_at") or cached.get("generated_at"),
+            "competitors": cached_competitors if cache_fresh else [],
+            "own_comments": list(cached.get("own_comments") or []),
             "own_analytics": self._own_analytics_snapshot(),
             "own_winners": self._own_winners_snapshot(),
-            "monetization": {},
+            "monetization": dict(cached.get("monetization") or {}),
         }
         if not self.settings.youtube_token_file.exists():
             return self._write(report)
         try:
             credentials = self.auth.credentials(interactive=False)
             youtube = build("youtube", "v3", credentials=credentials)
-            report["competitors"] = self._competitor_snapshot(youtube)
-            report["own_comments"] = self._own_comments(youtube)
-            report["monetization"] = self._monetization_snapshot(youtube, credentials)
+            if not (cache_fresh and cached_competitors):
+                cached_ids = [str(c.get("channel_id")) for c in cached_competitors if isinstance(c, dict) and c.get("channel_id")]
+                refreshed = self._competitor_snapshot(youtube, known_channel_ids=cached_ids)
+                if refreshed:
+                    report["competitors"] = refreshed
+                    report["competitors_refreshed_at"] = report["generated_at"]
+            if not self._is_recent(cached.get("generated_at"), hours=24):
+                report["own_comments"] = self._own_comments(youtube)
+                report["monetization"] = self._monetization_snapshot(youtube, credentials)
         except (HttpError, RuntimeError, FileNotFoundError):
             pass
         return self._write(report)
 
-    def _competitor_snapshot(self, youtube) -> list[dict]:
-        channel_ids: list[str] = []
-        searches = self.PROFILE_COMPETITOR_SEARCHES.get(
-            self.settings.channel_profile, self.SEARCHES
-        )
-        for query in searches:
-            try:
-                data = youtube.search().list(
-                    part="snippet", q=query, type="channel", maxResults=5, order="relevance"
-                ).execute()
-            except HttpError:
-                continue
-            for item in data.get("items", []):
-                cid = item.get("snippet", {}).get("channelId") or item.get("id", {}).get("channelId")
-                if cid and cid not in channel_ids:
-                    channel_ids.append(cid)
+    def _competitor_snapshot(self, youtube, *, known_channel_ids: list[str] | None = None) -> list[dict]:
+        channel_ids: list[str] = [cid for cid in (known_channel_ids or []) if cid]
+        if not channel_ids:
+            searches = self.PROFILE_COMPETITOR_SEARCHES.get(
+                self.settings.channel_profile, self.SEARCHES
+            )
+            # Run at most 1 search query per cold cache (100 units instead of 300-500 units).
+            for query in list(searches)[:1]:
+                try:
+                    data = youtube.search().list(
+                        part="snippet", q=query, type="channel", maxResults=5, order="relevance"
+                    ).execute()
+                except HttpError:
+                    continue
+                for item in data.get("items", []):
+                    cid = item.get("snippet", {}).get("channelId") or item.get("id", {}).get("channelId")
+                    if cid and cid not in channel_ids:
+                        channel_ids.append(cid)
 
         if not channel_ids:
             return []
@@ -167,6 +203,7 @@ class DailyLearningLoop:
                     pass
             output.append(
                 {
+                    "channel_id": str(channel.get("id") or ""),
                     "channel": channel.get("snippet", {}).get("title", ""),
                     "subscribers": subscribers,
                     "channel_views": views,

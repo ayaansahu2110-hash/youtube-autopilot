@@ -671,6 +671,39 @@ def schedule_all() -> None:
     scheduler.start()
 
 
+@app.command("clip-gta")
+def clip_gta(
+    count: int = typer.Option(1, "--count", "-n", help="Number of creator GTA Shorts to cut"),
+    creator: str = typer.Option("all", "--creator", "-c", help="all | speed | techno | darkviper"),
+    url: str | None = typer.Option(None, "--url", help="Optional specific creator YouTube URL to clip"),
+    duration: int = typer.Option(28, "--duration", "-d", help="Target clip length in seconds"),
+    watermark: str = typer.Option("@GTA6Hub", "--watermark", help="Watermark handle overlaid on clip"),
+    upload: bool = typer.Option(False, "--upload/--no-upload", help="Upload to YouTube using gta6hub token"),
+) -> None:
+    """Cut viral gaming creator GTA clips (IShowSpeed, Techno Gamerz, etc.) using ClipForge/FFmpeg for GTA6Hub."""
+    import logging
+
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+    from autopilot.gta_clipper import GTACreatorClipper
+
+    clipper = GTACreatorClipper(watermark=watermark)
+    results = clipper.run_batch(
+        count=count,
+        creator=creator,
+        video_url_override=url,
+        clip_duration_sec=duration,
+        upload=upload,
+    )
+    if not results:
+        console.print("[bold red]GTA creator clipper produced 0 Shorts.[/bold red]")
+        raise typer.Exit(code=1)
+    for idx, r in enumerate(results, start=1):
+        console.print(f"[bold green][{idx}] GTA Clip ({r['engine']}):[/bold green] {r['title']}")
+        console.print(f"  File: {r['file_path']}")
+        if r.get("uploaded_url"):
+            console.print(f"  YouTube URL: {r['uploaded_url']}")
+
+
 @app.command("clip-trio")
 def clip_trio(
     count: int = typer.Option(2, "--count", "-n", help="Number of Trio Shorts to produce"),

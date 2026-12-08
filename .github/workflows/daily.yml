@@ -1,12 +1,8 @@
 name: ByteVexa Autopilot
 
 on:
-  push:
-    branches: [main]
-    paths: [".github/workflows/daily.yml", "src/autopilot/pipeline.py", "src/autopilot/cli.py", "src/autopilot/discovery.py", "src/autopilot/research.py", "src/autopilot/providers/llm.py", "src/autopilot/providers/tts.py", "src/autopilot/editorial.py"]
   schedule:
-    - cron: "30 6 * * *"  # 12:00 Asia/Kolkata (Noon slot)
-    - cron: "30 12 * * *" # 18:00 Asia/Kolkata (Evening slot)
+    - cron: "45 8 * * 1,3,5,0"  # 14:15 Asia/Kolkata (Mon/Wed/Fri/Sun after quota reset)
   workflow_dispatch:
     inputs:
       slot:
@@ -54,6 +50,8 @@ jobs:
       SHORTS_PUBLIC: "true"
       AUTOPILOT_ENV: production
       SCHEDULE_TIMEZONE: Asia/Kolkata
+      SHORTS_PER_DAY: "1"
+      LONGFORM_EVERY_DAYS: "4"
     steps:
       - uses: actions/checkout@v4
 

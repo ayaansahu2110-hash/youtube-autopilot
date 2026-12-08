@@ -2,10 +2,8 @@ name: NextToppers Roast Autopilot (Offline Cloud)
 
 on:
   schedule:
-    # 10:00 AM IST = 04:30 UTC (1 Short)
-    - cron: "30 4 * * *"
-    # 06:00 PM IST = 12:30 UTC (2 Shorts + 4-Day Long Compilation Check)
-    - cron: "30 12 * * *"
+    # Mon/Wed/Fri at 14:45 IST (after 08:00 UTC quota reset) — balanced inside 10k/day quota
+    - cron: "15 9 * * 1,3,5"
   workflow_dispatch:
     inputs:
       count:
@@ -87,16 +85,14 @@ jobs:
         shell: bash
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            COUNT="${{ inputs.count || '2' }}"
+            COUNT="${{ inputs.count || '1' }}"
             python -m autopilot.cli clip-trio --count "$COUNT" --style both --upload
             if [ "${{ inputs.run_long }}" = "true" ]; then
               python -m autopilot.cli compile-trio-long --upload
             fi
-          elif [ "${{ github.event.schedule }}" = "30 4 * * *" ]; then
-            python -m autopilot.cli clip-trio --count 1 --style both --upload
           else
-            python -m autopilot.cli clip-trio --count 2 --style both --upload
-            python -c "from autopilot.next_toppers_clipper import NextToppersTrioPipeline; p = NextToppersTrioPipeline(); p.run_long_compilation_if_due(every_days=4, upload=True)"
+            python -m autopilot.cli clip-trio --count 1 --style both --upload
+            python -c "from autopilot.next_toppers_clipper import NextToppersTrioPipeline; p = NextToppersTrioPipeline(); p.run_long_compilation_if_due(every_days=7, upload=True)"
           fi
 
       - name: Commit updated NextToppers history state

@@ -413,7 +413,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.309102+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.904312+00:00"
     },
     {
       "video_id": "SM2_ai8JuuE",
@@ -493,7 +493,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.302173+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.804250+00:00"
     },
     {
       "video_id": "0UqXZiNdc0A",
@@ -533,7 +533,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.318283+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:21.110518+00:00"
     },
     {
       "video_id": "4J8a1M_LOnY",
@@ -553,7 +553,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.332101+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:21.420026+00:00"
     },
     {
       "video_id": "NpcTI_Budv8",
@@ -573,7 +573,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.322854+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:21.171760+00:00"
     },
     {
       "video_id": "mUs6u5Ur7yg",
@@ -593,7 +593,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.283757+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.980879+00:00"
     },
     {
       "video_id": "WDTWgea0I78",
@@ -633,7 +633,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.297602+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.686262+00:00"
     },
     {
       "video_id": "KVFqKsYLfW0",
@@ -673,7 +673,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.304469+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.824355+00:00"
     },
     {
       "video_id": "Kf6vZN5CHAA",
@@ -793,7 +793,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.320572+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:21.140618+00:00"
     },
     {
       "video_id": "U0fuwALpesI",
@@ -873,7 +873,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.327448+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:21.308066+00:00"
     },
     {
       "video_id": "WE1y-ytiBYs",
@@ -893,7 +893,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.299907+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.772944+00:00"
     },
     {
       "video_id": "DnlI23stQlM",
@@ -903,17 +903,17 @@
       "script_preview": "",
       "created_at": "2026-10-15T14:35:24Z",
       "analytics": {
-        "views": 6.0,
+        "views": 4.0,
         "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 26.0,
-        "averageViewPercentage": 4.8,
+        "averageViewDuration": 34.0,
+        "averageViewPercentage": 6.280000000000001,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.290693+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.724958+00:00"
     },
     {
       "video_id": "TkuF3hCJ3yQ",
@@ -1023,16 +1023,16 @@
       "script_preview": "Ditch the ad-tracking of Duolingo; build a private, self-hosted AI tutor on a $15 computer. Meet Skrongle Mini: a lightweight server that runs on a Raspberry Pi Zero. It treats your entire curriculum as a folder of simple JSON files, which means you can edit lessons locally. Or let an AI generate the material for you. It supports up to eight private accounts with zero external telemetry. All while using less than 30 megabytes of RAM. But be warned: since you host it, you are the sysadmin. You handle your own database migrations and fact-check every AI-generated quiz. It’s not a plug-and-play a",
       "created_at": "2026-11-08T07:20:49.646723+00:00",
       "analytics": {
-        "views": 16.0,
+        "views": 3.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 4.0,
-        "averageViewPercentage": 10.01,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.279029+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.873518+00:00"
     },
     {
       "video_id": "mVAkxYCL1Xs",
@@ -1042,16 +1042,16 @@
       "script_preview": "Your AI coding agent runs dozens of hidden shell commands that never show up in your chat log. Sentient solves this by acting as a local, tamper-evident audit layer. While you only see chat updates, Sentient hooks straight into the Linux kernel using Tetragon to capture every file edit, process, and network event. It parses rules, not another model, to flag dangerous operations like modifications outside your repository, unexpected sudo usage, or shell profile edits. You simply run 'sen serve' to open a local web dashboard, inspect the exact diffs and commands, and review your agent's ground-t",
       "created_at": "2026-11-08T07:58:17.938282+00:00",
       "analytics": {
-        "views": 41.0,
-        "estimatedMinutesWatched": 7.0,
+        "views": 7.0,
+        "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 36.0,
-        "averageViewPercentage": 77.54,
+        "averageViewPercentage": 77.26,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.241988+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.378917+00:00"
     },
     {
       "video_id": "VIxIb88nFE8",
@@ -1080,16 +1080,16 @@
       "script_preview": "Stop SSH-ing into your servers every time you suspect a disk bottleneck. VPSMon is a hosted dashboard that centralizes your fleet health without opening inbound firewall ports. You run a single install command on each Linux machine, and it pushes metrics via outbound HTTPS. I’m looking at the dashboard now—it visualizes CPU, memory, and disk usage across your entire stack. The real value? You set specific thresholds, like a ninety percent disk limit. This is a managed SaaS, so you don't have to build or maintain your own monitoring stack like Prometheus. It’s perfect for freelancers or small t",
       "created_at": "2026-11-08T09:45:20.936951+00:00",
       "analytics": {
-        "views": 36.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 26.06,
-        "likes": 1.0,
+        "views": 22.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 25.28,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.258099+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.749340+00:00"
     },
     {
       "video_id": "btGrCa9GSDY",
@@ -1099,16 +1099,16 @@
       "script_preview": "Most users currently rely on opaque SaaS platforms that process sensitive data in the cloud, risking significant information exposure. By shifting to a local-first architecture, we regain absolute control over our digital privacy and sensitive workflows without relying on external entities. Today, we map out the specific stack required to build your own private AI agents using Ollama and Open WebUI. This guide ensures you understand every layer of the architecture, from local model hosting to creating robust, autonomous agentic interfaces for productivity. The foundation of this setup is Ollam",
       "created_at": "2026-11-08T12:16:48.437896+00:00",
       "analytics": {
-        "views": 40.0,
-        "estimatedMinutesWatched": 18.0,
-        "averageViewDuration": 57.0,
-        "averageViewPercentage": 10.68,
+        "views": 35.0,
+        "estimatedMinutesWatched": 13.0,
+        "averageViewDuration": 45.0,
+        "averageViewPercentage": 8.61,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 2.0
+        "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.246644+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.508560+00:00"
     },
     {
       "video_id": "WE1y-ytiBYs",
@@ -1194,7 +1194,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.311407+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.959806+00:00"
     },
     {
       "video_id": "e2ltwbdZZsI",
@@ -1214,7 +1214,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.306786+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.844426+00:00"
     },
     {
       "video_id": "TyhfJ6HJnYQ",
@@ -1234,7 +1234,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.325146+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:21.245653+00:00"
     },
     {
       "video_id": "tUPTEapaLYw",
@@ -1254,7 +1254,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.329753+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:21.342977+00:00"
     },
     {
       "video_id": "yknAuovRzH8",
@@ -1284,16 +1284,16 @@
       "script_preview": "HubSpot's new Agent Builder democratizes AI deployment, allowing you to drag-and-drop functional agents for your team. But here is the catch: accessibility leads to over-confidence. When moving from a prototype to production, you need a 'Release Contract.' This is a documented set of constraints defining exactly what data the agent can access and which actions it is authorized to trigger. Without these guardrails, your agent can hallucinate, overstep, or leak customer data. Treat your agent like a junior hire. Don't just deploy for speed; document your agent's limitations, stress-test the deci",
       "created_at": "2026-11-09T12:03:41.586176+00:00",
       "analytics": {
-        "views": 24.0,
-        "estimatedMinutesWatched": 4.0,
-        "averageViewDuration": 29.0,
-        "averageViewPercentage": 64.82,
+        "views": 12.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 63.0,
+        "averageViewPercentage": 137.95,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.269724+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.895330+00:00"
     },
     {
       "video_id": "7R_SEuwyUiQ",
@@ -1303,16 +1303,16 @@
       "script_preview": "Stop using AI for fact-finding; a new Stanford study exposes exactly where it breaks. A new Stanford study shows AI is brilliant for synthesis but dangerous for niche data. If you prompt an LLM for obscure facts, it prioritizes fluency over truth—creating 'hallucinations' that sound academic. Workflow shift: Use ChatGPT or Claude strictly to organize broad, well-documented fields into outlines. When you need specific, hard-to-verify data, stop. Switch to Google Scholar or library databases immediately. The AI limitation is simple: models are trained on patterns, not truth. They cannot distingu",
       "created_at": "2026-11-09T12:15:49.882365+00:00",
       "analytics": {
-        "views": 113.0,
-        "estimatedMinutesWatched": 35.0,
-        "averageViewDuration": 58.0,
-        "averageViewPercentage": 96.41,
+        "views": 87.0,
+        "estimatedMinutesWatched": 32.0,
+        "averageViewDuration": 73.0,
+        "averageViewPercentage": 120.7,
         "likes": 4.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.207768+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.144168+00:00"
     },
     {
       "video_id": "5q-fBWIzGS8",
@@ -1322,16 +1322,16 @@
       "script_preview": "Stop scrubbing through hour-long meeting recordings to find that one specific deadline. One UI 9.5 upgrades the Samsung Voice Recorder with local AI, designed to extract data without a cloud round-trip. By hitting the new 'Summarize' button, the model isolates speaker transcripts and generates a bulleted task list in seconds. Crucially, while basic transcriptions remain free, Samsung is gating advanced AI agents behind their Galaxy AI Premium tier. Before you upgrade, confirm your hardware supports on-device processing to keep your private notes offline. It’s an essential shift for project man",
       "created_at": "2026-11-09T22:49:50.401610+00:00",
       "analytics": {
-        "views": 116.0,
-        "estimatedMinutesWatched": 7.0,
-        "averageViewDuration": 11.0,
-        "averageViewPercentage": 24.45,
+        "views": 99.0,
+        "estimatedMinutesWatched": 6.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 26.810000000000002,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.205420+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.915793+00:00"
     },
     {
       "video_id": "PmSkGh8xeLQ",
@@ -1351,7 +1351,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.216819+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.361870+00:00"
     },
     {
       "video_id": "0FecNH-i2eg",
@@ -1370,7 +1370,7 @@
         "shares": 2.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.182630+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:16.686912+00:00"
     },
     {
       "video_id": "914eGdEzFxY",
@@ -1389,7 +1389,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.237415+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.915877+00:00"
     },
     {
       "video_id": "oAziI9Sb_io",
@@ -1408,7 +1408,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.260434+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.557550+00:00"
     },
     {
       "video_id": "iRx6t2_O0Dw",
@@ -1427,7 +1427,7 @@
         "shares": 1.0,
         "subscribersGained": 2.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.184883+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.094063+00:00"
     },
     {
       "video_id": "2psjTFwyamI",
@@ -1446,7 +1446,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.223649+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.478105+00:00"
     },
     {
       "video_id": "24ojEojRXa4",
@@ -1466,7 +1466,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.198511+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.492426+00:00"
     },
     {
       "video_id": "V0NFg4TFWII",
@@ -1486,7 +1486,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.267413+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.661728+00:00"
     },
     {
       "video_id": "Y9XEGZVVgpI",
@@ -1506,7 +1506,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.232843+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.731293+00:00"
     },
     {
       "video_id": "Fe95_7u7JQo",
@@ -1526,7 +1526,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.177345+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:15.754105+00:00"
     },
     {
       "video_id": "yQyoif2Q8Y4",
@@ -1546,7 +1546,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.248911+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.336232+00:00"
     },
     {
       "video_id": "NYOBKri86DQ",
@@ -1566,7 +1566,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.286039+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.179544+00:00"
     },
     {
       "video_id": "ENmhvGYPU_Q",
@@ -1586,7 +1586,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.235135+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.876747+00:00"
     },
     {
       "video_id": "1o2SG9_EZwY",
@@ -1606,7 +1606,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.276708+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.860760+00:00"
     },
     {
       "video_id": "K8qUqcB_41Q",
@@ -1626,7 +1626,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.187195+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.168748+00:00"
     },
     {
       "video_id": "M8Pnl8bdZbU",
@@ -1646,7 +1646,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.288359+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.346810+00:00"
     },
     {
       "video_id": "j4gHgkHY-G0",
@@ -1666,7 +1666,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.239709+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.974364+00:00"
     },
     {
       "video_id": "BiLd3S8Tc8k",
@@ -1686,7 +1686,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.272039+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.698640+00:00"
     },
     {
       "video_id": "d4f5c9j6O9Q",
@@ -1706,7 +1706,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.295305+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.628329+00:00"
     },
     {
       "video_id": "exwg5lgejL8",
@@ -1726,7 +1726,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.194005+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.348689+00:00"
     },
     {
       "video_id": "ieky0ZG0wAs",
@@ -1746,7 +1746,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.292982+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:20.438452+00:00"
     },
     {
       "video_id": "eq4cRfdjla0",
@@ -1765,7 +1765,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.315999+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:21.043730+00:00"
     },
     {
       "video_id": "Q2uzjVkii10",
@@ -1784,7 +1784,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.219095+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.408253+00:00"
     },
     {
       "video_id": "MxWxCYADxfg",
@@ -1803,7 +1803,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.244297+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.047396+00:00"
     },
     {
       "video_id": "6jbCqROgl4k",
@@ -1822,7 +1822,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.281408+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.930445+00:00"
     },
     {
       "video_id": "Wqa3NTKH0zs",
@@ -1841,7 +1841,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.255785+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.465189+00:00"
     },
     {
       "video_id": "16Ij2du26OA",
@@ -1860,7 +1860,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.253511+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.426775+00:00"
     },
     {
       "video_id": "KlCVcUwkkWA",
@@ -1879,7 +1879,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.191754+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.269080+00:00"
     },
     {
       "video_id": "tClmRDETOJ0",
@@ -1898,7 +1898,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.203137+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.566205+00:00"
     },
     {
       "video_id": "iorTfkzBqAU",
@@ -1917,7 +1917,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.221368+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.449885+00:00"
     },
     {
       "video_id": "4128M8odOlw",
@@ -1936,7 +1936,7 @@
         "shares": 1.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.180231+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:16.634218+00:00"
     },
     {
       "video_id": "b3wEUlzOjOA",
@@ -1956,7 +1956,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.214524+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.333917+00:00"
     },
     {
       "video_id": "TJysSLJd3Is",
@@ -1976,7 +1976,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-07T20:01:33.251212+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.379621+00:00"
     },
     {
       "video_id": "np0kNco-ogY",
@@ -1995,7 +1995,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.225914+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.516232+00:00"
     },
     {
       "video_id": "w8z_qw0wISw",
@@ -2014,7 +2014,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.189479+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.196842+00:00"
     },
     {
       "video_id": "Wl-NHAUhLHY",
@@ -2033,7 +2033,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.196255+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.397853+00:00"
     },
     {
       "video_id": "DkjUAIYIK20",
@@ -2052,7 +2052,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.230548+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.662775+00:00"
     },
     {
       "video_id": "LdCD8uVddi0",
@@ -2071,7 +2071,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.200833+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.518415+00:00"
     },
     {
       "video_id": "rvVaJhu2kEM",
@@ -2090,7 +2090,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.228184+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:18.611605+00:00"
     },
     {
       "video_id": "9xlTk6GlB_8",
@@ -2128,7 +2128,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.212271+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.983009+00:00"
     },
     {
       "video_id": "TP1D_16iaVQ",
@@ -2147,7 +2147,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.265141+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.620585+00:00"
     },
     {
       "video_id": "SuHwxWS6698",
@@ -2166,7 +2166,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.210016+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:17.648995+00:00"
     },
     {
       "video_id": "ouLULkL5AqU",
@@ -2185,7 +2185,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.262774+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.591162+00:00"
     },
     {
       "video_id": "7hm5WA4FHro",
@@ -2204,7 +2204,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T20:01:33.274361+00:00"
+      "analytics_updated_at": "2026-12-08T10:00:19.812599+00:00"
     },
     {
       "video_id": "dWewQ09ptHQ",

@@ -2,22 +2,17 @@ name: GTA6Hub Autopilot
 
 on:
   schedule:
-    # 10 uploads per day across 5 cron slots (morning through night IST)
-    # IST = UTC+5:30 | Slots: 7:00, 10:30, 13:00, 16:00, 19:00, 21:00 IST
-    - cron: "30 1 * * *"   # 07:00 IST  — slot A (1 short + 1 long)
-    - cron: "0  5 * * *"   # 10:30 IST  — slot B (2 shorts)
-    - cron: "30 7 * * *"   # 13:00 IST  — slot C (2 shorts)
-    - cron: "30 10 * * *"  # 16:00 IST  — slot D (2 shorts)
-    - cron: "30 13 * * *"  # 19:00 IST  — slot E (1 short + 1 long)
-    - cron: "30 15 * * *"  # 21:00 IST  — slot F (2 shorts — bonus)
+    # Single daily run right after 08:00 UTC (13:30 IST) YouTube API quota reset; publishAt handles peak slots.
+    - cron: "15 8 * * *"   # 13:45 IST daily (Mon/Wed/Fri/Sun = AI Creator Clip; Tue/Thu/Sat = Original GTA 6)
   workflow_dispatch:
     inputs:
       slot:
-        description: "GTA6Hub production slot"
+        description: "GTA6Hub production mode"
         required: false
-        default: "evening"
+        default: "clip"
         type: choice
         options:
+          - clip
           - morning
           - evening
           - all
@@ -66,7 +61,8 @@ jobs:
       SCHEDULE_TIMEZONE: Asia/Kolkata
       # GTA6Hub-specific: daily long-form enabled on every slot with long
       LONGFORM_ENABLED: "true"
-      LONGFORM_EVERY_DAYS: "1"
+      LONGFORM_EVERY_DAYS: "4"
+      SHORTS_PER_DAY: "1"
       LONGFORM_ANCHOR_DATE: "2026-11-19"
 
     steps:
@@ -81,17 +77,16 @@ jobs:
         shell: bash
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "RUN_SLOT=${{ inputs.slot || 'evening' }}" >> "$GITHUB_ENV"
-            echo "MANUAL_COUNT=${{ inputs.count || '2' }}" >> "$GITHUB_ENV"
-          elif [ "${{ github.event.schedule }}" = "30 1 * * *" ]; then
-            echo "RUN_SLOT=morning" >> "$GITHUB_ENV"
-            echo "MANUAL_COUNT=2" >> "$GITHUB_ENV"
-          elif [ "${{ github.event.schedule }}" = "30 13 * * *" ]; then
-            echo "RUN_SLOT=evening" >> "$GITHUB_ENV"
-            echo "MANUAL_COUNT=2" >> "$GITHUB_ENV"
+            echo "RUN_SLOT=${{ inputs.slot || 'clip' }}" >> "$GITHUB_ENV"
+            echo "MANUAL_COUNT=${{ inputs.count || '1' }}" >> "$GITHUB_ENV"
           else
-            echo "RUN_SLOT=morning" >> "$GITHUB_ENV"
-            echo "MANUAL_COUNT=2" >> "$GITHUB_ENV"
+            dow="$(date -u +%u)"
+            if [ "$dow" = "1" ] || [ "$dow" = "3" ] || [ "$dow" = "5" ] || [ "$dow" = "7" ]; then
+              echo "RUN_SLOT=clip" >> "$GITHUB_ENV"
+            else
+              echo "RUN_SLOT=evening" >> "$GITHUB_ENV"
+            fi
+            echo "MANUAL_COUNT=1" >> "$GITHUB_ENV"
           fi
 
       - name: Preflight secrets
@@ -167,6 +162,12 @@ jobs:
               [ "$code" -eq 0 ] && break
               [ "$attempt" -lt 3 ] && sleep 20
             done
+          elif [ "$SLOT" = "clip" ]; then
+            echo "=== Running GTA Creator AI Clipper (ClipForge/FFmpeg) count=$COUNT ==="
+            python -m autopilot.cli clip-gta --count "$COUNT" --creator all --upload || {
+              echo "Clip mode unavailable in runner environment; falling back to GTA6 original Short."
+              python -m autopilot.cli daily --live --slot morning
+            }
           elif [ "$SLOT" = "boost" ]; then
             # Boost mode: produce 5 shorts back-to-back
             echo "=== BOOST MODE: 5 shorts ==="
@@ -208,7 +209,7 @@ jobs:
         run: |
           git config user.name "gta6hub-autopilot-bot"
           git config user.email "gta6hub-autopilot-bot@users.noreply.github.com"
-          git add state/gta6hub/history.json state/gta6hub/learning.json 2>/dev/null || true
+          git add state/gta6hub/history.json state/gta6hub/learning.json state/gta6hub/clip_history.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "chore: update GTA6Hub history [skip ci]"
             git pull --rebase origin main

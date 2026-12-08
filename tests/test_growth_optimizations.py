@@ -61,6 +61,8 @@ def test_youtube_uploader_schedules_public_uploads_with_publish_at(tmp_path: Pat
     body = service.videos.return_value.insert.call_args.kwargs["body"]
     assert body["status"]["privacyStatus"] == "private"
     assert "publishAt" in body["status"]
+    assert body["snippet"]["defaultLanguage"] == "en"
+    assert body["snippet"]["defaultAudioLanguage"] == "en"
 
 
 def test_pipeline_seo_slug_chapters_and_watch_next(tmp_path: Path) -> None:
@@ -212,6 +214,7 @@ def test_force_ssl_compat_and_captions_comments_branding(tmp_path: Path) -> None
         enable_uploads=True,
         upload_privacy_status="public",
         allow_public_uploads=True,
+        upload_captions_for_shorts=True,
     )
     uploader_full = YouTubeUploader(full_settings)
     assert FORCE_SSL_SCOPE in YOUTUBE_SCOPES
@@ -262,3 +265,70 @@ def test_force_ssl_compat_and_captions_comments_branding(tmp_path: Path) -> None
         assert uploader_full.upload_subscribe_watermark(wm_png) is True
         wm_kwargs = service.watermarks.return_value.set.call_args.kwargs
         assert "body" in wm_kwargs and "invideoBranding" not in wm_kwargs
+
+
+def test_daily_learning_loop_uses_48h_cache_without_search_quota(tmp_path: Path) -> None:
+    import json
+    from autopilot.learning import DailyLearningLoop
+
+    token = tmp_path / "tok.json"
+    token.write_text('{"token":"a","refresh_token":"r"}', encoding="utf-8")
+    learn_file = tmp_path / "learning.json"
+    learn_file.write_text(
+        json.dumps(
+            {
+                "generated_at": datetime.now(timezone.utc).isoformat(),
+                "competitors_refreshed_at": datetime.now(timezone.utc).isoformat(),
+                "competitors": [{"channel_id": "UC123", "channel": "TopRef", "high_performing_recent_videos": []}],
+                "own_comments": [],
+                "monetization": {"subscribers": 10},
+            }
+        ),
+        encoding="utf-8",
+    )
+    settings = Settings(
+        channel_profile="gta6hub",
+        learning_file=learn_file,
+        state_file=tmp_path / "hist.json",
+        youtube_token_file=token,
+    )
+    loop = DailyLearningLoop(settings, StateStore(settings.state_file))
+    yt_mock = MagicMock()
+    with patch("autopilot.learning.build", return_value=yt_mock), patch.object(
+        loop.auth, "credentials", return_value=MagicMock()
+    ), patch("autopilot.learning.AnalyticsClient.refresh"):
+        report = loop.refresh()
+    assert len(report["competitors"]) == 1
+    yt_mock.search.return_value.list.assert_not_called()
+
+
+def test_gta_clipper_uses_clipflow_and_slugged_upload(tmp_path: Path, monkeypatch) -> None:
+    from autopilot.gta_clipper import GTACreatorClipper
+
+    monkeypatch.chdir(tmp_path)
+    src_mp4 = tmp_path / "source.mp4"
+    src_mp4.write_bytes(b"source-video-bytes" * 2000)
+    rendered_mp4 = tmp_path / "clipped.mp4"
+    rendered_mp4.write_bytes(b"rendered-clip-bytes" * 2000)
+
+    clipper = GTACreatorClipper()
+    clipper.clipflow = MagicMock()
+    clipper.clipflow.is_available.return_value = True
+    clipper.clipflow.clip_video.return_value = {
+        "outputs": [{"filePath": str(rendered_mp4), "title": "Techno Gamerz Insane GTA Clutch", "transcript": "Watch this clutch!"}]
+    }
+
+    with patch.object(clipper, "_download_peak_section", return_value=None), patch.object(
+        clipper._io_helper, "_download_to_cache", return_value=src_mp4
+    ), patch(
+        "autopilot.gta_clipper._fetch_heatmap_peaks", return_value=[(12.0, 40.0)]
+    ), patch.object(clipper, "_extract_peak_window", return_value=(src_mp4, 0)), patch(
+        "autopilot.gta_clipper.NextToppersTrioPipeline._probe_duration_sec", return_value=45.0
+    ):
+        out = clipper.run_batch(count=1, creator="techno", video_url_override="https://www.youtube.com/watch?v=oGzY5wIbEvA", upload=False)
+
+    assert len(out) == 1
+    assert out[0]["engine"] == "clipforge"
+    assert Path(out[0]["file_path"]).name.endswith(".mp4")
+    assert "techno-gamerz-insane-gta-clutch" in Path(out[0]["file_path"]).name
+    clipper.clipflow.clip_video.assert_called_once()
