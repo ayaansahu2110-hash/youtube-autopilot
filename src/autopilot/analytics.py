@@ -14,9 +14,21 @@ class AnalyticsClient:
         self.state = state
         self.auth = YouTubeAuth(settings)
 
-    def refresh(self) -> int:
-        video_ids = set(self.state.video_ids(limit=100))
-        if not video_ids or not self.settings.youtube_token_file.exists():
+    def refresh(self, *, sync_limit: int = 50) -> int:
+        if not self.settings.youtube_token_file.exists():
+            return 0
+        from autopilot.youtube import YouTubeUploader
+
+        # Ensure channel's live uploads are present in StateStore before matching Analytics rows.
+        try:
+            uploads = YouTubeUploader(self.settings).recent_uploads(limit=sync_limit)
+            if uploads:
+                self.state.sync_recent_uploads(uploads)
+        except Exception:
+            pass
+
+        video_ids = set(self.state.video_ids(limit=150))
+        if not video_ids:
             return 0
         try:
             service = build("youtubeAnalytics", "v2", credentials=self.auth.credentials(interactive=False))

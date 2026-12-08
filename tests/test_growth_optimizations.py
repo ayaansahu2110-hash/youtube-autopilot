@@ -332,3 +332,42 @@ def test_gta_clipper_uses_clipflow_and_slugged_upload(tmp_path: Path, monkeypatc
     assert Path(out[0]["file_path"]).name.endswith(".mp4")
     assert "techno-gamerz-insane-gta-clutch" in Path(out[0]["file_path"]).name
     clipper.clipflow.clip_video.assert_called_once()
+
+
+def test_organic_growth_bot_syncs_monetization_and_writes_sequels(tmp_path: Path) -> None:
+    from autopilot.growth_bot import OrganicGrowthBot
+
+    state_file = tmp_path / "hist.json"
+    learn_file = tmp_path / "learn.json"
+    state = StateStore(state_file)
+    state.data["videos"] = [
+        {
+            "video_id": "win1",
+            "title": "The Boiling Ice Paradox",
+            "format": "short",
+            "created_at": "2026-12-01T10:00:00+00:00",
+            "analytics": {"views": 1180, "averageViewPercentage": 84.0, "likes": 30, "comments": 5, "shares": 2},
+        },
+        {
+            "video_id": "long1",
+            "title": "Deep Physics Paradoxes",
+            "format": "long",
+            "created_at": "2026-12-01T10:00:00+00:00",
+            "analytics": {"views": 250, "averageViewPercentage": 45.0},
+        },
+    ]
+    state.save()
+
+    settings = Settings(
+        channel_profile="curioaxiom",
+        state_file=state_file,
+        learning_file=learn_file,
+        youtube_token_file=tmp_path / "missing_token.json",
+    )
+    with patch("autopilot.growth_bot.DailyLearningLoop.refresh", return_value={"monetization": {"subscribers": 20, "estimated_long_watch_hours_365d": 12.5, "estimated_shorts_views_90d": 19000}}):
+        summary = OrganicGrowthBot(settings).analyze_and_boost(optimize_stalled=False)
+
+    assert summary["top_winner_views"] == 1180
+    assert summary["est_long_watch_hours_365d"] == 12.5
+    assert summary["sequel_topics"]
+    assert learn_file.exists()

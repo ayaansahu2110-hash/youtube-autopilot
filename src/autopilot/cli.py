@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 import shutil
 import sys
@@ -224,6 +225,43 @@ def _build_subscribe_watermark_png(output_path: Path) -> Path:
     draw.text((20, 62), "SUBSCRIBE", font=font, fill=(255, 255, 255, 255))
     img.save(output_path, format="PNG")
     return output_path
+
+
+@app.command("growth-boost")
+def growth_boost(
+    profile: str = typer.Option("all", "--profile", "-p", help="Comma-separated channel profiles or 'all'"),
+    optimize_stalled: bool = typer.Option(True, "--optimize-stalled/--audit-only", help="Upgrade SEO & Watch-Next funnels on stalled (<15v, >72h) videos"),
+    max_updates: int = typer.Option(3, "--max-updates", help="Max stalled videos to update per channel"),
+) -> None:
+    """Sync live analytics/retention, map YPP watch-hour progress, and run legal organic Watch-Next SEO boost."""
+    from autopilot.growth_bot import OrganicGrowthBot
+
+    targets = ALL_CHANNELS
+    if profile.strip().lower() != "all":
+        wanted = {x.strip().lower() for x in profile.split(",") if x.strip()}
+        targets = [c for c in ALL_CHANNELS if c[0] in wanted]
+
+    summaries: list[dict] = []
+    for prof, name, expected_id, token_path in targets:
+        s = Settings(
+            channel_profile=prof,
+            channel_display_name=name,
+            expected_youtube_channel_id=expected_id,
+            youtube_token_file=token_path,
+        )
+        res = OrganicGrowthBot(s).analyze_and_boost(
+            optimize_stalled=optimize_stalled,
+            max_stalled_updates=max_updates,
+        )
+        summaries.append(res)
+        console.print(
+            f"[bold green]✓ {name}[/bold green] ({prof}): subs={res['subscribers']} | "
+            f"wh_365d={res['est_long_watch_hours_365d']}h | shorts_90d={res['est_shorts_views_90d']} | "
+            f"avg_short_ret={res['avg_short_retention_pct']}% | stalled_upgraded={res['stalled_videos_upgraded']}"
+        )
+    out = Path("artifacts/growth_report.json")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(summaries, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
 @app.command("optimize-channels")

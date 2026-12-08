@@ -100,20 +100,20 @@ class DailyLearningLoop:
         except Exception:
             return False
 
-    def refresh(self) -> dict:
+    def refresh(self, *, force_analytics: bool = False) -> dict:
         cached = self._load_cached()
         AnalyticsClient(self.settings, self.state).refresh()
-        cached_competitors = list(cached.get("competitors") or [])
-        cache_fresh = self._is_recent(cached.get("competitors_refreshed_at") or cached.get("generated_at"), hours=self._COMPETITOR_CACHE_HOURS)
         report = {
             "generated_at": datetime.now(timezone.utc).isoformat(),
             "competitors_refreshed_at": cached.get("competitors_refreshed_at") or cached.get("generated_at"),
-            "competitors": cached_competitors if cache_fresh else [],
+            "competitors": list(cached.get("competitors") or []) if self._is_recent(cached.get("competitors_refreshed_at") or cached.get("generated_at"), hours=self._COMPETITOR_CACHE_HOURS) else [],
             "own_comments": list(cached.get("own_comments") or []),
             "own_analytics": self._own_analytics_snapshot(),
             "own_winners": self._own_winners_snapshot(),
             "monetization": dict(cached.get("monetization") or {}),
         }
+        cache_fresh = bool(report["competitors"])
+        cached_competitors = list(cached.get("competitors") or [])
         if not self.settings.youtube_token_file.exists():
             return self._write(report)
         try:
@@ -125,7 +125,7 @@ class DailyLearningLoop:
                 if refreshed:
                     report["competitors"] = refreshed
                     report["competitors_refreshed_at"] = report["generated_at"]
-            if not self._is_recent(cached.get("generated_at"), hours=24):
+            if force_analytics or not self._is_recent(cached.get("generated_at"), hours=24):
                 report["own_comments"] = self._own_comments(youtube)
                 report["monetization"] = self._monetization_snapshot(youtube, credentials)
         except (HttpError, RuntimeError, FileNotFoundError):
@@ -283,6 +283,7 @@ class DailyLearningLoop:
                 endDate=end.isoformat(),
                 metrics="estimatedMinutesWatched",
                 dimensions="video",
+                sort="-estimatedMinutesWatched",
                 maxResults=200,
             ).execute()
             headers = [item["name"] for item in long_report.get("columnHeaders", [])]
@@ -300,6 +301,7 @@ class DailyLearningLoop:
                 endDate=end.isoformat(),
                 metrics="views",
                 dimensions="video",
+                sort="-views",
                 maxResults=200,
             ).execute()
             headers = [item["name"] for item in short_report.get("columnHeaders", [])]
@@ -486,6 +488,9 @@ def learning_context(settings: Settings, max_chars: int = 9000) -> str:
         )
         for item in winners:
             lines.append(f"- {item.get('title', '')} ({item.get('format', 'unknown')}): {json.dumps(item.get('metrics', {}), ensure_ascii=False)}")
+    sequels = data.get("sequel_topics", [])[:3]
+    if sequels:
+        lines.append("Recommended high-converting sequel angles: " + " | ".join(sequels))
     recent_analytics = analytics[-10:]
     if recent_analytics:
         lines.append(f"{settings.channel_display_name} recent performance:")
