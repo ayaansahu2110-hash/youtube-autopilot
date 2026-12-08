@@ -23,7 +23,10 @@ import tempfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-import cv2
+try:
+    import cv2
+except ImportError:  # Allow headless test/CI environments without OpenCV installed
+    cv2 = None  # type: ignore[assignment]
 import requests
 
 from autopilot.config import Settings
@@ -298,6 +301,8 @@ def find_best_face_window(
     preferred_peaks: list[tuple[float, float]] | None = None,
 ) -> tuple[int, int, float, float]:
     """Pick the funniest/most-replayed window where teacher's face is clearly visible on screen."""
+    if cv2 is None:
+        return 0, int(target_sec * 1000), 0.5, 0.5
     cap = cv2.VideoCapture(str(video_path))
     if not cap.isOpened():
         return 0, int(target_sec * 1000), 0.0, 0.5
