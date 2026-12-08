@@ -18,8 +18,6 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-import cv2
-
 from autopilot.config import PROFILE_CONFIGS, Settings
 from autopilot.models import VideoPlan
 from autopilot.next_toppers_clipper import (
