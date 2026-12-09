@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-07T16:41:00.884816+00:00",
+  "generated_at": "2026-12-09T11:56:02.399216+00:00",
+  "competitors_refreshed_at": "2026-12-07T16:41:00.884816+00:00",
   "competitors": [
     {
       "channel": "GTA 6 Hidden Details",
@@ -271,156 +272,27 @@
       ]
     }
   ],
-  "own_comments": [],
+  "own_comments": [
+    {
+      "video_id": "3M9ctFT2ZRQ",
+      "text": "Rockstar: we didn’t add that",
+      "likes": 0
+    },
+    {
+      "video_id": "yIoVX7naVpg",
+      "text": "They both use the same engine",
+      "likes": 0
+    }
+  ],
   "own_analytics": [
-    {
-      "title": "GTA 6: HIDDEN Florida Landmarks You Missed! 🤯",
-      "format": "short",
-      "metrics": {
-        "views": 440.0,
-        "estimatedMinutesWatched": 68.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 38.56,
-        "likes": 6.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "GTA 6: How to ESCAPE the Secret SAW Trap! (Hidden Sniper Location)",
-      "format": "short",
-      "metrics": {
-        "views": 630.0,
-        "estimatedMinutesWatched": 113.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 32.91,
-        "likes": 16.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "GTA 6 Hidden Controls Rockstar NEVER Showed You!",
-      "format": "short",
-      "metrics": {
-        "views": 987.0,
-        "estimatedMinutesWatched": 366.0,
-        "averageViewDuration": 34.0,
-        "averageViewPercentage": 68.54,
-        "likes": 14.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "GTA 6 - The Silent $100,000 Diamond Heist Rockstar Didn't Tell You About",
-      "format": "short",
-      "metrics": {
-        "views": 965.0,
-        "estimatedMinutesWatched": 267.0,
-        "averageViewDuration": 30.0,
-        "averageViewPercentage": 62.029999999999994,
-        "likes": 17.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "GTA 6: You MISSED This Secret 'Paired' Tattoo! 😱",
-      "format": "short",
-      "metrics": {
-        "views": 510.0,
-        "estimatedMinutesWatched": 72.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 40.25,
-        "likes": 5.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "GTA 6: Secret Carrier Warehouse Loot Location You Missed!",
-      "format": "short",
-      "metrics": {
-        "views": 205.0,
-        "estimatedMinutesWatched": 22.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 43.73,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "GTA 6: The MANHUNT Easter Egg You Missed! (Hidden Location)",
-      "format": "short",
-      "metrics": {
-        "views": 1008.0,
-        "estimatedMinutesWatched": 131.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 35.65,
-        "likes": 16.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "GTA 6 Is Actually A COZY Game?! (You Missed This)",
-      "format": "short",
-      "metrics": {
-        "views": 100.0,
-        "estimatedMinutesWatched": 14.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 36.58,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "GTA 6: How To Clear The ENTIRE Map In Minutes!",
-      "format": "short",
-      "metrics": {
-        "views": 610.0,
-        "estimatedMinutesWatched": 94.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 45.5,
-        "likes": 10.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "GTA 6: How To Unlock The BEST Secret Outfits Instantly!",
-      "format": "short",
-      "metrics": {
-        "views": 797.0,
-        "estimatedMinutesWatched": 132.0,
-        "averageViewDuration": 17.0,
-        "averageViewPercentage": 33.59,
-        "likes": 12.0,
-        "comments": 2.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "GTA 6 - How To Find All 20+ Secret Vehicles in North Vice City!",
       "format": "short",
       "metrics": {
-        "views": 1000.0,
+        "views": 1001.0,
         "estimatedMinutesWatched": 119.0,
         "averageViewDuration": 11.0,
-        "averageViewPercentage": 35.84,
+        "averageViewPercentage": 35.82,
         "likes": 11.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -445,10 +317,10 @@
       "title": "GTA 6: 3 HIDDEN Controls You Wish You Knew Sooner!",
       "format": "short",
       "metrics": {
-        "views": 565.0,
-        "estimatedMinutesWatched": 85.0,
+        "views": 610.0,
+        "estimatedMinutesWatched": 90.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 41.84,
+        "averageViewPercentage": 41.05,
         "likes": 9.0,
         "comments": 2.0,
         "shares": 0.0,
@@ -459,10 +331,10 @@
       "title": "GTA 6: How To Unlock The SECRET Tenebrae Lux Ending (Location Guide)",
       "format": "short",
       "metrics": {
-        "views": 159.0,
-        "estimatedMinutesWatched": 17.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 54.04,
+        "views": 199.0,
+        "estimatedMinutesWatched": 22.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 46.09,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -473,10 +345,10 @@
       "title": "GTA 6: 3 HIDDEN Basketball Courts You MISSED! 🏀",
       "format": "short",
       "metrics": {
-        "views": 528.0,
-        "estimatedMinutesWatched": 97.0,
+        "views": 593.0,
+        "estimatedMinutesWatched": 110.0,
         "averageViewDuration": 19.0,
-        "averageViewPercentage": 45.77,
+        "averageViewPercentage": 46.08,
         "likes": 5.0,
         "comments": 1.0,
         "shares": 1.0,
@@ -487,10 +359,10 @@
       "title": "GTA 6: Rockstar Just CHANGED How Characters Move! 😱",
       "format": "short",
       "metrics": {
-        "views": 74.0,
-        "estimatedMinutesWatched": 7.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 34.46,
+        "views": 98.0,
+        "estimatedMinutesWatched": 9.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 32.69,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -501,25 +373,25 @@
       "title": "GTA 6: HIDDEN Bonnie & Clyde Weapons LOCATED! (Unique Loot)",
       "format": "short",
       "metrics": {
-        "views": 567.0,
-        "estimatedMinutesWatched": 74.0,
-        "averageViewDuration": 17.0,
-        "averageViewPercentage": 47.31,
-        "likes": 11.0,
-        "comments": 0.0,
-        "shares": 2.0,
-        "subscribersGained": 0.0
+        "views": 959.0,
+        "estimatedMinutesWatched": 214.0,
+        "averageViewDuration": 28.0,
+        "averageViewPercentage": 77.55,
+        "likes": 19.0,
+        "comments": 1.0,
+        "shares": 4.0,
+        "subscribersGained": 1.0
       }
     },
     {
       "title": "10 HIDDEN GTA 6 Controls Rockstar Hopes You Never Find! 😱",
       "format": "short",
       "metrics": {
-        "views": 78.0,
-        "estimatedMinutesWatched": 6.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 32.95,
-        "likes": 2.0,
+        "views": 409.0,
+        "estimatedMinutesWatched": 34.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 28.23,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -529,11 +401,11 @@
       "title": "GTA 6: How To DISAPPEAR From The Police Instantly",
       "format": "short",
       "metrics": {
-        "views": 170.0,
-        "estimatedMinutesWatched": 14.0,
-        "averageViewDuration": 11.0,
-        "averageViewPercentage": 28.34,
-        "likes": 3.0,
+        "views": 280.0,
+        "estimatedMinutesWatched": 28.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 30.95,
+        "likes": 5.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -543,12 +415,152 @@
       "title": "GTA 6: The Secret NPC That Knows He's In A Simulation! 🤯",
       "format": "short",
       "metrics": {
-        "views": 478.0,
-        "estimatedMinutesWatched": 49.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 35.67,
-        "likes": 8.0,
+        "views": 717.0,
+        "estimatedMinutesWatched": 84.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 38.05,
+        "likes": 12.0,
         "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "GTA 6: The Secret 3rd Protagonist Rockstar SCRAPPED",
+      "format": "short",
+      "metrics": {
+        "views": 335.0,
+        "estimatedMinutesWatched": 21.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 25.81,
+        "likes": 4.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "HOW TO UNLOCK Tommy Vercetti's Shirt in GTA 6! (Secret Location)",
+      "format": "short",
+      "metrics": {
+        "views": 484.0,
+        "estimatedMinutesWatched": 58.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 40.04,
+        "likes": 11.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "5 CREEPIEST GTA 6 SECRETS You Can Find RIGHT NOW!",
+      "format": "short",
+      "metrics": {
+        "views": 736.0,
+        "estimatedMinutesWatched": 119.0,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 39.93,
+        "likes": 9.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "GTA 6: ALL 9 Gym Locations & Membership Guide (Hidden Rewards!)",
+      "format": "short",
+      "metrics": {
+        "views": 362.0,
+        "estimatedMinutesWatched": 52.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 41.2,
+        "likes": 6.0,
+        "comments": 0.0,
+        "shares": 1.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "GTA 6: Rockstar JUST Confirmed The RDR2 Connection!",
+      "format": "short",
+      "metrics": {
+        "views": 1060.0,
+        "estimatedMinutesWatched": 244.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 49.14,
+        "likes": 36.0,
+        "comments": 1.0,
+        "shares": 1.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "GTA 6: $14,000 + LEGENDARY WEAPON Location (Find This FAST!)",
+      "format": "short",
+      "metrics": {
+        "views": 543.0,
+        "estimatedMinutesWatched": 66.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 34.73,
+        "likes": 7.0,
+        "comments": 0.0,
+        "shares": 1.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "GTA 6: The Secret Frampton Island Bunker Code REVEALED!",
+      "format": "short",
+      "metrics": {
+        "views": 474.0,
+        "estimatedMinutesWatched": 58.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 41.35,
+        "likes": 8.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "GTA 6 Map SHOCK: It’s Actually Real-Life Miami!",
+      "format": "short",
+      "metrics": {
+        "views": 26.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 37.42,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "12 GTA 6 Secrets Rockstar NEVER Told You!",
+      "format": "short",
+      "metrics": {
+        "views": 80.0,
+        "estimatedMinutesWatched": 8.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 36.19,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "How to UNLOCK Lucia’s SECRET Makeup in GTA 6 (Fast Guide)",
+      "format": "short",
+      "metrics": {
+        "views": 114.0,
+        "estimatedMinutesWatched": 10.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 45.2,
+        "likes": 1.0,
+        "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
@@ -566,6 +578,20 @@
         "likes": 18.0,
         "comments": 1.0,
         "shares": 1.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "GTA 6: HIDDEN Bonnie & Clyde Weapons LOCATED! (Unique Loot)",
+      "format": "short",
+      "metrics": {
+        "views": 959.0,
+        "estimatedMinutesWatched": 214.0,
+        "averageViewDuration": 28.0,
+        "averageViewPercentage": 77.55,
+        "likes": 19.0,
+        "comments": 1.0,
+        "shares": 4.0,
         "subscribersGained": 1.0
       }
     },
@@ -598,42 +624,28 @@
       }
     },
     {
-      "title": "GTA 6 - Secret Retro Vice City Portal Found! (Tommy Vercetti Secret)",
+      "title": "GTA 6: Rockstar JUST Confirmed The RDR2 Connection!",
       "format": "short",
       "metrics": {
-        "views": 954.0,
-        "estimatedMinutesWatched": 282.0,
-        "averageViewDuration": 32.0,
-        "averageViewPercentage": 65.51,
-        "likes": 17.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "GTA 6 - The Silent $100,000 Diamond Heist Rockstar Didn't Tell You About",
-      "format": "short",
-      "metrics": {
-        "views": 965.0,
-        "estimatedMinutesWatched": 267.0,
-        "averageViewDuration": 30.0,
-        "averageViewPercentage": 62.029999999999994,
-        "likes": 17.0,
-        "comments": 0.0,
-        "shares": 0.0,
+        "views": 1060.0,
+        "estimatedMinutesWatched": 244.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 49.14,
+        "likes": 36.0,
+        "comments": 1.0,
+        "shares": 1.0,
         "subscribersGained": 0.0
       }
     }
   ],
   "monetization": {
-    "subscribers": 21,
+    "subscribers": 22,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": null,
+    "estimated_long_watch_hours_365d": 0.27,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": null,
+    "estimated_shorts_views_90d": 28443.0,
     "shorts_view_target": 10000000,
-    "bottleneck": "unknown",
+    "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
   }
 }
