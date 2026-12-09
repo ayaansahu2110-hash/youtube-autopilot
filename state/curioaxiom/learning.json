@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:02:48.978310+00:00",
+  "generated_at": "2026-12-09T23:35:50.856374+00:00",
   "competitors_refreshed_at": "2026-12-08T10:11:57.684901+00:00",
   "competitors": [
     {
@@ -253,48 +253,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Why the Moon Pulls Earth's Oceans",
-      "format": "short",
-      "metrics": {
-        "views": 121.0,
-        "estimatedMinutesWatched": 23.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 40.19,
-        "likes": 3.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Rivers Must Meander",
-      "format": "short",
-      "metrics": {
-        "views": 147.0,
-        "estimatedMinutesWatched": 17.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 25.21,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Leaves Change Color: The Hidden Chemistry",
-      "format": "long",
-      "metrics": {
-        "views": 5.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 2.89,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why Rivers Wander",
       "format": "short",
       "metrics": {
@@ -410,7 +368,7 @@
       "title": "Why Tsunamis Travel at the Speed of Jet Airplanes",
       "format": "long",
       "metrics": {
-        "views": 3.0,
+        "views": 4.0,
         "estimatedMinutesWatched": 3.0,
         "averageViewDuration": 63.0,
         "averageViewPercentage": 13.08,
@@ -522,7 +480,7 @@
       "title": "NASA's Ohalo III: Farming on Mars",
       "format": "short",
       "metrics": {
-        "views": 30.0,
+        "views": 35.0,
         "estimatedMinutesWatched": 10.0,
         "averageViewDuration": 40.0,
         "averageViewPercentage": 71.59,
@@ -531,9 +489,65 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "The Boiling Ice Paradox",
+      "format": "short",
+      "metrics": {
+        "views": 1180.0,
+        "estimatedMinutesWatched": 222.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 51.22,
+        "likes": 13.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why Sound Travels Faster Underwater",
+      "format": "short",
+      "metrics": {
+        "views": 322.0,
+        "estimatedMinutesWatched": 67.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 28.09,
+        "likes": 5.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Glass is Invisible to Light But Traps Heat",
+      "format": "long",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 4.0,
+        "averageViewPercentage": 0.98,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "own_winners": [
+    {
+      "title": "The Boiling Ice Paradox",
+      "format": "short",
+      "metrics": {
+        "views": 1180.0,
+        "estimatedMinutesWatched": 222.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 51.22,
+        "likes": 13.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
     {
       "title": "Why Underground Coal Fires Never Die",
       "format": "short",
@@ -543,6 +557,20 @@
         "averageViewDuration": 21.0,
         "averageViewPercentage": 59.160000000000004,
         "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Sound Travels Faster Underwater",
+      "format": "short",
+      "metrics": {
+        "views": 322.0,
+        "estimatedMinutesWatched": 67.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 28.09,
+        "likes": 5.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -575,44 +603,16 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
-    },
-    {
-      "title": "Why Rivers Wander",
-      "format": "short",
-      "metrics": {
-        "views": 227.0,
-        "estimatedMinutesWatched": 27.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 27.58,
-        "likes": 5.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Rivers Must Meander",
-      "format": "short",
-      "metrics": {
-        "views": 147.0,
-        "estimatedMinutesWatched": 17.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 25.21,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
     }
   ],
   "monetization": {
-    "subscribers": 20,
+    "subscribers": 21,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": null,
+    "estimated_long_watch_hours_365d": 11.93,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": null,
+    "estimated_shorts_views_90d": 13904.0,
     "shorts_view_target": 10000000,
-    "bottleneck": "unknown",
+    "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
   }
 }

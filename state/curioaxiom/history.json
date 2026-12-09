@@ -18,7 +18,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.920336+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.800952+00:00"
     },
     {
       "video_id": "_sd7bLRor_o",
@@ -38,7 +38,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.964818+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.837136+00:00"
     },
     {
       "video_id": "yPUU3tQ6MTU",
@@ -76,7 +76,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.918601+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.799401+00:00"
     },
     {
       "video_id": "EeviDSBWxZ8",
@@ -95,7 +95,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.942575+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.817688+00:00"
     },
     {
       "video_id": "VwzE41erxjY",
@@ -114,7 +114,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.961420+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.832606+00:00"
     },
     {
       "video_id": "N1fheI9ReKQ",
@@ -134,7 +134,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.923717+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.804038+00:00"
     },
     {
       "video_id": "tXzKJN-Sxds",
@@ -153,7 +153,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.969871+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.844613+00:00"
     },
     {
       "video_id": "gXh8hCzY7Vg",
@@ -163,17 +163,17 @@
       "script_preview": "",
       "created_at": "2026-09-14T13:07:52Z",
       "analytics": {
-        "views": 0.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 19.42,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-11-15T06:35:32.419654+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.841645+00:00"
     },
     {
       "video_id": "rOXhektjpHg",
@@ -193,7 +193,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.976612+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.854847+00:00"
     },
     {
       "video_id": "bT9UdwBKLks",
@@ -213,7 +213,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.968201+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.840148+00:00"
     },
     {
       "video_id": "wDtG3Hpjs6s",
@@ -233,7 +233,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.973219+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.849192+00:00"
     },
     {
       "video_id": "RurypNkFZeY",
@@ -253,7 +253,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.954539+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.826661+00:00"
     },
     {
       "video_id": "EiZc33RD3Rg",
@@ -273,7 +273,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.944351+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.819218+00:00"
     },
     {
       "video_id": "5R3YR8lO-hQ",
@@ -311,7 +311,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.974902+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.853290+00:00"
     },
     {
       "video_id": "BaavNS7Uw_4",
@@ -349,7 +349,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.958003+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.829640+00:00"
     },
     {
       "video_id": "Op35DrqSUHg",
@@ -368,7 +368,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.952862+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.825144+00:00"
     },
     {
       "video_id": "G-LNKStFd7U",
@@ -387,7 +387,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.947834+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.822181+00:00"
     },
     {
       "video_id": "6yh1NsZCPsQ",
@@ -406,7 +406,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.940899+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.816195+00:00"
     },
     {
       "video_id": "--3apYN5otg",
@@ -416,16 +416,16 @@
       "script_preview": "Why do some aircraft leave behind a fleeting trace, while others carve lasting ribbons across the sky? It isn't a change in fuel or mechanical intent. It is a transformation of water. At cruising altitude, hot, moist engine exhaust meets frigid air, forcing vapor to instantly condense and freeze into microscopic ice crystals. In dry air, these crystals sublimate—turning directly back into gas in seconds. But, if the upper atmosphere is near saturation, the crystals persist. High-altitude winds then catch this ice, drawing the narrow streak into wide, wispy cirrus clouds. The trail is not smoke",
       "created_at": "2026-09-24T12:13:56.717052+00:00",
       "analytics": {
-        "views": 3.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 45.0,
-        "averageViewPercentage": 93.27,
+        "views": 2.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 48.0,
+        "averageViewPercentage": 99.59,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.912850+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.797818+00:00"
     },
     {
       "video_id": "HjLB3AwxGSk",
@@ -444,7 +444,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.916795+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.796221+00:00"
     },
     {
       "video_id": "_FozGQGjT74",
@@ -463,7 +463,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.963109+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.835623+00:00"
     },
     {
       "video_id": "Rylu0UCrO4w",
@@ -482,7 +482,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.956235+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.828137+00:00"
     },
     {
       "video_id": "lxeeZUi6oEg",
@@ -502,7 +502,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.935856+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.811618+00:00"
     },
     {
       "video_id": "SN6_j-wBvuE",
@@ -522,7 +522,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.959728+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.831141+00:00"
     },
     {
       "video_id": "OhnIA4OlnXs",
@@ -532,7 +532,7 @@
       "script_preview": "Why does groundwater in Yellowstone transform from a quiet pool into a violent explosion? The answer lies not in volcanic magma reaching the surface, but in the internal architecture of the earth. Two conditions are required: a reservoir of groundwater heated by magma-warmed rock and a narrow, constricting vent. This constriction acts as a plumbing trap, forcing hot water to sustain extreme pressure. Once a small amount of water escapes, the internal pressure drops, causing water to flash into steam. The resulting expansion forces the column upward in a rhythmic eruption. However, because thes",
       "created_at": "2026-10-10T19:03:27.781541+00:00",
       "analytics": {
-        "views": 1.0,
+        "views": 2.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -541,7 +541,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.951173+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.805568+00:00"
     },
     {
       "video_id": "kvotNIjf1Y8",
@@ -560,7 +560,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.934165+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.810137+00:00"
     },
     {
       "video_id": "a70qCFSCLbs",
@@ -579,7 +579,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.966513+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.838641+00:00"
     },
     {
       "video_id": "NOj4lQEiw1c",
@@ -598,7 +598,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.949506+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.823647+00:00"
     },
     {
       "video_id": "wueMOwf3mik",
@@ -617,7 +617,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.937542+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.813121+00:00"
     },
     {
       "video_id": "uGgQ_Xhczsc",
@@ -636,7 +636,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.971530+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.846122+00:00"
     },
     {
       "video_id": "Fde4y2jHOts",
@@ -655,7 +655,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.946041+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.820688+00:00"
     },
     {
       "video_id": "VwzE41erxjY",
@@ -955,7 +955,7 @@
       "script_preview": "A spacecraft returning home hits the atmosphere as a wall of fire. To survive, it must endure 7,000 degrees Fahrenheit. This heat isn't just friction; it's the violent compression of gas against the craft's blunt face. Engineers at NASA's Ames Research Center discovered that the safest strategy is to feed the fire. By using ablative shields like PICA, the outer shell is engineered to char and physically erode away, carrying extreme energy into the atmosphere rather than into the capsule. While emerging designs test non-ablative radiative cooling, for current missions, the sacrifice of the shie",
       "created_at": "2026-11-08T07:50:39.925434+00:00",
       "analytics": {
-        "views": 10.0,
+        "views": 11.0,
         "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 43.0,
         "averageViewPercentage": 107.17000000000002,
@@ -964,7 +964,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.907748+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.788519+00:00"
     },
     {
       "video_id": "o03IgW76gqY",
@@ -974,16 +974,16 @@
       "script_preview": "Slamming the pedal at two hundred miles per hour makes Formula 1 brake discs glow incandescent red at one thousand degrees Celsius. How do these rotors survive extreme heat without shattering? The secret begins not with rigid metal, but soft carbon-fiber fabric resembling material from a fashion atelier. Official supplier Brembo stacks roughly forty carbon layers inside a press called the Needler. Thousands of needles puncture and bind the rotating fabric into an ultra-dense fibrous ring. Uniquely, the brake pads are built differently— stacked like sheets of paper without any needle stitching.",
       "created_at": "2026-11-08T08:45:50.469996+00:00",
       "analytics": {
-        "views": 37.0,
-        "estimatedMinutesWatched": 7.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 39.38,
-        "likes": 1.0,
+        "views": 6.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 57.0,
+        "averageViewPercentage": 117.82,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.901063+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.790049+00:00"
     },
     {
       "video_id": "YFFtkjvzukw",
@@ -993,7 +993,7 @@
       "script_preview": "When the de Havilland Comet first took to the skies, its large, square cabin windows were considered a marvel of modern design. However, investigators later determined that these sharp corners acted as high-stress concentration points, where metal fatigue intensified under repetitive cabin pressurization. Following three tragic mid-air breakups, engineering standards shifted: square windows were replaced by the curved oval shapes we see today to better distribute stress loads. Yet, even within these improved oval frames, a tiny, seemingly misplaced hole persists. This is an engineered 'breathe",
       "created_at": "2026-11-08T09:36:18.189814+00:00",
       "analytics": {
-        "views": 2.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -1002,7 +1002,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.925374+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.834134+00:00"
     },
     {
       "video_id": "2kTuosg-wgM",
@@ -1021,7 +1021,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.939234+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.814611+00:00"
     },
     {
       "video_id": "EfJg1GDmKTk",
@@ -1040,7 +1040,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.922028+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.802494+00:00"
     },
     {
       "video_id": "0q-37YxUNg8",
@@ -1059,7 +1059,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.909434+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.791565+00:00"
     },
     {
       "video_id": "ijSjV3LSWvM",
@@ -1069,7 +1069,7 @@
       "script_preview": "",
       "created_at": "2026-11-09T12:38:28Z",
       "analytics": {
-        "views": 2.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -1079,7 +1079,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.930470+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.843136+00:00"
     },
     {
       "video_id": "WnRH0W52X8o",
@@ -1089,17 +1089,17 @@
       "script_preview": "",
       "created_at": "2026-11-13T11:40:30Z",
       "analytics": {
-        "views": 121.0,
+        "views": 122.0,
         "estimatedMinutesWatched": 23.0,
         "averageViewDuration": 22.0,
-        "averageViewPercentage": 40.19,
+        "averageViewPercentage": 39.53,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.887679+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.768386+00:00"
     },
     {
       "video_id": "8ngSj-m7ttc",
@@ -1119,7 +1119,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.886013+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.766848+00:00"
     },
     {
       "video_id": "80JiPEGG1tc",
@@ -1139,7 +1139,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.911159+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.793126+00:00"
     },
     {
       "video_id": "hGzYuPDoo-U",
@@ -1158,7 +1158,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.884310+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.765253+00:00"
     },
     {
       "video_id": "oQSjZlECwvw",
@@ -1178,7 +1178,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.904418+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.785452+00:00"
     },
     {
       "video_id": "6_10tdkX5H8",
@@ -1208,7 +1208,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.927051+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.807086+00:00"
     },
     {
       "video_id": "QjpHso8Sh-8",
@@ -1228,7 +1228,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.906083+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.786996+00:00"
     },
     {
       "video_id": "UdPN1QxyZEo",
@@ -1247,7 +1247,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.882635+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.759155+00:00"
     },
     {
       "video_id": "TkO3eIPW7T0",
@@ -1266,7 +1266,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.878319+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.756078+00:00"
     },
     {
       "video_id": "7WGDgTgMLEE",
@@ -1285,7 +1285,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.892715+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.776129+00:00"
     },
     {
       "video_id": "8hQ_2VWfwkU",
@@ -1304,7 +1304,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.896049+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.779158+00:00"
     },
     {
       "video_id": "-dFXwxot6bs",
@@ -1314,7 +1314,7 @@
       "script_preview": "Cruising at 35,000 feet, a standard commercial jet airliner travels at approximately 800 kilometres per hour. This speed represents the pinnacle of modern human engineering, yet it is strangely shared by the chaotic, unseen forces beneath the vast, rolling surface of the deep ocean. Deep beneath the Pacific, a tsunami can maintain this exact velocity, surging across entire ocean basins in the time it takes to watch a short film. It is a silent, high-speed movement of energy that remains hidden from our casual, surface-level observations. Why does a wave, born from the violent shifting of the e",
       "created_at": "2026-11-26T22:30:45.171953+00:00",
       "analytics": {
-        "views": 3.0,
+        "views": 4.0,
         "estimatedMinutesWatched": 3.0,
         "averageViewDuration": 63.0,
         "averageViewPercentage": 13.08,
@@ -1323,7 +1323,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.914510+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.794642+00:00"
     },
     {
       "video_id": "oYYGDkkrql4",
@@ -1352,7 +1352,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.880816+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.757622+00:00"
     },
     {
       "video_id": "Nmlq5kzjkSE",
@@ -1371,7 +1371,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.889372+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.769921+00:00"
     },
     {
       "video_id": "LabZivCyZVI",
@@ -1391,7 +1391,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.897737+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.780660+00:00"
     },
     {
       "video_id": "UPlgcnxN16A",
@@ -1410,7 +1410,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:48.899394+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.782383+00:00"
     },
     {
       "video_id": "8sHIbAwY--E",
@@ -1430,7 +1430,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.891044+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.771473+00:00"
     },
     {
       "video_id": "e8BaMmO0NPE",
@@ -1450,7 +1450,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.928790+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.808581+00:00"
     },
     {
       "video_id": "ZpyHV7F7f2s",
@@ -1470,7 +1470,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.894385+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.777641+00:00"
     },
     {
       "video_id": "wtQ-cgrxVhw",
@@ -1480,7 +1480,7 @@
       "script_preview": "",
       "created_at": "2026-11-30T06:43:25Z",
       "analytics": {
-        "views": 30.0,
+        "views": 35.0,
         "estimatedMinutesWatched": 10.0,
         "averageViewDuration": 40.0,
         "averageViewPercentage": 71.59,
@@ -1490,7 +1490,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:48.902733+00:00"
+      "analytics_updated_at": "2026-12-09T23:35:50.783939+00:00"
     },
     {
       "video_id": "iGAqfVN--JA",
@@ -1499,7 +1499,17 @@
       "format": "short",
       "script_preview": "Pouring boiling water into a freezer sounds like a mistake. But in a thermodynamic paradox, hot water can actually turn to ice faster than cold. This is the Mpemba effect. According to NIST, rapid surface evaporation causes hot water to lose mass quickly, while intense convection currents drive heat away with violent efficiency. But there is a deeper molecular secret. Research in Nature Physics suggests that heating water stretches its hydrogen bonds like a spring. When cooled, these bonds relax, releasing stored energy more efficiently than cold water molecules can. It’s not a universal law, ",
       "created_at": "2026-12-07T12:40:50.694541+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 1180.0,
+        "estimatedMinutesWatched": 222.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 51.22,
+        "likes": 13.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      },
+      "analytics_updated_at": "2026-12-09T23:35:50.752592+00:00"
     },
     {
       "video_id": "t0VolEcxbyQ",
@@ -1508,7 +1518,17 @@
       "format": "short",
       "script_preview": "Why does a soundwave travel nearly five times faster through the ocean than through open air? In the atmosphere, sound crawls at three hundred forty meters per second. Submerge that same wave into seawater, and velocity leaps to fifteen hundred meters per second. What drives this massive acoustic sprint? Consider molecular spacing. Air molecules float far apart, absorbing kinetic energy slowly. Water molecules pack tightly together in a dense liquid matrix. This high bulk elastic stiffness allows rapid compression. Acoustic energy transmits directly between adjacent molecules instantly. Yet oc",
       "created_at": "2026-12-07T13:16:47.814184+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 322.0,
+        "estimatedMinutesWatched": 67.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 28.09,
+        "likes": 5.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      },
+      "analytics_updated_at": "2026-12-09T23:35:50.754479+00:00"
     },
     {
       "video_id": "vRdQoip5wOU",
@@ -1517,7 +1537,17 @@
       "format": "long",
       "script_preview": "Imagine a greenhouse thriving in the dead of winter, its lush interior defying the freezing air outside. While we often assume the glass simply blocks the wind, the real magic lies in its ability to selectively filter invisible thermal energy. To understand this mystery, we look to measured data from the National Institute of Standards and Technology. Their research reveals a profound and fundamental split in how silicate materials interact with different wavelengths of the electromagnetic spectrum. Scientific analysis published by NIST confirms that common soda-lime glass possesses an electro",
       "created_at": "2026-12-07T13:39:14.763343+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 4.0,
+        "averageViewPercentage": 0.98,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      },
+      "analytics_updated_at": "2026-12-09T23:35:50.847647+00:00"
     },
     {
       "video_id": "BaRLTKzimJ4",
@@ -1526,6 +1556,54 @@
       "format": "short",
       "script_preview": "Why does pure carbon scratch glass as diamond, yet smudge paper as soft graphite? Both consist of the exact same element. The secret lies in atomic geometry. Inside diamond, each carbon atom links to four neighbors. They form strong sp3 covalent bonds in a rigid, interlocking tetrahedral lattice. This geometry yields extreme natural hardness. But graphite bonds in flat hexagonal sheets. Between these planes lie weak van der Waals forces. Minimal pressure slips the sheets apart, leaving soft graphite layers on paper. Atomic bonding also governs electrical flow. Graphite features delocalized pi ",
       "created_at": "2026-12-08T11:14:47.282384+00:00",
+      "analytics": {}
+    },
+    {
+      "video_id": "FqXewXfc748",
+      "topic": "Why Modern Planes Have Bent Wings",
+      "title": "Why Modern Planes Have Bent Wings",
+      "format": "short",
+      "script_preview": "",
+      "created_at": "2026-12-08T17:30:23Z",
+      "analytics": {},
+      "source": "youtube_sync"
+    },
+    {
+      "video_id": "11eZeFuQEHQ",
+      "topic": "Why Submarine Hulls Are Never Square",
+      "title": "Why Submarine Hulls Are Never Square",
+      "format": "short",
+      "script_preview": "",
+      "created_at": "2026-12-09T17:30:22Z",
+      "analytics": {},
+      "source": "youtube_sync"
+    },
+    {
+      "video_id": "GANhJRWegEw",
+      "topic": "The Kingfisher Protocol: Decoding the Shinkansen",
+      "title": "The Kingfisher Protocol: Decoding the Shinkansen",
+      "format": "long",
+      "script_preview": "",
+      "created_at": "2026-12-09T17:30:25Z",
+      "analytics": {},
+      "source": "youtube_sync"
+    },
+    {
+      "video_id": "XB4ouPyBiao",
+      "topic": "Why Bullet Trains Have Long Duckbill Noses",
+      "title": "Why Bullet Trains Have Duckbill Noses",
+      "format": "short",
+      "script_preview": "Bullet train duckbill noses hide a sonic danger. At over three hundred kilometers per hour, entering a narrow tunnel turns the train into a massive piston. It slams into trapped air, building an intense pressure wave. When that wave escapes the exit, it explodes into a loud sonic shockwave, rattling surrounding communities. To solve this acoustic nightmare, engineers modeled a kingfisher bird diving effortlessly from air into water without making a splash. Reshaping the nose into a beak splits tunnel air smoothly. IEEE documentation shows tapering cuts aerodynamic drag by over ten percent whil",
+      "created_at": "2026-12-09T23:42:31.384988+00:00",
+      "analytics": {}
+    },
+    {
+      "video_id": "3wzqvCIJHSM",
+      "topic": "Why Formula 1 Cars Generate Enough Downforce to Drive Upside Down",
+      "title": "Can an F1 Car Drive Upside Down?",
+      "format": "short",
+      "script_preview": "Could a Formula One race car actually drive upside down on a ceiling? To answer this mystery, we must observe the physics at two hundred and forty kilometers per hour. At this speed, aerodynamic wings and contoured underfloor Venturi tunnels accelerate the rushing airflow directly beneath the chassis. In accordance with Bernoulli's principle, fast moving air drops the pressure under the car, generating massive negative suction. This pulls the chassis down without adding any kinetic mass. Downforce exceeds two thousand kilograms, far surpassing the car's seven hundred and ninety eight kilogram ",
+      "created_at": "2026-12-09T23:49:32.223359+00:00",
       "analytics": {}
     }
   ],
@@ -1948,6 +2026,39 @@
       "title": "How Carbon's Atomic Shape Creates Diamond and",
       "format": "short",
       "created_at": "2026-12-08T11:14:47.282384+00:00"
+    },
+    {
+      "topic": "Why Modern Planes Have Bent Wings",
+      "title": "Why Modern Planes Have Bent Wings",
+      "format": "short",
+      "created_at": "2026-12-08T17:30:23Z",
+      "source": "youtube_sync"
+    },
+    {
+      "topic": "Why Submarine Hulls Are Never Square",
+      "title": "Why Submarine Hulls Are Never Square",
+      "format": "short",
+      "created_at": "2026-12-09T17:30:22Z",
+      "source": "youtube_sync"
+    },
+    {
+      "topic": "The Kingfisher Protocol: Decoding the Shinkansen",
+      "title": "The Kingfisher Protocol: Decoding the Shinkansen",
+      "format": "long",
+      "created_at": "2026-12-09T17:30:25Z",
+      "source": "youtube_sync"
+    },
+    {
+      "topic": "Why Bullet Trains Have Long Duckbill Noses",
+      "title": "Why Bullet Trains Have Duckbill Noses",
+      "format": "short",
+      "created_at": "2026-12-09T23:42:31.384988+00:00"
+    },
+    {
+      "topic": "Why Formula 1 Cars Generate Enough Downforce to Drive Upside Down",
+      "title": "Can an F1 Car Drive Upside Down?",
+      "format": "short",
+      "created_at": "2026-12-09T23:49:32.223359+00:00"
     }
   ]
 }
