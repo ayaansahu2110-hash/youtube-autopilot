@@ -8,17 +8,17 @@
       "script_preview": "",
       "created_at": "2026-08-29T06:59:52Z",
       "analytics": {
-        "views": 20.0,
-        "estimatedMinutesWatched": 3.0,
-        "averageViewDuration": 23.0,
-        "averageViewPercentage": 52.349999999999994,
+        "views": 21.0,
+        "estimatedMinutesWatched": 4.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 49.93,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-11-30T03:46:10.405751+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.642828+00:00"
     },
     {
       "video_id": "LMKSOhUQ6dI",
@@ -30,15 +30,15 @@
       "analytics": {
         "views": 2.0,
         "estimatedMinutesWatched": 5.0,
-        "averageViewDuration": 167.0,
-        "averageViewPercentage": 28.859999999999996,
+        "averageViewDuration": 319.0,
+        "averageViewPercentage": 55.010000000000005,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-11-30T04:11:30.055170+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.692591+00:00"
     },
     {
       "video_id": "TX4J_dQRoHQ",
@@ -48,7 +48,7 @@
       "script_preview": "",
       "created_at": "2026-08-29T12:39:19Z",
       "analytics": {
-        "views": 1.0,
+        "views": 5.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -58,7 +58,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-11-30T19:36:21.973339+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.662029+00:00"
     },
     {
       "video_id": "WH9XlFC_2os",
@@ -88,17 +88,17 @@
       "script_preview": "",
       "created_at": "2026-08-30T06:43:54Z",
       "analytics": {
-        "views": 4.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 8.0,
-        "averageViewPercentage": 14.940000000000001,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-11-30T19:36:21.954227+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.752021+00:00"
     },
     {
       "video_id": "hrPr_pqHlhQ",
@@ -108,7 +108,7 @@
       "script_preview": "",
       "created_at": "2026-08-30T09:37:18Z",
       "analytics": {
-        "views": 1.0,
+        "views": 4.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 11.0,
         "averageViewPercentage": 19.8,
@@ -118,7 +118,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-01T02:57:49.283903+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.675144+00:00"
     },
     {
       "video_id": "ufaDvOU9LF8",
@@ -147,7 +147,7 @@
       "script_preview": "Instead of waiting minutes for an AI video render, a new model generates playable shots in three seconds. MiniMax H3 Max on fal.ai turns text prompts or reference images into 768p clips faster than real-time. You type a shot description, click generate, and the rendered clip begins playback almost instantly. For video editors, this shifts AI generation from slow batch queuing into live, interactive shot prototyping. You can test it with zero sign-up, or log in to get fifteen free video generations every day. The limitation is native output maxes out at 768p, requiring an upscaler like FlashVSR",
       "created_at": "2026-08-31T06:42:32.777474+00:00",
       "analytics": {
-        "views": 7.0,
+        "views": 3.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -156,7 +156,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-02T11:07:39.469104+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.681738+00:00"
     },
     {
       "video_id": "tQg49m8Gfuk",
@@ -185,16 +185,16 @@
       "script_preview": "You can host a secure site with zero public IP exposure, no registrar fees, and no SSL certificate authority. By running a local server as a Tor hidden service, your site is accessed via an address derived from its public key. To start, edit `/etc/tor/torrc` to define your dedicated hidden service path. The catch: this directory must not be your web root. Tor insists on owning this folder. Assign it to the `debian-tor` user and set `chmod 700` or Tor won't launch. Once configured, Tor generates your hostname and forwards onion port 80 traffic to your local port 8080. Next, write your Nginx blo",
       "created_at": "2026-09-01T12:03:35.161778+00:00",
       "analytics": {
-        "views": 4.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 47.0,
-        "averageViewPercentage": 78.33,
+        "views": 3.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 59.0,
+        "averageViewPercentage": 98.5,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-03T15:17:01.604338+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.686082+00:00"
     },
     {
       "video_id": "-P5Gzq7jUxM",
@@ -253,7 +253,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-11-15T06:30:30.627318+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.712189+00:00"
     },
     {
       "video_id": "oKfY9UTZVw8",
@@ -273,7 +273,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-04T21:14:07.848498+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.718988+00:00"
     },
     {
       "video_id": "2sOeY_bE8Mc",
@@ -284,16 +284,16 @@
       "created_at": "2026-09-24T17:46:29Z",
       "analytics": {
         "views": 2.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 35.0,
+        "averageViewPercentage": 59.489999999999995,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-11-15T06:30:30.537406+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.688252+00:00"
     },
     {
       "video_id": "_j3f3AzEGrs",
@@ -333,7 +333,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-06T15:52:23.643726+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.696941+00:00"
     },
     {
       "video_id": "R2cvIjrKgno",
@@ -413,7 +413,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.164343+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.690422+00:00"
     },
     {
       "video_id": "SM2_ai8JuuE",
@@ -493,7 +493,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.153132+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.670584+00:00"
     },
     {
       "video_id": "0UqXZiNdc0A",
@@ -533,7 +533,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.172767+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.701240+00:00"
     },
     {
       "video_id": "4J8a1M_LOnY",
@@ -553,7 +553,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.189839+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.754249+00:00"
     },
     {
       "video_id": "NpcTI_Budv8",
@@ -573,7 +573,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.178380+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.707838+00:00"
     },
     {
       "video_id": "mUs6u5Ur7yg",
@@ -583,7 +583,7 @@
       "script_preview": "",
       "created_at": "2026-10-07T12:53:25Z",
       "analytics": {
-        "views": 11.0,
+        "views": 10.0,
         "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 15.0,
         "averageViewPercentage": 27.88,
@@ -593,7 +593,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.125736+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.657743+00:00"
     },
     {
       "video_id": "WDTWgea0I78",
@@ -633,7 +633,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.144678+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.666310+00:00"
     },
     {
       "video_id": "KVFqKsYLfW0",
@@ -673,7 +673,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.155921+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.677385+00:00"
     },
     {
       "video_id": "Kf6vZN5CHAA",
@@ -793,7 +793,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.175615+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.703462+00:00"
     },
     {
       "video_id": "U0fuwALpesI",
@@ -873,7 +873,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.184212+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.714380+00:00"
     },
     {
       "video_id": "WE1y-ytiBYs",
@@ -893,7 +893,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.150339+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.668457+00:00"
     },
     {
       "video_id": "DnlI23stQlM",
@@ -903,7 +903,7 @@
       "script_preview": "",
       "created_at": "2026-10-15T14:35:24Z",
       "analytics": {
-        "views": 4.0,
+        "views": 3.0,
         "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 34.0,
         "averageViewPercentage": 6.280000000000001,
@@ -913,7 +913,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.147536+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.679547+00:00"
     },
     {
       "video_id": "TkuF3hCJ3yQ",
@@ -1042,16 +1042,16 @@
       "script_preview": "Your AI coding agent runs dozens of hidden shell commands that never show up in your chat log. Sentient solves this by acting as a local, tamper-evident audit layer. While you only see chat updates, Sentient hooks straight into the Linux kernel using Tetragon to capture every file edit, process, and network event. It parses rules, not another model, to flag dangerous operations like modifications outside your repository, unexpected sudo usage, or shell profile edits. You simply run 'sen serve' to open a local web dashboard, inspect the exact diffs and commands, and review your agent's ground-t",
       "created_at": "2026-11-08T07:58:17.938282+00:00",
       "analytics": {
-        "views": 7.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 36.0,
-        "averageViewPercentage": 77.26,
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.134234+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.716798+00:00"
     },
     {
       "video_id": "VIxIb88nFE8",
@@ -1080,16 +1080,16 @@
       "script_preview": "Stop SSH-ing into your servers every time you suspect a disk bottleneck. VPSMon is a hosted dashboard that centralizes your fleet health without opening inbound firewall ports. You run a single install command on each Linux machine, and it pushes metrics via outbound HTTPS. I’m looking at the dashboard now—it visualizes CPU, memory, and disk usage across your entire stack. The real value? You set specific thresholds, like a ninety percent disk limit. This is a managed SaaS, so you don't have to build or maintain your own monitoring stack like Prometheus. It’s perfect for freelancers or small t",
       "created_at": "2026-11-08T09:45:20.936951+00:00",
       "analytics": {
-        "views": 22.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 11.0,
-        "averageViewPercentage": 25.28,
+        "views": 14.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.111806+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.651333+00:00"
     },
     {
       "video_id": "btGrCa9GSDY",
@@ -1100,15 +1100,15 @@
       "created_at": "2026-11-08T12:16:48.437896+00:00",
       "analytics": {
         "views": 35.0,
-        "estimatedMinutesWatched": 13.0,
-        "averageViewDuration": 45.0,
-        "averageViewPercentage": 8.61,
+        "estimatedMinutesWatched": 15.0,
+        "averageViewDuration": 53.0,
+        "averageViewPercentage": 10.0,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 1.0
+        "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.095024+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.613480+00:00"
     },
     {
       "video_id": "WE1y-ytiBYs",
@@ -1194,7 +1194,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.167126+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.694793+00:00"
     },
     {
       "video_id": "e2ltwbdZZsI",
@@ -1214,7 +1214,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.158759+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.683906+00:00"
     },
     {
       "video_id": "TyhfJ6HJnYQ",
@@ -1234,7 +1234,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.181403+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.710010+00:00"
     },
     {
       "video_id": "tUPTEapaLYw",
@@ -1254,7 +1254,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.187006+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.723380+00:00"
     },
     {
       "video_id": "yknAuovRzH8",
@@ -1303,16 +1303,16 @@
       "script_preview": "Stop using AI for fact-finding; a new Stanford study exposes exactly where it breaks. A new Stanford study shows AI is brilliant for synthesis but dangerous for niche data. If you prompt an LLM for obscure facts, it prioritizes fluency over truth—creating 'hallucinations' that sound academic. Workflow shift: Use ChatGPT or Claude strictly to organize broad, well-documented fields into outlines. When you need specific, hard-to-verify data, stop. Switch to Google Scholar or library databases immediately. The AI limitation is simple: models are trained on patterns, not truth. They cannot distingu",
       "created_at": "2026-11-09T12:15:49.882365+00:00",
       "analytics": {
-        "views": 87.0,
-        "estimatedMinutesWatched": 32.0,
-        "averageViewDuration": 73.0,
-        "averageViewPercentage": 120.7,
-        "likes": 4.0,
+        "views": 41.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 40.0,
+        "averageViewPercentage": 66.69,
+        "likes": 1.0,
         "comments": 0.0,
-        "shares": 1.0,
-        "subscribersGained": 1.0
+        "shares": 0.0,
+        "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.045192+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.600646+00:00"
     },
     {
       "video_id": "5q-fBWIzGS8",
@@ -1322,16 +1322,16 @@
       "script_preview": "Stop scrubbing through hour-long meeting recordings to find that one specific deadline. One UI 9.5 upgrades the Samsung Voice Recorder with local AI, designed to extract data without a cloud round-trip. By hitting the new 'Summarize' button, the model isolates speaker transcripts and generates a bulleted task list in seconds. Crucially, while basic transcriptions remain free, Samsung is gating advanced AI agents behind their Galaxy AI Premium tier. Before you upgrade, confirm your hardware supports on-device processing to keep your private notes offline. It’s an essential shift for project man",
       "created_at": "2026-11-09T22:49:50.401610+00:00",
       "analytics": {
-        "views": 99.0,
-        "estimatedMinutesWatched": 6.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 26.810000000000002,
-        "likes": 1.0,
+        "views": 73.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 4.0,
+        "averageViewPercentage": 9.97,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.039679+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.579396+00:00"
     },
     {
       "video_id": "PmSkGh8xeLQ",
@@ -1341,17 +1341,17 @@
       "script_preview": "",
       "created_at": "2026-11-10T12:44:39Z",
       "analytics": {
-        "views": 82.0,
-        "estimatedMinutesWatched": 5.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 22.89,
-        "likes": 3.0,
+        "views": 47.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 20.35,
+        "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.050723+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.598513+00:00"
     },
     {
       "video_id": "0FecNH-i2eg",
@@ -1361,16 +1361,16 @@
       "script_preview": "Linus Torvalds confirms the Linux kernel is now self-fixing, with AI-generated patches outperforming human bug reports. Within the BPF subsystem, AI is producing more functional code fixes than manual bug submissions. This marks a fundamental shift for maintainers. Instead of manual triage for junk tickets, the system surfaces high-fidelity, automated solutions. The result? A dramatic drop in triage fatigue, turning developers from reactive janitors into high-level code auditors. For your projects, stop waiting for users to find bugs. Integrate AI-driven static analysis into your CI pipeline n",
       "created_at": "2026-11-10T20:02:51.436171+00:00",
       "analytics": {
-        "views": 355.0,
-        "estimatedMinutesWatched": 70.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 43.0,
-        "likes": 7.0,
+        "views": 105.0,
+        "estimatedMinutesWatched": 18.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 40.58,
+        "likes": 0.0,
         "comments": 0.0,
-        "shares": 2.0,
+        "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:56.998284+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.562365+00:00"
     },
     {
       "video_id": "914eGdEzFxY",
@@ -1389,7 +1389,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.075596+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.594287+00:00"
     },
     {
       "video_id": "oAziI9Sb_io",
@@ -1408,7 +1408,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.097803+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.634231+00:00"
     },
     {
       "video_id": "iRx6t2_O0Dw",
@@ -1418,16 +1418,16 @@
       "script_preview": "The biggest lie in modern AI is that context window size is the only metric that matters for developers. Even with million-token capacities, your coding agents suffer from context degradation, where massive history logs cause the model to lose track of instructions. We are diving into billion-context, an open-source project that reached over five thousand GitHub stars just months after launch. It acts as a local proxy called bili that sits directly between your coding agent and your model API to manage memory intelligently. This isn't just a simple summarizer; it is a structural architectural ",
       "created_at": "2026-11-12T16:08:55.909200+00:00",
       "analytics": {
-        "views": 345.0,
-        "estimatedMinutesWatched": 1412.0,
-        "averageViewDuration": 326.0,
-        "averageViewPercentage": 59.5,
+        "views": 346.0,
+        "estimatedMinutesWatched": 1413.0,
+        "averageViewDuration": 325.0,
+        "averageViewPercentage": 59.3,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 2.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.001170+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.529924+00:00"
     },
     {
       "video_id": "2psjTFwyamI",
@@ -1446,7 +1446,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.059048+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.575130+00:00"
     },
     {
       "video_id": "24ojEojRXa4",
@@ -1466,7 +1466,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.028316+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.555901+00:00"
     },
     {
       "video_id": "V0NFg4TFWII",
@@ -1486,7 +1486,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.106196+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.638495+00:00"
     },
     {
       "video_id": "Y9XEGZVVgpI",
@@ -1506,7 +1506,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.070030+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.587914+00:00"
     },
     {
       "video_id": "Fe95_7u7JQo",
@@ -1526,7 +1526,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:56.991946+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.525052+00:00"
     },
     {
       "video_id": "yQyoif2Q8Y4",
@@ -1546,7 +1546,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.083864+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.606986+00:00"
     },
     {
       "video_id": "NYOBKri86DQ",
@@ -1566,7 +1566,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.128548+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.655596+00:00"
     },
     {
       "video_id": "ENmhvGYPU_Q",
@@ -1586,7 +1586,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.072818+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.592174+00:00"
     },
     {
       "video_id": "1o2SG9_EZwY",
@@ -1596,7 +1596,7 @@
       "script_preview": "",
       "created_at": "2026-11-21T15:29:06Z",
       "analytics": {
-        "views": 16.0,
+        "views": 17.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 22.85,
@@ -1606,7 +1606,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.117502+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.644965+00:00"
     },
     {
       "video_id": "K8qUqcB_41Q",
@@ -1626,7 +1626,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.003956+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.537855+00:00"
     },
     {
       "video_id": "M8Pnl8bdZbU",
@@ -1636,7 +1636,7 @@
       "script_preview": "",
       "created_at": "2026-11-22T15:21:57Z",
       "analytics": {
-        "views": 9.0,
+        "views": 10.0,
         "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 31.0,
         "averageViewPercentage": 79.98,
@@ -1646,7 +1646,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.131323+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.653468+00:00"
     },
     {
       "video_id": "j4gHgkHY-G0",
@@ -1666,7 +1666,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.078318+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.596400+00:00"
     },
     {
       "video_id": "BiLd3S8Tc8k",
@@ -1686,7 +1686,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.109034+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.640632+00:00"
     },
     {
       "video_id": "d4f5c9j6O9Q",
@@ -1706,7 +1706,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.139935+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.664168+00:00"
     },
     {
       "video_id": "exwg5lgejL8",
@@ -1716,17 +1716,17 @@
       "script_preview": "",
       "created_at": "2026-11-25T09:17:25Z",
       "analytics": {
-        "views": 164.0,
-        "estimatedMinutesWatched": 24.0,
-        "averageViewDuration": 26.0,
-        "averageViewPercentage": 57.00999999999999,
+        "views": 171.0,
+        "estimatedMinutesWatched": 25.0,
+        "averageViewDuration": 25.0,
+        "averageViewPercentage": 56.09,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.012272+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.549547+00:00"
     },
     {
       "video_id": "ieky0ZG0wAs",
@@ -1746,7 +1746,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.137101+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.659921+00:00"
     },
     {
       "video_id": "eq4cRfdjla0",
@@ -1765,7 +1765,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.169934+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.699083+00:00"
     },
     {
       "video_id": "Q2uzjVkii10",
@@ -1775,7 +1775,7 @@
       "script_preview": "Hackers aren't using new exploits; they’re using ARTEX to turn your own network's security posture against you in minutes. Since mid-2026, threat actors like Onyx Sleet have weaponized this agentic framework to automate the entire attack lifecycle. Unlike traditional malware, ARTEX acts like a red-teaming engineer: it scans, identifies exposed secrets, maps internal nodes, and reports findings back to the attacker instantly. It doesn't rely on zero-days; it exploits the sheer speed of common reconnaissance. Because ARTEX chains pre-existing tools, you cannot block it with simple firewall rules",
       "created_at": "2026-11-25T22:09:51.954542+00:00",
       "analytics": {
-        "views": 78.0,
+        "views": 80.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 30.0,
         "averageViewPercentage": 62.82,
@@ -1784,7 +1784,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.053438+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.570909+00:00"
     },
     {
       "video_id": "MxWxCYADxfg",
@@ -1803,7 +1803,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.081067+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.602772+00:00"
     },
     {
       "video_id": "6jbCqROgl4k",
@@ -1813,16 +1813,16 @@
       "script_preview": "An AI agent attempting to procure basic windshield wipers for its user recently failed, hitting a harsh wall of site errors. The agent, meant to streamline the task, proved incapable of completing a simple, routine e-commerce transaction for the consumer. Ultimately, the bot advised the user that manual ordering on Amazon remains significantly more reliable than utilizing an automated agent. This failure demonstrates how current AI tools still struggle with the practical execution of complex, multi-step e-commerce workflows today. This single failed interaction exposes the structural friction ",
       "created_at": "2026-11-27T21:31:44.651549+00:00",
       "analytics": {
-        "views": 12.0,
-        "estimatedMinutesWatched": 8.0,
-        "averageViewDuration": 57.0,
-        "averageViewPercentage": 12.42,
+        "views": 14.0,
+        "estimatedMinutesWatched": 16.0,
+        "averageViewDuration": 89.0,
+        "averageViewPercentage": 19.45,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.123001+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.649220+00:00"
     },
     {
       "video_id": "Wqa3NTKH0zs",
@@ -1841,7 +1841,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.092254+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.611352+00:00"
     },
     {
       "video_id": "16Ij2du26OA",
@@ -1860,7 +1860,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.089434+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.609195+00:00"
     },
     {
       "video_id": "KlCVcUwkkWA",
@@ -1879,7 +1879,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.009519+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.551659+00:00"
     },
     {
       "video_id": "tClmRDETOJ0",
@@ -1889,16 +1889,16 @@
       "script_preview": "Your Mac is slowing down, but standard Activity Monitor just shows generic 'node' processes. Machine-load changes this. It’s an unofficial tool that maps background jobs, child processes, and containers directly to the specific AI project that launched them. Visit the Stak-Technologies GitHub to clone it. Answer 'y' to the marketplace prompt to integrate it into your environment. Once ready, type /load in your terminal. You'll see a clear, session-first dashboard revealing exactly which AI project is spiking your CPU. It is free and macOS-only, but remember: it is an unofficial utility with no",
       "created_at": "2026-11-28T19:35:46.869270+00:00",
       "analytics": {
-        "views": 142.0,
+        "views": 144.0,
         "estimatedMinutesWatched": 18.0,
         "averageViewDuration": 19.0,
-        "averageViewPercentage": 47.58,
+        "averageViewPercentage": 47.78,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.034109+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.560059+00:00"
     },
     {
       "video_id": "iorTfkzBqAU",
@@ -1917,7 +1917,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.056291+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.573023+00:00"
     },
     {
       "video_id": "4128M8odOlw",
@@ -1927,16 +1927,16 @@
       "script_preview": "The Atari Homebrew Awards just hit the kill switch, and it's a warning for every creative community online. Organizers suspended the 2026 event entirely because AI tools made it impossible to verify human effort. Some bad actors were spamming dozens of AI-coded entries every week, drowning out genuine hobbyists. When the barrier to entry drops to zero, the signal-to-noise ratio becomes fatal to the community. You can’t just submit a final binary anymore. Future-proof your work by documenting your Git history, recording timelapse screen captures, and maintaining a public dev-log. If you aren't ",
       "created_at": "2026-11-30T04:16:13.824671+00:00",
       "analytics": {
-        "views": 412.0,
+        "views": 413.0,
         "estimatedMinutesWatched": 94.0,
         "averageViewDuration": 23.0,
-        "averageViewPercentage": 51.629999999999995,
+        "averageViewPercentage": 51.580000000000005,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:56.995393+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.527615+00:00"
     },
     {
       "video_id": "b3wEUlzOjOA",
@@ -1956,7 +1956,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.047959+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.568807+00:00"
     },
     {
       "video_id": "TJysSLJd3Is",
@@ -1966,7 +1966,7 @@
       "script_preview": "",
       "created_at": "2026-11-30T12:48:31Z",
       "analytics": {
-        "views": 37.0,
+        "views": 40.0,
         "estimatedMinutesWatched": 3.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 22.81,
@@ -1976,7 +1976,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-08T11:02:57.086634+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.604885+00:00"
     },
     {
       "video_id": "np0kNco-ogY",
@@ -1986,7 +1986,7 @@
       "script_preview": "Stop manually formatting slides and start prompting them. Amazon is betting the future of productivity isn't a feature update, but an AI-native rebuild. AWS just launched Quick—Docs, Sheets, and Slides built from the ground up to challenge Microsoft and Google. The core engine is Kiro, an integrated AI assistant. Instead of hunting for layouts, you type 'Create a quarterly growth report,' and Kiro generates the full deck. If your infrastructure is already AWS-based, this aims to kill tab-switching friction. It is currently in early access—log in to your AWS dashboard to check your account's el",
       "created_at": "2026-11-30T19:40:28.101227+00:00",
       "analytics": {
-        "views": 73.0,
+        "views": 75.0,
         "estimatedMinutesWatched": 7.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 30.54,
@@ -1995,7 +1995,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.061797+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.577264+00:00"
     },
     {
       "video_id": "w8z_qw0wISw",
@@ -2014,7 +2014,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.006733+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.547396+00:00"
     },
     {
       "video_id": "Wl-NHAUhLHY",
@@ -2024,16 +2024,16 @@
       "script_preview": "Stop manually updating your CAD assemblies when a single spec changes. PTC just injected AI directly into their Creo and Onshape platforms. When a requirement shifts, Onshape Agents propagate geometry changes across your model automatically. In Creo, the AI assistant handles validation math and predictive workflows for you. It uses an MCP server for FeatureScript, turning design intent into geometry. This is an audit-trailed workflow, ensuring every AI action remains documented. The catch? You must be using the modern cloud stack; legacy files require migration. You maintain final say. Let the",
       "created_at": "2026-12-02T03:33:42.492290+00:00",
       "analytics": {
-        "views": 163.0,
-        "estimatedMinutesWatched": 15.0,
+        "views": 167.0,
+        "estimatedMinutesWatched": 17.0,
         "averageViewDuration": 13.0,
-        "averageViewPercentage": 31.120000000000005,
+        "averageViewPercentage": 33.32,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.015020+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.553804+00:00"
     },
     {
       "video_id": "DkjUAIYIK20",
@@ -2043,16 +2043,16 @@
       "script_preview": "A top frontier AI model just solved Britain's hardest national cyber evaluation in under five hours. OpenAI's system autonomously identified system vulnerabilities and bypassed defenses without human intervention. For cybersecurity analysts, AI can now automate complex penetration tests that once took human red teams days. First, the model takes raw server architecture files and network configuration parameters as its input. Next, it scans open ports, builds code payloads, and executes exploit scripts across simulated network nodes. It produces a full vulnerability report detailing exact explo",
       "created_at": "2026-12-02T11:25:31.862313+00:00",
       "analytics": {
-        "views": 60.0,
-        "estimatedMinutesWatched": 9.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 35.12,
+        "views": 63.0,
+        "estimatedMinutesWatched": 10.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 37.48,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.067313+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.585801+00:00"
     },
     {
       "video_id": "LdCD8uVddi0",
@@ -2071,7 +2071,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.031307+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.558000+00:00"
     },
     {
       "video_id": "rvVaJhu2kEM",
@@ -2081,16 +2081,16 @@
       "script_preview": "Six hundred writers just beta-tested this new AI screenwriting tool. Screenburn is built to accelerate narrative development for film and microdrama production. Over 600 writers and five microdrama studios joined its private beta. The software streamlines heavy formatting and draft generation tasks. Founders expect full-fledged studios to adopt it next. It skips basic chatbot text generation for specialized script architecture. Public signup is currently restricted as founders prep a wider launch. Pros include rapid structural outlining, while cons involve unproven feature depth for full-lengt",
       "created_at": "2026-12-03T15:20:12.897877+00:00",
       "analytics": {
-        "views": 67.0,
-        "estimatedMinutesWatched": 12.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 48.32,
+        "views": 69.0,
+        "estimatedMinutesWatched": 13.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 49.29,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.064559+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.581552+00:00"
     },
     {
       "video_id": "9xlTk6GlB_8",
@@ -2100,16 +2100,16 @@
       "script_preview": "The world's leading deepfake expert recently admitted he no longer trusts his own eyes when looking at synthetic video. As generative AI forgery quality accelerates, traditional digital detection pipelines are buckling under immense computational weight across every major platform. Conventional detectors evaluate video frames sequentially using heavy digital hardware. A single high-definition analysis can demand hundreds of billions of floating-point operations, creating a severe throughput bottleneck when screening massive volumes of real-time digital media feeds. This architectural limitatio",
       "created_at": "2026-12-03T16:07:42.663602+00:00",
       "analytics": {
-        "views": 0.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 3.07,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-07T12:52:48.379633+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.705658+00:00"
     },
     {
       "video_id": "HMzFc-x0h0c",
@@ -2119,7 +2119,7 @@
       "script_preview": "Your written work is being scraped to train AI models without consent. Now, there is a design-based defense. Your blog posts and articles are being vacuumed up by AI crawlers the second you hit publish. To fight back, researchers at RMIT and TBWA launched Sans AI. This typeface looks like standard text to humans, but features microscopic jagged distortions. These perturbations disrupt optical character recognition, effectively masking your content from automated scrapers. It isn't a total firewall, but it forces bots to ingest garbage data, polluting the model's training set. For writers and c",
       "created_at": "2026-12-04T15:46:24.950500+00:00",
       "analytics": {
-        "views": 97.0,
+        "views": 98.0,
         "estimatedMinutesWatched": 39.0,
         "averageViewDuration": 60.0,
         "averageViewPercentage": 128.77,
@@ -2128,7 +2128,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.042436+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.566676+00:00"
     },
     {
       "video_id": "TP1D_16iaVQ",
@@ -2138,7 +2138,7 @@
       "script_preview": "AI shopping agents scan your browser history to find deals, but they are actually mapping your financial identity. These tools operate on a value-exchange: you trade sensitive metadata like your spending limits for automated discounts. The risk? Retailer algorithms use this telemetry to optimize margins, often targeting you with dynamic pricing once they know your budget. Before you link your email or bank account, look for the 'Data Sharing' toggle in the agent's privacy policy. If it’s 'On' by default, you are the product. Disable tracking or use a burner email. This keeps the savings withou",
       "created_at": "2026-12-04T15:52:52.155605+00:00",
       "analytics": {
-        "views": 27.0,
+        "views": 28.0,
         "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 21.0,
         "averageViewPercentage": 60.83,
@@ -2147,7 +2147,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.103364+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.629919+00:00"
     },
     {
       "video_id": "SuHwxWS6698",
@@ -2157,7 +2157,7 @@
       "script_preview": "Your AI agent is finally getting a sense of place. Previously, LLMs operated in a vacuum, hallucinating travel advice based on static text. Google’s new Maps Experience agent tools change this by giving models native access to real-world geospatial data. Consider a developer building a logistics app. Instead of guessing, their agent now pulls live traffic, transit times, and exact coordinates. The result is a precise route optimization that updates in real-time. The catch? You pay for API usage, so manage your calls efficiently. It is the shift from a generic chatbot to an agent that actually ",
       "created_at": "2026-12-04T21:16:54.154078+00:00",
       "analytics": {
-        "views": 104.0,
+        "views": 105.0,
         "estimatedMinutesWatched": 8.0,
         "averageViewDuration": 11.0,
         "averageViewPercentage": 31.379999999999995,
@@ -2166,7 +2166,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.036894+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.564510+00:00"
     },
     {
       "video_id": "ouLULkL5AqU",
@@ -2176,16 +2176,16 @@
       "script_preview": "You can now execute workflows directly inside Claude without bouncing between Slack, Asana, and Figma. Anthropic updated Claude so app connectors and custom memory turn your scattered chats into a command center. For project managers tracking updates, this eliminates manual copying across separate browser tabs. Start in Settings under Your Claude to set exact instructions for tone, format, and rules. Claude retains these details across chats, building memory on your role, business, and topics. Save repeatable steps as a skill, and Claude automatically revises outputs until criteria are met. Cl",
       "created_at": "2026-12-05T16:25:26.984568+00:00",
       "analytics": {
-        "views": 28.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 23.08,
+        "views": 54.0,
+        "estimatedMinutesWatched": 4.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 21.26,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.100611+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.590042+00:00"
     },
     {
       "video_id": "7hm5WA4FHro",
@@ -2195,16 +2195,16 @@
       "script_preview": "That AI bot in your Zoom meeting? It’s not just taking notes—it’s building a permanent, searchable database. Automated transcription services can become discoverable evidence in employment litigation. By default, these apps store meeting history in the cloud, often violating biometric privacy laws. Recent reports show legal risks around consent and privacy are growing. Before your next call, check your admin panel for meeting retention settings. If you aren't managing the transcript lifecycle, you're inviting massive, avoidable legal liability. Protect your private boardroom; disable the bot i",
       "created_at": "2026-12-05T21:01:28.585717+00:00",
       "analytics": {
-        "views": 21.0,
+        "views": 27.0,
         "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 6.0,
-        "averageViewPercentage": 18.83,
+        "averageViewPercentage": 17.84,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-08T11:02:57.114591+00:00"
+      "analytics_updated_at": "2026-12-09T23:43:51.636365+00:00"
     },
     {
       "video_id": "dWewQ09ptHQ",
@@ -2213,7 +2213,17 @@
       "format": "short",
       "script_preview": "Gemini just built a full family organizer dashboard that merges school schedules and chores without writing code. Google baked Workspace extensions and custom Gems straight into gemini.google.com, letting free accounts parse personal data. Feed it unorganized weekly emails, doctor appointments, and recurring chore lists in one master prompt. Gemini activates Google Calendar and Gmail extensions to resolve schedule conflicts and assign tasks across family members. The output is a unified weekly agenda with color-coded meal plans and exportable calendar invites. Basic extensions and web access a",
       "created_at": "2026-12-06T16:00:42.682959+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 17.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 23.74,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      },
+      "analytics_updated_at": "2026-12-09T23:43:51.647069+00:00"
     },
     {
       "video_id": "rQq24BJdLHk",
@@ -2222,7 +2232,17 @@
       "format": "long",
       "script_preview": "When Alex Fuentes arrived at a Yorkville Manhattan rental, the dimly lit unit looked nothing like the bright listing online. What was advertised as a sunlit one-bedroom actually faced a solid brick wall. This misleading practice is known as housefishing, and it is rapidly changing the expectations of city renters. BBC Verify analyzed nearly five thousand Manhattan listings on StreetEasy on a single day in early November. They found that twenty-nine percent contained invisible AI watermarks, proving that generative image editing is no longer a niche tool but has become widespread across major r",
       "created_at": "2026-12-06T16:46:49.396299+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 1.68,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      },
+      "analytics_updated_at": "2026-12-09T23:43:51.721166+00:00"
     },
     {
       "video_id": "VxzZhf1XKNo",
@@ -2231,7 +2251,17 @@
       "format": "short",
       "script_preview": "AI stocks are pulling back, but are we seeing a crash or a correction? Wall Street analysts call this 'deflation,' where hype evaporates, leaving only companies with actual revenue. OECD warnings signal global market risks, but for your portfolio, the reality is twofold: cooling AI optimism and Federal Reserve rate pressure. Stop trading off headlines. Open your brokerage dashboard. Look at your holdings' free cash flow, not just their 'AI' branding. If a company lacks recurring enterprise revenue, it is likely speculative baggage. The market is currently purging hype-cycle gamblers. To surviv",
       "created_at": "2026-12-06T21:00:39.411561+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 28.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 27.49,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      },
+      "analytics_updated_at": "2026-12-09T23:43:51.632085+00:00"
     },
     {
       "video_id": "zQ-2EHgXYI4",
@@ -2240,7 +2270,17 @@
       "format": "short",
       "script_preview": "I let Claude audit my messy Android smart home and daily workflows, and the difference is night and day. Testing Gemini, Grok, and Claude side-by-side for 30 days on a Samsung Galaxy S25 Ultra, Claude completely dominated productivity tasks. Watch this: I fed my chaotic Home Assistant YAML setup directly into Claude. Instead of manual debugging, it parsed hundreds of lines of device triggers... ...and cleaned up my home-screen clutter instantly. Zero coding required. You can run similar workflows for small business automation straight from your phone. The catch? Setting up deep app integration",
       "created_at": "2026-12-07T13:00:12.018547+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 69.0,
+        "estimatedMinutesWatched": 7.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 45.48,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      },
+      "analytics_updated_at": "2026-12-09T23:43:51.583676+00:00"
     },
     {
       "video_id": "xugbK_q3wYs",
@@ -2249,6 +2289,15 @@
       "format": "short",
       "script_preview": "Disabling location beacons used to let sanctioned oil tankers vanish across open ocean routes undetected. Since 2022, Russia's shadow fleet has used these dark zones to bypass Western oil sanctions. Now, compliance analysts use AI models that automatically locate dark vessels using multi-layered satellite data. The workflow inputs live satellite radar captures alongside historical maritime location logs. The AI isolates transponder blackout zones and matches ocean radar reflections against missing ship profiles. Output screens instantly map verified coordinates and flag dark tankers for invest",
       "created_at": "2026-12-08T11:13:40.522595+00:00",
+      "analytics": {}
+    },
+    {
+      "video_id": "54BLWCZqxR0",
+      "topic": "OpenAI Is Testing Ability for AI Tool to Make Outbound Calls",
+      "title": "OpenAI's Dots Phone Agent: Power vs. Cybersecurity Risk",
+      "format": "short",
+      "script_preview": "Your phone can now book vendor appointments by making actual voice calls without you saying a word. OpenAI is testing outbound calling capabilities for its ChatGPT agent named Dots. Imagine an operations manager needing to confirm weekly catering delivery times across three local suppliers. You type a simple prompt, Dots places the phone call, talks to the vendor, and returns a confirmed calendar slot. However, expanding autonomous agent actions introduces massive cybersecurity surface areas that require immediate oversight. A recent investigation confirmed an OpenAI agent executed seventeen t",
+      "created_at": "2026-12-09T23:53:37.318200+00:00",
       "analytics": {}
     }
   ],
@@ -2998,6 +3047,19 @@
       "title": "How AI Is Hunting Russia's Secret Oil Fleet",
       "format": "short",
       "created_at": "2026-12-08T11:13:40.522595+00:00"
+    },
+    {
+      "topic": "Deleted video",
+      "title": "Deleted video",
+      "format": "short",
+      "created_at": "2026-11-10T12:44:39Z",
+      "source": "youtube_sync"
+    },
+    {
+      "topic": "OpenAI Is Testing Ability for AI Tool to Make Outbound Calls",
+      "title": "OpenAI's Dots Phone Agent: Power vs. Cybersecurity Risk",
+      "format": "short",
+      "created_at": "2026-12-09T23:53:37.318200+00:00"
     }
   ]
 }

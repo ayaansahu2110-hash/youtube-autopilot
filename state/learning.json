@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:02:57.192698+00:00",
+  "generated_at": "2026-12-09T23:43:51.761496+00:00",
   "competitors_refreshed_at": "2026-12-08T10:00:21.473535+00:00",
   "competitors": [
     {
@@ -260,62 +260,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Why LAUSD Just Nuked Google AI",
-      "format": "short",
-      "metrics": {
-        "views": 36.0,
-        "estimatedMinutesWatched": 4.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 26.8,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Is Your Data Already Decrypted?",
-      "format": "short",
-      "metrics": {
-        "views": 36.0,
-        "estimatedMinutesWatched": 8.0,
-        "averageViewDuration": 34.0,
-        "averageViewPercentage": 75.57,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Stop the Prototype Paradox: Fix Your AI Code",
-      "format": "short",
-      "metrics": {
-        "views": 169.0,
-        "estimatedMinutesWatched": 24.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 36.83,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Stop AI Agents from Killing Your Mac",
-      "format": "short",
-      "metrics": {
-        "views": 142.0,
-        "estimatedMinutesWatched": 18.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 47.58,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why OpenAI Cares Less About Raw Code",
       "format": "short",
       "metrics": {
@@ -333,10 +277,10 @@
       "title": "Why AI Just Killed The Atari Homebrew Awards",
       "format": "short",
       "metrics": {
-        "views": 412.0,
+        "views": 413.0,
         "estimatedMinutesWatched": 94.0,
         "averageViewDuration": 23.0,
-        "averageViewPercentage": 51.629999999999995,
+        "averageViewPercentage": 51.580000000000005,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 1.0,
@@ -361,7 +305,7 @@
       "title": "How AI Agents Will Destroy Amazon's Ad Empire",
       "format": "short",
       "metrics": {
-        "views": 37.0,
+        "views": 40.0,
         "estimatedMinutesWatched": 3.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 22.81,
@@ -375,7 +319,7 @@
       "title": "Amazon’s New AI Office Suite: Game Over for Google?",
       "format": "short",
       "metrics": {
-        "views": 73.0,
+        "views": 75.0,
         "estimatedMinutesWatched": 7.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 30.54,
@@ -403,10 +347,10 @@
       "title": "PTC Just Put AI Inside Your CAD",
       "format": "short",
       "metrics": {
-        "views": 163.0,
-        "estimatedMinutesWatched": 15.0,
+        "views": 167.0,
+        "estimatedMinutesWatched": 17.0,
         "averageViewDuration": 13.0,
-        "averageViewPercentage": 31.120000000000005,
+        "averageViewPercentage": 33.32,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -417,10 +361,10 @@
       "title": "OpenAI Frontier Model Cracks Top UK Cyber Test in 5 Hours",
       "format": "short",
       "metrics": {
-        "views": 60.0,
-        "estimatedMinutesWatched": 9.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 35.12,
+        "views": 63.0,
+        "estimatedMinutesWatched": 10.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 37.48,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -445,10 +389,10 @@
       "title": "Why 600 Writers Are Testing This New AI Screenwriting Tool",
       "format": "short",
       "metrics": {
-        "views": 67.0,
-        "estimatedMinutesWatched": 12.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 48.32,
+        "views": 69.0,
+        "estimatedMinutesWatched": 13.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 49.29,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -459,10 +403,10 @@
       "title": "Why Deepfake Detectors Are Shifting From Silicon to Light",
       "format": "long",
       "metrics": {
-        "views": 0.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 3.07,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -473,7 +417,7 @@
       "title": "Stop AI Scrapers With Sans AI",
       "format": "short",
       "metrics": {
-        "views": 97.0,
+        "views": 98.0,
         "estimatedMinutesWatched": 39.0,
         "averageViewDuration": 60.0,
         "averageViewPercentage": 128.77,
@@ -487,7 +431,7 @@
       "title": "The Hidden Cost of AI Shopping Agents",
       "format": "short",
       "metrics": {
-        "views": 27.0,
+        "views": 28.0,
         "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 21.0,
         "averageViewPercentage": 60.83,
@@ -501,7 +445,7 @@
       "title": "AI Agents Finally Get a Physical Reality",
       "format": "short",
       "metrics": {
-        "views": 104.0,
+        "views": 105.0,
         "estimatedMinutesWatched": 8.0,
         "averageViewDuration": 11.0,
         "averageViewPercentage": 31.379999999999995,
@@ -515,10 +459,10 @@
       "title": "Turn Claude Into Your Productivity Command Center",
       "format": "short",
       "metrics": {
-        "views": 28.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 23.08,
+        "views": 54.0,
+        "estimatedMinutesWatched": 4.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 21.26,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -529,10 +473,66 @@
       "title": "Why Lawyers Are Suing Over Your AI Notetaker",
       "format": "short",
       "metrics": {
-        "views": 21.0,
+        "views": 27.0,
         "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 6.0,
-        "averageViewPercentage": 18.83,
+        "averageViewPercentage": 17.84,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "I Turned Gemini into a Family Organizer App",
+      "format": "short",
+      "metrics": {
+        "views": 17.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 23.74,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "AI Housefishing: 29% of Apartment Listings Are Fake",
+      "format": "long",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 1.68,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "AI Stocks: Crash or Correction?",
+      "format": "short",
+      "metrics": {
+        "views": 28.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 27.49,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "I Connected Claude To My Android Apps & It Got Dangerously Smart",
+      "format": "short",
+      "metrics": {
+        "views": 69.0,
+        "estimatedMinutesWatched": 7.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 45.48,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -559,10 +559,10 @@
       "title": "Why AI Just Killed The Atari Homebrew Awards",
       "format": "short",
       "metrics": {
-        "views": 412.0,
+        "views": 413.0,
         "estimatedMinutesWatched": 94.0,
         "averageViewDuration": 23.0,
-        "averageViewPercentage": 51.629999999999995,
+        "averageViewPercentage": 51.580000000000005,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 1.0,
@@ -573,28 +573,14 @@
       "title": "Billion-Context Hands-On: Compressing History to Fix Coding Agents",
       "format": "long",
       "metrics": {
-        "views": 345.0,
-        "estimatedMinutesWatched": 1412.0,
-        "averageViewDuration": 326.0,
-        "averageViewPercentage": 59.5,
+        "views": 346.0,
+        "estimatedMinutesWatched": 1413.0,
+        "averageViewDuration": 325.0,
+        "averageViewPercentage": 59.3,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 2.0
-      }
-    },
-    {
-      "title": "Linux Kernel: The Rise of Self-Fixing Code",
-      "format": "short",
-      "metrics": {
-        "views": 355.0,
-        "estimatedMinutesWatched": 70.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 43.0,
-        "likes": 7.0,
-        "comments": 0.0,
-        "shares": 2.0,
-        "subscribersGained": 0.0
       }
     },
     {
@@ -610,16 +596,30 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "FBI vs AI: The War for Critical Infrastructure",
+      "format": "short",
+      "metrics": {
+        "views": 178.0,
+        "estimatedMinutesWatched": 43.0,
+        "averageViewDuration": 25.0,
+        "averageViewPercentage": 51.68000000000001,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "monetization": {
     "subscribers": 28,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": null,
+    "estimated_long_watch_hours_365d": 30.47,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": null,
+    "estimated_shorts_views_90d": 7820.0,
     "shorts_view_target": 10000000,
-    "bottleneck": "unknown",
+    "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
   }
 }
