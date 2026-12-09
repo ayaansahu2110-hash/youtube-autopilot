@@ -1,8 +1,8 @@
 name: WonderTales Kids Autopilot
 
 on:
-  schedule:
-    - cron: "0 9 * * 0"   # 14:30 Asia/Kolkata (Sunday after quota reset)
+  # Automated schedule paused: COPPA Made-for-Kids limits reach (106 total views across 86 videos).
+  # Reallocate daily API quota toward top-traction non-kids channels; keep manual dispatch active.
   workflow_dispatch:
     inputs:
       slot:

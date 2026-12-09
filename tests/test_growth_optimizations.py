@@ -371,3 +371,63 @@ def test_organic_growth_bot_syncs_monetization_and_writes_sequels(tmp_path: Path
     assert summary["est_long_watch_hours_365d"] == 12.5
     assert summary["sequel_topics"]
     assert learn_file.exists()
+
+
+def test_vidiq_anti_repetition_hooks_render_hook_overlay_and_tight_quality(tmp_path: Path) -> None:
+    from autopilot.providers.llm import ScriptPlanner
+    from autopilot.render import FFmpegRenderer
+
+    planner = ScriptPlanner(Settings(channel_profile="curioaxiom"))
+    archetypes = {
+        planner._short_archetype(t)[0]
+        for t in (
+            "Why Ice Floats on Water",
+            "How F1 Brakes Glow Red",
+            "Submarine Sonar Mechanics",
+            "Airplane Window Tiny Hole",
+            "Boiling Water Freezing Paradox",
+            "Spacecraft Heat Shield Reentry",
+            "Black Hole Time Dilation",
+        )
+    }
+    assert len(archetypes) >= 3
+
+    renderer = FFmpegRenderer()
+    hook_filter = renderer._hook_overlay("STOP BELIEVING THIS", timed_seconds=3.0)
+    assert "between(t,0,3.00)" in hook_filter
+    assert "STOP BELIEVING THIS" in hook_filter
+    cap_filter = renderer._caption_filter(tmp_path / "c.srt", vertical=True, channel_profile="bytevexa")
+    assert "MarginV=580" in cap_filter and "FontSize=70" in cap_filter
+
+    gate = QualityGate(Settings(channel_profile="bytevexa", state_file=tmp_path / "h.json", min_research_sources=1), StateStore(tmp_path / "h.json"))
+    scenes = [
+        SceneBeat(
+            narration="Specific concise mechanism words beat number " + str(i),
+            visual_query=f"concrete robotic laboratory beat {i}",
+            purpose="core",
+            visual_mode="motion",
+            on_screen_text=f"BEAT {i}",
+        )
+        for i in range(8)
+    ]
+    tight_plan = VideoPlan(
+        topic="Tight Retention Mechanism",
+        angle="Angle",
+        format="short",
+        hook="Stop doing this.",
+        script=" ".join(s.narration for s in scenes),
+        title="Mechanism: Avoid This Mistake",
+        description="Desc",
+        tags=["tech"],
+        thumbnail_brief="Brief",
+        thumbnail_text="STOP THIS",
+        visual_queries=[s.visual_query for s in scenes],
+        scenes=scenes,
+    )
+    research = ResearchPack(
+        topic="Tight Retention Mechanism",
+        sources=[ResearchSource(title="Docs", url="https://example.org", snippet="Evidence " * 15)],
+        research_notes="Evidence " * 15,
+    )
+    report = gate.evaluate(tight_plan, research, strict=True)
+    assert not any("word count" in err.lower() for err in report.errors)

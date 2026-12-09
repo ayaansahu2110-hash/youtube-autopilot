@@ -17,7 +17,7 @@ class QualityGate:
         warnings: list[str] = []
         words = len(plan.script.split())
 
-        short_min = 68 if self.settings.channel_profile in {"curioaxiom", "astrapulse"} else 72
+        short_min = 52
         short_max = 175 if self.settings.channel_profile in {"curioaxiom", "astrapulse"} else 165
         if plan.format == "short" and not short_min <= words <= short_max:
             errors.append(f"Short script word count {words} is outside premium range {short_min}-{short_max}.")

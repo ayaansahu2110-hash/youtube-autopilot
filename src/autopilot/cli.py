@@ -714,7 +714,7 @@ def clip_gta(
     count: int = typer.Option(1, "--count", "-n", help="Number of creator GTA Shorts to cut"),
     creator: str = typer.Option("all", "--creator", "-c", help="all | speed | techno | darkviper"),
     url: str | None = typer.Option(None, "--url", help="Optional specific creator YouTube URL to clip"),
-    duration: int = typer.Option(28, "--duration", "-d", help="Target clip length in seconds"),
+    duration: int = typer.Option(22, "--duration", "-d", help="Target clip length in seconds"),
     watermark: str = typer.Option("@GTA6Hub", "--watermark", help="Watermark handle overlaid on clip"),
     upload: bool = typer.Option(False, "--upload/--no-upload", help="Upload to YouTube using gta6hub token"),
 ) -> None:

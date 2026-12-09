@@ -2,7 +2,7 @@ name: ChronosEnigma Autopilot
 
 on:
   schedule:
-    - cron: "45 8 * * 2,4,6" # 14:15 Asia/Kolkata (Tue/Thu/Sat after quota reset)
+    - cron: "45 8 * * 2,4,6,0" # 14:15 Asia/Kolkata (Tue/Thu/Sat/Sun — 72.4% retention leader)
   workflow_dispatch:
     inputs:
       slot:

@@ -159,10 +159,10 @@ class FFmpegRenderer:
         # browser text and UI survive YouTube transcoding more cleanly.
         width, height = (1080, 1920) if vertical else (1920, 1080)
         timeline = self._timeline(assets, duration, scene_word_counts, clip_seconds)
-        if vertical and not facts_style:
-            timeline = self._rapid_timeline(timeline, max_seconds=max(1.4, min(1.9, clip_seconds)))
-        # CurioAxiom provides one unique asset per short scene. Do not split a
-        # scene into repeated copies of the same still or clip to fill time.
+        if vertical:
+            # Enforce crisp 1.4-1.85s visual pattern interrupts across ALL vertical Shorts
+            # (breaking 1K View Jail swipe-aways on slow clips).
+            timeline = self._rapid_timeline(timeline, max_seconds=max(1.4, min(1.85, clip_seconds)))
         segments: list[Path] = []
 
         for index, (asset, segment_seconds) in enumerate(timeline):
@@ -202,15 +202,20 @@ class FFmpegRenderer:
                     if channel_profile == "mokshavani"
                     else "eq=contrast=1.06:saturation=1.08:brightness=-0.01,"
                 )
+                # Subtle alternating crop zoom on odd vertical segments adds pattern-interrupt energy at zero encode penalty.
+                crop_scale = "scale=1166:2072" if (vertical and index % 2 == 1) else f"scale={width}:{height}"
                 vf = (
-                    f"scale={width}:{height}:force_original_aspect_ratio=increase:flags=lanczos,"
+                    f"{crop_scale}:force_original_aspect_ratio=increase:flags=lanczos,"
                     f"crop={width}:{height},"
                     f"{color_eq}"
                     f"{fade_filter}"
                     "fps=30,format=yuv420p"
                 )
 
-            if facts_style:
+            if vertical and index == 0 and scene_labels and scene_labels[0].strip():
+                # 0-3s visual hook headline prevents instant feed swipe-aways, then vanishes cleanly.
+                vf += self._hook_overlay(scene_labels[0], timed_seconds=min(3.0, safe_duration))
+            elif facts_style:
                 label = ""
                 if scene_labels and asset.scene_index is not None and asset.scene_index < len(scene_labels):
                     label = scene_labels[asset.scene_index]
@@ -289,7 +294,15 @@ class FFmpegRenderer:
         return rapid
 
     @staticmethod
-    def _fact_overlay(label: str) -> str:
+    def _banner_drawtext(
+        label: str,
+        *,
+        fontcolor: str = "0xF6C90E",
+        fontsize: int = 46,
+        y: int = 150,
+        boxcolor: str = "0x0B1020@0.82",
+        enable_expr: str | None = None,
+    ) -> str:
         safe = (label or "VERIFIED FACT").upper().replace("\\", "\\\\").replace("'", "\\'").replace(":", "\\:")
         safe = " ".join(safe.split())[:34]
         font_spec = "font='Arial'"
@@ -302,10 +315,26 @@ class FFmpegRenderer:
                 escaped_path = font_candidate.as_posix().replace(":", r"\:")
                 font_spec = f"fontfile='{escaped_path}'"
                 break
+        enable_part = f":enable='{enable_expr}'" if enable_expr else ""
         return (
-            f",drawtext=text='{safe}':fontcolor=0xF6C90E:fontsize=46:{font_spec}:"
-            "x=(w-text_w)/2:y=150:box=1:boxcolor=0x0B1020@0.82:boxborderw=18:"
-            "borderw=2:bordercolor=0x000000"
+            f",drawtext=text='{safe}':fontcolor={fontcolor}:fontsize={fontsize}:{font_spec}:"
+            f"x=(w-text_w)/2:y={y}:box=1:boxcolor={boxcolor}:boxborderw=18:"
+            f"borderw=2:bordercolor=0x000000{enable_part}"
+        )
+
+    @classmethod
+    def _fact_overlay(cls, label: str) -> str:
+        return cls._banner_drawtext(label)
+
+    @classmethod
+    def _hook_overlay(cls, label: str, *, timed_seconds: float = 3.0) -> str:
+        return cls._banner_drawtext(
+            label,
+            fontcolor="0xFFFFFF",
+            fontsize=54,
+            y=280,
+            boxcolor="0xD90429@0.90",
+            enable_expr=f"between(t,0,{max(1.0, timed_seconds):.2f})",
         )
 
     def _caption_filter(
@@ -328,14 +357,14 @@ class FFmpegRenderer:
         else:
             primary = "&H0026EAFF" if vertical else "&H00FFFFFF"  # High-contrast golden yellow on Shorts
             outline = "&H00000000"
-            font_size = 64 if vertical else 42
-            outline_w = 6 if vertical else 4
+            font_size = 70 if vertical else 42
+            outline_w = 7 if vertical else 4
 
         if vertical:
             style = (
                 f"PlayResX=1080,PlayResY=1920,FontName=DejaVu Sans,FontSize={font_size},Bold=1,"
                 f"PrimaryColour={primary},OutlineColour={outline},"
-                f"BorderStyle=1,Outline={outline_w},Shadow=2,Alignment=2,MarginV=520,"
+                f"BorderStyle=1,Outline={outline_w},Shadow=2,Alignment=2,MarginV=580,"
                 "MarginL=70,MarginR=70"
             )
         else:

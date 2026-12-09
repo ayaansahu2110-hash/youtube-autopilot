@@ -302,9 +302,22 @@ class ScriptPlanner:
             )
         return "\n".join(rows)
 
+    _SHORT_HOOK_ARCHETYPES: tuple[tuple[str, str], ...] = (
+        ("CONTRARIAN MYTH-BUST", "Start with a bold contradiction of what viewers believe (under 7 words) so they stop scrolling immediately."),
+        ("EXPERIMENT / PROOF FIRST", "Start mid-result or test ('Watch what happens when...', 'This one test proves...') with immediate visual payoff."),
+        ("DETECTIVE CLUE", "Treat the topic like an unsolved mystery ('One tiny detail explains why...') with an investigative series tone."),
+        ("RAPID COMPARISON", "Compare two concrete things head-to-head ('X vs Y — only one survives') for instant curiosity."),
+        ("URGENT INSIDER REVEAL", "Open with a surprising verified number or consequence that directly affects the viewer right now."),
+    )
+
+    def _short_archetype(self, topic: str) -> tuple[str, str]:
+        idx = sum(ord(ch) for ch in (topic or "")) % len(self._SHORT_HOOK_ARCHETYPES)
+        return self._SHORT_HOOK_ARCHETYPES[idx]
+
     def _draft_prompt(self, research: ResearchPack, video_format: str) -> str:
-        target = "75-100 words" if video_format == "short" else "950-1350 words"
-        scene_count = "8-10" if video_format == "short" else "30-36"
+        target = "58-82 words" if video_format == "short" else "950-1350 words"
+        scene_count = "8-9" if video_format == "short" else "30-36"
+        hook_name, hook_rule = self._short_archetype(research.topic)
         source_text = research.research_notes[:18000]
         source_catalog = self._source_catalog(research)
         longform_rules = ""
@@ -366,7 +379,9 @@ LONG-FORM STANDARD
             )
 
         visual_guidance = (
-            "Prefer ui or motion over generic stock. A premium tech channel should not look like random stock footage."
+            "On Shorts, prefer crisp ui and real moving B-roll over static slides so the viewer sees constant visual motion."
+            if profile == "bytevexa" and video_format == "short"
+            else "Prefer ui or motion over generic stock. A premium tech channel should not look like random stock footage."
             if profile == "bytevexa"
             else f"Prefer dynamic moving real-world B-roll (stock) and {brand} motion graphics. Real B-roll footage makes the video fully animated and engaging."
         )
@@ -382,12 +397,14 @@ Approved public source pages:
 {source_catalog}
 {learned_block}
 CONTENT STANDARD
-- Script target: {target} (keep Shorts to a punchy, high-completion 24-33 seconds with ZERO wasted words).
+- Script target: {target} (keep Shorts ultra-tight at 18-26 seconds so viewers complete & loop -> 75%+ retention).
+- COHESION & SIGNATURE SERIES VOICE: Keep the exact same consistent perspective, energy, and detective/authority tone across Shorts and Long-form so viewers recognize {brand} instantly.
+- VARIED HOOK ARCHETYPE FOR THIS VIDEO ({hook_name}): {hook_rule} Never reuse the exact same opening template across uploads.
 - Cover ONE clear idea. Do not cram unrelated concepts together.
 - The viewer must learn at least 2 concrete, memorable points supported by research.
-- ZEIGARNIK OPEN-LOOP HOOK (0-2s): The very first sentence (under 8 words) MUST open an unresolved question, contradiction, or shock while naturally speaking the topic keyword.
-- RE-HOOK & PAYOFF: Drop a quick re-hook mid-way ("Wait — here's the real twist"), and hold the final payoff until the last 4-6 seconds.
-- ENGAGEMENT + SEAMLESS LOOP: After delivering the payoff, end with ONE crisp 4-7 word line (for non-kids channels: a specific comment-provoking question or value-earned "Subscribe for daily X" micro-CTA; for kids: a joyful sing-along replay cue) that loops naturally back to the opening hook!
+- ANTI-SWIPE 0-2s HOOK: Speak the main topic keyword naturally in the first sentence while creating an urgent visual/curiosity reason not to swipe away.
+- PATTERN-INTERRUPT & PAYOFF: Drop one crisp midpoint shift ("Wait — look closer at..."), and hold the final payoff until the final 3-5 seconds.
+- ENGAGEMENT + SEAMLESS LOOP: After delivering the payoff, end with ONE crisp 4-7 word line (for non-kids channels: a specific comment-provoking question or value-earned "Subscribe for daily X" micro-CTA; for kids: a joyful sing-along replay cue) that loops seamlessly back into the opening line!
 - Never ask to subscribe in the first half, and never begin with 'Everyone is talking about', 'Did you know', 'In today's video', 'Imagine this', 'Here's the thing', or 'This changes everything'.
 - Build one clean narrative: open-loop hook -> concrete twist/mechanism -> payoff + engagement loop.
 - Remove filler, generic praise, repeated conclusions and vague advice.
@@ -425,7 +442,7 @@ narration, visual_query, purpose, visual_mode, source_url, on_screen_text.
         source_text = research.research_notes[:15000]
         source_catalog = self._source_catalog(research)
         format_rules = (
-            "For Shorts, keep 85-110 total spoken words (tight 28-38s pace) and 8-11 scene beats."
+            "For Shorts, keep 58-82 total spoken words (ultra-tight 18-26s loop for 75%+ retention) and 8-9 distinct scene beats."
             if video_format == "short"
             else (
                 "For long-form, keep 1200-1650 spoken words and 32-42 scene beats, targeting an actual "

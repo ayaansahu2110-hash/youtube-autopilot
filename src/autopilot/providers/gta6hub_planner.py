@@ -64,8 +64,8 @@ Research evidence:
 {learned_block}
 
 MANDATORY GAMING SHORT FORMAT:
-- Total spoken words: exactly 85-108 words (tight 28-36 seconds at fast gaming pace)
-- Structure: SHOCK HOOK (5 words max, no intro) → REVEAL → 2-3 REAL VERIFIED DETAILS → LOOPING PAYOFF
+- Total spoken words: exactly 58-82 words (ultra-tight 18-26 seconds at fast gaming pace for 75%+ completion & replay loop)
+- Structure: ANTI-SWIPE HOOK (4-6 words max, varied style each video) → REVEAL → 2 REAL VERIFIED DETAILS → SEAMLESS LOOPING PAYOFF
 - Voice: Energetic, fast, authoritative gaming commentator — NOT a robot, NOT a news anchor
 - Tone: Like top GTA YouTubers (T5G / CaptainGlack breakdown energy — fast, concrete, verifiable)
 - STRICT ANTI-HALLUCINATION RULE: NEVER invent fake collectibles, made-up quest numbers, or fake unlockables (NEVER write "ALL 23 ... LOCATED", "How To Unlock Tommy Vercetti's Outfit" unless explicitly stated in Research evidence!). Focus ONLY on real Vice City / Leonida details, GTA 5 vs GTA 6 comparisons, RAGE engine physics, Jason & Lucia analysis, and official trailers/confirmations!
@@ -73,8 +73,8 @@ MANDATORY GAMING SHORT FORMAT:
 - MUST start with the most shocking verifiable detail immediately
 - Every sentence is SHORT (5-12 words). End with a clean loop or question asking viewers to drop their favorite detail in comments!
 
-GAMING SHORT SCENES: Create exactly 10-12 fast-cut scenes.
-Every scene narration = 10-15 words max (one punchy sentence per scene)
+GAMING SHORT SCENES: Create exactly 8-10 fast-cut scenes.
+Every scene narration = 7-10 words max (one punchy spoken beat per scene)
 Every visual_query = exact description of GTA-aesthetic video B-roll:
   Examples: "miami neon night aerial drone", "luxury sports car highway night", 
   "urban street chase police lights city", "palm trees sunset florida beach aerial",
@@ -150,9 +150,9 @@ Each scenes item: narration, visual_query, purpose, visual_mode, source_url, on_
         draft_json = json.dumps(draft, ensure_ascii=False)
 
         if video_format == "short":
-            format_rules = "Keep 75-105 total spoken words, 9-12 scene beats, every narration 8-12 words, holding the payoff until the end with a comment-bait loop."
-            quality_check = """- Weak, slow, or generic hook (must open a Zeigarnik curiosity loop in the first 5 words and mention GTA 6 early)
-- Bloated narration over 105 words total (keep it tight 24-33s so viewers finish and loop)
+            format_rules = "Keep 58-82 total spoken words, 8-9 scene beats, every narration 7-10 words, holding the payoff until the final 3-4s with a comment-bait loop."
+            quality_check = """- Weak, slow, or repetitive hook (must vary opening format across videos and hook inside first 5 words with GTA 6 mention)
+- Bloated narration over 82 words total (keep it ultra-tight 18-26s so viewers finish and loop)
 - Generic visual queries like "person talking" or "city footage" (must be GTA-aesthetic specific)
 - Weak title (must put "GTA 6" keyword near the front + viral curiosity hook, under 65 chars)
 - Missing comment/subscribe micro-trigger at the payoff

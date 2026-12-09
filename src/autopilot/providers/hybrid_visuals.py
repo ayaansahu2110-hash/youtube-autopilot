@@ -103,6 +103,19 @@ class HybridVisualDirector:
                     )
                     if stock:
                         break
+                if not stock and vertical:
+                    # Prefer genuine moving B-roll from curated niche terms over static PNG slideshows on Shorts.
+                    fallback_terms = self._channel_positives()
+                    if fallback_terms:
+                        fallback_q = " ".join(fallback_terms[scene_index % len(fallback_terms) : (scene_index % len(fallback_terms)) + 2])
+                        stock = self.pexels.fetch_assets(
+                            [fallback_q or fallback_terms[0]],
+                            output_dir / "stock",
+                            vertical=True,
+                            limit=1,
+                            negative_keywords=self._channel_negatives(),
+                            positive_keywords=fallback_terms,
+                        )
                 if stock:
                     asset = stock[0].model_copy(
                         update={

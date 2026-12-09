@@ -318,7 +318,7 @@ class GTACreatorClipper:
         count: int = 1,
         creator: str = "all",
         video_url_override: str | None = None,
-        clip_duration_sec: int = 28,
+        clip_duration_sec: int = 22,
         upload: bool = False,
     ) -> list[dict]:
         """Find top GTA moments from creators, cut with ClipForge (or FFmpeg fallback), and upload."""
