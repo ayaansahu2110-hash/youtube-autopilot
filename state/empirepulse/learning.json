@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-06T21:02:48.663580+00:00",
+  "generated_at": "2026-12-11T02:35:41.803992+00:00",
+  "competitors_refreshed_at": "2026-12-11T02:35:41.803992+00:00",
   "competitors": [
     {
+      "channel_id": "UCvYetoZeBLOMv8KefLDTYqA",
       "channel": "Billy Economics",
-      "subscribers": 596,
-      "channel_views": 79804,
+      "subscribers": 594,
+      "channel_views": 79865,
       "video_count": 21,
       "high_performing_recent_videos": [
         {
           "title": "How Billionaires Become Invisible (7 Levels of Stealth)",
-          "views": 688,
+          "views": 696,
           "likes": 21,
           "comments": 2,
           "published_at": "2026-07-19T11:24:19Z",
@@ -29,7 +31,7 @@
         },
         {
           "title": "Your 2026 World Cup at Every Level of Wealth",
-          "views": 677,
+          "views": 678,
           "likes": 17,
           "comments": 2,
           "published_at": "2026-06-13T20:54:02Z",
@@ -110,123 +112,25 @@
       ]
     },
     {
-      "channel": "Systems Explained by Mr Creativist",
-      "subscribers": 257,
-      "channel_views": 53441,
-      "video_count": 35,
-      "high_performing_recent_videos": [
-        {
-          "title": "Inside Kenya’s $345M Megastadium: The Billion-Shilling Gamble Behind AFCON 2027",
-          "views": 34500,
-          "likes": 136,
-          "comments": 16,
-          "published_at": "2026-11-01T17:00:24Z",
-          "tags": [
-            "Talanta Stadium",
-            "Talanta Sports City",
-            "Kenya Stadium",
-            "Kenya 345 Million Stadium",
-            "AFCON 2027",
-            "Kenya AFCON 2027",
-            "Raila Amolo Odinga International Stadium",
-            "William Ruto",
-            "Nairobi Stadium",
-            "Kenya Megaprojects"
-          ],
-          "description_excerpt": "Inside Kenya's $345M Talanta Stadium | The Real Story Behind AFCON 2027\n\nKenya is building one of its most ambitious sports megaprojects: the $345 million Talanta Stadium in Nairobi. But behind this spectacular 60,000-seat stadium lies a much bigger story involving engineering, Chinese contractors, government financing, political decisions, and Ken"
-        },
-        {
-          "title": "Rwanda's 5 Mega Projects That Could Transform the Country",
-          "views": 2558,
-          "likes": 67,
-          "comments": 4,
-          "published_at": "2026-09-15T19:00:36Z",
-          "tags": [
-            "Rwanda megaprojects",
-            "Rwanda development",
-            "Rwanda infrastructure",
-            "Kigali development",
-            "Rwanda 2030",
-            "Kigali transport",
-            "Kigali flyovers",
-            "Gishushu flyover",
-            "Chez Lando underpass",
-            "Nyabugogo Bus Terminal"
-          ],
-          "description_excerpt": "🇷🇼 Rwanda is planning and developing five major infrastructure initiatives that could reshape the country's economic future. \n\nIn this  documentary, Systems Explained by Mr. Creativist investigates five ambitious infrastructure developments and the economic systems connecting them.\n\nRwanda is investing in roads, public transportation, electricity, "
-        },
-        {
-          "title": "Over 10 Years Waiting for New Kigali International Airport: Why Is It Still Not Finished?",
-          "views": 1466,
-          "likes": 36,
-          "comments": 5,
-          "published_at": "2026-09-10T14:00:07Z",
-          "tags": [
-            "system explained",
-            "geopolitics explained",
-            "economics explained",
-            "Kigali International Airport",
-            "airport construction",
-            "aviation",
-            "Qatar Airways",
-            "infrastructure",
-            "Bugesera Airport",
-            "Rwanda airport"
-          ],
-          "description_excerpt": "Rwanda is building Bugesera International Airport, one of Africa’s most ambitious aviation megaprojects, expected to cost more than $2 billion and eventually handle up to 14 million passengers per year. But why is Rwanda building such a massive airport? Why has Bugesera International Airport been delayed for years? What is the role of Qatar Airways"
-        },
-        {
-          "title": "Kenya vs Tanzania: Who Will Become East Africa’s Trade Superpower?",
-          "views": 1202,
-          "likes": 24,
-          "comments": 12,
-          "published_at": "2026-11-27T17:30:54Z",
-          "tags": [
-            "Kenya vs Tanzania",
-            "Kenya Tanzania economy",
-            "East Africa trade",
-            "Mombasa port",
-            "Dar es Salaam port",
-            "Kenya SGR",
-            "Tanzania SGR",
-            "Kenya railway",
-            "Tanzania railway",
-            "African megaprojects"
-          ],
-          "description_excerpt": "Kenya and Tanzania are investing billions of dollars in ports, railways, highways, and logistics infrastructure. But which country will become East Africa's most powerful international trade gateway?\n\nThe Port of Mombasa and the Port of Dar es Salaam are at the center of a growing economic competition that could reshape the future of East and Centr"
-        },
-        {
-          "title": "Burkina Faso's New Mega Airport—Can It Transform the Nation?",
-          "views": 1041,
-          "likes": 16,
-          "comments": 2,
-          "published_at": "2026-09-04T14:00:37Z",
-          "tags": [
-            "Burkina Faso airport",
-            "Donsin Airport",
-            "Ouagadougou Donsin airport",
-            "Ibrahim Traore",
-            "Ibrahim Traore infrastructure",
-            "Burkina Faso megaproject",
-            "Burkina Faso development",
-            "Burkina Faso economy",
-            "Donsin airport construction",
-            "new Ouagadougou airport"
-          ],
-          "description_excerpt": "🇧🇫 Can Burkina Faso's new international airport transform the future of this landlocked African nation? And how does Captain Ibrahim Traoré's infrastructure strategy influence the future of the Ouagadougou-Donsin Airport megaproject?\n\nIn this investigative documentary, Systems Explained by Mr. Creativist explores the economic, financial, political,"
-        }
-      ]
-    },
-    {
+      "channel_id": "UCcv2M9G-j1-J2rvSAkGtxAg",
       "channel": "Origins Of Wealth",
-      "subscribers": 139,
-      "channel_views": 18762,
-      "video_count": 14,
+      "subscribers": 182,
+      "channel_views": 25389,
+      "video_count": 17,
       "high_performing_recent_videos": [
+        {
+          "title": "Why Ancient Chinese Coins Had a Hole",
+          "views": 4244,
+          "likes": 136,
+          "comments": 0,
+          "published_at": "2026-12-06T23:00:36Z",
+          "tags": [],
+          "description_excerpt": "For over 2,000 years, Chinese coins had a square hole in the middle. That small detail explains how the world got its first government paper money.\n\nIn this short, you'll see:\n• Why China's first emperor replaced local currencies with one standard coin\n• Why coins had a square hole\n• How strings of \"1,000\" coins were often short\n• Why Sichuan's hea"
+        },
         {
           "title": "From Rare Coins to a Banking Empire: Mayer Rothschild's Story",
-          "views": 3412,
-          "likes": 116,
+          "views": 3600,
+          "likes": 119,
           "comments": 4,
           "published_at": "2026-12-03T15:00:15Z",
           "tags": [
@@ -245,8 +149,8 @@
         },
         {
           "title": "How the Medici family Secretly Financed the Italian Renaissance",
-          "views": 2040,
-          "likes": 74,
+          "views": 2086,
+          "likes": 76,
           "comments": 1,
           "published_at": "2026-11-22T15:00:29Z",
           "tags": [
@@ -264,168 +168,159 @@
           "description_excerpt": "He wasn't a king. He had no army, no throne and no crown. But in 1434, Cosimo de' Medici returned to Florence with something more powerful: money, and a talent for making powerful people depend on it.\nThis is Part 1 of the Medici story: how Giovanni di Bicci de' Medici founded the Medici Bank in 1397, how bills of exchange let merchants move money "
         },
         {
-          "title": "The Fatal Mistake of King Croesus of Ancient Lydia",
-          "views": 1758,
-          "likes": 69,
-          "comments": 0,
-          "published_at": "2026-11-11T23:00:11Z",
+          "title": "The Richest Woman in Ancient History",
+          "views": 1743,
+          "likes": 61,
+          "comments": 3,
+          "published_at": "2026-12-08T14:00:21Z",
           "tags": [
-            "croesus",
-            "king croesus",
-            "rich as croesus",
-            "lydia",
-            "sardis",
-            "oracle of delphi",
-            "delphi prophecy",
-            "cyrus the great",
-            "persian empire",
-            "ancient history"
+            "Cleopatra,",
+            "Cleopatra documentary,",
+            "richest woman in history,",
+            "richest woman in ancient history,",
+            "Cleopatra VII,",
+            "ancient Egypt,",
+            "Ptolemaic Egypt,",
+            "Egypt wealth,",
+            "Cleopatra and Caesar,",
+            "Cleopatra and Mark Antony,"
           ],
-          "description_excerpt": "Do you know the one question that cost a king his entire empire?\nAround 560 BC, King Croesus of Lydia was the richest man in the known world. Gold flowed from the river beside his capital, Sardis, and his kingdom was among the first to mint coins. But when a rising Persian empire threatened his borders, Croesus asked the Oracle of Delphi whether he"
+          "description_excerpt": "At 21, Cleopatra was exiled, powerless, and hunted by her own brother. Three years later, she controlled the richest kingdom on Earth.\n\nThis is how she turned Egypt's grain, trade routes, and treasury into a weapon, won over Julius Caesar and Mark Antony, and lost everything to Octavian. Her fortune did not die with her. It made Rome's first empero"
         },
         {
-          "title": "Why Has the World Always Wanted Gold? (5,000 Years explained in 2 Minutes)",
-          "views": 1598,
-          "likes": 59,
-          "comments": 2,
-          "published_at": "2026-11-08T17:00:08Z",
+          "title": "Why Was the First Interest Rate 33%?",
+          "views": 1236,
+          "likes": 24,
+          "comments": 0,
+          "published_at": "2026-12-09T15:00:22Z",
           "tags": [
-            "history of gold",
-            "why is gold valuable",
-            "gold history",
-            "why do people want gold",
-            "gold documentary",
-            "history explained",
-            "Mansa Musa",
-            "richest man in history",
-            "California Gold Rush",
-            "gold standard"
+            "who invented interest,",
+            "history of interest,",
+            "why was interest 33%,",
+            "origin of interest,",
+            "first interest rate,",
+            "Sumer,",
+            "Sumerians,",
+            "Mesopotamia,",
+            "ancient Mesopotamia,",
+            "ancient banking,"
           ],
-          "description_excerpt": "Why Has the World Always Wanted Gold? (5,000 Years in 2 Minutes)\n\nhistory of gold, why is gold valuable, gold history, why do people want gold, gold documentary, history explained, Mansa Musa, richest man in history, California Gold Rush, gold standard, ancient Egypt gold, Croesus, first coins in history, Inca gold, central banks gold, history of m"
+          "description_excerpt": "Five thousand years ago, a temple lent a farmer a bag of grain and asked for exactly one third extra back. Why one third?\n\nIn this video, we trace interest back to ancient Sumer, where temples were the world's first banks. You'll see why the word for interest also meant \"calf,\" how base-60 math made 33⅓% a natural number, why silver loans ran at 20"
+        }
+      ]
+    },
+    {
+      "channel_id": "UCsw4gXKwPLpbPloPM6K4yLA",
+      "channel": "MASEconomics",
+      "subscribers": 171,
+      "channel_views": 20913,
+      "video_count": 346,
+      "high_performing_recent_videos": [
+        {
+          "title": "CPI Report November 2026: Inflation at 3.7%, Core Up to 2.9%",
+          "views": 88,
+          "likes": 1,
+          "comments": 0,
+          "published_at": "2026-12-10T13:59:51Z",
+          "tags": [
+            "cpi report november 2026",
+            "inflation rate today",
+            "us inflation november 2026",
+            "cpi november 2026",
+            "core inflation",
+            "consumer price index",
+            "inflation report",
+            "gas prices",
+            "federal reserve",
+            "base effect"
+          ],
+          "description_excerpt": "US consumer prices fell 0.1 percent in November 2026 and are 3.7 percent higher than a year ago. The inflation report, explained in five minutes.\n\nIt is the first yearly inflation rate since September, because October's report had none. Core inflation rose from 2.6 to 2.9 percent, and most of that rise comes from a low base a year ago, not from new"
         },
         {
-          "title": "The War Crisis That Created the Bank of England",
-          "views": 530,
-          "likes": 6,
+          "title": "Fed Raises Rates to 4.25%: The December 2026 Decision Explained",
+          "views": 29,
+          "likes": 0,
           "comments": 0,
-          "published_at": "2026-11-29T23:00:18Z",
+          "published_at": "2026-12-09T19:19:56Z",
           "tags": [
-            "Bank of England",
-            "history of the Bank of England",
-            "1694",
-            "William III",
-            "William Paterson",
-            "national debt",
-            "history of money",
-            "history of banking",
-            "central bank",
-            "central banking explained"
+            "fed decision december 2026",
+            "fed interest rate decision",
+            "fomc december 2026",
+            "federal reserve",
+            "interest rates",
+            "dot plot",
+            "fed dot plot december 2026",
+            "summary of economic projections",
+            "fed rate hike",
+            "kevin warsh"
           ],
-          "description_excerpt": "In 1694, England was at war with France and King William III urgently needed money. Lenders were wary of the Crown. The solution was a bold new institution: the Bank of England.\n\nDiscover how a wartime funding crisis led to a permanent national debt, new banknotes, and a model that influenced central banking around the world.\n\nIn this video:\n0:00 A"
+          "description_excerpt": "The Federal Reserve raised interest rates a quarter point on December 9, 2026, to 4.00 to 4.25 percent. The decision, the vote and the new dot plot, explained in under seven minutes.\n\nIt is the second increase in three meetings, and it came five days after a jobs report showed the economy losing 6,000 jobs in November. Inflation on the Fed's prefer"
+        },
+        {
+          "title": "The Edgeworth Box and the Contract Curve: Where Trading Stops",
+          "views": 11,
+          "likes": 0,
+          "comments": 0,
+          "published_at": "2026-12-09T13:00:27Z",
+          "tags": [
+            "Edgeworth box",
+            "Francis Edgeworth",
+            "MASEconomics",
+            "Pareto efficiency",
+            "contract curve",
+            "exchange economy",
+            "gains from trade",
+            "general equilibrium",
+            "indifference curves",
+            "microeconomics"
+          ],
+          "description_excerpt": "An Edgeworth box is a diagram that shows every possible way two people can divide two goods between them. It is named after the economist Francis Edgeworth. The width of the box is the total of one good, the height is the total of the other, and every point inside is a complete split of both. The trick is that the two people measure from opposite c"
+        },
+        {
+          "title": "Modern Monetary Theory (MMT) Explained: The Claims and the Critiques",
+          "views": 6,
+          "likes": 1,
+          "comments": 0,
+          "published_at": "2026-12-09T12:00:30Z",
+          "tags": [
+            "Japan debt",
+            "MASEconomics",
+            "MMT",
+            "MMT critiques",
+            "MMT explained",
+            "Stephanie Kelton",
+            "currency issuer",
+            "fiscal policy",
+            "functional finance",
+            "inflation limit"
+          ],
+          "description_excerpt": "Modern Monetary Theory, or MMT, starts from one statement. A government that issues its own currency cannot run out of that currency, and so the real limit on its spending is not the deficit or the size of the debt. The real limit is inflation. That is the theory in the words of its own economists, among them Stephanie Kelton, Randall Wray, Pavlina"
+        },
+        {
+          "title": "Why Do the Rich Get Richer?",
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "published_at": "2026-12-09T16:00:22Z",
+          "tags": [
+            "why do the rich get richer",
+            "wealth inequality explained",
+            "top 1 percent",
+            "wealth gap",
+            "who owns the stock market",
+            "rising tide lifts all boats",
+            "wages vs asset prices",
+            "inheritance",
+            "Federal Reserve distributional financial accounts",
+            "net worth"
+          ],
+          "description_excerpt": "In America, the bottom half of all households, about 68 million families, own 2.3 percent of the country's wealth. The top 1 percent, about 1.4 million families, own 32.5 percent. In 1989 the top 1 percent held under 23 percent. So why do the rich get richer?\n\nThis video answers with one picture: a harbour. The water is the price of things you can "
         }
       ]
     }
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Why America is Weaponizing Its Balance Sheet",
-      "format": "short",
-      "metrics": {
-        "views": 45.0,
-        "estimatedMinutesWatched": 14.0,
-        "averageViewDuration": 37.0,
-        "averageViewPercentage": 77.29,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Africa’s $50B Space Power Move",
-      "format": "short",
-      "metrics": {
-        "views": 5.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 6.0,
-        "averageViewPercentage": 11.81,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Norway's $80B Exit: Why Global Giants Are Dumping Treasuries",
-      "format": "short",
-      "metrics": {
-        "views": 5.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 23.0,
-        "averageViewPercentage": 49.28,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Norway’s €2T U-Turn: Why They're Funding Nukes",
-      "format": "short",
-      "metrics": {
-        "views": 41.0,
-        "estimatedMinutesWatched": 11.0,
-        "averageViewDuration": 26.0,
-        "averageViewPercentage": 48.24,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Norway's $2.3 Trillion Defense Shift",
-      "format": "short",
-      "metrics": {
-        "views": 43.0,
-        "estimatedMinutesWatched": 11.0,
-        "averageViewDuration": 28.0,
-        "averageViewPercentage": 54.35,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "How Norway’s $2.3T Sovereign Fund Rules the World",
-      "format": "short",
-      "metrics": {
-        "views": 1.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The Taylor Swift Masterclass: How to Weaponize IP",
-      "format": "short",
-      "metrics": {
-        "views": 50.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 25.45,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "The $5 Trillion Power Move: Global Wealth Converges",
       "format": "short",
@@ -444,10 +339,10 @@
       "title": "Why Zuckerberg's $400M Yacht is Powerless in the Galapagos",
       "format": "short",
       "metrics": {
-        "views": 1078.0,
+        "views": 1079.0,
         "estimatedMinutesWatched": 196.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 40.75,
+        "averageViewPercentage": 40.69,
         "likes": 8.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -458,7 +353,7 @@
       "title": "Why Singapore is Opening its Secret Vault",
       "format": "short",
       "metrics": {
-        "views": 44.0,
+        "views": 46.0,
         "estimatedMinutesWatched": 9.0,
         "averageViewDuration": 26.0,
         "averageViewPercentage": 58.03,
@@ -472,10 +367,10 @@
       "title": "How Switzerland Engineered A Wealth Fortress",
       "format": "short",
       "metrics": {
-        "views": 1.0,
+        "views": 5.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 42.36,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 29.84,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -486,10 +381,10 @@
       "title": "How Tiny Nations Get Rich Off Internet Domains",
       "format": "short",
       "metrics": {
-        "views": 19.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 50.57000000000001,
+        "views": 27.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 55.669999999999995,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -500,7 +395,7 @@
       "title": "Abu Dhabi: The Trillion-Dollar AI Machine",
       "format": "short",
       "metrics": {
-        "views": 70.0,
+        "views": 73.0,
         "estimatedMinutesWatched": 11.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 61.65999999999999,
@@ -514,11 +409,25 @@
       "title": "Why Singapore’s Secretive Trillions Are Going Public",
       "format": "short",
       "metrics": {
-        "views": 71.0,
-        "estimatedMinutesWatched": 10.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 55.71,
+        "views": 78.0,
+        "estimatedMinutesWatched": 13.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 58.879999999999995,
         "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Maldives Island Bet: Building Sovereign Wealth From Scratch",
+      "format": "long",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 54.0,
+        "averageViewPercentage": 11.81,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -528,7 +437,7 @@
       "title": "The Polish Pivot: Europe’s New Security Anchor",
       "format": "short",
       "metrics": {
-        "views": 208.0,
+        "views": 209.0,
         "estimatedMinutesWatched": 50.0,
         "averageViewDuration": 27.0,
         "averageViewPercentage": 61.56,
@@ -542,7 +451,7 @@
       "title": "Why Liechtenstein’s Secret Vaults Are Cracking",
       "format": "short",
       "metrics": {
-        "views": 109.0,
+        "views": 110.0,
         "estimatedMinutesWatched": 30.0,
         "averageViewDuration": 37.0,
         "averageViewPercentage": 82.69,
@@ -556,10 +465,10 @@
       "title": "The Dutch Food Myth: Trade or Production?",
       "format": "short",
       "metrics": {
-        "views": 628.0,
+        "views": 629.0,
         "estimatedMinutesWatched": 179.0,
         "averageViewDuration": 25.0,
-        "averageViewPercentage": 51.21,
+        "averageViewPercentage": 51.18000000000001,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -584,10 +493,10 @@
       "title": "The Swiss Sovereign Strategy",
       "format": "short",
       "metrics": {
-        "views": 79.0,
-        "estimatedMinutesWatched": 14.0,
-        "averageViewDuration": 25.0,
-        "averageViewPercentage": 55.83,
+        "views": 126.0,
+        "estimatedMinutesWatched": 15.0,
+        "averageViewDuration": 23.0,
+        "averageViewPercentage": 53.09,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -598,11 +507,95 @@
       "title": "Why Small Economies Outperform Giants",
       "format": "short",
       "metrics": {
-        "views": 94.0,
+        "views": 98.0,
         "estimatedMinutesWatched": 61.0,
-        "averageViewDuration": 88.0,
-        "averageViewPercentage": 220.36,
+        "averageViewDuration": 86.0,
+        "averageViewPercentage": 217.22000000000003,
         "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Singapore is Replacing Switzerland as the Global Wealth Vault",
+      "format": "long",
+      "metrics": {
+        "views": 0.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The $404B Sovereign AI Land Grab",
+      "format": "short",
+      "metrics": {
+        "views": 45.0,
+        "estimatedMinutesWatched": 4.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 38.45,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Country That Became Too Rich to Function",
+      "format": "short",
+      "metrics": {
+        "views": 339.0,
+        "estimatedMinutesWatched": 46.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 62.61,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "India’s Wealth Shift: The End of Dynasties",
+      "format": "short",
+      "metrics": {
+        "views": 106.0,
+        "estimatedMinutesWatched": 10.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 53.400000000000006,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Swiss Wealth Secret: Mastering Complexity",
+      "format": "short",
+      "metrics": {
+        "views": 31.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 37.96,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Zuckerberg’s Yacht: The $3B Divorce Weapon",
+      "format": "short",
+      "metrics": {
+        "views": 610.0,
+        "estimatedMinutesWatched": 74.0,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 51.67,
+        "likes": 9.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -614,10 +607,10 @@
       "title": "Why Zuckerberg's $400M Yacht is Powerless in the Galapagos",
       "format": "short",
       "metrics": {
-        "views": 1078.0,
+        "views": 1079.0,
         "estimatedMinutesWatched": 196.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 40.75,
+        "averageViewPercentage": 40.69,
         "likes": 8.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -628,10 +621,10 @@
       "title": "The Dutch Food Myth: Trade or Production?",
       "format": "short",
       "metrics": {
-        "views": 628.0,
+        "views": 629.0,
         "estimatedMinutesWatched": 179.0,
         "averageViewDuration": 25.0,
-        "averageViewPercentage": 51.21,
+        "averageViewPercentage": 51.18000000000001,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -639,42 +632,42 @@
       }
     },
     {
-      "title": "How Qatar Built Infinite Wealth From Barren Desert",
+      "title": "Zuckerberg’s Yacht: The $3B Divorce Weapon",
       "format": "short",
       "metrics": {
-        "views": 324.0,
-        "estimatedMinutesWatched": 118.0,
-        "averageViewDuration": 65.0,
-        "averageViewPercentage": 136.94,
+        "views": 610.0,
+        "estimatedMinutesWatched": 74.0,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 51.67,
         "likes": 9.0,
         "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 1.0
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Country That Became Too Rich to Function",
+      "format": "short",
+      "metrics": {
+        "views": 339.0,
+        "estimatedMinutesWatched": 46.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 62.61,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     },
     {
       "title": "The Polish Pivot: Europe’s New Security Anchor",
       "format": "short",
       "metrics": {
-        "views": 208.0,
+        "views": 209.0,
         "estimatedMinutesWatched": 50.0,
         "averageViewDuration": 27.0,
         "averageViewPercentage": 61.56,
         "likes": 3.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Small Economies Outperform Giants",
-      "format": "short",
-      "metrics": {
-        "views": 94.0,
-        "estimatedMinutesWatched": 61.0,
-        "averageViewDuration": 88.0,
-        "averageViewPercentage": 220.36,
-        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -684,11 +677,11 @@
   "monetization": {
     "subscribers": 4,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": null,
+    "estimated_long_watch_hours_365d": 0.58,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": null,
+    "estimated_shorts_views_90d": 4530.0,
     "shorts_view_target": 10000000,
-    "bottleneck": "unknown",
+    "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
   }
 }
