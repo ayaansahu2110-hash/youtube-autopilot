@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:56:18.134094+00:00",
+  "generated_at": "2026-12-11T02:00:06.673752+00:00",
   "competitors_refreshed_at": "2026-12-09T11:56:18.134094+00:00",
   "competitors": [
     {
@@ -120,20 +120,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Egypt's Lost Nile: The Hidden Key to the Pyramids",
-      "format": "short",
-      "metrics": {
-        "views": 313.0,
-        "estimatedMinutesWatched": 111.0,
-        "averageViewDuration": 41.0,
-        "averageViewPercentage": 75.11,
-        "likes": 5.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Florida’s 100-Year Mystery Finally Solved by Archaeologists",
       "format": "long",
       "metrics": {
@@ -193,7 +179,7 @@
       "title": "The 140,000-Year-Old Baltic Anomaly: History's Glitch",
       "format": "short",
       "metrics": {
-        "views": 5.0,
+        "views": 6.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 9.0,
         "averageViewPercentage": 23.53,
@@ -235,10 +221,10 @@
       "title": "Göbekli Tepe: The Impossible Stone Age Megaliths",
       "format": "short",
       "metrics": {
-        "views": 977.0,
-        "estimatedMinutesWatched": 251.0,
+        "views": 980.0,
+        "estimatedMinutesWatched": 252.0,
         "averageViewDuration": 24.0,
-        "averageViewPercentage": 62.01,
+        "averageViewPercentage": 62.08,
         "likes": 19.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -263,10 +249,10 @@
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1257.0,
+        "views": 1259.0,
         "estimatedMinutesWatched": 343.0,
         "averageViewDuration": 30.0,
-        "averageViewPercentage": 91.81,
+        "averageViewPercentage": 91.7,
         "likes": 22.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -277,10 +263,10 @@
       "title": "Australia’s Sunken 'Atlantis' Revealed",
       "format": "short",
       "metrics": {
-        "views": 1055.0,
-        "estimatedMinutesWatched": 403.0,
+        "views": 1058.0,
+        "estimatedMinutesWatched": 405.0,
         "averageViewDuration": 38.0,
-        "averageViewPercentage": 89.51,
+        "averageViewPercentage": 89.49,
         "likes": 26.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -291,7 +277,7 @@
       "title": "The Brutal Truth: Why James Starkey Was Actually Assassinated",
       "format": "short",
       "metrics": {
-        "views": 0.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -333,7 +319,7 @@
       "title": "Egypt's Forgotten Temple Secrets Revealed",
       "format": "short",
       "metrics": {
-        "views": 1010.0,
+        "views": 1009.0,
         "estimatedMinutesWatched": 263.0,
         "averageViewDuration": 24.0,
         "averageViewPercentage": 55.95,
@@ -370,6 +356,20 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "The Roman Telescope: Cosmic Ruin Paradox",
+      "format": "short",
+      "metrics": {
+        "views": 0.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "own_winners": [
@@ -377,10 +377,10 @@
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1257.0,
+        "views": 1259.0,
         "estimatedMinutesWatched": 343.0,
         "averageViewDuration": 30.0,
-        "averageViewPercentage": 91.81,
+        "averageViewPercentage": 91.7,
         "likes": 22.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -391,14 +391,28 @@
       "title": "Australia’s Sunken 'Atlantis' Revealed",
       "format": "short",
       "metrics": {
-        "views": 1055.0,
-        "estimatedMinutesWatched": 403.0,
+        "views": 1058.0,
+        "estimatedMinutesWatched": 405.0,
         "averageViewDuration": 38.0,
-        "averageViewPercentage": 89.51,
+        "averageViewPercentage": 89.49,
         "likes": 26.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 3.0
+      }
+    },
+    {
+      "title": "Göbekli Tepe: The Impossible Stone Age Megaliths",
+      "format": "short",
+      "metrics": {
+        "views": 980.0,
+        "estimatedMinutesWatched": 252.0,
+        "averageViewDuration": 24.0,
+        "averageViewPercentage": 62.08,
+        "likes": 19.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     },
     {
@@ -416,24 +430,10 @@
       }
     },
     {
-      "title": "Göbekli Tepe: The Impossible Stone Age Megaliths",
-      "format": "short",
-      "metrics": {
-        "views": 977.0,
-        "estimatedMinutesWatched": 251.0,
-        "averageViewDuration": 24.0,
-        "averageViewPercentage": 62.01,
-        "likes": 19.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Egypt's Forgotten Temple Secrets Revealed",
       "format": "short",
       "metrics": {
-        "views": 1010.0,
+        "views": 1009.0,
         "estimatedMinutesWatched": 263.0,
         "averageViewDuration": 24.0,
         "averageViewPercentage": 55.95,
@@ -449,7 +449,7 @@
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.38,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8940.0,
+    "estimated_shorts_views_90d": 8952.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
