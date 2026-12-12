@@ -1,300 +1,244 @@
 {
-  "generated_at": "2026-12-09T23:43:51.761496+00:00",
-  "competitors_refreshed_at": "2026-12-08T10:00:21.473535+00:00",
+  "generated_at": "2026-12-12T01:56:20.756788+00:00",
+  "competitors_refreshed_at": "2026-12-12T01:56:20.756788+00:00",
   "competitors": [
     {
-      "channel": "Nate Herk | AI Automation",
-      "subscribers": 1160000,
-      "channel_views": 73582006,
-      "video_count": 643,
+      "channel_id": "UC8qxhdxV0U2NQ9vinFffDJQ",
+      "channel": "ICOR with Tom | AI Productivity",
+      "subscribers": 114000,
+      "channel_views": 14633012,
+      "video_count": 638,
       "high_performing_recent_videos": [
         {
-          "title": "SpaceX Engineer Explains: The New Rules of Building With AI",
-          "views": 470931,
-          "likes": 5168,
-          "comments": 215,
-          "published_at": "2026-12-05T14:10:40Z",
-          "tags": [],
-          "description_excerpt": "FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=ai-verification-rules&sl=yt_ai-verification-rules\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=ai-verification-rules&hcategory=youtube-videos&utm_campaign=pl"
+          "title": "Claude Chat and Claude Code are becoming one app",
+          "views": 13001,
+          "likes": 111,
+          "comments": 26,
+          "published_at": "2026-11-26T16:31:17Z",
+          "tags": [
+            "ai productivity tools",
+            "claude chat and claude code",
+            "claude code projects",
+            "claude code sessions",
+            "claude cowork",
+            "claude desktop",
+            "claude for work",
+            "claude nested sessions",
+            "claude pinned projects",
+            "claude projects"
+          ],
+          "description_excerpt": "Claude Chat and Claude Code are merging, and projects are the newest piece. Here is how they work now.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=0g7_e0-jCLU&utm_content=description\n\nWATCH THIS NEXT\n• Claude Teams replaced our team's AI setup. What it really costs.: https://www.youtube"
         },
         {
-          "title": "AI Just Changed the Rules of the Internet.",
-          "views": 66990,
-          "likes": 822,
-          "comments": 68,
-          "published_at": "2026-12-03T14:04:42Z",
-          "tags": [],
-          "description_excerpt": "Official statement: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\nFREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=post-quantum-crypto&sl=yt_post-quantum-crypto\nHow I built an AI agency from 0 to over the millio"
+          "title": "Claude Teams replaced our team's AI setup. What it really costs.",
+          "views": 10286,
+          "likes": 70,
+          "comments": 14,
+          "published_at": "2026-11-25T19:57:14Z",
+          "tags": [
+            "ai for teams",
+            "claude api token cost",
+            "claude connectors",
+            "claude design system",
+            "claude for business",
+            "claude for small business",
+            "claude projects for teams",
+            "claude slack integration",
+            "claude tag slack",
+            "claude team plan"
+          ],
+          "description_excerpt": "We moved our company onto Claude Teams. Here is how it works and what Claude Tag in Slack costs.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=rCh0wO-838k&utm_content=description\n\nWATCH THIS NEXT\n• You are using the wrong Claude for work! (Here is proof): https://www.youtube.com/watch?v=P"
         },
         {
-          "title": "39 Essential Claude Code Tricks in Just 17 Minutes",
-          "views": 61118,
-          "likes": 1058,
-          "comments": 55,
-          "published_at": "2026-12-04T13:00:47Z",
-          "tags": [],
-          "description_excerpt": "500 Free Clay Leads: http://clay.link/l00nE7F\nFREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=39-claude-code-tricks&sl=yt_39-claude-code-tricks\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=39-claude-code-tricks&hcategory=youtube-videos&utm_campaign=fre"
+          "title": "How I set up Claude Projects so they do the work",
+          "views": 9409,
+          "likes": 99,
+          "comments": 22,
+          "published_at": "2026-11-26T16:31:38Z",
+          "tags": [
+            "ai productivity",
+            "build app with claude",
+            "claude artifacts",
+            "claude desktop",
+            "claude personal plan",
+            "claude project context",
+            "claude project memory",
+            "claude projects",
+            "claude projects explained",
+            "claude scheduled tasks"
+          ],
+          "description_excerpt": "Learn how Claude Projects work and how to build one from scratch, step by step.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=J8l8PhYYzjI&utm_content=description\n\nWATCH THIS NEXT\n• Claude just replaced every productivity app I use.: https://www.youtube.com/watch?v=Wzv_cSUvxgA\n\nABOUT THIS "
         },
         {
-          "title": "AI Filmmaker Explains: AI Video Is the Biggest Opportunity of 2027",
-          "views": 26364,
-          "likes": 457,
-          "comments": 34,
-          "published_at": "2026-12-07T14:26:57Z",
-          "tags": [],
-          "description_excerpt": "FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&utm_medium=organic&utm_content=rourke-heath-podcast&sl=yt_rourke-heath-podcast\nRourke's 30-Day Sprint: https://go.genhq.io/sprint-members-k7q2\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-p"
+          "title": "Connect ALL Your Email Accounts to Claude (Gmail + Outlook)",
+          "views": 6398,
+          "likes": 39,
+          "comments": 12,
+          "published_at": "2026-11-28T19:45:15Z",
+          "tags": [
+            "add more accounts superhuman claude",
+            "automate invoice collection with ai",
+            "claude desktop email integration",
+            "claude email automation",
+            "claude for business",
+            "claude outlook and gmail",
+            "claude teams email",
+            "connect multiple gmail accounts to claude",
+            "download invoices from email with ai",
+            "superhuman claude connector"
+          ],
+          "description_excerpt": "Connect several Gmail and Outlook accounts to Claude with Superhuman.\n🚀 Start your ICOR Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=zZeoi2b-1C4&utm_content=description\n\nWATCH THIS NEXT\n• Claude Teams replaced our team's AI setup. What it really costs.: https://www.youtube.com/watch?v=rCh0wO-838k\n\nABOUT TH"
         },
         {
-          "title": "Unfortunately, Never HItting Your Claude Limit is Too Easy",
-          "views": 22923,
-          "likes": 1075,
-          "comments": 86,
-          "published_at": "2026-12-03T12:00:38Z",
-          "tags": [],
-          "description_excerpt": ""
+          "title": "Our Complete Obsidian Productivity System for Professionals - ICOR for Life v3.0",
+          "views": 5704,
+          "likes": 48,
+          "comments": 20,
+          "published_at": "2026-12-09T04:42:23Z",
+          "tags": [
+            "AI agents",
+            "AI for business",
+            "AI productivity",
+            "Claude AI",
+            "Claude Code",
+            "Claude cowork",
+            "Heptabase alternative",
+            "How We Do AI",
+            "ICOR methodology",
+            "Miro MCP"
+          ],
+          "description_excerpt": "ICOR for Life 3.0 is out. Today we show it live: the complete ICOR productivity system in Obsidian, in one free download.\n👉 Get ICOR for Life 3.0 for free: https://www.myicor.com/obsidian?utm_source=youtube&utm_medium=live&utm_campaign=icor-for-life-3-launch&utm_content=description\n\nABOUT THIS LIVESTREAM\nICOR for Life 3.0 is the ICOR methodology bu"
         }
       ]
     },
     {
-      "channel": "Matt Wolfe",
-      "subscribers": 1040000,
-      "channel_views": 88124142,
-      "video_count": 866,
+      "channel_id": "UCcIeotMTE0gZtgcNUnhl2Kw",
+      "channel": "The AI Productivity Coach",
+      "subscribers": 44700,
+      "channel_views": 4151854,
+      "video_count": 263,
       "high_performing_recent_videos": [
         {
-          "title": "AI News: Did AI Just Break The Entire Internet?",
-          "views": 197451,
-          "likes": 2431,
-          "comments": 178,
-          "published_at": "2026-12-04T20:20:12Z",
+          "title": "Give Me 17 Minutes and I'll Make You Ridiculously Good With Claude (2027)",
+          "views": 2663,
+          "likes": 44,
+          "comments": 5,
+          "published_at": "2026-12-06T14:45:33Z",
           "tags": [
-            "AI",
-            "Artificial Intelligence",
-            "FutureTools",
-            "Futurism",
-            "Machine Learning",
-            "Deep Learning",
-            "Future Tools",
-            "Matt Wolfe",
-            "AI News",
-            "AI Tools"
+            "how to use claude",
+            "claude tutorial",
+            "claude ai tutorial",
+            "claude for beginners",
+            "claude ai",
+            "how to use claude ai",
+            "claude ai tutorial 2027",
+            "claude ai tutorial for beginners",
+            "claude ai for beginners",
+            "anthropic claude"
           ],
-          "description_excerpt": "Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/docs/models/gpt-live-1.1\n\nDid AI just put internet security at risk? The NSA issues an urgent encryption warning, Bitcoin plunges, and major tech companies rush to respond. Plus, Jensen Huang returns as NVIDIA CEO and faces a Senate hearing, I test Google's new Gemini 4 L"
+          "description_excerpt": "Learn how to use Claude AI in 2027. This full tutorial takes you through three levels: get better answers, set up work you can repeat, and delegate a task you can check.\n\n• Get better answers with your own files, the right model, and Claude’s memory and instructions.\n• Build repeatable workflows with Projects, Skills, connectors and Artifacts.\n• Se"
         },
         {
-          "title": "3D Printing in OPEN SPACE?!",
-          "views": 49691,
-          "likes": 1314,
-          "comments": 61,
-          "published_at": "2026-11-30T16:02:33Z",
+          "title": "AI Agents for Beginners: The 5 Steps You Need to Know",
+          "views": 1854,
+          "likes": 30,
+          "comments": 9,
+          "published_at": "2026-11-29T14:45:10Z",
           "tags": [
-            "AI",
-            "Artificial Intelligence",
-            "FutureTools",
-            "Futurism",
-            "Machine Learning",
-            "Deep Learning",
-            "Future Tools",
-            "Matt Wolfe",
-            "AI News",
-            "AI Tools"
+            "ai agents for beginners",
+            "ai agents",
+            "ai agents explained",
+            "how ai agents work",
+            "what is an ai agent",
+            "how to build an ai agent",
+            "ai agent tutorial",
+            "ai prompts",
+            "prompt engineering",
+            "ai skills"
           ],
-          "description_excerpt": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-w"
+          "description_excerpt": "AI agents for beginners: how do you go from basic prompts to AI agents that can do useful work for you?\n\nIn this video, I'll walk you through five building blocks that help you move beyond the chatbox and get more value from AI at work.\n\nWhether you use ChatGPT, Claude or Gemini, you'll learn how to improve your prompts, personalise your AI, provid"
         },
         {
-          "title": "Get Your Uber Eats Via Drone",
-          "views": 17727,
-          "likes": 539,
-          "comments": 58,
-          "published_at": "2026-11-27T01:01:54Z",
+          "title": "Claude vs ChatGPT: If I Could Only Keep One",
+          "views": 1346,
+          "likes": 21,
+          "comments": 1,
+          "published_at": "2026-11-27T17:30:30Z",
           "tags": [
-            "AI",
-            "Artificial Intelligence",
-            "FutureTools",
-            "Futurism",
-            "Machine Learning",
-            "Deep Learning",
-            "Future Tools",
-            "Matt Wolfe",
-            "AI News",
-            "AI Tools"
+            "Claude vs ChatGPT",
+            "ChatGPT vs Claude",
+            "Claude or ChatGPT",
+            "Claude Pro",
+            "ChatGPT Plus",
+            "Claude Code",
+            "AI tools for work",
+            "AI productivity",
+            "chatgpt plus vs claude pro",
+            "claude ai vs chatgpt"
           ],
-          "description_excerpt": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-w"
+          "description_excerpt": "I pay for Claude and ChatGPT. Here’s where each earns its place in my work.\n\nClaude for writing, documents, slide decks and coding. ChatGPT for thinking through decisions, images and voice. Research is a draw for me.\n\nIf I could keep only one right now, I’d choose ChatGPT. The deciding factor is how the usage limits affect my workload.\n\nMy experien"
         },
         {
-          "title": "They're Making Robot Bees Now?",
-          "views": 15272,
-          "likes": 476,
-          "comments": 31,
-          "published_at": "2026-11-28T06:28:30Z",
+          "title": "Claude AI Tutorial in 60 Seconds",
+          "views": 889,
+          "likes": 18,
+          "comments": 3,
+          "published_at": "2026-12-06T17:30:31Z",
           "tags": [
-            "AI",
-            "Artificial Intelligence",
-            "FutureTools",
-            "Futurism",
-            "Machine Learning",
-            "Deep Learning",
-            "Future Tools",
-            "Matt Wolfe",
-            "AI News",
-            "AI Tools"
+            "how to use claude",
+            "claude tutorial",
+            "claude ai tutorial",
+            "claude for beginners",
+            "claude ai",
+            "how to use claude ai",
+            "claude ai tutorial 2027",
+            "claude ai tutorial for beginners",
+            "claude ai for beginners",
+            "anthropic claude"
           ],
-          "description_excerpt": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-w"
+          "description_excerpt": "Claude AI tutorial in 60 seconds. Learn how to get better answers, save time on repeat work and hand over a task you can check.\n\n1. Give Claude your files and tell it what a good answer looks like.\n2. Keep the background in a Claude Project and save the steps you repeat as a Skill.\n3. Give Claude Cowork a task, like drafting a launch brief and budg"
         },
         {
-          "title": "HUGE AI Encryption Scandal Explained",
-          "views": 14595,
-          "likes": 386,
-          "comments": 15,
-          "published_at": "2026-12-05T14:15:12Z",
+          "title": "ChatGPT Free vs Plus: When Is It Worth Paying?",
+          "views": 718,
+          "likes": 13,
+          "comments": 1,
+          "published_at": "2026-11-28T17:30:10Z",
           "tags": [
-            "AI",
-            "Artificial Intelligence",
-            "FutureTools",
-            "Futurism",
-            "Machine Learning",
-            "Deep Learning",
-            "Future Tools",
-            "Matt Wolfe",
-            "AI News",
-            "AI Tools"
+            "ChatGPT Free vs Plus",
+            "ChatGPT Plus vs Free",
+            "is ChatGPT Plus worth it",
+            "ChatGPT Plus review",
+            "ChatGPT Free",
+            "ChatGPT Plus",
+            "ChatGPT subscription",
+            "ChatGPT pricing",
+            "ChatGPT plans",
+            "ChatGPT limits"
           ],
-          "description_excerpt": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-w"
+          "description_excerpt": "Is ChatGPT Plus worth paying for? Start with the work you need to finish.\n\nThis short covers five areas to check: limits and memory, models and research, agentic tools, images and voice, and data tools.\n\nMy suggestion: start with Free. Upgrade when you keep hitting a limit or need a specific tool you’ll actually use.\n\nFeatures and allowances can ch"
         }
       ]
     },
     {
-      "channel": "AI News & Strategy Daily | Nate B Jones",
-      "subscribers": 331000,
-      "channel_views": 32188543,
-      "video_count": 1242,
-      "high_performing_recent_videos": [
-        {
-          "title": "Did AI just break encryption? ⚠️  What the NSA warning means for you. #ai #quantum #cybersecurity",
-          "views": 153867,
-          "likes": 4467,
-          "comments": 337,
-          "published_at": "2026-12-04T03:18:40Z",
-          "tags": [],
-          "description_excerpt": "The NSA told organizations to move to post-quantum encryption right away, after AI companies privately reported discoveries that affect some of the encryption we use today. Nobody has said publicly what they found.\n\nI break down the two locks most of the web runs on. RSA is a multiplication puzzle. The key is two prime numbers multiplied together, "
-        },
-        {
-          "title": "Why we need to rebuild the internet #tech #quantum #innovation",
-          "views": 62018,
-          "likes": 1949,
-          "comments": 136,
-          "published_at": "2026-12-03T16:54:54Z",
-          "tags": [
-            "post-quantum encryption",
-            "internet encryption",
-            "data security",
-            "NSA",
-            "encryption",
-            "cyber security",
-            "data privacy",
-            "cybersecurity"
-          ],
-          "description_excerpt": "Post-quantum encryption is becoming a necessity as current internet standards face new vulnerabilities. Learn how this shift secures your digital life.\n\nMost of the data we rely on daily, from bank transactions to private emails, is protected by math problems that computers are quickly becoming strong enough to solve. The NSA has issued a clear war"
-        },
-        {
-          "title": "If You're Scared AI Will End Humanity, Watch This",
-          "views": 39289,
-          "likes": 685,
-          "comments": 234,
-          "published_at": "2026-12-04T15:00:37Z",
-          "tags": [
-            "nate b jones",
-            "nate jones",
-            "artificial intelligence",
-            "AI",
-            "AI news",
-            "AI tools",
-            "machine learning",
-            "generative AI",
-            "ChatGPT",
-            "Claude"
-          ],
-          "description_excerpt": "The future of AI and humanity: I expect AI to get much more powerful, and I still think human extinction is vanishingly unlikely. Being smart isn't the same as being in control, and what AI can do depends on the systems we build around it.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/future-of-ai-and-humanity?utm_source=youtube&utm_medium=vid"
-        },
-        {
-          "title": "Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.",
-          "views": 38022,
-          "likes": 638,
-          "comments": 68,
-          "published_at": "2026-12-06T17:00:03Z",
-          "tags": [
-            "nate b jones",
-            "nate jones",
-            "artificial intelligence",
-            "AI",
-            "AI news",
-            "AI tools",
-            "machine learning",
-            "generative AI",
-            "ChatGPT",
-            "Claude"
-          ],
-          "description_excerpt": "Leopold Aschenbrenner's AI 2027 predictions bet that smarter models will solve AI adoption on their own. I work on AI adoption every day, and I think he's confusing a model getting smarter with businesses actually changing. Benedict Evans is far more convincing about how that change happens.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/aschen"
-        },
-        {
-          "title": "Get Paid up to $8k/Month by OpenAI to help small businesses #ai #business #sidehustle",
-          "views": 31231,
-          "likes": 1001,
-          "comments": 56,
-          "published_at": "2026-12-07T15:00:19Z",
-          "tags": [
-            "AI integration",
-            "small businesses",
-            "consulting",
-            "automation",
-            "openai",
-            "ai for small business",
-            "make money with ai",
-            "openai openworks"
-          ],
-          "description_excerpt": "OpenAI is paying up to $8,000 per month for AI integration experts to help small businesses modernize their operations.\n\nThis program is designed to bridge the gap between complex technology and the practical needs of local companies. If you have the expertise to implement automation and software solutions, this initiative provides a clear path to "
-        }
-      ]
+      "channel_id": "UCb9CifPPyl2oolUhlJW3Bvg",
+      "channel": "AI Tools and AI Productivity",
+      "subscribers": 195,
+      "channel_views": 0,
+      "video_count": 0,
+      "high_performing_recent_videos": []
     }
   ],
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Why OpenAI Cares Less About Raw Code",
-      "format": "short",
-      "metrics": {
-        "views": 78.0,
-        "estimatedMinutesWatched": 18.0,
-        "averageViewDuration": 33.0,
-        "averageViewPercentage": 63.55,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why AI Just Killed The Atari Homebrew Awards",
-      "format": "short",
-      "metrics": {
-        "views": 413.0,
-        "estimatedMinutesWatched": 94.0,
-        "averageViewDuration": 23.0,
-        "averageViewPercentage": 51.580000000000005,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 1.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why AI Killed the Atari Homebrew Awards",
       "format": "long",
       "metrics": {
-        "views": 86.0,
+        "views": 87.0,
         "estimatedMinutesWatched": 48.0,
-        "averageViewDuration": 56.0,
-        "averageViewPercentage": 9.94,
+        "averageViewDuration": 55.0,
+        "averageViewPercentage": 9.76,
         "likes": 0.0,
         "comments": 3.0,
         "shares": 0.0,
@@ -347,10 +291,10 @@
       "title": "PTC Just Put AI Inside Your CAD",
       "format": "short",
       "metrics": {
-        "views": 167.0,
-        "estimatedMinutesWatched": 17.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 33.32,
+        "views": 172.0,
+        "estimatedMinutesWatched": 18.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 34.01,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -389,7 +333,7 @@
       "title": "Why 600 Writers Are Testing This New AI Screenwriting Tool",
       "format": "short",
       "metrics": {
-        "views": 69.0,
+        "views": 73.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 19.0,
         "averageViewPercentage": 49.29,
@@ -417,10 +361,10 @@
       "title": "Stop AI Scrapers With Sans AI",
       "format": "short",
       "metrics": {
-        "views": 98.0,
-        "estimatedMinutesWatched": 39.0,
-        "averageViewDuration": 60.0,
-        "averageViewPercentage": 128.77,
+        "views": 93.0,
+        "estimatedMinutesWatched": 14.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 44.73,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -445,10 +389,10 @@
       "title": "AI Agents Finally Get a Physical Reality",
       "format": "short",
       "metrics": {
-        "views": 105.0,
-        "estimatedMinutesWatched": 8.0,
-        "averageViewDuration": 11.0,
-        "averageViewPercentage": 31.379999999999995,
+        "views": 103.0,
+        "estimatedMinutesWatched": 7.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 27.46,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -459,10 +403,10 @@
       "title": "Turn Claude Into Your Productivity Command Center",
       "format": "short",
       "metrics": {
-        "views": 54.0,
-        "estimatedMinutesWatched": 4.0,
-        "averageViewDuration": 11.0,
-        "averageViewPercentage": 21.26,
+        "views": 55.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 21.0,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -487,7 +431,7 @@
       "title": "I Turned Gemini into a Family Organizer App",
       "format": "short",
       "metrics": {
-        "views": 17.0,
+        "views": 26.0,
         "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 12.0,
         "averageViewPercentage": 23.74,
@@ -529,10 +473,38 @@
       "title": "I Connected Claude To My Android Apps & It Got Dangerously Smart",
       "format": "short",
       "metrics": {
-        "views": 69.0,
-        "estimatedMinutesWatched": 7.0,
+        "views": 119.0,
+        "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 19.0,
-        "averageViewPercentage": 45.48,
+        "averageViewPercentage": 46.1,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "How AI Is Hunting Russia's Secret Oil Fleet",
+      "format": "short",
+      "metrics": {
+        "views": 19.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 27.060000000000002,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "OpenAI's Dots Phone Agent: Power vs. Cybersecurity Risk",
+      "format": "short",
+      "metrics": {
+        "views": 6.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 21.43,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -545,7 +517,7 @@
       "title": "AI Just Fixed a 20-Year-Old GPU Bug",
       "format": "short",
       "metrics": {
-        "views": 1067.0,
+        "views": 1068.0,
         "estimatedMinutesWatched": 344.0,
         "averageViewDuration": 33.0,
         "averageViewPercentage": 65.25,
@@ -573,14 +545,14 @@
       "title": "Billion-Context Hands-On: Compressing History to Fix Coding Agents",
       "format": "long",
       "metrics": {
-        "views": 346.0,
-        "estimatedMinutesWatched": 1413.0,
-        "averageViewDuration": 325.0,
-        "averageViewPercentage": 59.3,
-        "likes": 2.0,
+        "views": 203.0,
+        "estimatedMinutesWatched": 1235.0,
+        "averageViewDuration": 430.0,
+        "averageViewPercentage": 78.47,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 1.0,
-        "subscribersGained": 2.0
+        "subscribersGained": 0.0
       }
     },
     {
@@ -598,13 +570,13 @@
       }
     },
     {
-      "title": "FBI vs AI: The War for Critical Infrastructure",
+      "title": "NVIDIA Kimodo AI vs. Manual Animation: What Changed?",
       "format": "short",
       "metrics": {
-        "views": 178.0,
-        "estimatedMinutesWatched": 43.0,
+        "views": 176.0,
+        "estimatedMinutesWatched": 25.0,
         "averageViewDuration": 25.0,
-        "averageViewPercentage": 51.68000000000001,
+        "averageViewPercentage": 56.19,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -615,9 +587,9 @@
   "monetization": {
     "subscribers": 28,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 30.47,
+    "estimated_long_watch_hours_365d": 30.48,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 7820.0,
+    "estimated_shorts_views_90d": 7907.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
