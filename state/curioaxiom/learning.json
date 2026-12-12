@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:45:26.554692+00:00",
+  "generated_at": "2026-12-12T01:43:55.805614+00:00",
   "competitors_refreshed_at": "2026-12-11T01:45:26.554692+00:00",
   "competitors": [
     {
@@ -200,62 +200,6 @@
   ],
   "own_analytics": [
     {
-      "title": "Why Total Solar Eclipses Will Eventually",
-      "format": "long",
-      "metrics": {
-        "views": 2.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 6.0,
-        "averageViewPercentage": 1.43,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Webb's Mirrors Are Made of Gold",
-      "format": "short",
-      "metrics": {
-        "views": 17.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 47.73,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Webb's Mirrors Are Coated in Gold",
-      "format": "short",
-      "metrics": {
-        "views": 255.0,
-        "estimatedMinutesWatched": 30.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 32.02,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The Blinding Beams of Black Holes",
-      "format": "short",
-      "metrics": {
-        "views": 315.0,
-        "estimatedMinutesWatched": 44.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 28.93,
-        "likes": 6.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
       "title": "Why Does Mercury Have Ice?",
       "format": "short",
       "metrics": {
@@ -287,7 +231,7 @@
       "title": "Why Tsunamis Travel at the Speed of Jet Airplanes",
       "format": "long",
       "metrics": {
-        "views": 4.0,
+        "views": 5.0,
         "estimatedMinutesWatched": 3.0,
         "averageViewDuration": 63.0,
         "averageViewPercentage": 13.08,
@@ -399,10 +343,10 @@
       "title": "NASA's Ohalo III: Farming on Mars",
       "format": "short",
       "metrics": {
-        "views": 35.0,
-        "estimatedMinutesWatched": 10.0,
-        "averageViewDuration": 40.0,
-        "averageViewPercentage": 71.59,
+        "views": 37.0,
+        "estimatedMinutesWatched": 11.0,
+        "averageViewDuration": 38.0,
+        "averageViewPercentage": 67.78,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -427,11 +371,11 @@
       "title": "Why Sound Travels Faster Underwater",
       "format": "short",
       "metrics": {
-        "views": 602.0,
-        "estimatedMinutesWatched": 112.0,
+        "views": 638.0,
+        "estimatedMinutesWatched": 116.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 24.6,
-        "likes": 11.0,
+        "averageViewPercentage": 24.35,
+        "likes": 15.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -455,10 +399,10 @@
       "title": "How Carbon's Atomic Shape Creates Diamond and",
       "format": "short",
       "metrics": {
-        "views": 47.0,
-        "estimatedMinutesWatched": 5.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 27.529999999999998,
+        "views": 72.0,
+        "estimatedMinutesWatched": 8.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 29.56,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -469,12 +413,68 @@
       "title": "Why Modern Planes Have Bent Wings",
       "format": "short",
       "metrics": {
-        "views": 532.0,
-        "estimatedMinutesWatched": 69.0,
+        "views": 656.0,
+        "estimatedMinutesWatched": 88.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 50.74999999999999,
-        "likes": 5.0,
+        "averageViewPercentage": 50.93,
+        "likes": 7.0,
         "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Submarine Hulls Are Never Square",
+      "format": "short",
+      "metrics": {
+        "views": 1181.0,
+        "estimatedMinutesWatched": 208.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 39.37,
+        "likes": 14.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "The Kingfisher Protocol: Decoding the Shinkansen",
+      "format": "long",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 1.0,
+        "averageViewPercentage": 0.52,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Bullet Trains Have Duckbill Noses",
+      "format": "short",
+      "metrics": {
+        "views": 44.0,
+        "estimatedMinutesWatched": 6.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 52.76,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Can an F1 Car Drive Upside Down?",
+      "format": "short",
+      "metrics": {
+        "views": 1137.0,
+        "estimatedMinutesWatched": 117.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 28.050000000000004,
+        "likes": 10.0,
+        "comments": 1.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
@@ -496,14 +496,42 @@
       }
     },
     {
+      "title": "Why Submarine Hulls Are Never Square",
+      "format": "short",
+      "metrics": {
+        "views": 1181.0,
+        "estimatedMinutesWatched": 208.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 39.37,
+        "likes": 14.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Can an F1 Car Drive Upside Down?",
+      "format": "short",
+      "metrics": {
+        "views": 1137.0,
+        "estimatedMinutesWatched": 117.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 28.050000000000004,
+        "likes": 10.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
       "title": "Why Modern Planes Have Bent Wings",
       "format": "short",
       "metrics": {
-        "views": 532.0,
-        "estimatedMinutesWatched": 69.0,
+        "views": 656.0,
+        "estimatedMinutesWatched": 88.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 50.74999999999999,
-        "likes": 5.0,
+        "averageViewPercentage": 50.93,
+        "likes": 7.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -513,42 +541,14 @@
       "title": "Why Sound Travels Faster Underwater",
       "format": "short",
       "metrics": {
-        "views": 602.0,
-        "estimatedMinutesWatched": 112.0,
+        "views": 638.0,
+        "estimatedMinutesWatched": 116.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 24.6,
-        "likes": 11.0,
+        "averageViewPercentage": 24.35,
+        "likes": 15.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Underground Coal Fires Never Die",
-      "format": "short",
-      "metrics": {
-        "views": 305.0,
-        "estimatedMinutesWatched": 49.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 59.160000000000004,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The Blinding Beams of Black Holes",
-      "format": "short",
-      "metrics": {
-        "views": 315.0,
-        "estimatedMinutesWatched": 44.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 28.93,
-        "likes": 6.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
       }
     }
   ],
