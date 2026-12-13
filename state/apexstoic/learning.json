@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:15:58.952528+00:00",
+  "generated_at": "2026-12-13T00:49:54.765379+00:00",
   "competitors_refreshed_at": "2026-12-11T02:15:58.952528+00:00",
   "competitors": [
     {
@@ -317,20 +317,6 @@
   ],
   "own_analytics": [
     {
-      "title": "Stop Begging for Attention: The Ryan Holiday Method",
-      "format": "short",
-      "metrics": {
-        "views": 141.0,
-        "estimatedMinutesWatched": 17.0,
-        "averageViewDuration": 27.0,
-        "averageViewPercentage": 63.32,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Kill Negative Thinking: The Stoic Strategy",
       "format": "short",
       "metrics": {
@@ -418,7 +404,7 @@
       "title": "Acedia: The Stoic Cure for Lockdown",
       "format": "short",
       "metrics": {
-        "views": 413.0,
+        "views": 415.0,
         "estimatedMinutesWatched": 73.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 65.53,
@@ -488,7 +474,7 @@
       "title": "Seneca’s Warning in the AI Age | ApexStoic",
       "format": "short",
       "metrics": {
-        "views": 33.0,
+        "views": 34.0,
         "estimatedMinutesWatched": 7.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 50.32,
@@ -516,7 +502,7 @@
       "title": "Stoicism for the Modern Investor",
       "format": "short",
       "metrics": {
-        "views": 127.0,
+        "views": 128.0,
         "estimatedMinutesWatched": 15.0,
         "averageViewDuration": 17.0,
         "averageViewPercentage": 48.36,
@@ -558,7 +544,7 @@
       "title": "The Stoic Death of Automated Command",
       "format": "short",
       "metrics": {
-        "views": 256.0,
+        "views": 249.0,
         "estimatedMinutesWatched": 34.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 61.309999999999995,
@@ -572,7 +558,7 @@
       "title": "Stop Feeding Your Anxiety: The Stoic Rule",
       "format": "short",
       "metrics": {
-        "views": 137.0,
+        "views": 134.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 12.0,
         "averageViewPercentage": 33.86,
@@ -586,14 +572,28 @@
       "title": "Casualties: Unknown: The Stoic Simulation of Mortality",
       "format": "short",
       "metrics": {
-        "views": 85.0,
-        "estimatedMinutesWatched": 6.0,
+        "views": 141.0,
+        "estimatedMinutesWatched": 10.0,
         "averageViewDuration": 12.0,
-        "averageViewPercentage": 33.34,
+        "averageViewPercentage": 33.95,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Stoic Crisis Survival — Panic vs. The Unbroken Mind",
+      "format": "short",
+      "metrics": {
+        "views": 102.0,
+        "estimatedMinutesWatched": 22.0,
+        "averageViewDuration": 95.0,
+        "averageViewPercentage": 383.31,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
       }
     }
   ],
@@ -602,7 +602,7 @@
       "title": "Acedia: The Stoic Cure for Lockdown",
       "format": "short",
       "metrics": {
-        "views": 413.0,
+        "views": 415.0,
         "estimatedMinutesWatched": 73.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 65.53,
@@ -613,17 +613,17 @@
       }
     },
     {
-      "title": "Casualties: Unknown — The 97%-Rated Game That Exposes Your Mortality",
+      "title": "Stoic Crisis Survival — Panic vs. The Unbroken Mind",
       "format": "short",
       "metrics": {
-        "views": 409.0,
-        "estimatedMinutesWatched": 36.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 27.91,
-        "likes": 0.0,
-        "comments": 2.0,
-        "shares": 1.0,
-        "subscribersGained": 0.0
+        "views": 102.0,
+        "estimatedMinutesWatched": 22.0,
+        "averageViewDuration": 95.0,
+        "averageViewPercentage": 383.31,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
       }
     },
     {
@@ -641,20 +641,6 @@
       }
     },
     {
-      "title": "The Stoic Death of Automated Command",
-      "format": "short",
-      "metrics": {
-        "views": 256.0,
-        "estimatedMinutesWatched": 34.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 61.309999999999995,
-        "likes": 3.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why Weak Minds Abandon Stoicism",
       "format": "short",
       "metrics": {
@@ -667,14 +653,28 @@
         "shares": 1.0,
         "subscribersGained": 1.0
       }
+    },
+    {
+      "title": "The Stoic Death of Automated Command",
+      "format": "short",
+      "metrics": {
+        "views": 249.0,
+        "estimatedMinutesWatched": 34.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 61.309999999999995,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "monetization": {
-    "subscribers": 8,
+    "subscribers": 9,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.57,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 4891.0,
+    "estimated_shorts_views_90d": 5045.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
