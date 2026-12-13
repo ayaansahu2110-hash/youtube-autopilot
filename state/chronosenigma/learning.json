@@ -1,17 +1,46 @@
 {
-  "generated_at": "2026-12-11T02:00:06.673752+00:00",
-  "competitors_refreshed_at": "2026-12-09T11:56:18.134094+00:00",
+  "generated_at": "2026-12-13T00:32:34.656562+00:00",
+  "competitors_refreshed_at": "2026-12-13T00:32:34.656562+00:00",
   "competitors": [
+    {
+      "channel_id": "UCSgGR2kXwKCcG5dKxAT0iug",
+      "channel": "Viki History",
+      "subscribers": 32,
+      "channel_views": 232,
+      "video_count": 1,
+      "high_performing_recent_videos": [
+        {
+          "title": "From Ancient Persia to Modern Iran in 11 Minutes",
+          "views": 360,
+          "likes": 8,
+          "comments": 0,
+          "published_at": "2026-12-09T09:30:05Z",
+          "tags": [
+            "Iran-Iraq War",
+            "Iran history",
+            "Middle East politics",
+            "Persian empire",
+            "history of iran",
+            "persian history",
+            "ancient persia",
+            "iran documentary",
+            "cyrus the great",
+            "darius the great"
+          ],
+          "description_excerpt": "The full history of Iran from ancient Persia in 10 minutes. From Susa and Cyrus the Great to Darius's 2,700km Royal Road with 111 stations and Alexander burning Persepolis, it traces how Ferdowsi's 50,000-verse Shahnameh saved the Persian language. It covers Ismail I making Iran Shia in 1501, why Mohammad Reza Pahlavi fell on 16 January 1979, the $"
+        }
+      ]
+    },
     {
       "channel_id": "UC7jyOzVRSs3iicofzeSrTdQ",
       "channel": "Beyond the Unknown",
       "subscribers": 4,
-      "channel_views": 532,
-      "video_count": 2,
+      "channel_views": 530,
+      "video_count": 1,
       "high_performing_recent_videos": [
         {
           "title": "The Sahara Was Once a Paradise… What Happened? #Shorts",
-          "views": 529,
+          "views": 530,
           "likes": 15,
           "comments": 0,
           "published_at": "2026-12-07T05:34:18Z",
@@ -28,73 +57,15 @@
             "history shorts"
           ],
           "description_excerpt": "Imagine a world where the Sahara Desert was filled with rivers, enormous lakes, lush grasslands, and incredible wildlife.\n\n10,000 years ago, this forgotten paradise was real. What caused its disappearance?\n\nWatch the full documentary:\nhttps://youtu.be/kyeVhOniPkc\n\nSubscribe to Beyond the Unknown and explore the greatest mysteries of our world.\n\n#Sh"
-        },
-        {
-          "title": "When the Sahara Was Green: The Forgotten World Beneath the Sand",
-          "views": 9,
-          "likes": 0,
-          "comments": 0,
-          "published_at": "2026-12-07T03:15:52Z",
-          "tags": [],
-          "description_excerpt": "What if the world's largest hot desert was once a green paradise filled with rivers, lakes, wildlife, and ancient human settlements?\n\nThousands of years ago, the Sahara was a completely different world. Today, archaeological discoveries and scientific research reveal the remarkable history hidden beneath its endless sands.\n\nIn this documentary, we "
-        }
-      ]
-    },
-    {
-      "channel_id": "UCSgGR2kXwKCcG5dKxAT0iug",
-      "channel": "Viki History",
-      "subscribers": 3,
-      "channel_views": 0,
-      "video_count": 2,
-      "high_performing_recent_videos": [
-        {
-          "title": "How Did Ancient Persia Become Modern Iran? (11 Minutes)",
-          "views": 8,
-          "likes": 1,
-          "comments": 0,
-          "published_at": "2026-12-09T09:30:05Z",
-          "tags": [
-            "Iran-Iraq War",
-            "Iran history",
-            "Middle East politics",
-            "Persian empire",
-            "history of iran",
-            "persian history",
-            "ancient persia",
-            "iran documentary",
-            "cyrus the great",
-            "darius the great"
-          ],
-          "description_excerpt": "The full history of Iran from ancient Persia in 10 minutes. From Susa and Cyrus the Great to Darius's 2,700km Royal Road with 111 stations and Alexander burning Persepolis, it traces how Ferdowsi's 50,000-verse Shahnameh saved the Persian language. It covers Ismail I making Iran Shia in 1501, why Mohammad Reza Pahlavi fell on 16 January 1979, the $"
-        },
-        {
-          "title": "The Rise and Fall of Ancient Persia: A Warning from History #shorts",
-          "views": 1,
-          "likes": 0,
-          "comments": 0,
-          "published_at": "2026-12-09T10:52:26Z",
-          "tags": [
-            "Ancient Persia",
-            "Achaemenid Persian Empire",
-            "Iran history",
-            "geopolitical tensions",
-            "ancient iran",
-            "persian empire",
-            "history of persian civilization",
-            "cyrus the great",
-            "persian civilization",
-            "history"
-          ],
-          "description_excerpt": "How did ancient Persia become modern Iran? Discover the incredible history of Iran in just 11 minutes, from the rise of ancient civilizations to the Islamic Republic.\n\nJourney through thousands of years of history, from Cyrus the Great and the powerful Persian Empire to Alexander the Great, the Arab conquest, the Safavid dynasty, the Iranian Revolu"
         }
       ]
     },
     {
       "channel_id": "UC7-j5taX16_vcY9Qj6ZTvMA",
       "channel": "Ancient Civilizations",
-      "subscribers": 1,
-      "channel_views": 0,
-      "video_count": 2,
+      "subscribers": 0,
+      "channel_views": 1,
+      "video_count": 3,
       "high_performing_recent_videos": [
         {
           "title": "How Did Rome Lose Its Republic? | The Rise and Fall of Ancient Rome! #republic ",
@@ -104,6 +75,15 @@
           "published_at": "2026-12-08T14:23:02Z",
           "tags": [],
           "description_excerpt": "How Did Rome Lose Its Republic? | The Rise and Fall of Ancient Rome\n\nHow did one of the greatest civilizations in history lose its Republic?\n\nDiscover the fascinating story of Ancient Rome and the fall of the Roman Republic. Explore the powerful Roman Senate, political conflicts, the rise of Julius Caesar, and the events that changed Rome forever.\n"
+        },
+        {
+          "title": "1776 to Today: The Rise of the United States Explained? #shorts #usa",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "published_at": "2026-12-09T13:29:49Z",
+          "tags": [],
+          "description_excerpt": "How did 13 colonies along the Atlantic coast grow into one of the world's most influential powers? In this 60-second history breakdown, we trace the rise of the United States from declaring independence from Britain in 1776 to the modern era.\nKey moments covered:\n• 1776: Independence of the Thirteen Colonies & birth of the USA\n• 1803: Westward expa"
         },
         {
           "title": "The Rise and Fall of the Mongol Empire (Animated History! #shorts ",
@@ -119,48 +99,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Florida’s 100-Year Mystery Finally Solved by Archaeologists",
-      "format": "long",
-      "metrics": {
-        "views": 3.0,
-        "estimatedMinutesWatched": 8.0,
-        "averageViewDuration": 175.0,
-        "averageViewPercentage": 34.67,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Göbekli Tepe: The Skull Cult Discovery",
-      "format": "short",
-      "metrics": {
-        "views": 42.0,
-        "estimatedMinutesWatched": 13.0,
-        "averageViewDuration": 29.0,
-        "averageViewPercentage": 55.31,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Satellite Discovery: 2,600-Year-Old Structure Found Under Nile",
-      "format": "short",
-      "metrics": {
-        "views": 2.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 26.3,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Alexander the Great: The Decoy Tomb Theory",
       "format": "short",
@@ -235,7 +173,7 @@
       "title": "The Ghost Empire: Uncovering the Lost Yuezhi",
       "format": "short",
       "metrics": {
-        "views": 69.0,
+        "views": 70.0,
         "estimatedMinutesWatched": 47.0,
         "averageViewDuration": 88.0,
         "averageViewPercentage": 184.12,
@@ -249,10 +187,10 @@
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1259.0,
-        "estimatedMinutesWatched": 343.0,
+        "views": 1260.0,
+        "estimatedMinutesWatched": 345.0,
         "averageViewDuration": 30.0,
-        "averageViewPercentage": 91.7,
+        "averageViewPercentage": 91.88,
         "likes": 22.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -277,7 +215,7 @@
       "title": "The Brutal Truth: Why James Starkey Was Actually Assassinated",
       "format": "short",
       "metrics": {
-        "views": 1.0,
+        "views": 2.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -344,13 +282,27 @@
       }
     },
     {
+      "title": "The Calico Paradox: 100,000-Year-Old Mojave Tools?",
+      "format": "short",
+      "metrics": {
+        "views": 5.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 33.0,
+        "averageViewPercentage": 64.79,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
       "title": "The 5,300-Year-Old Drill That Broke History",
       "format": "short",
       "metrics": {
-        "views": 1.0,
+        "views": 2.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
+        "averageViewDuration": 33.0,
+        "averageViewPercentage": 75.91,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -370,6 +322,34 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Yale Study Proves Tree of Life Is Impossible to Untangle",
+      "format": "short",
+      "metrics": {
+        "views": 9.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 29.0,
+        "averageViewPercentage": 102.59,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Anthropic's Deleted Robot Blueprint — What Are They Hiding?",
+      "format": "short",
+      "metrics": {
+        "views": 3.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "own_winners": [
@@ -377,10 +357,10 @@
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1259.0,
-        "estimatedMinutesWatched": 343.0,
+        "views": 1260.0,
+        "estimatedMinutesWatched": 345.0,
         "averageViewDuration": 30.0,
-        "averageViewPercentage": 91.7,
+        "averageViewPercentage": 91.88,
         "likes": 22.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -449,7 +429,7 @@
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.38,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8952.0,
+    "estimated_shorts_views_90d": 8977.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
