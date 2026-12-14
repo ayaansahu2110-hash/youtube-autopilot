@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:56:20.756788+00:00",
+  "generated_at": "2026-12-14T00:16:11.327830+00:00",
   "competitors_refreshed_at": "2026-12-12T01:56:20.756788+00:00",
   "competitors": [
     {
@@ -291,7 +291,7 @@
       "title": "PTC Just Put AI Inside Your CAD",
       "format": "short",
       "metrics": {
-        "views": 172.0,
+        "views": 178.0,
         "estimatedMinutesWatched": 18.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 34.01,
@@ -319,7 +319,7 @@
       "title": "Vibe Coding: Ship Apps Faster (But Do This First)",
       "format": "short",
       "metrics": {
-        "views": 148.0,
+        "views": 149.0,
         "estimatedMinutesWatched": 12.0,
         "averageViewDuration": 11.0,
         "averageViewPercentage": 30.380000000000003,
@@ -361,7 +361,7 @@
       "title": "Stop AI Scrapers With Sans AI",
       "format": "short",
       "metrics": {
-        "views": 93.0,
+        "views": 94.0,
         "estimatedMinutesWatched": 14.0,
         "averageViewDuration": 21.0,
         "averageViewPercentage": 44.73,
@@ -389,7 +389,7 @@
       "title": "AI Agents Finally Get a Physical Reality",
       "format": "short",
       "metrics": {
-        "views": 103.0,
+        "views": 104.0,
         "estimatedMinutesWatched": 7.0,
         "averageViewDuration": 9.0,
         "averageViewPercentage": 27.46,
@@ -403,7 +403,7 @@
       "title": "Turn Claude Into Your Productivity Command Center",
       "format": "short",
       "metrics": {
-        "views": 55.0,
+        "views": 58.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 21.0,
@@ -473,10 +473,10 @@
       "title": "I Connected Claude To My Android Apps & It Got Dangerously Smart",
       "format": "short",
       "metrics": {
-        "views": 119.0,
+        "views": 123.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 19.0,
-        "averageViewPercentage": 46.1,
+        "averageViewPercentage": 44.97,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -501,10 +501,10 @@
       "title": "OpenAI's Dots Phone Agent: Power vs. Cybersecurity Risk",
       "format": "short",
       "metrics": {
-        "views": 6.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 11.0,
-        "averageViewPercentage": 21.43,
+        "views": 18.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 31.489999999999995,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -514,20 +514,6 @@
   ],
   "own_winners": [
     {
-      "title": "AI Just Fixed a 20-Year-Old GPU Bug",
-      "format": "short",
-      "metrics": {
-        "views": 1068.0,
-        "estimatedMinutesWatched": 344.0,
-        "averageViewDuration": 33.0,
-        "averageViewPercentage": 65.25,
-        "likes": 9.0,
-        "comments": 0.0,
-        "shares": 3.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why AI Just Killed The Atari Homebrew Awards",
       "format": "short",
       "metrics": {
@@ -536,20 +522,6 @@
         "averageViewDuration": 23.0,
         "averageViewPercentage": 51.580000000000005,
         "likes": 2.0,
-        "comments": 0.0,
-        "shares": 1.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Billion-Context Hands-On: Compressing History to Fix Coding Agents",
-      "format": "long",
-      "metrics": {
-        "views": 203.0,
-        "estimatedMinutesWatched": 1235.0,
-        "averageViewDuration": 430.0,
-        "averageViewPercentage": 78.47,
-        "likes": 1.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 0.0
@@ -582,14 +554,42 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "FBI vs AI: The War for Critical Infrastructure",
+      "format": "short",
+      "metrics": {
+        "views": 178.0,
+        "estimatedMinutesWatched": 43.0,
+        "averageViewDuration": 25.0,
+        "averageViewPercentage": 51.68000000000001,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "PTC Just Put AI Inside Your CAD",
+      "format": "short",
+      "metrics": {
+        "views": 178.0,
+        "estimatedMinutesWatched": 18.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 34.01,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
     }
   ],
   "monetization": {
     "subscribers": 28,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 30.48,
+    "estimated_long_watch_hours_365d": 30.5,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 7907.0,
+    "estimated_shorts_views_90d": 7918.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
