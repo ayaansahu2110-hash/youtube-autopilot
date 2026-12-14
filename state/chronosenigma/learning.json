@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:32:34.656562+00:00",
+  "generated_at": "2026-12-14T00:08:39.839252+00:00",
   "competitors_refreshed_at": "2026-12-13T00:32:34.656562+00:00",
   "competitors": [
     {
@@ -100,34 +100,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Alexander the Great: The Decoy Tomb Theory",
-      "format": "short",
-      "metrics": {
-        "views": 4.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 40.29,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The 140,000-Year-Old Baltic Anomaly: History's Glitch",
-      "format": "short",
-      "metrics": {
-        "views": 6.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 9.0,
-        "averageViewPercentage": 23.53,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "The Great Pyramid's Structural Secret Finally Uncovered",
       "format": "long",
       "metrics": {
@@ -187,7 +159,7 @@
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1260.0,
+        "views": 1261.0,
         "estimatedMinutesWatched": 345.0,
         "averageViewDuration": 30.0,
         "averageViewPercentage": 91.88,
@@ -257,7 +229,7 @@
       "title": "Egypt's Forgotten Temple Secrets Revealed",
       "format": "short",
       "metrics": {
-        "views": 1009.0,
+        "views": 1010.0,
         "estimatedMinutesWatched": 263.0,
         "averageViewDuration": 24.0,
         "averageViewPercentage": 55.95,
@@ -327,10 +299,10 @@
       "title": "Yale Study Proves Tree of Life Is Impossible to Untangle",
       "format": "short",
       "metrics": {
-        "views": 9.0,
+        "views": 12.0,
         "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 29.0,
-        "averageViewPercentage": 102.59,
+        "averageViewDuration": 32.0,
+        "averageViewPercentage": 111.42,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -341,7 +313,49 @@
       "title": "Anthropic's Deleted Robot Blueprint — What Are They Hiding?",
       "format": "short",
       "metrics": {
-        "views": 3.0,
+        "views": 7.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 6.0,
+        "averageViewPercentage": 28.7,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Turkey's 11,000-Year-Old Stone Mystery",
+      "format": "short",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Atlantis: Geological Fluke or Lost Engineering? #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 34.55,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Australia’s Lost Underwater World: New Tech Mapping the Deep",
+      "format": "long",
+      "metrics": {
+        "views": 0.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -357,7 +371,7 @@
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1260.0,
+        "views": 1261.0,
         "estimatedMinutesWatched": 345.0,
         "averageViewDuration": 30.0,
         "averageViewPercentage": 91.88,
@@ -413,7 +427,7 @@
       "title": "Egypt's Forgotten Temple Secrets Revealed",
       "format": "short",
       "metrics": {
-        "views": 1009.0,
+        "views": 1010.0,
         "estimatedMinutesWatched": 263.0,
         "averageViewDuration": 24.0,
         "averageViewPercentage": 55.95,
