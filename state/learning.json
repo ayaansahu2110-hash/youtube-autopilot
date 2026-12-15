@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-14T00:16:11.327830+00:00",
-  "competitors_refreshed_at": "2026-12-12T01:56:20.756788+00:00",
+  "generated_at": "2026-12-15T05:46:52.339035+00:00",
+  "competitors_refreshed_at": "2026-12-15T05:43:05.250640+00:00",
   "competitors": [
     {
       "channel_id": "UC8qxhdxV0U2NQ9vinFffDJQ",
       "channel": "ICOR with Tom | AI Productivity",
       "subscribers": 114000,
-      "channel_views": 14633012,
+      "channel_views": 14643835,
       "video_count": 638,
       "high_performing_recent_videos": [
         {
           "title": "Claude Chat and Claude Code are becoming one app",
-          "views": 13001,
-          "likes": 111,
+          "views": 13269,
+          "likes": 113,
           "comments": 26,
           "published_at": "2026-11-26T16:31:17Z",
           "tags": [
@@ -31,8 +31,8 @@
         },
         {
           "title": "Claude Teams replaced our team's AI setup. What it really costs.",
-          "views": 10286,
-          "likes": 70,
+          "views": 11040,
+          "likes": 73,
           "comments": 14,
           "published_at": "2026-11-25T19:57:14Z",
           "tags": [
@@ -51,8 +51,8 @@
         },
         {
           "title": "How I set up Claude Projects so they do the work",
-          "views": 9409,
-          "likes": 99,
+          "views": 9833,
+          "likes": 103,
           "comments": 22,
           "published_at": "2026-11-26T16:31:38Z",
           "tags": [
@@ -70,8 +70,28 @@
           "description_excerpt": "Learn how Claude Projects work and how to build one from scratch, step by step.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=J8l8PhYYzjI&utm_content=description\n\nWATCH THIS NEXT\n• Claude just replaced every productivity app I use.: https://www.youtube.com/watch?v=Wzv_cSUvxgA\n\nABOUT THIS "
         },
         {
+          "title": "Obsidian now replaces my planner, CRM and GoodNotes",
+          "views": 7459,
+          "likes": 72,
+          "comments": 20,
+          "published_at": "2026-12-10T21:36:00Z",
+          "tags": [
+            "icor methodology",
+            "obsidian agents.md",
+            "obsidian ai integration",
+            "obsidian and claude",
+            "obsidian crm",
+            "obsidian for busy professionals",
+            "obsidian journal",
+            "obsidian planner",
+            "obsidian plugins",
+            "obsidian productivity system"
+          ],
+          "description_excerpt": "Is my Obsidian setup real or just LARP? See what is under the hood.\n🚀 Start your ICOR Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=3vH1WeVAY0E&utm_content=description\n\nWATCH THIS NEXT\n• Obsidian is the tool I teach in. Keep the one you have.: https://www.youtube.com/watch?v=UMItyF00isg\n\nABOUT THIS VIDEO\nSo"
+        },
+        {
           "title": "Connect ALL Your Email Accounts to Claude (Gmail + Outlook)",
-          "views": 6398,
+          "views": 6836,
           "likes": 39,
           "comments": 12,
           "published_at": "2026-11-28T19:45:15Z",
@@ -88,40 +108,20 @@
             "superhuman claude connector"
           ],
           "description_excerpt": "Connect several Gmail and Outlook accounts to Claude with Superhuman.\n🚀 Start your ICOR Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=zZeoi2b-1C4&utm_content=description\n\nWATCH THIS NEXT\n• Claude Teams replaced our team's AI setup. What it really costs.: https://www.youtube.com/watch?v=rCh0wO-838k\n\nABOUT TH"
-        },
-        {
-          "title": "Our Complete Obsidian Productivity System for Professionals - ICOR for Life v3.0",
-          "views": 5704,
-          "likes": 48,
-          "comments": 20,
-          "published_at": "2026-12-09T04:42:23Z",
-          "tags": [
-            "AI agents",
-            "AI for business",
-            "AI productivity",
-            "Claude AI",
-            "Claude Code",
-            "Claude cowork",
-            "Heptabase alternative",
-            "How We Do AI",
-            "ICOR methodology",
-            "Miro MCP"
-          ],
-          "description_excerpt": "ICOR for Life 3.0 is out. Today we show it live: the complete ICOR productivity system in Obsidian, in one free download.\n👉 Get ICOR for Life 3.0 for free: https://www.myicor.com/obsidian?utm_source=youtube&utm_medium=live&utm_campaign=icor-for-life-3-launch&utm_content=description\n\nABOUT THIS LIVESTREAM\nICOR for Life 3.0 is the ICOR methodology bu"
         }
       ]
     },
     {
       "channel_id": "UCcIeotMTE0gZtgcNUnhl2Kw",
       "channel": "The AI Productivity Coach",
-      "subscribers": 44700,
-      "channel_views": 4151854,
-      "video_count": 263,
+      "subscribers": 44800,
+      "channel_views": 4187662,
+      "video_count": 266,
       "high_performing_recent_videos": [
         {
           "title": "Give Me 17 Minutes and I'll Make You Ridiculously Good With Claude (2027)",
-          "views": 2663,
-          "likes": 44,
+          "views": 2821,
+          "likes": 46,
           "comments": 5,
           "published_at": "2026-12-06T14:45:33Z",
           "tags": [
@@ -139,48 +139,42 @@
           "description_excerpt": "Learn how to use Claude AI in 2027. This full tutorial takes you through three levels: get better answers, set up work you can repeat, and delegate a task you can check.\n\n• Get better answers with your own files, the right model, and Claude’s memory and instructions.\n• Build repeatable workflows with Projects, Skills, connectors and Artifacts.\n• Se"
         },
         {
-          "title": "AI Agents for Beginners: The 5 Steps You Need to Know",
-          "views": 1854,
-          "likes": 30,
-          "comments": 9,
-          "published_at": "2026-11-29T14:45:10Z",
+          "title": "I Built a Notion Second Brain for ChatGPT & Claude",
+          "views": 1203,
+          "likes": 24,
+          "comments": 6,
+          "published_at": "2026-12-13T14:45:02Z",
           "tags": [
-            "ai agents for beginners",
-            "ai agents",
-            "ai agents explained",
-            "how ai agents work",
-            "what is an ai agent",
-            "how to build an ai agent",
-            "ai agent tutorial",
-            "ai prompts",
-            "prompt engineering",
-            "ai skills"
+            "notion second brain",
+            "notion second brain tutorial",
+            "chatgpt and claude",
+            "how to connect claude to notion",
+            "how to connect chatgpt to notion",
+            "notion ai",
+            "ai second brain",
+            "claude skills",
+            "chatgpt skills",
+            "notion mcp"
           ],
-          "description_excerpt": "AI agents for beginners: how do you go from basic prompts to AI agents that can do useful work for you?\n\nIn this video, I'll walk you through five building blocks that help you move beyond the chatbox and get more value from AI at work.\n\nWhether you use ChatGPT, Claude or Gemini, you'll learn how to improve your prompts, personalise your AI, provid"
+          "description_excerpt": "I built a Notion second brain that lets me switch between ChatGPT and Claude without losing context or having to explain myself all over again.\n\nIf you've ever hit your Claude usage limits halfway through a project, or found yourself copying and pasting between AI tools, this is the system I use to solve that problem.\n\n🧠 Copy both prompts from the "
         },
         {
-          "title": "Claude vs ChatGPT: If I Could Only Keep One",
-          "views": 1346,
-          "likes": 21,
-          "comments": 1,
-          "published_at": "2026-11-27T17:30:30Z",
+          "title": "Me on Claude AI at 2am",
+          "views": 1059,
+          "likes": 10,
+          "comments": 3,
+          "published_at": "2026-12-12T17:30:07Z",
           "tags": [
-            "Claude vs ChatGPT",
-            "ChatGPT vs Claude",
-            "Claude or ChatGPT",
-            "Claude Pro",
-            "ChatGPT Plus",
-            "Claude Code",
-            "AI tools for work",
-            "AI productivity",
-            "chatgpt plus vs claude pro",
-            "claude ai vs chatgpt"
+            "AI humour",
+            "Claude AI",
+            "Claude AI humour",
+            "Claude meme"
           ],
-          "description_excerpt": "I pay for Claude and ChatGPT. Here’s where each earns its place in my work.\n\nClaude for writing, documents, slide decks and coding. ChatGPT for thinking through decisions, images and voice. Research is a draw for me.\n\nIf I could keep only one right now, I’d choose ChatGPT. The deciding factor is how the usage limits affect my workload.\n\nMy experien"
+          "description_excerpt": "I went to bed early.\n\nDifferent day, admittedly.\n\n#ClaudeAI #AIHumour"
         },
         {
           "title": "Claude AI Tutorial in 60 Seconds",
-          "views": 889,
+          "views": 908,
           "likes": 18,
           "comments": 3,
           "published_at": "2026-12-06T17:30:31Z",
@@ -199,24 +193,24 @@
           "description_excerpt": "Claude AI tutorial in 60 seconds. Learn how to get better answers, save time on repeat work and hand over a task you can check.\n\n1. Give Claude your files and tell it what a good answer looks like.\n2. Keep the background in a Claude Project and save the steps you repeat as a Skill.\n3. Give Claude Cowork a task, like drafting a launch brief and budg"
         },
         {
-          "title": "ChatGPT Free vs Plus: When Is It Worth Paying?",
-          "views": 718,
-          "likes": 13,
+          "title": "Claude Skills vs Projects: Which Should You Use?",
+          "views": 610,
+          "likes": 9,
           "comments": 1,
-          "published_at": "2026-11-28T17:30:10Z",
+          "published_at": "2026-12-05T17:30:17Z",
           "tags": [
-            "ChatGPT Free vs Plus",
-            "ChatGPT Plus vs Free",
-            "is ChatGPT Plus worth it",
-            "ChatGPT Plus review",
-            "ChatGPT Free",
-            "ChatGPT Plus",
-            "ChatGPT subscription",
-            "ChatGPT pricing",
-            "ChatGPT plans",
-            "ChatGPT limits"
+            "AI productivity",
+            "Claude AI for work",
+            "Claude Projects",
+            "Claude Skills",
+            "Claude Skills vs Projects",
+            "Claude tutorial",
+            "claude projects tutorial",
+            "claude workspace",
+            "claude projects explained",
+            "skills for claude"
           ],
-          "description_excerpt": "Is ChatGPT Plus worth paying for? Start with the work you need to finish.\n\nThis short covers five areas to check: limits and memory, models and research, agentic tools, images and voice, and data tools.\n\nMy suggestion: start with Free. Upgrade when you keep hitting a limit or need a specific tool you’ll actually use.\n\nFeatures and allowances can ch"
+          "description_excerpt": "If you write a weekly report with Claude, use a Project for the background: your documents, budget and team details.\n\nUse a Skill for the method: what to include, what to check and how to format the report. You can reuse that Skill in another Project.\n\n#ClaudeAI #ClaudeSkills #ClaudeProjects"
         }
       ]
     },
@@ -231,20 +225,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Why AI Killed the Atari Homebrew Awards",
-      "format": "long",
-      "metrics": {
-        "views": 87.0,
-        "estimatedMinutesWatched": 48.0,
-        "averageViewDuration": 55.0,
-        "averageViewPercentage": 9.76,
-        "likes": 0.0,
-        "comments": 3.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "How AI Agents Will Destroy Amazon's Ad Empire",
       "format": "short",
@@ -333,10 +313,10 @@
       "title": "Why 600 Writers Are Testing This New AI Screenwriting Tool",
       "format": "short",
       "metrics": {
-        "views": 73.0,
+        "views": 75.0,
         "estimatedMinutesWatched": 13.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 49.29,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 48.11,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -361,10 +341,10 @@
       "title": "Stop AI Scrapers With Sans AI",
       "format": "short",
       "metrics": {
-        "views": 94.0,
+        "views": 95.0,
         "estimatedMinutesWatched": 14.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 44.73,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 43.65,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -389,7 +369,7 @@
       "title": "AI Agents Finally Get a Physical Reality",
       "format": "short",
       "metrics": {
-        "views": 104.0,
+        "views": 105.0,
         "estimatedMinutesWatched": 7.0,
         "averageViewDuration": 9.0,
         "averageViewPercentage": 27.46,
@@ -403,10 +383,10 @@
       "title": "Turn Claude Into Your Productivity Command Center",
       "format": "short",
       "metrics": {
-        "views": 58.0,
+        "views": 61.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 10.0,
-        "averageViewPercentage": 21.0,
+        "averageViewPercentage": 20.64,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -473,10 +453,10 @@
       "title": "I Connected Claude To My Android Apps & It Got Dangerously Smart",
       "format": "short",
       "metrics": {
-        "views": 123.0,
+        "views": 124.0,
         "estimatedMinutesWatched": 13.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 44.97,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 43.96,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -501,10 +481,24 @@
       "title": "OpenAI's Dots Phone Agent: Power vs. Cybersecurity Risk",
       "format": "short",
       "metrics": {
-        "views": 18.0,
+        "views": 20.0,
         "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 31.489999999999995,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 27.85,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Google AI Ultra: Use Gemini 4 in 7 Coding Agents (No Extra API Fees)",
+      "format": "short",
+      "metrics": {
+        "views": 17.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 68.02,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -545,7 +539,7 @@
       "title": "NVIDIA Kimodo AI vs. Manual Animation: What Changed?",
       "format": "short",
       "metrics": {
-        "views": 176.0,
+        "views": 177.0,
         "estimatedMinutesWatched": 25.0,
         "averageViewDuration": 25.0,
         "averageViewPercentage": 56.19,
@@ -587,9 +581,9 @@
   "monetization": {
     "subscribers": 28,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 30.5,
+    "estimated_long_watch_hours_365d": 30.53,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 7918.0,
+    "estimated_shorts_views_90d": 7932.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
