@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12T02:17:51.886686+00:00",
-  "competitors_refreshed_at": "2026-12-12T02:17:51.886686+00:00",
+  "generated_at": "2026-12-15T06:20:35.671314+00:00",
+  "competitors_refreshed_at": "2026-12-15T06:20:35.671314+00:00",
   "competitors": [
     {
       "channel_id": "UCyXreHxcuAfC80oDlPFyfJQ",
       "channel": "zodiac signs ",
       "subscribers": 28200,
-      "channel_views": 7331193,
+      "channel_views": 7332123,
       "video_count": 649,
       "high_performing_recent_videos": [
         {
           "title": "JULY BORN PEOPLE, THIS ONE IS FOR YOU ♋♌ | Are You Really Like This? 😱#zodiacsigns #july #shorts",
-          "views": 255,
+          "views": 256,
           "likes": 1,
           "comments": 1,
           "published_at": "2026-07-01T15:39:14Z",
@@ -20,7 +20,7 @@
         },
         {
           "title": "Which zodiac sign do YOU think never loses in a fight? Defend your sign in the comments!",
-          "views": 221,
+          "views": 223,
           "likes": 7,
           "comments": 0,
           "published_at": "2026-07-05T23:30:07Z",
@@ -29,7 +29,7 @@
         },
         {
           "title": "The Unmatched Allure of Gemini: The Prettiest Sign in the Zodiac",
-          "views": 156,
+          "views": 157,
           "likes": 2,
           "comments": 0,
           "published_at": "2026-07-07T22:35:04Z",
@@ -38,7 +38,7 @@
         },
         {
           "title": "12 Zodiac Signs: The Truth You Didn't Know!",
-          "views": 155,
+          "views": 156,
           "likes": 3,
           "comments": 0,
           "published_at": "2026-06-30T14:30:18Z",
@@ -47,7 +47,7 @@
         },
         {
           "title": "Everyone thinks Aries is the strongest zodiac sign... but they are completely wrong.",
-          "views": 144,
+          "views": 145,
           "likes": 1,
           "comments": 0,
           "published_at": "2026-07-02T17:16:13Z",
@@ -196,70 +196,14 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Capricorn Daily Horoscope: The Strategic Heart",
-      "format": "short",
-      "metrics": {
-        "views": 80.0,
-        "estimatedMinutesWatched": 11.0,
-        "averageViewDuration": 23.0,
-        "averageViewPercentage": 59.209999999999994,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Zodiac Secrets: Are You an Old Soul?",
-      "format": "short",
-      "metrics": {
-        "views": 120.0,
-        "estimatedMinutesWatched": 8.0,
-        "averageViewDuration": 20.0,
-        "averageViewPercentage": 57.3,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Mercury Retrograde Survival: A Tactical Guide for Every Zodiac Sign",
-      "format": "long",
-      "metrics": {
-        "views": 4.0,
-        "estimatedMinutesWatched": 3.0,
-        "averageViewDuration": 55.0,
-        "averageViewPercentage": 12.31,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Cancer Zodiac Secret: The Fierce Protector Behind The Shell ♋ #Shorts",
-      "format": "short",
-      "metrics": {
-        "views": 86.0,
-        "estimatedMinutesWatched": 5.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 45.02,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why Scorpio Intuition Never Misses",
       "format": "short",
       "metrics": {
-        "views": 411.0,
-        "estimatedMinutesWatched": 47.0,
+        "views": 421.0,
+        "estimatedMinutesWatched": 48.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 53.89000000000001,
-        "likes": 3.0,
+        "averageViewPercentage": 53.98,
+        "likes": 4.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -283,10 +227,10 @@
       "title": "The 13th Zodiac Sign: Is Ophiuchus Your Real Sign?",
       "format": "short",
       "metrics": {
-        "views": 146.0,
-        "estimatedMinutesWatched": 24.0,
+        "views": 161.0,
+        "estimatedMinutesWatched": 28.0,
         "averageViewDuration": 30.0,
-        "averageViewPercentage": 75.24,
+        "averageViewPercentage": 76.72,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 1.0,
@@ -367,8 +311,8 @@
       "title": "Do You Have Psychic Powers? Your Zodiac Secret Revealed",
       "format": "short",
       "metrics": {
-        "views": 196.0,
-        "estimatedMinutesWatched": 20.0,
+        "views": 198.0,
+        "estimatedMinutesWatched": 21.0,
         "averageViewDuration": 21.0,
         "averageViewPercentage": 53.15,
         "likes": 2.0,
@@ -395,7 +339,7 @@
       "title": "Mercury Retrograde 2026: Why Your Secrets Are Exposed",
       "format": "short",
       "metrics": {
-        "views": 40.0,
+        "views": 41.0,
         "estimatedMinutesWatched": 2.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 35.56,
@@ -437,8 +381,8 @@
       "title": "The Scorpio-Sagittarius Cusp: The Cusp of Revolution",
       "format": "short",
       "metrics": {
-        "views": 45.0,
-        "estimatedMinutesWatched": 5.0,
+        "views": 47.0,
+        "estimatedMinutesWatched": 6.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 60.34,
         "likes": 1.0,
@@ -451,11 +395,11 @@
       "title": "Sagittarius New Moon: 4 Signs Break Free Now",
       "format": "short",
       "metrics": {
-        "views": 5.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 69.66,
-        "likes": 0.0,
+        "views": 19.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 25.0,
+        "averageViewPercentage": 78.23,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -465,11 +409,67 @@
       "title": "2026 Solar Eclipse in Leo: Your Fate Changes Now",
       "format": "short",
       "metrics": {
-        "views": 45.0,
-        "estimatedMinutesWatched": 3.0,
+        "views": 72.0,
+        "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 12.0,
-        "averageViewPercentage": 48.61,
+        "averageViewPercentage": 49.57,
         "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "2027 Zodiac Twist — The Shocking Pivot",
+      "format": "short",
+      "metrics": {
+        "views": 145.0,
+        "estimatedMinutesWatched": 11.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 65.11,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "4 Zodiac Signs That Secretly Attract Jealousy & Hate",
+      "format": "short",
+      "metrics": {
+        "views": 51.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 24.0,
+        "averageViewPercentage": 77.93,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Scorpio Forecast: Stop Performing, Start Winning",
+      "format": "short",
+      "metrics": {
+        "views": 55.0,
+        "estimatedMinutesWatched": 4.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 49.76,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Ann Patchett Novel You Should Read Next, Based on Your Zodiac Sign",
+      "format": "long",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 60.0,
+        "averageViewPercentage": 11.25,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -481,11 +481,11 @@
       "title": "Why Scorpio Intuition Never Misses",
       "format": "short",
       "metrics": {
-        "views": 411.0,
-        "estimatedMinutesWatched": 47.0,
+        "views": 421.0,
+        "estimatedMinutesWatched": 48.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 53.89000000000001,
-        "likes": 3.0,
+        "averageViewPercentage": 53.98,
+        "likes": 4.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -551,9 +551,9 @@
   "monetization": {
     "subscribers": 15,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 2.52,
+    "estimated_long_watch_hours_365d": 2.53,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 5624.0,
+    "estimated_shorts_views_90d": 5949.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
