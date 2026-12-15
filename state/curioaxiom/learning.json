@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:57:18.503313+00:00",
+  "generated_at": "2026-12-15T05:25:25.561310+00:00",
   "competitors_refreshed_at": "2026-12-13T23:57:18.503313+00:00",
   "competitors": [
     {
@@ -204,62 +204,6 @@
   ],
   "own_analytics": [
     {
-      "title": "Why Underground Coal Fires Never Die",
-      "format": "short",
-      "metrics": {
-        "views": 307.0,
-        "estimatedMinutesWatched": 49.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 59.18,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why You Cannot Sink in the Dead Sea",
-      "format": "short",
-      "metrics": {
-        "views": 118.0,
-        "estimatedMinutesWatched": 12.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 28.410000000000004,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Iceland Is Tearing Itself Apart",
-      "format": "short",
-      "metrics": {
-        "views": 48.0,
-        "estimatedMinutesWatched": 9.0,
-        "averageViewDuration": 31.0,
-        "averageViewPercentage": 56.65,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Iceland Is Literally Tearing Apart",
-      "format": "short",
-      "metrics": {
-        "views": 45.0,
-        "estimatedMinutesWatched": 5.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 29.13,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why Is The Ocean Salty?",
       "format": "short",
       "metrics": {
@@ -375,7 +319,7 @@
       "title": "Why Modern Planes Have Bent Wings",
       "format": "short",
       "metrics": {
-        "views": 722.0,
+        "views": 721.0,
         "estimatedMinutesWatched": 95.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 49.84,
@@ -431,7 +375,7 @@
       "title": "Can an F1 Car Drive Upside Down?",
       "format": "short",
       "metrics": {
-        "views": 1267.0,
+        "views": 1266.0,
         "estimatedMinutesWatched": 134.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 29.78,
@@ -459,7 +403,7 @@
       "title": "Why F1 Brakes Need 1,200°C Heat to Work",
       "format": "short",
       "metrics": {
-        "views": 145.0,
+        "views": 147.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 12.0,
         "averageViewPercentage": 22.74,
@@ -473,11 +417,67 @@
       "title": "Why the Roman Pantheon Dome Never Collapsed",
       "format": "short",
       "metrics": {
-        "views": 264.0,
-        "estimatedMinutesWatched": 57.0,
+        "views": 266.0,
+        "estimatedMinutesWatched": 58.0,
         "averageViewDuration": 23.0,
-        "averageViewPercentage": 57.00999999999999,
+        "averageViewPercentage": 56.8,
         "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why the Pyramids Were Originally Blinding White",
+      "format": "short",
+      "metrics": {
+        "views": 964.0,
+        "estimatedMinutesWatched": 256.0,
+        "averageViewDuration": 28.0,
+        "averageViewPercentage": 74.98,
+        "likes": 10.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why Honeycomb Is Always Hexagonal",
+      "format": "short",
+      "metrics": {
+        "views": 898.0,
+        "estimatedMinutesWatched": 57.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 22.19,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Sunflowers Use the Golden Ratio",
+      "format": "short",
+      "metrics": {
+        "views": 375.0,
+        "estimatedMinutesWatched": 26.0,
+        "averageViewDuration": 7.0,
+        "averageViewPercentage": 21.82,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why Neutron Stars Spin Faster Than Blenders",
+      "format": "short",
+      "metrics": {
+        "views": 141.0,
+        "estimatedMinutesWatched": 18.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 39.5,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -514,10 +514,24 @@
       }
     },
     {
+      "title": "Why the Pyramids Were Originally Blinding White",
+      "format": "short",
+      "metrics": {
+        "views": 964.0,
+        "estimatedMinutesWatched": 256.0,
+        "averageViewDuration": 28.0,
+        "averageViewPercentage": 74.98,
+        "likes": 10.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
       "title": "Can an F1 Car Drive Upside Down?",
       "format": "short",
       "metrics": {
-        "views": 1267.0,
+        "views": 1266.0,
         "estimatedMinutesWatched": 134.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 29.78,
@@ -528,28 +542,14 @@
       }
     },
     {
-      "title": "Why Modern Planes Have Bent Wings",
+      "title": "Why Honeycomb Is Always Hexagonal",
       "format": "short",
       "metrics": {
-        "views": 722.0,
-        "estimatedMinutesWatched": 95.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 49.84,
-        "likes": 7.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Sound Travels Faster Underwater",
-      "format": "short",
-      "metrics": {
-        "views": 637.0,
-        "estimatedMinutesWatched": 116.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 24.3,
-        "likes": 15.0,
+        "views": 898.0,
+        "estimatedMinutesWatched": 57.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 22.19,
+        "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -557,11 +557,11 @@
     }
   ],
   "monetization": {
-    "subscribers": 21,
+    "subscribers": 23,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 11.93,
+    "estimated_long_watch_hours_365d": 12.02,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 14820.0,
+    "estimated_shorts_views_90d": 18944.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
