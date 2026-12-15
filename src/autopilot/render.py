@@ -1,3 +1,5 @@
+import json
+import re
 import subprocess
 import tempfile
 from pathlib import Path
@@ -400,6 +402,148 @@ class FFmpegRenderer:
         subprocess.run(cmd, check=True, capture_output=True)
         return output_path
 
+    def _measure_loudness_gain_db(
+        self,
+        audio_path: Path,
+        bgm_path: Path | None = None,
+        *,
+        target_lufs: float = -16.0,
+    ) -> float:
+        """Measure integrated LUFS via fast audio-only pass so the mux pass stays purely linear.
+
+        Single-pass dynamic `loudnorm` upsamples to 192kHz and uses a 3-second lookahead buffer
+        that can emit 96kHz mono AAC with ~2.9s PTS stalls when muxed with video. Measuring
+        once and applying static gain + limiter at 48kHz stereo eliminates those dropouts.
+        """
+        if not audio_path.exists() or audio_path.stat().st_size < 512:
+            return 0.0
+        cmd = [self.ffmpeg_binary, "-y", "-i", str(audio_path)]
+        if bgm_path and bgm_path.exists():
+            cmd += ["-stream_loop", "-1", "-i", str(bgm_path)]
+            fc = (
+                "[0:a]aresample=48000:async=1,aformat=sample_rates=48000:channel_layouts=stereo,volume=1.0[voice];"
+                "[1:a]aresample=48000:async=1,aformat=sample_rates=48000:channel_layouts=stereo,volume=0.12[bgm];"
+                "[voice][bgm]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,"
+                f"loudnorm=I={target_lufs:.1f}:TP=-1.5:LRA=11:print_format=json"
+            )
+            cmd += ["-filter_complex", fc]
+        else:
+            cmd += [
+                "-af",
+                f"aresample=48000:async=1,aformat=sample_rates=48000:channel_layouts=stereo,"
+                f"loudnorm=I={target_lufs:.1f}:TP=-1.5:LRA=11:print_format=json",
+            ]
+        cmd += ["-vn", "-f", "null", "-"]
+        try:
+            res = subprocess.run(cmd, check=True, capture_output=True, text=True)
+        except (subprocess.CalledProcessError, OSError):
+            return 0.0
+
+        match = re.search(r"\{\s*\"input_i\"\s*:.*?\}", res.stderr or "", re.DOTALL)
+        if not match:
+            return 0.0
+        try:
+            stats = json.loads(match.group(0))
+            input_i = float(stats["input_i"])
+        except (ValueError, KeyError, TypeError):
+            return 0.0
+        if not (-60.0 <= input_i <= 0.0):
+            return 0.0
+        return round(max(-6.0, min(10.0, target_lufs - input_i)), 2)
+
+    def _build_audio_filter(
+        self,
+        audio_path: Path,
+        bgm_path: Path | None,
+    ) -> tuple[list[str], str]:
+        """Build a 48kHz stereo constant-cadence audio filtergraph free of loudnorm stalls."""
+        gain_db = self._measure_loudness_gain_db(audio_path, bgm_path)
+        extra_inputs: list[str] = []
+        post = (
+            f"volume={gain_db:.2f}dB,alimiter=limit=0.84:attack=5:release=50,"
+            "aresample=48000:async=1,asetpts=N/SR/TB[aout]"
+        )
+        if bgm_path and bgm_path.exists():
+            extra_inputs = ["-stream_loop", "-1", "-i", str(bgm_path)]
+            fc = (
+                "[1:a]aresample=48000:async=1,aformat=sample_rates=48000:channel_layouts=stereo,volume=1.0[voice];"
+                "[2:a]aresample=48000:async=1,aformat=sample_rates=48000:channel_layouts=stereo,volume=0.12[bgm];"
+                f"[voice][bgm]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,{post}"
+            )
+        else:
+            fc = (
+                "[1:a]aresample=48000:async=1,aformat=sample_rates=48000:channel_layouts=stereo,"
+                f"{post}"
+            )
+        return extra_inputs, fc
+
+    def verify_audio_continuity(
+        self,
+        media_path: Path,
+        *,
+        max_packet_gap_sec: float = 0.08,
+        max_silence_sec: float = 1.6,
+    ) -> None:
+        """Fail fast before upload if encoded audio has PTS packet stalls or long dropouts."""
+        if not media_path.exists() or media_path.stat().st_size < 1024:
+            return
+        try:
+            probe = subprocess.run(
+                [
+                    self.ffprobe_binary,
+                    "-v",
+                    "error",
+                    "-select_streams",
+                    "a",
+                    "-show_entries",
+                    "packet=pts_time",
+                    "-of",
+                    "json",
+                    str(media_path),
+                ],
+                capture_output=True,
+                text=True,
+            )
+        except OSError:
+            return
+        if probe.returncode != 0:
+            return
+        try:
+            pkts = json.loads(probe.stdout or "{}").get("packets", [])
+        except json.JSONDecodeError:
+            pkts = []
+        for idx in range(1, len(pkts)):
+            t0 = float(pkts[idx - 1]["pts_time"])
+            t1 = float(pkts[idx]["pts_time"])
+            if (t1 - t0) > max_packet_gap_sec:
+                raise RuntimeError(
+                    f"Rendered audio has an unexpected {t1 - t0:.2f}s packet timestamp gap at {t0:.2f}s."
+                )
+
+        try:
+            sil_probe = subprocess.run(
+                [
+                    self.ffmpeg_binary,
+                    "-i",
+                    str(media_path),
+                    "-af",
+                    f"silencedetect=noise=-55dB:d={max_silence_sec:.2f}",
+                    "-f",
+                    "null",
+                    "-",
+                ],
+                capture_output=True,
+                text=True,
+            )
+        except OSError:
+            return
+        for line in (sil_probe.stderr or "").splitlines():
+            match = re.search(r"silence_duration:\s*([0-9.]+)", line)
+            if match:
+                raise RuntimeError(
+                    f"Rendered audio contains a {float(match.group(1)):.2f}s dead silence gap."
+                )
+
     def _mux(
         self,
         video_track: Path,
@@ -414,7 +558,6 @@ class FFmpegRenderer:
         command = [self.ffmpeg_binary, "-y", "-i", str(video_track), "-i", str(audio_path)]
         filter_complex = []
         map_video = "0:v:0"
-        map_audio = "1:a:0"
 
         if captions_path and captions_path.exists() and captions_path.stat().st_size:
             filter_complex.append(
@@ -422,28 +565,18 @@ class FFmpegRenderer:
             )
             map_video = "[vout]"
 
-        if bgm_path and bgm_path.exists():
-            command += ["-stream_loop", "-1", "-i", str(bgm_path)]
-            filter_complex.append(
-                "[1:a]volume=1.0[voice];"
-                "[2:a]volume=0.12[bgm];"
-                "[voice][bgm]amix=inputs=2:duration=first:dropout_transition=2,"
-                "loudnorm=I=-16:TP=-1.5:LRA=11[aout]"
-            )
-            map_audio = "[aout]"
-        else:
-            filter_complex.append("[1:a]loudnorm=I=-16:TP=-1.5:LRA=11[aout]")
-            map_audio = "[aout]"
-
-        if filter_complex:
-            command += ["-filter_complex", ";".join(filter_complex)]
+        extra_inputs, audio_fc = self._build_audio_filter(audio_path, bgm_path)
+        command += extra_inputs
+        filter_complex.append(audio_fc)
+        command += ["-filter_complex", ";".join(filter_complex)]
 
         command += [
-            "-map", map_video, "-map", map_audio, "-shortest", "-c:v", "libx264",
+            "-map", map_video, "-map", "[aout]", "-shortest", "-c:v", "libx264",
             "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac",
-            "-b:a", "192k", "-movflags", "+faststart", str(output_path),
+            "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(output_path),
         ]
         subprocess.run(command, check=True, capture_output=True)
+        self.verify_audio_continuity(output_path)
 
     def _fallback(
         self,
@@ -463,7 +596,6 @@ class FFmpegRenderer:
         ]
         filter_complex = []
         map_video = "0:v:0"
-        map_audio = "1:a:0"
 
         if captions_path and captions_path.exists() and captions_path.stat().st_size:
             filter_complex.append(
@@ -471,28 +603,18 @@ class FFmpegRenderer:
             )
             map_video = "[vout]"
 
-        if bgm_path and bgm_path.exists():
-            command += ["-stream_loop", "-1", "-i", str(bgm_path)]
-            filter_complex.append(
-                "[1:a]volume=1.0[voice];"
-                "[2:a]volume=0.12[bgm];"
-                "[voice][bgm]amix=inputs=2:duration=first:dropout_transition=2,"
-                "loudnorm=I=-16:TP=-1.5:LRA=11[aout]"
-            )
-            map_audio = "[aout]"
-        else:
-            filter_complex.append("[1:a]loudnorm=I=-16:TP=-1.5:LRA=11[aout]")
-            map_audio = "[aout]"
-
-        if filter_complex:
-            command += ["-filter_complex", ";".join(filter_complex)]
+        extra_inputs, audio_fc = self._build_audio_filter(audio_path, bgm_path)
+        command += extra_inputs
+        filter_complex.append(audio_fc)
+        command += ["-filter_complex", ";".join(filter_complex)]
 
         command += [
-            "-map", map_video, "-map", map_audio, "-shortest", "-c:v", "libx264",
+            "-map", map_video, "-map", "[aout]", "-shortest", "-c:v", "libx264",
             "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac",
-            "-b:a", "192k", "-movflags", "+faststart", str(output_path),
+            "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(output_path),
         ]
         subprocess.run(command, check=True, capture_output=True)
+        self.verify_audio_continuity(output_path)
 
     @staticmethod
     def _filter_path(path: Path) -> str:

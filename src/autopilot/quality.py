@@ -54,9 +54,11 @@ class QualityGate:
         combined = f"{plan.title} {plan.script}".lower()
         risky_terms = {
             "guaranteed profit", "get rich quick", "medical cure", "diagnose yourself",
-            "hack any account", "bypass copyright", "steal", "pirated",
+            "hack any account", "bypass copyright", "pirated",
         }
-        hit = next((term for term in risky_terms if term in combined), None)
+        if self.settings.channel_profile != "gta6hub":
+            risky_terms.update({"steal passwords", "steal accounts", "steal credit", "steal money"})
+        hit = next((term for term in risky_terms if re.search(rf"\b{re.escape(term)}\b", combined)), None)
         if hit:
             errors.append(f"Risky or low-quality framing detected: {hit!r}.")
 

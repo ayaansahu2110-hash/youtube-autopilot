@@ -1,26 +1,82 @@
 import asyncio
 import base64
+import logging
 import re
 import subprocess
 from pathlib import Path
 
 import edge_tts
 
+logger = logging.getLogger(__name__)
+
+
+def _normalize_speech_punctuation(text: str) -> str:
+    """Normalize typographic punctuation so TTS engines never stall on Unicode glyphs."""
+    cleaned = text.replace("\u00a0", " ")
+    cleaned = cleaned.replace("’", "'").replace("‘", "'")
+    cleaned = cleaned.replace("“", '"').replace("”", '"')
+    cleaned = cleaned.replace(" — ", ", ").replace(" – ", ", ")
+    cleaned = cleaned.replace("—", ", ").replace("–", "-")
+    return cleaned
+
+
+def validate_voice_audio(
+    audio_path: Path,
+    ffmpeg_binary: str = "ffmpeg",
+    *,
+    max_silence_sec: float = 1.35,
+) -> list[tuple[float, float]]:
+    """Return any unexpected mid-speech silence intervals (start_sec, duration_sec)."""
+    if not audio_path.exists() or audio_path.stat().st_size < 512:
+        return []
+    try:
+        probe = subprocess.run(
+            [
+                ffmpeg_binary,
+                "-i",
+                str(audio_path),
+                "-af",
+                f"silencedetect=noise=-45dB:d={max_silence_sec:.2f}",
+                "-f",
+                "null",
+                "-",
+            ],
+            capture_output=True,
+            text=True,
+        )
+    except OSError:
+        return []
+
+    gaps: list[tuple[float, float]] = []
+    pending_start: float | None = None
+    for line in (probe.stderr or "").splitlines():
+        m_start = re.search(r"silence_start:\s*([0-9.]+)", line)
+        if m_start:
+            pending_start = float(m_start.group(1))
+            continue
+        m_end = re.search(r"silence_duration:\s*([0-9.]+)", line)
+        if m_end:
+            dur = float(m_end.group(1))
+            gaps.append((pending_start if pending_start is not None else 0.0, dur))
+            pending_start = None
+    return gaps
+
 
 def _tighten_voice_pauses(
     audio_path: Path,
     ffmpeg_binary: str = "ffmpeg",
     *,
-    max_pause_sec: float = 0.22,
-    threshold_db: str = "-40dB",
+    max_pause_sec: float = 0.24,
+    threshold_db: str = "-42dB",
 ) -> None:
-    """Trim dead leading/trailing air and cap mid-script sentence blanks cleanly."""
+    """Trim dead leading/trailing air, cap sentence blanks, and standardize to 48kHz."""
     if not audio_path.exists() or audio_path.stat().st_size < 512:
         return
     tight_path = audio_path.with_name(f"{audio_path.stem}.tight{audio_path.suffix}")
     af = (
         f"silenceremove=start_periods=1:start_duration=0.02:start_threshold={threshold_db}:"
-        f"stop_periods=-1:stop_duration={max_pause_sec:.2f}:stop_threshold={threshold_db}"
+        f"stop_periods=-1:stop_duration={max_pause_sec:.2f}:stop_threshold={threshold_db},"
+        "aresample=48000:async=1"
     )
     try:
         subprocess.run(
@@ -31,6 +87,10 @@ def _tighten_voice_pauses(
                 str(audio_path),
                 "-af",
                 af,
+                "-ar",
+                "48000",
+                "-ac",
+                "1",
                 "-codec:a",
                 "libmp3lame",
                 "-q:a",
@@ -96,9 +156,8 @@ class OpenAITTSProvider:
     @staticmethod
     def _prepare_text(text: str) -> str:
         """Clean and format text for tight, natural speech without dead blanks."""
-        cleaned = re.sub(r"\[.*?\]", "", text)
+        cleaned = _normalize_speech_punctuation(re.sub(r"\[.*?\]", "", text))
         cleaned = re.sub(r"\s+", " ", cleaned).strip()
-        cleaned = cleaned.replace(" — ", ", ")
         cleaned = re.sub(r"([.!?।॥])\s+", r"\1 ", cleaned)
         return cleaned
 
@@ -141,7 +200,10 @@ class OpenAITTSProvider:
             try:
                 self._synthesize_openai(text, output)
                 _tighten_voice_pauses(output, self.ffmpeg_binary)
-                return output
+                gaps = validate_voice_audio(output, self.ffmpeg_binary)
+                if not gaps:
+                    return output
+                logger.warning("OpenAI TTS produced silence gaps %s; falling back to Edge TTS.", gaps)
             except Exception as e:
                 print(f"OpenAI TTS failed ({e}), falling back to Edge TTS")
 
@@ -178,7 +240,7 @@ class EdgeTTSProvider:
     @staticmethod
     def _prepare_text(text: str) -> str:
         # Keep natural flow across lines and sentences without injecting artificial multi-space blanks.
-        stripped = re.sub(r"\[.*?\]", "", text).replace(" — ", ", ")
+        stripped = _normalize_speech_punctuation(re.sub(r"\[.*?\]", "", text))
         lines = [line.strip() for line in stripped.splitlines() if line.strip()]
         if len(lines) >= 3:
             processed = []
@@ -274,12 +336,20 @@ class EdgeTTSProvider:
             wav_path.unlink(missing_ok=True)
 
     def synthesize(self, text: str, output: Path) -> Path:
+        used_edge = False
         try:
             asyncio.run(self._save_edge_with_retry(text, output))
-        except Exception:
+            used_edge = True
+        except Exception as exc:
+            logger.warning("Edge TTS failed (%s); using Gemini TTS fallback.", exc)
             # Edge's undocumented consumer WebSocket can reject cloud runners.
             # Use the configured, studio-grade Gemini TTS API rather than
             # lowering narration quality or publishing a silent video.
             self._save_with_gemini(text, output)
         _tighten_voice_pauses(output, self.ffmpeg_binary)
+        gaps = validate_voice_audio(output, self.ffmpeg_binary)
+        if gaps and used_edge and self.gemini_api_key:
+            logger.warning("Edge TTS audio contained dead gaps %s; regenerating with Gemini TTS.", gaps)
+            self._save_with_gemini(text, output)
+            _tighten_voice_pauses(output, self.ffmpeg_binary)
         return output

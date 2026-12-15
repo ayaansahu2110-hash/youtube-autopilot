@@ -9,6 +9,7 @@ secrets/
 client_secret*.json
 *token*.json
 *.mp3
+!assets/bgm/*.mp3
 *.mp4
 *.wav
 .DS_Store

@@ -2879,8 +2879,8 @@ class FactScriptPlanner(PremiumScriptPlanner):
 
     def create_plan(self, research: ResearchPack, video_format: str) -> VideoPlan:
         plan = super().create_plan(research, video_format)
-        if video_format == "short" and plan.scenes and (len(plan.script.split()) > 145 or len(plan.script.split()) < 85):
-            self._fit_short_narration(plan, target_words=145)
+        if video_format == "short" and plan.scenes and (len(plan.script.split()) > 108 or len(plan.script.split()) < 72):
+            self._fit_short_narration(plan, target_words=102)
         if video_format == "short" and len(plan.scenes) < 22:
             scenes = list(plan.scenes)
             while len(scenes) < 22:
@@ -3022,7 +3022,12 @@ class FactScriptPlanner(PremiumScriptPlanner):
         original_words = sum(len(line.split()) for line in original)
         if 85 <= original_words <= target_words:
             return
-        action = "Expand this narration into 105-" + str(target_words) + " total spoken words (at least 6 complete sentences)." if original_words < 85 else f"Rewrite this narration into 95-{target_words} total spoken words."
+        low_target = max(85, target_words - 15)
+        action = (
+            f"Expand this narration into {low_target}-{target_words} total spoken words (at least 6 complete sentences)."
+            if original_words < 85
+            else f"Rewrite this narration into 85-{target_words} total spoken words."
+        )
         prompt = (
             f"{action} "
             "Preserve every factual claim, qualification, scene subject and scene order. "
@@ -3148,9 +3153,9 @@ camera_and_lighting, generator_prompt, shot_type_camera_movement, sfx_audio_cue.
 """
 
     def _improve_plan(self, research: ResearchPack, video_format: str, draft: dict) -> dict | None:
-        words = "95-145" if video_format == "short" else "1,200-1,650"
+        words = "85-105" if video_format == "short" else "1,200-1,650"
         scenes = "20-24" if video_format == "short" else "30-38"
-        pace_note = " Keep Shorts tight (~95-115 words, ~30-36s) without losing verified facts." if video_format == "short" else ""
+        pace_note = " Keep Shorts tight (~85-102 words, ~28-34s) without losing verified facts." if video_format == "short" else ""
         prompt = f"""Act as CurioAxiom's fact-checking executive editor. Rewrite the draft JSON.
 FINAL FORMAT: {video_format}. Preserve {words} spoken words and {scenes} distinct scenes.{pace_note}
 The scenes are the source of truth: their complete narration must match the script.

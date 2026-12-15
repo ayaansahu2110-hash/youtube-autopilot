@@ -29,6 +29,8 @@ def test_all_channels_defined() -> None:
         "chronosenigma",
         "empirepulse",
         "astrapulse",
+        "gta6hub",
+        "nexttoppers",
     ]
     assert CHANNEL_PROFILES == expected
     for profile in expected:

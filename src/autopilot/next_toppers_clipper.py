@@ -34,6 +34,14 @@ from autopilot.models import VideoPlan
 from autopilot.providers.clipflow import ClipflowProvider
 from autopilot.youtube import YouTubeUploader
 
+def _nexttoppers_audio_af(speed_af: str = "") -> str:
+    """Return a constant-cadence 48kHz stereo audio filter without single-pass loudnorm stalls."""
+    return (
+        "aresample=48000:async=1,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,"
+        f"acompressor=threshold=-18dB:ratio=2.5:attack=10:release=100,volume=1.30{speed_af},"
+        "alimiter=limit=0.84:attack=5:release=50,aresample=48000:async=1,asetpts=N/SR/TB"
+    )
+
 logger = logging.getLogger(__name__)
 
 # Official channels (live sessions + meme reaction videos + vlogs)
@@ -546,7 +554,7 @@ def build_roast_collage_short(
                 f"[base][1:v]overlay=0:0:enable='lt(t,{freeze_at:.2f})'[v1];"
                 f"[v1][2:v]overlay=0:0:enable='gte(t,{freeze_at:.2f})'[vout]"
             )
-            af = "aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,loudnorm=I=-15:TP=-1.5:LRA=9"
+            af = _nexttoppers_audio_af()
             subprocess.run(
                 [
                     "ffmpeg", "-y", "-ss", f"{start_s:.2f}", "-t", f"{dur_s:.2f}",
@@ -555,7 +563,7 @@ def build_roast_collage_short(
                     "-map", "[vout]", "-map", "0:a",
                     "-af", af,
                     "-c:v", "libx264", "-preset", "fast", "-crf", "20",
-                    "-c:a", "aac", "-b:a", "192k", str(t_mp4), "-loglevel", "error",
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", str(t_mp4), "-loglevel", "error",
                 ],
                 check=True,
             )
@@ -647,12 +655,14 @@ def build_roast_collage_short(
                     "-i", str(ov_png),
                     "-stream_loop", "-1", "-i", str(bgm_path),
                     "-filter_complex",
-                    "[0:v][1:v]overlay=0:0[vout];[2:a]volume=0.14[bgm];"
-                    "[0:a][bgm]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,"
-                    "loudnorm=I=-15:TP=-1.5:LRA=9[aout]",
+                    "[0:v][1:v]overlay=0:0[vout];"
+                    "[2:a]aresample=48000:async=1,aformat=sample_rates=48000:channel_layouts=stereo,volume=0.14[bgm];"
+                    f"[0:a]{_nexttoppers_audio_af()}[va];"
+                    "[va][bgm]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,"
+                    "alimiter=limit=0.84:attack=5:release=50,aresample=48000:async=1,asetpts=N/SR/TB[aout]",
                     "-map", "[vout]", "-map", "[aout]",
                     "-c:v", "libx264", "-preset", "fast", "-crf", "19",
-                    "-c:a", "aac", "-b:a", "192k", "-shortest", str(out_mp4), "-loglevel", "error",
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-shortest", str(out_mp4), "-loglevel", "error",
                 ],
                 check=True,
             )
@@ -805,6 +815,8 @@ class NextToppersTrioPipeline:
             ],
             [
                 "--extractor-args", "youtube:player_client=tv,ios,mweb",
+                "--js-runtimes", "node",
+                "--remote-components", "ejs:github",
                 "-f", "b/bv*+ba",
             ],
         ]
@@ -901,12 +913,14 @@ class NextToppersTrioPipeline:
                     "-i", str(ov_png),
                     "-stream_loop", "-1", "-i", str(bgm_path),
                     "-filter_complex",
-                    f"{vf};[2:a]volume=0.11[bgm];[0:a]loudnorm=I=-15:TP=-1.5:LRA=9{spd_af}[va];"
+                    f"{vf};"
+                    "[2:a]aresample=48000:async=1,aformat=sample_rates=48000:channel_layouts=stereo,volume=0.11[bgm];"
+                    f"[0:a]{_nexttoppers_audio_af(spd_af)}[va];"
                     "[va][bgm]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,"
-                    "loudnorm=I=-15:TP=-1.5:LRA=9[aout]",
+                    "alimiter=limit=0.84:attack=5:release=50,aresample=48000:async=1,asetpts=N/SR/TB[aout]",
                     "-map", "[vout]", "-map", "[aout]",
                     "-c:v", "libx264", "-preset", "fast", "-crf", "20",
-                    "-c:a", "aac", "-b:a", "192k", "-shortest", str(out_mp4), "-loglevel", "error",
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-shortest", str(out_mp4), "-loglevel", "error",
                 ]
             else:
                 cmd = [
@@ -914,10 +928,10 @@ class NextToppersTrioPipeline:
                     "-ss", f"{start_s:.2f}", "-t", f"{dur_s:.2f}", "-i", str(local_src),
                     "-i", str(ov_png),
                     "-filter_complex", vf,
-                    "-af", f"loudnorm=I=-15:TP=-1.5:LRA=9{spd_af}",
+                    "-af", _nexttoppers_audio_af(spd_af),
                     "-map", "[vout]", "-map", "0:a?",
                     "-c:v", "libx264", "-preset", "fast", "-crf", "20",
-                    "-c:a", "aac", "-b:a", "192k", "-shortest", str(out_mp4), "-loglevel", "error",
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-shortest", str(out_mp4), "-loglevel", "error",
                 ]
             r = subprocess.run(cmd, capture_output=True, text=True)
             if r.returncode != 0 or not out_mp4.exists():
@@ -1517,13 +1531,13 @@ class NextToppersTrioPipeline:
                     "[fg0]scale=-2:1080[fg];"
                     "[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,fps=30,format=yuv420p"
                 )
-                af = "aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,loudnorm=I=-15:TP=-1.5:LRA=9"
+                af = _nexttoppers_audio_af()
                 subprocess.run(
                     [
                         "ffmpeg", "-y", "-i", str(src_fp),
                         "-vf", vf, "-af", af,
                         "-c:v", "libx264", "-preset", "fast", "-crf", "21",
-                        "-c:a", "aac", "-b:a", "192k", str(part_fp), "-loglevel", "error",
+                        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", str(part_fp), "-loglevel", "error",
                     ],
                     check=True,
                 )
