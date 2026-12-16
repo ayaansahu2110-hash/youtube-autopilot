@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:46:52.339035+00:00",
+  "generated_at": "2026-12-16T19:10:24.096967+00:00",
   "competitors_refreshed_at": "2026-12-15T05:43:05.250640+00:00",
   "competitors": [
     {
@@ -226,20 +226,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "How AI Agents Will Destroy Amazon's Ad Empire",
-      "format": "short",
-      "metrics": {
-        "views": 40.0,
-        "estimatedMinutesWatched": 3.0,
-        "averageViewDuration": 10.0,
-        "averageViewPercentage": 22.81,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Amazon’s New AI Office Suite: Game Over for Google?",
       "format": "short",
       "metrics": {
@@ -271,7 +257,7 @@
       "title": "PTC Just Put AI Inside Your CAD",
       "format": "short",
       "metrics": {
-        "views": 178.0,
+        "views": 179.0,
         "estimatedMinutesWatched": 18.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 34.01,
@@ -285,10 +271,10 @@
       "title": "OpenAI Frontier Model Cracks Top UK Cyber Test in 5 Hours",
       "format": "short",
       "metrics": {
-        "views": 63.0,
-        "estimatedMinutesWatched": 10.0,
-        "averageViewDuration": 20.0,
-        "averageViewPercentage": 37.48,
+        "views": 64.0,
+        "estimatedMinutesWatched": 11.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 37.66,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -327,10 +313,10 @@
       "title": "Why Deepfake Detectors Are Shifting From Silicon to Light",
       "format": "long",
       "metrics": {
-        "views": 1.0,
+        "views": 2.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 3.07,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 1.86,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -341,7 +327,7 @@
       "title": "Stop AI Scrapers With Sans AI",
       "format": "short",
       "metrics": {
-        "views": 95.0,
+        "views": 96.0,
         "estimatedMinutesWatched": 14.0,
         "averageViewDuration": 20.0,
         "averageViewPercentage": 43.65,
@@ -453,10 +439,10 @@
       "title": "I Connected Claude To My Android Apps & It Got Dangerously Smart",
       "format": "short",
       "metrics": {
-        "views": 124.0,
+        "views": 128.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 43.96,
+        "averageViewPercentage": 44.02,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -495,10 +481,24 @@
       "title": "Google AI Ultra: Use Gemini 4 in 7 Coding Agents (No Extra API Fees)",
       "format": "short",
       "metrics": {
-        "views": 17.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 68.02,
+        "views": 33.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 30.0,
+        "averageViewPercentage": 91.41,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "How AI Is Cracking Unsolved Math Problems",
+      "format": "short",
+      "metrics": {
+        "views": 79.0,
+        "estimatedMinutesWatched": 7.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 37.07,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -539,10 +539,10 @@
       "title": "NVIDIA Kimodo AI vs. Manual Animation: What Changed?",
       "format": "short",
       "metrics": {
-        "views": 177.0,
+        "views": 178.0,
         "estimatedMinutesWatched": 25.0,
         "averageViewDuration": 25.0,
-        "averageViewPercentage": 56.19,
+        "averageViewPercentage": 55.49000000000001,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -567,7 +567,7 @@
       "title": "PTC Just Put AI Inside Your CAD",
       "format": "short",
       "metrics": {
-        "views": 178.0,
+        "views": 179.0,
         "estimatedMinutesWatched": 18.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 34.01,
@@ -581,9 +581,9 @@
   "monetization": {
     "subscribers": 28,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 30.53,
+    "estimated_long_watch_hours_365d": 30.68,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 7932.0,
+    "estimated_shorts_views_90d": 8031.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
