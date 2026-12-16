@@ -1,33 +1,73 @@
 {
-  "generated_at": "2026-12-14T00:08:39.839252+00:00",
-  "competitors_refreshed_at": "2026-12-13T00:32:34.656562+00:00",
+  "generated_at": "2026-12-16T03:56:39.417910+00:00",
+  "competitors_refreshed_at": "2026-12-16T03:56:39.417910+00:00",
   "competitors": [
     {
       "channel_id": "UCSgGR2kXwKCcG5dKxAT0iug",
       "channel": "Viki History",
-      "subscribers": 32,
-      "channel_views": 232,
-      "video_count": 1,
+      "subscribers": 83,
+      "channel_views": 641,
+      "video_count": 3,
       "high_performing_recent_videos": [
         {
-          "title": "From Ancient Persia to Modern Iran in 11 Minutes",
-          "views": 360,
-          "likes": 8,
+          "title": "How Ancient Persia Became Modern Iran in 10 Minutes",
+          "views": 636,
+          "likes": 9,
           "comments": 0,
           "published_at": "2026-12-09T09:30:05Z",
           "tags": [
-            "Iran-Iraq War",
-            "Iran history",
-            "Middle East politics",
-            "Persian empire",
             "history of iran",
-            "persian history",
             "ancient persia",
-            "iran documentary",
+            "persian empire",
+            "iran history in 10 minutes",
             "cyrus the great",
-            "darius the great"
+            "darius the great",
+            "persepolis",
+            "shahnameh",
+            "ferdowsi",
+            "safavid empire"
           ],
-          "description_excerpt": "The full history of Iran from ancient Persia in 10 minutes. From Susa and Cyrus the Great to Darius's 2,700km Royal Road with 111 stations and Alexander burning Persepolis, it traces how Ferdowsi's 50,000-verse Shahnameh saved the Persian language. It covers Ismail I making Iran Shia in 1501, why Mohammad Reza Pahlavi fell on 16 January 1979, the $"
+          "description_excerpt": "From ancient Susa and Cyrus the Great to the 1953 coup, the 1979 Revolution, and modern Tehran—here is how Persia survived 5,000 years of conquest to become modern Iran, explained in 10 minutes.\n\nBorders shifted, empires fell, and rulers changed from Elamite kings to Shahs to clerics. This 10-minute documentary traces the hidden thread that kept Ir"
+        },
+        {
+          "title": "Why Europe Executed 50,000 \"Witches\" (It Wasn't Hysteria)",
+          "views": 6,
+          "likes": 0,
+          "comments": 0,
+          "published_at": "2026-12-14T18:00:11Z",
+          "tags": [
+            "witch trials history",
+            "european witch hunts",
+            "salem witch trials",
+            "malleus maleficarum",
+            "dark history",
+            "history of witchcraft",
+            "wurzburg witch trials",
+            "matthew hopkins",
+            "witchfinder general",
+            "giles corey"
+          ],
+          "description_excerpt": "Between 1400 and 1775, roughly 50,000 people were executed for witchcraft—not because of random mob hysteria, but because of a self-funding legal machine powered by the printing press, torture, and property confiscation.\n\nStarting at the hanging of Bridget Bishop in Salem (1692), this 10-minute documentary traces how Europe shifted from medieval sk"
+        },
+        {
+          "title": "How One Secret Map Broke the Middle East in 10 Minutes",
+          "views": 3,
+          "likes": 0,
+          "comments": 1,
+          "published_at": "2026-12-15T20:06:15Z",
+          "tags": [
+            "middle east history explained",
+            "sykes picot agreement",
+            "why is the middle east always at war",
+            "middle east borders",
+            "how middle east borders were drawn",
+            "ottoman empire collapse",
+            "1916 secret map",
+            "san remo conference",
+            "balfour declaration",
+            "mcmahon hussein correspondence"
+          ],
+          "description_excerpt": "In 1916, two diplomats secretly carved up the collapsing Ottoman Empire with a pencil—creating borders and rivalries that still shape the modern Middle East. Here is the full story of the Sykes-Picot Agreement and how one secret map reshaped a century, explained in 10 minutes.\n\nStarting at 10 Downing Street in December 1915, this documentary traces"
         }
       ]
     },
@@ -35,12 +75,12 @@
       "channel_id": "UC7jyOzVRSs3iicofzeSrTdQ",
       "channel": "Beyond the Unknown",
       "subscribers": 4,
-      "channel_views": 530,
+      "channel_views": 531,
       "video_count": 1,
       "high_performing_recent_videos": [
         {
           "title": "The Sahara Was Once a Paradise… What Happened? #Shorts",
-          "views": 530,
+          "views": 531,
           "likes": 15,
           "comments": 0,
           "published_at": "2026-12-07T05:34:18Z",
@@ -97,50 +137,14 @@
       ]
     }
   ],
-  "own_comments": [],
+  "own_comments": [
+    {
+      "video_id": "xXITO3LiR-A",
+      "text": "Shiva temple",
+      "likes": 0
+    }
+  ],
   "own_analytics": [
-    {
-      "title": "The Great Pyramid's Structural Secret Finally Uncovered",
-      "format": "long",
-      "metrics": {
-        "views": 1.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The 3,000-Year-Old Golden Impossibility",
-      "format": "short",
-      "metrics": {
-        "views": 33.0,
-        "estimatedMinutesWatched": 12.0,
-        "averageViewDuration": 43.0,
-        "averageViewPercentage": 95.22,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Göbekli Tepe: The Impossible Stone Age Megaliths",
-      "format": "short",
-      "metrics": {
-        "views": 980.0,
-        "estimatedMinutesWatched": 252.0,
-        "averageViewDuration": 24.0,
-        "averageViewPercentage": 62.08,
-        "likes": 19.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "The Ghost Empire: Uncovering the Lost Yuezhi",
       "format": "short",
@@ -257,10 +261,10 @@
       "title": "The Calico Paradox: 100,000-Year-Old Mojave Tools?",
       "format": "short",
       "metrics": {
-        "views": 5.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 33.0,
-        "averageViewPercentage": 64.79,
+        "views": 7.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 38.0,
+        "averageViewPercentage": 76.41,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -299,7 +303,7 @@
       "title": "Yale Study Proves Tree of Life Is Impossible to Untangle",
       "format": "short",
       "metrics": {
-        "views": 12.0,
+        "views": 11.0,
         "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 32.0,
         "averageViewPercentage": 111.42,
@@ -327,10 +331,10 @@
       "title": "Turkey's 11,000-Year-Old Stone Mystery",
       "format": "short",
       "metrics": {
-        "views": 1.0,
+        "views": 3.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
+        "averageViewDuration": 7.0,
+        "averageViewPercentage": 23.75,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -341,10 +345,10 @@
       "title": "Atlantis: Geological Fluke or Lost Engineering? #Shorts",
       "format": "short",
       "metrics": {
-        "views": 1.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 34.55,
+        "views": 3.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 37.0,
+        "averageViewPercentage": 67.45,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -364,6 +368,62 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Cosmic Rays Reveal Jerusalem's Forbidden Underworld",
+      "format": "short",
+      "metrics": {
+        "views": 476.0,
+        "estimatedMinutesWatched": 65.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 58.18,
+        "likes": 7.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 2.0
+      }
+    },
+    {
+      "title": "The Impossible Mountain Blueprint of 1919",
+      "format": "short",
+      "metrics": {
+        "views": 1211.0,
+        "estimatedMinutesWatched": 261.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 68.09,
+        "likes": 10.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The 11,000-Year-Old Face That Defies History",
+      "format": "short",
+      "metrics": {
+        "views": 1041.0,
+        "estimatedMinutesWatched": 220.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 59.260000000000005,
+        "likes": 9.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Fabled Atlantis Metal Recovered From Ancient Greek Shipwreck",
+      "format": "short",
+      "metrics": {
+        "views": 1289.0,
+        "estimatedMinutesWatched": 270.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 59.650000000000006,
+        "likes": 16.0,
+        "comments": 0.0,
+        "shares": 1.0,
+        "subscribersGained": 1.0
+      }
     }
   ],
   "own_winners": [
@@ -382,6 +442,20 @@
       }
     },
     {
+      "title": "Fabled Atlantis Metal Recovered From Ancient Greek Shipwreck",
+      "format": "short",
+      "metrics": {
+        "views": 1289.0,
+        "estimatedMinutesWatched": 270.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 59.650000000000006,
+        "likes": 16.0,
+        "comments": 0.0,
+        "shares": 1.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
       "title": "Australia’s Sunken 'Atlantis' Revealed",
       "format": "short",
       "metrics": {
@@ -396,42 +470,28 @@
       }
     },
     {
-      "title": "Göbekli Tepe: The Impossible Stone Age Megaliths",
+      "title": "The Impossible Mountain Blueprint of 1919",
       "format": "short",
       "metrics": {
-        "views": 980.0,
-        "estimatedMinutesWatched": 252.0,
-        "averageViewDuration": 24.0,
-        "averageViewPercentage": 62.08,
-        "likes": 19.0,
-        "comments": 1.0,
+        "views": 1211.0,
+        "estimatedMinutesWatched": 261.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 68.09,
+        "likes": 10.0,
+        "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
     },
     {
-      "title": "The Mystery of the Indian Ocean Gravity Hole Solved",
+      "title": "The 11,000-Year-Old Face That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1037.0,
-        "estimatedMinutesWatched": 230.0,
-        "averageViewDuration": 23.0,
-        "averageViewPercentage": 53.36,
-        "likes": 17.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Egypt's Forgotten Temple Secrets Revealed",
-      "format": "short",
-      "metrics": {
-        "views": 1010.0,
-        "estimatedMinutesWatched": 263.0,
-        "averageViewDuration": 24.0,
-        "averageViewPercentage": 55.95,
-        "likes": 15.0,
+        "views": 1041.0,
+        "estimatedMinutesWatched": 220.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 59.260000000000005,
+        "likes": 9.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -439,11 +499,11 @@
     }
   ],
   "monetization": {
-    "subscribers": 10,
+    "subscribers": 14,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.38,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8977.0,
+    "estimated_shorts_views_90d": 13012.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
