@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:56:39.417910+00:00",
+  "generated_at": "2026-12-17T15:23:05.102418+00:00",
   "competitors_refreshed_at": "2026-12-16T03:56:39.417910+00:00",
   "competitors": [
     {
@@ -142,23 +142,14 @@
       "video_id": "xXITO3LiR-A",
       "text": "Shiva temple",
       "likes": 0
+    },
+    {
+      "video_id": "Y_QtWZDZWDc",
+      "text": "Find artifacts, you find Atlantis.",
+      "likes": 0
     }
   ],
   "own_analytics": [
-    {
-      "title": "The Ghost Empire: Uncovering the Lost Yuezhi",
-      "format": "short",
-      "metrics": {
-        "views": 70.0,
-        "estimatedMinutesWatched": 47.0,
-        "averageViewDuration": 88.0,
-        "averageViewPercentage": 184.12,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
@@ -286,6 +277,20 @@
       }
     },
     {
+      "title": "3,000-Year-Old Texas Bison Trap: Ancient Engineering Discovered",
+      "format": "long",
+      "metrics": {
+        "views": 2.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 59.0,
+        "averageViewPercentage": 12.869999999999997,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
       "title": "The Roman Telescope: Cosmic Ruin Paradox",
       "format": "short",
       "metrics": {
@@ -373,10 +378,10 @@
       "title": "Cosmic Rays Reveal Jerusalem's Forbidden Underworld",
       "format": "short",
       "metrics": {
-        "views": 476.0,
-        "estimatedMinutesWatched": 65.0,
+        "views": 478.0,
+        "estimatedMinutesWatched": 66.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 58.18,
+        "averageViewPercentage": 57.85,
         "likes": 7.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -387,10 +392,10 @@
       "title": "The Impossible Mountain Blueprint of 1919",
       "format": "short",
       "metrics": {
-        "views": 1211.0,
+        "views": 1207.0,
         "estimatedMinutesWatched": 261.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 68.09,
+        "averageViewPercentage": 68.15,
         "likes": 10.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -401,13 +406,13 @@
       "title": "The 11,000-Year-Old Face That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1041.0,
-        "estimatedMinutesWatched": 220.0,
-        "averageViewDuration": 20.0,
-        "averageViewPercentage": 59.260000000000005,
+        "views": 1132.0,
+        "estimatedMinutesWatched": 259.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 65.32,
         "likes": 9.0,
-        "comments": 0.0,
-        "shares": 0.0,
+        "comments": 1.0,
+        "shares": 1.0,
         "subscribersGained": 0.0
       }
     },
@@ -415,10 +420,10 @@
       "title": "Fabled Atlantis Metal Recovered From Ancient Greek Shipwreck",
       "format": "short",
       "metrics": {
-        "views": 1289.0,
-        "estimatedMinutesWatched": 270.0,
+        "views": 1315.0,
+        "estimatedMinutesWatched": 274.0,
         "averageViewDuration": 19.0,
-        "averageViewPercentage": 59.650000000000006,
+        "averageViewPercentage": 59.540000000000006,
         "likes": 16.0,
         "comments": 0.0,
         "shares": 1.0,
@@ -445,10 +450,10 @@
       "title": "Fabled Atlantis Metal Recovered From Ancient Greek Shipwreck",
       "format": "short",
       "metrics": {
-        "views": 1289.0,
-        "estimatedMinutesWatched": 270.0,
+        "views": 1315.0,
+        "estimatedMinutesWatched": 274.0,
         "averageViewDuration": 19.0,
-        "averageViewPercentage": 59.650000000000006,
+        "averageViewPercentage": 59.540000000000006,
         "likes": 16.0,
         "comments": 0.0,
         "shares": 1.0,
@@ -473,10 +478,10 @@
       "title": "The Impossible Mountain Blueprint of 1919",
       "format": "short",
       "metrics": {
-        "views": 1211.0,
+        "views": 1207.0,
         "estimatedMinutesWatched": 261.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 68.09,
+        "averageViewPercentage": 68.15,
         "likes": 10.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -487,23 +492,23 @@
       "title": "The 11,000-Year-Old Face That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1041.0,
-        "estimatedMinutesWatched": 220.0,
-        "averageViewDuration": 20.0,
-        "averageViewPercentage": 59.260000000000005,
+        "views": 1132.0,
+        "estimatedMinutesWatched": 259.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 65.32,
         "likes": 9.0,
-        "comments": 0.0,
-        "shares": 0.0,
+        "comments": 1.0,
+        "shares": 1.0,
         "subscribersGained": 0.0
       }
     }
   ],
   "monetization": {
-    "subscribers": 14,
+    "subscribers": 15,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 0.38,
+    "estimated_long_watch_hours_365d": 0.4,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 13012.0,
+    "estimated_shorts_views_90d": 13129.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
