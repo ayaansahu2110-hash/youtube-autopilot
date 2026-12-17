@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:18:41.975895+00:00",
+  "generated_at": "2026-12-17T15:48:01.326332+00:00",
   "competitors_refreshed_at": "2026-12-16T04:18:41.975895+00:00",
   "competitors": [
     {
@@ -319,7 +319,13 @@
       ]
     }
   ],
-  "own_comments": [],
+  "own_comments": [
+    {
+      "video_id": "RddhdGBI-rk",
+      "text": "HOPE IT FAILS",
+      "likes": 0
+    }
+  ],
   "own_analytics": [
     {
       "title": "How Switzerland Engineered A Wealth Fortress",
@@ -437,7 +443,7 @@
       "title": "Why $29 Trillion in Sovereign Wealth Is Abandoning the Dollar",
       "format": "short",
       "metrics": {
-        "views": 64.0,
+        "views": 65.0,
         "estimatedMinutesWatched": 10.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 62.6,
@@ -549,10 +555,10 @@
       "title": "Zuckerberg’s Yacht: The $3B Divorce Weapon",
       "format": "short",
       "metrics": {
-        "views": 615.0,
-        "estimatedMinutesWatched": 76.0,
+        "views": 619.0,
+        "estimatedMinutesWatched": 78.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 52.239999999999995,
+        "averageViewPercentage": 52.71,
         "likes": 9.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -618,6 +624,20 @@
       }
     },
     {
+      "title": "Zuckerberg’s Yacht: The $3B Divorce Weapon",
+      "format": "short",
+      "metrics": {
+        "views": 619.0,
+        "estimatedMinutesWatched": 78.0,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 52.71,
+        "likes": 9.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
       "title": "The Dutch Food Myth: Trade or Production?",
       "format": "short",
       "metrics": {
@@ -626,20 +646,6 @@
         "averageViewDuration": 25.0,
         "averageViewPercentage": 51.18000000000001,
         "likes": 3.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Zuckerberg’s Yacht: The $3B Divorce Weapon",
-      "format": "short",
-      "metrics": {
-        "views": 615.0,
-        "estimatedMinutesWatched": 76.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 52.239999999999995,
-        "likes": 9.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -679,7 +685,7 @@
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 1.4,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 5017.0,
+    "estimated_shorts_views_90d": 5023.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
