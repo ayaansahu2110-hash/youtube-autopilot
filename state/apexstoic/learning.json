@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:02:43.981809+00:00",
+  "generated_at": "2026-12-17T15:34:00.612221+00:00",
   "competitors_refreshed_at": "2026-12-16T04:02:43.981809+00:00",
   "competitors": [
     {
@@ -342,7 +342,7 @@
       "title": "Why Weak Minds Abandon Stoicism",
       "format": "short",
       "metrics": {
-        "views": 307.0,
+        "views": 308.0,
         "estimatedMinutesWatched": 29.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 33.05,
@@ -412,10 +412,10 @@
       "title": "Stop Outsourcing Your Agency to AI",
       "format": "short",
       "metrics": {
-        "views": 56.0,
-        "estimatedMinutesWatched": 6.0,
+        "views": 57.0,
+        "estimatedMinutesWatched": 7.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 42.94,
+        "averageViewPercentage": 41.7,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -524,7 +524,7 @@
       "title": "Why Stoicism Hits Differently After 40 | Marcus Aurelius",
       "format": "short",
       "metrics": {
-        "views": 177.0,
+        "views": 178.0,
         "estimatedMinutesWatched": 24.0,
         "averageViewDuration": 18.0,
         "averageViewPercentage": 59.37,
@@ -538,10 +538,10 @@
       "title": "Control Your Emotions or Be Destroyed | Brutal Stoicism",
       "format": "short",
       "metrics": {
-        "views": 278.0,
+        "views": 280.0,
         "estimatedMinutesWatched": 78.0,
         "averageViewDuration": 37.0,
-        "averageViewPercentage": 104.68000000000002,
+        "averageViewPercentage": 104.82000000000001,
         "likes": 8.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -566,10 +566,10 @@
       "title": "Why Vacations Won't Cure Your Burnout | Brutal Stoic Rule",
       "format": "short",
       "metrics": {
-        "views": 289.0,
+        "views": 284.0,
         "estimatedMinutesWatched": 34.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 55.57,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 55.03,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -580,10 +580,10 @@
       "title": "How Stoics Destroy Online Aggression | ApexStoic",
       "format": "short",
       "metrics": {
-        "views": 148.0,
+        "views": 150.0,
         "estimatedMinutesWatched": 15.0,
         "averageViewDuration": 11.0,
-        "averageViewPercentage": 34.98,
+        "averageViewPercentage": 35.69,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -610,10 +610,10 @@
       "title": "Control Your Emotions or Be Destroyed | Brutal Stoicism",
       "format": "short",
       "metrics": {
-        "views": 278.0,
+        "views": 280.0,
         "estimatedMinutesWatched": 78.0,
         "averageViewDuration": 37.0,
-        "averageViewPercentage": 104.68000000000002,
+        "averageViewPercentage": 104.82000000000001,
         "likes": 8.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -635,31 +635,31 @@
       }
     },
     {
-      "title": "Why Vacations Won't Cure Your Burnout | Brutal Stoic Rule",
-      "format": "short",
-      "metrics": {
-        "views": 289.0,
-        "estimatedMinutesWatched": 34.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 55.57,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
       "title": "Why Jerry Seinfeld Lives by Marcus Aurelius",
       "format": "short",
       "metrics": {
-        "views": 241.0,
-        "estimatedMinutesWatched": 86.0,
-        "averageViewDuration": 36.0,
-        "averageViewPercentage": 76.84,
+        "views": 243.0,
+        "estimatedMinutesWatched": 87.0,
+        "averageViewDuration": 37.0,
+        "averageViewPercentage": 77.13,
         "likes": 7.0,
         "comments": 1.0,
         "shares": 0.0,
         "subscribersGained": 3.0
+      }
+    },
+    {
+      "title": "Why Vacations Won't Cure Your Burnout | Brutal Stoic Rule",
+      "format": "short",
+      "metrics": {
+        "views": 284.0,
+        "estimatedMinutesWatched": 34.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 55.03,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
       }
     }
   ],
@@ -668,7 +668,7 @@
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.57,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 5934.0,
+    "estimated_shorts_views_90d": 5938.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
