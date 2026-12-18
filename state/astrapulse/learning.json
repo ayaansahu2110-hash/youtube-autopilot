@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T19:22:41.579775+00:00",
-  "competitors_refreshed_at": "2026-12-15T06:20:35.671314+00:00",
+  "generated_at": "2026-12-18T15:40:16.143373+00:00",
+  "competitors_refreshed_at": "2026-12-18T15:40:16.143373+00:00",
   "competitors": [
     {
       "channel_id": "UCyXreHxcuAfC80oDlPFyfJQ",
       "channel": "zodiac signs ",
       "subscribers": 28200,
-      "channel_views": 7332123,
+      "channel_views": 7333159,
       "video_count": 649,
       "high_performing_recent_videos": [
         {
@@ -20,7 +20,7 @@
         },
         {
           "title": "Which zodiac sign do YOU think never loses in a fight? Defend your sign in the comments!",
-          "views": 223,
+          "views": 225,
           "likes": 7,
           "comments": 0,
           "published_at": "2026-07-05T23:30:07Z",
@@ -196,38 +196,10 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Why Scorpio Intuition Never Misses",
-      "format": "short",
-      "metrics": {
-        "views": 429.0,
-        "estimatedMinutesWatched": 50.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 54.99000000000001,
-        "likes": 4.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Moon Sign: The Subconscious Engine",
-      "format": "short",
-      "metrics": {
-        "views": 143.0,
-        "estimatedMinutesWatched": 62.0,
-        "averageViewDuration": 68.0,
-        "averageViewPercentage": 221.8,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "The 13th Zodiac Sign: Is Ophiuchus Your Real Sign?",
       "format": "short",
       "metrics": {
-        "views": 162.0,
+        "views": 163.0,
         "estimatedMinutesWatched": 28.0,
         "averageViewDuration": 30.0,
         "averageViewPercentage": 76.72,
@@ -311,10 +283,10 @@
       "title": "Do You Have Psychic Powers? Your Zodiac Secret Revealed",
       "format": "short",
       "metrics": {
-        "views": 199.0,
-        "estimatedMinutesWatched": 21.0,
+        "views": 202.0,
+        "estimatedMinutesWatched": 22.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 53.15,
+        "averageViewPercentage": 54.510000000000005,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -381,10 +353,10 @@
       "title": "The Scorpio-Sagittarius Cusp: The Cusp of Revolution",
       "format": "short",
       "metrics": {
-        "views": 49.0,
+        "views": 52.0,
         "estimatedMinutesWatched": 7.0,
         "averageViewDuration": 24.0,
-        "averageViewPercentage": 63.46000000000001,
+        "averageViewPercentage": 63.190000000000005,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -409,10 +381,10 @@
       "title": "2026 Solar Eclipse in Leo: Your Fate Changes Now",
       "format": "short",
       "metrics": {
-        "views": 72.0,
+        "views": 73.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 12.0,
-        "averageViewPercentage": 51.46000000000001,
+        "averageViewPercentage": 49.87,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -437,10 +409,10 @@
       "title": "4 Zodiac Signs That Secretly Attract Jealousy & Hate",
       "format": "short",
       "metrics": {
-        "views": 79.0,
+        "views": 81.0,
         "estimatedMinutesWatched": 7.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 68.33,
+        "averageViewPercentage": 65.92,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -451,7 +423,7 @@
       "title": "Scorpio Forecast: Stop Performing, Start Winning",
       "format": "short",
       "metrics": {
-        "views": 75.0,
+        "views": 77.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 44.95,
@@ -474,6 +446,34 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Jupiter Retrograde: Your Strategic 6-Sign Do-Over",
+      "format": "short",
+      "metrics": {
+        "views": 13.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 32.99,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Scorpio: Turn Your Workplace Chaos Into Control",
+      "format": "short",
+      "metrics": {
+        "views": 18.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 63.24999999999999,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "own_winners": [
@@ -481,10 +481,10 @@
       "title": "Why Scorpio Intuition Never Misses",
       "format": "short",
       "metrics": {
-        "views": 429.0,
-        "estimatedMinutesWatched": 50.0,
+        "views": 432.0,
+        "estimatedMinutesWatched": 51.0,
         "averageViewDuration": 19.0,
-        "averageViewPercentage": 54.99000000000001,
+        "averageViewPercentage": 55.42,
         "likes": 4.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -553,7 +553,7 @@
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 2.53,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 6010.0,
+    "estimated_shorts_views_90d": 6057.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
