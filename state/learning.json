@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T19:10:24.096967+00:00",
-  "competitors_refreshed_at": "2026-12-15T05:43:05.250640+00:00",
+  "generated_at": "2026-12-18T15:23:04.329805+00:00",
+  "competitors_refreshed_at": "2026-12-18T15:23:04.329805+00:00",
   "competitors": [
     {
       "channel_id": "UC8qxhdxV0U2NQ9vinFffDJQ",
       "channel": "ICOR with Tom | AI Productivity",
       "subscribers": 114000,
-      "channel_views": 14643835,
+      "channel_views": 14653965,
       "video_count": 638,
       "high_performing_recent_videos": [
         {
           "title": "Claude Chat and Claude Code are becoming one app",
-          "views": 13269,
+          "views": 13528,
           "likes": 113,
           "comments": 26,
           "published_at": "2026-11-26T16:31:17Z",
@@ -31,8 +31,8 @@
         },
         {
           "title": "Claude Teams replaced our team's AI setup. What it really costs.",
-          "views": 11040,
-          "likes": 73,
+          "views": 11962,
+          "likes": 79,
           "comments": 14,
           "published_at": "2026-11-25T19:57:14Z",
           "tags": [
@@ -51,8 +51,8 @@
         },
         {
           "title": "How I set up Claude Projects so they do the work",
-          "views": 9833,
-          "likes": 103,
+          "views": 10183,
+          "likes": 106,
           "comments": 22,
           "published_at": "2026-11-26T16:31:38Z",
           "tags": [
@@ -71,9 +71,9 @@
         },
         {
           "title": "Obsidian now replaces my planner, CRM and GoodNotes",
-          "views": 7459,
-          "likes": 72,
-          "comments": 20,
+          "views": 8463,
+          "likes": 85,
+          "comments": 23,
           "published_at": "2026-12-10T21:36:00Z",
           "tags": [
             "icor methodology",
@@ -91,9 +91,9 @@
         },
         {
           "title": "Connect ALL Your Email Accounts to Claude (Gmail + Outlook)",
-          "views": 6836,
-          "likes": 39,
-          "comments": 12,
+          "views": 7274,
+          "likes": 42,
+          "comments": 13,
           "published_at": "2026-11-28T19:45:15Z",
           "tags": [
             "add more accounts superhuman claude",
@@ -114,13 +114,13 @@
     {
       "channel_id": "UCcIeotMTE0gZtgcNUnhl2Kw",
       "channel": "The AI Productivity Coach",
-      "subscribers": 44800,
-      "channel_views": 4187662,
-      "video_count": 266,
+      "subscribers": 45100,
+      "channel_views": 4233798,
+      "video_count": 267,
       "high_performing_recent_videos": [
         {
           "title": "Give Me 17 Minutes and I'll Make You Ridiculously Good With Claude (2027)",
-          "views": 2821,
+          "views": 2912,
           "likes": 46,
           "comments": 5,
           "published_at": "2026-12-06T14:45:33Z",
@@ -140,9 +140,9 @@
         },
         {
           "title": "I Built a Notion Second Brain for ChatGPT & Claude",
-          "views": 1203,
-          "likes": 24,
-          "comments": 6,
+          "views": 1834,
+          "likes": 27,
+          "comments": 7,
           "published_at": "2026-12-13T14:45:02Z",
           "tags": [
             "notion second brain",
@@ -160,8 +160,8 @@
         },
         {
           "title": "Me on Claude AI at 2am",
-          "views": 1059,
-          "likes": 10,
+          "views": 1121,
+          "likes": 12,
           "comments": 3,
           "published_at": "2026-12-12T17:30:07Z",
           "tags": [
@@ -174,7 +174,7 @@
         },
         {
           "title": "Claude AI Tutorial in 60 Seconds",
-          "views": 908,
+          "views": 912,
           "likes": 18,
           "comments": 3,
           "published_at": "2026-12-06T17:30:31Z",
@@ -193,24 +193,24 @@
           "description_excerpt": "Claude AI tutorial in 60 seconds. Learn how to get better answers, save time on repeat work and hand over a task you can check.\n\n1. Give Claude your files and tell it what a good answer looks like.\n2. Keep the background in a Claude Project and save the steps you repeat as a Skill.\n3. Give Claude Cowork a task, like drafting a launch brief and budg"
         },
         {
-          "title": "Claude Skills vs Projects: Which Should You Use?",
-          "views": 610,
-          "likes": 9,
+          "title": "Notion Tutorial: Let AI Build Your Workspace",
+          "views": 627,
+          "likes": 10,
           "comments": 1,
-          "published_at": "2026-12-05T17:30:17Z",
+          "published_at": "2026-12-17T14:45:10Z",
           "tags": [
-            "AI productivity",
-            "Claude AI for work",
-            "Claude Projects",
-            "Claude Skills",
-            "Claude Skills vs Projects",
-            "Claude tutorial",
-            "claude projects tutorial",
-            "claude workspace",
-            "claude projects explained",
-            "skills for claude"
+            "notion tutorial",
+            "notion tutorial for beginners",
+            "notion setup",
+            "notion workspace",
+            "notion second brain",
+            "notion app tutorial",
+            "how to use notion",
+            "notion for beginners",
+            "chatgpt notion",
+            "claude notion"
           ],
-          "description_excerpt": "If you write a weekly report with Claude, use a Project for the background: your documents, budget and team details.\n\nUse a Skill for the method: what to include, what to check and how to format the report. You can reuse that Skill in another Project.\n\n#ClaudeAI #ClaudeSkills #ClaudeProjects"
+          "description_excerpt": "Setting up Notion for the first time? Use Claude or ChatGPT to help you build a personalised Notion workspace for your projects, tasks and ideas.\n\n🧠 Copy the free Notion setup prompt here:\nhttps://aiproductivitycoach.com/notion-second-brain/\n\n🚀 Want to build your own AI agents and systems for work? Join my January 2027 interest list with no commitm"
         }
       ]
     },
@@ -225,20 +225,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Amazon’s New AI Office Suite: Game Over for Google?",
-      "format": "short",
-      "metrics": {
-        "views": 75.0,
-        "estimatedMinutesWatched": 7.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 30.54,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "FBI vs AI: The War for Critical Infrastructure",
       "format": "short",
@@ -369,7 +355,7 @@
       "title": "Turn Claude Into Your Productivity Command Center",
       "format": "short",
       "metrics": {
-        "views": 61.0,
+        "views": 62.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 20.64,
@@ -397,10 +383,10 @@
       "title": "I Turned Gemini into a Family Organizer App",
       "format": "short",
       "metrics": {
-        "views": 26.0,
+        "views": 30.0,
         "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 23.74,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 20.18,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -439,7 +425,7 @@
       "title": "I Connected Claude To My Android Apps & It Got Dangerously Smart",
       "format": "short",
       "metrics": {
-        "views": 128.0,
+        "views": 135.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 18.0,
         "averageViewPercentage": 44.02,
@@ -467,10 +453,10 @@
       "title": "OpenAI's Dots Phone Agent: Power vs. Cybersecurity Risk",
       "format": "short",
       "metrics": {
-        "views": 20.0,
+        "views": 21.0,
         "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 27.85,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 24.38,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -481,7 +467,7 @@
       "title": "Google AI Ultra: Use Gemini 4 in 7 Coding Agents (No Extra API Fees)",
       "format": "short",
       "metrics": {
-        "views": 33.0,
+        "views": 40.0,
         "estimatedMinutesWatched": 2.0,
         "averageViewDuration": 30.0,
         "averageViewPercentage": 91.41,
@@ -495,11 +481,25 @@
       "title": "How AI Is Cracking Unsolved Math Problems",
       "format": "short",
       "metrics": {
-        "views": 79.0,
-        "estimatedMinutesWatched": 7.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 37.07,
-        "likes": 1.0,
+        "views": 107.0,
+        "estimatedMinutesWatched": 9.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 40.3,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "xQc's AI Swarm: Building Games with 128 Agents",
+      "format": "short",
+      "metrics": {
+        "views": 351.0,
+        "estimatedMinutesWatched": 53.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 39.44,
+        "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -522,6 +522,20 @@
       }
     },
     {
+      "title": "xQc's AI Swarm: Building Games with 128 Agents",
+      "format": "short",
+      "metrics": {
+        "views": 351.0,
+        "estimatedMinutesWatched": 53.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 39.44,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
       "title": "Roblox AI: Build Games With Text",
       "format": "short",
       "metrics": {
@@ -539,7 +553,7 @@
       "title": "NVIDIA Kimodo AI vs. Manual Animation: What Changed?",
       "format": "short",
       "metrics": {
-        "views": 178.0,
+        "views": 181.0,
         "estimatedMinutesWatched": 25.0,
         "averageViewDuration": 25.0,
         "averageViewPercentage": 55.49000000000001,
@@ -562,28 +576,14 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
-    },
-    {
-      "title": "PTC Just Put AI Inside Your CAD",
-      "format": "short",
-      "metrics": {
-        "views": 179.0,
-        "estimatedMinutesWatched": 18.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 34.01,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
     }
   ],
   "monetization": {
     "subscribers": 28,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 30.68,
+    "estimated_long_watch_hours_365d": 30.82,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8031.0,
+    "estimated_shorts_views_90d": 8436.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."

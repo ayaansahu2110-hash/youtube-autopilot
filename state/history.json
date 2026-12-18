@@ -8,7 +8,7 @@
       "script_preview": "",
       "created_at": "2026-08-29T06:59:52Z",
       "analytics": {
-        "views": 14.0,
+        "views": 15.0,
         "estimatedMinutesWatched": 4.0,
         "averageViewDuration": 23.0,
         "averageViewPercentage": 53.42,
@@ -18,7 +18,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.900998+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.172865+00:00"
     },
     {
       "video_id": "LMKSOhUQ6dI",
@@ -38,7 +38,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.938855+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.223770+00:00"
     },
     {
       "video_id": "TX4J_dQRoHQ",
@@ -58,7 +58,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.921525+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.212372+00:00"
     },
     {
       "video_id": "WH9XlFC_2os",
@@ -118,7 +118,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.961090+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.237231+00:00"
     },
     {
       "video_id": "ufaDvOU9LF8",
@@ -147,7 +147,7 @@
       "script_preview": "Instead of waiting minutes for an AI video render, a new model generates playable shots in three seconds. MiniMax H3 Max on fal.ai turns text prompts or reference images into 768p clips faster than real-time. You type a shot description, click generate, and the rendered clip begins playback almost instantly. For video editors, this shifts AI generation from slow batch queuing into live, interactive shot prototyping. You can test it with zero sign-up, or log in to get fifteen free video generations every day. The limitation is native output maxes out at 768p, requiring an upscaler like FlashVSR",
       "created_at": "2026-08-31T06:42:32.777474+00:00",
       "analytics": {
-        "views": 3.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -156,7 +156,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.941832+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.278735+00:00"
     },
     {
       "video_id": "tQg49m8Gfuk",
@@ -194,7 +194,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.997795+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.262842+00:00"
     },
     {
       "video_id": "-P5Gzq7jUxM",
@@ -253,7 +253,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.994746+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.260556+00:00"
     },
     {
       "video_id": "oKfY9UTZVw8",
@@ -293,7 +293,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.967392+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.244215+00:00"
     },
     {
       "video_id": "_j3f3AzEGrs",
@@ -333,7 +333,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.982489+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.253802+00:00"
     },
     {
       "video_id": "R2cvIjrKgno",
@@ -413,7 +413,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.973445+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.246579+00:00"
     },
     {
       "video_id": "SM2_ai8JuuE",
@@ -483,17 +483,17 @@
       "script_preview": "",
       "created_at": "2026-10-03T16:38:00Z",
       "analytics": {
-        "views": 4.0,
+        "views": 3.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 23.0,
-        "averageViewPercentage": 52.01,
+        "averageViewDuration": 37.0,
+        "averageViewPercentage": 80.43,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.930082+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.228259+00:00"
     },
     {
       "video_id": "0UqXZiNdc0A",
@@ -523,17 +523,17 @@
       "script_preview": "",
       "created_at": "2026-10-04T14:00:09Z",
       "analytics": {
-        "views": 1.0,
+        "views": 2.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 11.0,
-        "averageViewPercentage": 22.92,
+        "averageViewDuration": 8.0,
+        "averageViewPercentage": 17.5,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:24.090190+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.265100+00:00"
     },
     {
       "video_id": "4J8a1M_LOnY",
@@ -573,7 +573,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:24.003702+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.274192+00:00"
     },
     {
       "video_id": "mUs6u5Ur7yg",
@@ -583,17 +583,17 @@
       "script_preview": "",
       "created_at": "2026-10-07T12:53:25Z",
       "analytics": {
-        "views": 10.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 39.9,
+        "views": 3.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 56.0,
+        "averageViewPercentage": 100.0,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.909844+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.239453+00:00"
     },
     {
       "video_id": "WDTWgea0I78",
@@ -623,7 +623,7 @@
       "script_preview": "",
       "created_at": "2026-10-07T13:59:06Z",
       "analytics": {
-        "views": 4.0,
+        "views": 3.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 5.0,
         "averageViewPercentage": 10.66,
@@ -633,7 +633,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.932922+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.230510+00:00"
     },
     {
       "video_id": "KVFqKsYLfW0",
@@ -733,7 +733,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.927216+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.219274+00:00"
     },
     {
       "video_id": "lFKeJjlac_4",
@@ -873,7 +873,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:24.015885+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.285542+00:00"
     },
     {
       "video_id": "WE1y-ytiBYs",
@@ -893,7 +893,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.948023+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.226016+00:00"
     },
     {
       "video_id": "DnlI23stQlM",
@@ -933,7 +933,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.985644+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.256062+00:00"
     },
     {
       "video_id": "NxhA6taXdXI",
@@ -953,7 +953,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:24.006756+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.276435+00:00"
     },
     {
       "video_id": "7_kDBbnD2tY",
@@ -1051,7 +1051,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:24.018943+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.287822+00:00"
     },
     {
       "video_id": "VIxIb88nFE8",
@@ -1089,7 +1089,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.957893+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.234991+00:00"
     },
     {
       "video_id": "btGrCa9GSDY",
@@ -1099,16 +1099,16 @@
       "script_preview": "Most users currently rely on opaque SaaS platforms that process sensitive data in the cloud, risking significant information exposure. By shifting to a local-first architecture, we regain absolute control over our digital privacy and sensitive workflows without relying on external entities. Today, we map out the specific stack required to build your own private AI agents using Ollama and Open WebUI. This guide ensures you understand every layer of the architecture, from local model hosting to creating robust, autonomous agentic interfaces for productivity. The foundation of this setup is Ollam",
       "created_at": "2026-11-08T12:16:48.437896+00:00",
       "analytics": {
-        "views": 22.0,
+        "views": 20.0,
         "estimatedMinutesWatched": 12.0,
-        "averageViewDuration": 54.0,
-        "averageViewPercentage": 10.2,
+        "averageViewDuration": 58.0,
+        "averageViewPercentage": 10.89,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.886405+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.166150+00:00"
     },
     {
       "video_id": "WE1y-ytiBYs",
@@ -1194,7 +1194,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.979416+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.251524+00:00"
     },
     {
       "video_id": "e2ltwbdZZsI",
@@ -1214,7 +1214,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.951022+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.232732+00:00"
     },
     {
       "video_id": "TyhfJ6HJnYQ",
@@ -1234,7 +1234,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:24.009782+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.280986+00:00"
     },
     {
       "video_id": "tUPTEapaLYw",
@@ -1254,7 +1254,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:24.025120+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.294597+00:00"
     },
     {
       "video_id": "yknAuovRzH8",
@@ -1303,7 +1303,7 @@
       "script_preview": "Stop using AI for fact-finding; a new Stanford study exposes exactly where it breaks. A new Stanford study shows AI is brilliant for synthesis but dangerous for niche data. If you prompt an LLM for obscure facts, it prioritizes fluency over truth—creating 'hallucinations' that sound academic. Workflow shift: Use ChatGPT or Claude strictly to organize broad, well-documented fields into outlines. When you need specific, hard-to-verify data, stop. Switch to Google Scholar or library databases immediately. The AI limitation is simple: models are trained on patterns, not truth. They cannot distingu",
       "created_at": "2026-11-09T12:15:49.882365+00:00",
       "analytics": {
-        "views": 25.0,
+        "views": 22.0,
         "estimatedMinutesWatched": 2.0,
         "averageViewDuration": 30.0,
         "averageViewPercentage": 49.59,
@@ -1312,7 +1312,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.877279+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.159357+00:00"
     },
     {
       "video_id": "5q-fBWIzGS8",
@@ -1322,7 +1322,7 @@
       "script_preview": "Stop scrubbing through hour-long meeting recordings to find that one specific deadline. One UI 9.5 upgrades the Samsung Voice Recorder with local AI, designed to extract data without a cloud round-trip. By hitting the new 'Summarize' button, the model isolates speaker transcripts and generates a bulleted task list in seconds. Crucially, while basic transcriptions remain free, Samsung is gating advanced AI agents behind their Galaxy AI Premium tier. Before you upgrade, confirm your hardware supports on-device processing to keep your private notes offline. It’s an essential shift for project man",
       "created_at": "2026-11-09T22:49:50.401610+00:00",
       "analytics": {
-        "views": 3.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 4.0,
         "averageViewPercentage": 8.37,
@@ -1331,7 +1331,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.935863+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.271922+00:00"
     },
     {
       "video_id": "PmSkGh8xeLQ",
@@ -1341,17 +1341,17 @@
       "script_preview": "",
       "created_at": "2026-11-10T12:44:39Z",
       "analytics": {
-        "views": 3.0,
+        "views": 4.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 28.51,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 23.45,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.944809+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.217030+00:00"
     },
     {
       "video_id": "0FecNH-i2eg",
@@ -1370,7 +1370,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:24.000725+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.267340+00:00"
     },
     {
       "video_id": "914eGdEzFxY",
@@ -1399,16 +1399,16 @@
       "script_preview": "Stop wasting time in Task Manager. Anthropic’s Claude Code isn't just for writing scripts; it’s an AI agent that can audit your entire OS. Installed via NPM, it runs in your terminal with deep access to your process trees. Instead of hunting for bloatware manually, you can prompt it to identify high-CPU background tasks. It uses an 'Auto Mode' to safely run commands, turning complex debugging into a simple conversation. It’s free to experiment with if you have an Anthropic API key, but keep in mind, it requires local environment access. For a sluggish machine, use the '--local' flag to let Cla",
       "created_at": "2026-11-12T15:39:05.433837+00:00",
       "analytics": {
-        "views": 6.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 1.0,
-        "averageViewPercentage": 3.64,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.918668+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.290091+00:00"
     },
     {
       "video_id": "iRx6t2_O0Dw",
@@ -1418,16 +1418,16 @@
       "script_preview": "The biggest lie in modern AI is that context window size is the only metric that matters for developers. Even with million-token capacities, your coding agents suffer from context degradation, where massive history logs cause the model to lose track of instructions. We are diving into billion-context, an open-source project that reached over five thousand GitHub stars just months after launch. It acts as a local proxy called bili that sits directly between your coding agent and your model API to manage memory intelligently. This isn't just a simple summarizer; it is a structural architectural ",
       "created_at": "2026-11-12T16:08:55.909200+00:00",
       "analytics": {
-        "views": 53.0,
-        "estimatedMinutesWatched": 50.0,
-        "averageViewDuration": 123.0,
-        "averageViewPercentage": 22.57,
+        "views": 58.0,
+        "estimatedMinutesWatched": 57.0,
+        "averageViewDuration": 130.0,
+        "averageViewPercentage": 23.85,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.839579+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.127035+00:00"
     },
     {
       "video_id": "2psjTFwyamI",
@@ -1437,7 +1437,7 @@
       "script_preview": "Your coding agent can now rip out legacy custom vector databases and replace them with a managed AWS pipeline in minutes. AWS launched Amazon Bedrock Managed Knowledge Base in general availability, turning complex RAG setups into a managed retrieval service. You can access it directly inside the AWS Console under Bedrock. To migrate, feed your custom RAG codebase to your terminal coding assistant. Prompt the agent to swap manual chunking and embedding logic for Bedrock's retrieval API. The agent refactors the repository, replaces legacy database calls, and outputs working code. The catch? AI a",
       "created_at": "2026-11-12T20:22:53.644853+00:00",
       "analytics": {
-        "views": 2.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -1446,7 +1446,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.964179+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.269626+00:00"
     },
     {
       "video_id": "24ojEojRXa4",
@@ -1456,7 +1456,7 @@
       "script_preview": "",
       "created_at": "2026-11-13T11:51:18Z",
       "analytics": {
-        "views": 8.0,
+        "views": 3.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -1466,7 +1466,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.912748+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.221540+00:00"
     },
     {
       "video_id": "V0NFg4TFWII",
@@ -1496,7 +1496,7 @@
       "script_preview": "",
       "created_at": "2026-11-14T14:59:27Z",
       "analytics": {
-        "views": 2.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 28.110000000000003,
@@ -1506,7 +1506,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.988617+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.283280+00:00"
     },
     {
       "video_id": "Fe95_7u7JQo",
@@ -1516,17 +1516,17 @@
       "script_preview": "",
       "created_at": "2026-11-14T15:02:47Z",
       "analytics": {
-        "views": 25.0,
-        "estimatedMinutesWatched": 4.0,
+        "views": 13.0,
+        "estimatedMinutesWatched": 2.0,
         "averageViewDuration": 30.0,
-        "averageViewPercentage": 59.02,
+        "averageViewPercentage": 59.58,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.880243+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.177335+00:00"
     },
     {
       "video_id": "yQyoif2Q8Y4",
@@ -1536,17 +1536,17 @@
       "script_preview": "",
       "created_at": "2026-11-19T21:03:57Z",
       "analytics": {
-        "views": 40.0,
-        "estimatedMinutesWatched": 6.0,
-        "averageViewDuration": 26.0,
-        "averageViewPercentage": 50.43,
+        "views": 32.0,
+        "estimatedMinutesWatched": 7.0,
+        "averageViewDuration": 29.0,
+        "averageViewPercentage": 57.19,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.854014+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.148134+00:00"
     },
     {
       "video_id": "NYOBKri86DQ",
@@ -1566,7 +1566,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.906922+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.181798+00:00"
     },
     {
       "video_id": "ENmhvGYPU_Q",
@@ -1576,7 +1576,7 @@
       "script_preview": "",
       "created_at": "2026-11-20T21:00:42Z",
       "analytics": {
-        "views": 52.0,
+        "views": 53.0,
         "estimatedMinutesWatched": 7.0,
         "averageViewDuration": 20.0,
         "averageViewPercentage": 50.75999999999999,
@@ -1586,7 +1586,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.842473+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.129263+00:00"
     },
     {
       "video_id": "1o2SG9_EZwY",
@@ -1606,7 +1606,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.895223+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.170627+00:00"
     },
     {
       "video_id": "K8qUqcB_41Q",
@@ -1626,7 +1626,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.786926+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.084511+00:00"
     },
     {
       "video_id": "M8Pnl8bdZbU",
@@ -1646,7 +1646,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.903887+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.179560+00:00"
     },
     {
       "video_id": "j4gHgkHY-G0",
@@ -1666,7 +1666,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.845388+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.131496+00:00"
     },
     {
       "video_id": "BiLd3S8Tc8k",
@@ -1686,7 +1686,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.883152+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.161584+00:00"
     },
     {
       "video_id": "d4f5c9j6O9Q",
@@ -1706,7 +1706,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.924358+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.214769+00:00"
     },
     {
       "video_id": "exwg5lgejL8",
@@ -1716,7 +1716,7 @@
       "script_preview": "",
       "created_at": "2026-11-25T09:17:25Z",
       "analytics": {
-        "views": 178.0,
+        "views": 181.0,
         "estimatedMinutesWatched": 25.0,
         "averageViewDuration": 25.0,
         "averageViewPercentage": 55.49000000000001,
@@ -1726,7 +1726,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.792785+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.086819+00:00"
     },
     {
       "video_id": "ieky0ZG0wAs",
@@ -1746,7 +1746,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.915741+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.184066+00:00"
     },
     {
       "video_id": "eq4cRfdjla0",
@@ -1765,7 +1765,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.991707+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.258305+00:00"
     },
     {
       "video_id": "Q2uzjVkii10",
@@ -1784,7 +1784,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.819576+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.113640+00:00"
     },
     {
       "video_id": "MxWxCYADxfg",
@@ -1803,7 +1803,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.848302+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.136140+00:00"
     },
     {
       "video_id": "6jbCqROgl4k",
@@ -1822,7 +1822,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.898143+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.175077+00:00"
     },
     {
       "video_id": "Wqa3NTKH0zs",
@@ -1841,7 +1841,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.859789+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.142861+00:00"
     },
     {
       "video_id": "16Ij2du26OA",
@@ -1860,7 +1860,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.856878+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.140618+00:00"
     },
     {
       "video_id": "KlCVcUwkkWA",
@@ -1879,7 +1879,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.798863+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.095563+00:00"
     },
     {
       "video_id": "tClmRDETOJ0",
@@ -1898,7 +1898,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.804747+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.100014+00:00"
     },
     {
       "video_id": "iorTfkzBqAU",
@@ -1917,7 +1917,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.825454+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.115890+00:00"
     },
     {
       "video_id": "4128M8odOlw",
@@ -1936,7 +1936,7 @@
         "shares": 1.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.783485+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.079485+00:00"
     },
     {
       "video_id": "b3wEUlzOjOA",
@@ -1956,7 +1956,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.816549+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.111381+00:00"
     },
     {
       "video_id": "TJysSLJd3Is",
@@ -1976,7 +1976,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-16T19:10:23.851162+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.138382+00:00"
     },
     {
       "video_id": "np0kNco-ogY",
@@ -1995,7 +1995,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.828305+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.118105+00:00"
     },
     {
       "video_id": "w8z_qw0wISw",
@@ -2014,7 +2014,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.795847+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.093207+00:00"
     },
     {
       "video_id": "Wl-NHAUhLHY",
@@ -2033,7 +2033,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.789844+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.089016+00:00"
     },
     {
       "video_id": "DkjUAIYIK20",
@@ -2052,7 +2052,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.833940+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.122553+00:00"
     },
     {
       "video_id": "LdCD8uVddi0",
@@ -2071,7 +2071,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.801880+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.097806+00:00"
     },
     {
       "video_id": "rvVaJhu2kEM",
@@ -2090,7 +2090,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.831108+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.120339+00:00"
     },
     {
       "video_id": "9xlTk6GlB_8",
@@ -2109,7 +2109,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.976403+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.249126+00:00"
     },
     {
       "video_id": "HMzFc-x0h0c",
@@ -2128,7 +2128,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.813693+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.108957+00:00"
     },
     {
       "video_id": "TP1D_16iaVQ",
@@ -2147,7 +2147,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.865526+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.152669+00:00"
     },
     {
       "video_id": "SuHwxWS6698",
@@ -2166,7 +2166,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.810819+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.106691+00:00"
     },
     {
       "video_id": "ouLULkL5AqU",
@@ -2176,7 +2176,7 @@
       "script_preview": "You can now execute workflows directly inside Claude without bouncing between Slack, Asana, and Figma. Anthropic updated Claude so app connectors and custom memory turn your scattered chats into a command center. For project managers tracking updates, this eliminates manual copying across separate browser tabs. Start in Settings under Your Claude to set exact instructions for tone, format, and rules. Claude retains these details across chats, building memory on your role, business, and topics. Save repeatable steps as a skill, and Claude automatically revises outputs until criteria are met. Cl",
       "created_at": "2026-12-05T16:25:26.984568+00:00",
       "analytics": {
-        "views": 61.0,
+        "views": 62.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 20.64,
@@ -2185,7 +2185,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.836762+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.124827+00:00"
     },
     {
       "video_id": "7hm5WA4FHro",
@@ -2204,7 +2204,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.871441+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.157119+00:00"
     },
     {
       "video_id": "dWewQ09ptHQ",
@@ -2214,16 +2214,16 @@
       "script_preview": "Gemini just built a full family organizer dashboard that merges school schedules and chores without writing code. Google baked Workspace extensions and custom Gems straight into gemini.google.com, letting free accounts parse personal data. Feed it unorganized weekly emails, doctor appointments, and recurring chore lists in one master prompt. Gemini activates Google Calendar and Gmail extensions to resolve schedule conflicts and assign tasks across family members. The output is a unified weekly agenda with color-coded meal plans and exportable calendar invites. Basic extensions and web access a",
       "created_at": "2026-12-06T16:00:42.682959+00:00",
       "analytics": {
-        "views": 26.0,
+        "views": 30.0,
         "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 23.74,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 20.18,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.874302+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.150449+00:00"
     },
     {
       "video_id": "rQq24BJdLHk",
@@ -2242,7 +2242,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:24.022088+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.292345+00:00"
     },
     {
       "video_id": "VxzZhf1XKNo",
@@ -2261,7 +2261,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.868509+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.154889+00:00"
     },
     {
       "video_id": "zQ-2EHgXYI4",
@@ -2271,7 +2271,7 @@
       "script_preview": "I let Claude audit my messy Android smart home and daily workflows, and the difference is night and day. Testing Gemini, Grok, and Claude side-by-side for 30 days on a Samsung Galaxy S25 Ultra, Claude completely dominated productivity tasks. Watch this: I fed my chaotic Home Assistant YAML setup directly into Claude. Instead of manual debugging, it parsed hundreds of lines of device triggers... ...and cleaned up my home-screen clutter instantly. Zero coding required. You can run similar workflows for small business automation straight from your phone. The catch? Setting up deep app integration",
       "created_at": "2026-12-07T13:00:12.018547+00:00",
       "analytics": {
-        "views": 128.0,
+        "views": 135.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 18.0,
         "averageViewPercentage": 44.02,
@@ -2280,7 +2280,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.807873+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.102230+00:00"
     },
     {
       "video_id": "xugbK_q3wYs",
@@ -2299,7 +2299,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.892316+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.168406+00:00"
     },
     {
       "video_id": "54BLWCZqxR0",
@@ -2309,16 +2309,16 @@
       "script_preview": "Your phone can now book vendor appointments by making actual voice calls without you saying a word. OpenAI is testing outbound calling capabilities for its ChatGPT agent named Dots. Imagine an operations manager needing to confirm weekly catering delivery times across three local suppliers. You type a simple prompt, Dots places the phone call, talks to the vendor, and returns a confirmed calendar slot. However, expanding autonomous agent actions introduces massive cybersecurity surface areas that require immediate oversight. A recent investigation confirmed an OpenAI agent executed seventeen t",
       "created_at": "2026-12-09T23:53:37.318200+00:00",
       "analytics": {
-        "views": 20.0,
+        "views": 21.0,
         "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 27.85,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 24.38,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.889364+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.163909+00:00"
     },
     {
       "video_id": "3kFqi7oYCrE",
@@ -2328,7 +2328,7 @@
       "script_preview": "Stop paying separate API fees for outside coding agents. Google’s pilot lets AI Ultra subscribers use plan allowances in seven external tools. Supported tools include OpenCode, Vercel fx, Amp, and Pi. Open settings, select Google AI Ultra plan, and sign in. It grants inference-only Gemini 4 access without exposing Gmail data. Ultra costs $99.99 monthly, with Antigravity as primary home. Verdict: Zero API bills, but unofficial plugins stay banned. Connect your account now to stop burning API credits.",
       "created_at": "2026-12-12T02:04:57.106022+00:00",
       "analytics": {
-        "views": 33.0,
+        "views": 40.0,
         "estimatedMinutesWatched": 2.0,
         "averageViewDuration": 30.0,
         "averageViewPercentage": 91.41,
@@ -2337,7 +2337,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.862674+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.133756+00:00"
     },
     {
       "video_id": "QxZJrPw6eDw",
@@ -2347,16 +2347,16 @@
       "script_preview": "AI solved an 80-year-old puzzle, releasing 300 theorems in one day. What changed? AI evolved from writing code to discovering original math proofs. Mathematicians now feed raw conjectures into AI to automate proof verification. Input raw equation, run automated reasoning, output verified proof. Models cracked the million-dollar Navier-Stokes problem and the Riemann hypothesis. The catch? Northwestern professors note math shifted faster than the past century. Leaving PhD students anxious about their academic future. Takeaway: master AI proof orchestration over manual computation.",
       "created_at": "2026-12-14T00:21:31.218207+00:00",
       "analytics": {
-        "views": 79.0,
-        "estimatedMinutesWatched": 7.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 37.07,
-        "likes": 1.0,
+        "views": 107.0,
+        "estimatedMinutesWatched": 9.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 40.3,
+        "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-16T19:10:23.822650+00:00"
+      "analytics_updated_at": "2026-12-18T15:23:04.104477+00:00"
     },
     {
       "video_id": "iqriztu-NVQ",
@@ -2365,7 +2365,17 @@
       "format": "short",
       "script_preview": "Stop coding—start directing. xQc just built a massive Roblox game using a swarm of 128 AI agents. xQc just built a massive Roblox city using 128 AI agents via Claude Code. Instead of writing raw syntax, he inputs plain English prompts to the swarm. The agents autonomously handle logic, city architecture, and asset placement. It’s an 'agentic' workflow where he acts as the lead director rather than the programmer. The result is a playable GTA-inspired city, but there is a catch. You must actively supervise agent drift to keep complex game mechanics stable. Use this tool for rapid prototyping, b",
       "created_at": "2026-12-15T05:51:19.659816+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 351.0,
+        "estimatedMinutesWatched": 53.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 39.44,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      },
+      "analytics_updated_at": "2026-12-18T15:23:04.082210+00:00"
     },
     {
       "video_id": "XGGS12lKO6U",
@@ -2374,6 +2384,25 @@
       "format": "short",
       "script_preview": "Stop wasting hours building sites from scratch. Gemini Notebook now transforms your raw research notes directly into an interactive, searchable website. Simply upload your study documents, hit the generate feature, and watch as it structures a functional knowledge hub for you. It’s effective for quickly turning messy research into an organized Android help center or study guide, as verified in recent user tests. This includes features like integrated search functionality for your generated content. It is free to access within the Gemini interface, though design customization remains limited co",
       "created_at": "2026-12-16T19:20:31.182801+00:00",
+      "analytics": {}
+    },
+    {
+      "video_id": "przcFrxVV1E",
+      "topic": "Airlines Are Using AI To Hike Your Fares",
+      "title": "Airlines Are Using AI To Hike Your Fares",
+      "format": "short",
+      "script_preview": "",
+      "created_at": "2026-12-18T13:30:25Z",
+      "analytics": {},
+      "source": "youtube_sync"
+    },
+    {
+      "video_id": "xT4c6cTTPe0",
+      "topic": "A Professor Discusses the AI Agent That Passed Her Class",
+      "title": "The AI Agent That Passed College: How It Works & Why It Matters",
+      "format": "long",
+      "script_preview": "Imagine receiving a university degree in the mail without ever attending a single lecture or writing a solitary essay. This isn't science fiction, but a confirmed reality for a software developer who recently used an autonomous agent to navigate and pass his entire undergraduate curriculum and final examinations. To understand this, we must move beyond the simple chatbot interface. A standard LLM waits for your input, but an agent is an active system. It creates its own objectives, breaks them into distinct sub-tasks, and iterates until the goal is achieved, representing a major leap in autono",
+      "created_at": "2026-12-18T15:51:03.571681+00:00",
       "analytics": {}
     }
   ],
@@ -3160,6 +3189,19 @@
       "title": "Gemini Notebook: Build Websites from Research",
       "format": "short",
       "created_at": "2026-12-16T19:20:31.182801+00:00"
+    },
+    {
+      "topic": "Airlines Are Using AI To Hike Your Fares",
+      "title": "Airlines Are Using AI To Hike Your Fares",
+      "format": "short",
+      "created_at": "2026-12-18T13:30:25Z",
+      "source": "youtube_sync"
+    },
+    {
+      "topic": "A Professor Discusses the AI Agent That Passed Her Class",
+      "title": "The AI Agent That Passed College: How It Works & Why It Matters",
+      "format": "long",
+      "created_at": "2026-12-18T15:51:03.571681+00:00"
     }
   ]
 }
