@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:10:39.240856+00:00",
+  "generated_at": "2026-12-19T14:26:10.276472+00:00",
   "competitors_refreshed_at": "2026-12-18T15:10:39.240856+00:00",
   "competitors": [
     {
@@ -199,76 +199,6 @@
   ],
   "own_analytics": [
     {
-      "title": "The Boiling Ice Paradox",
-      "format": "short",
-      "metrics": {
-        "views": 1223.0,
-        "estimatedMinutesWatched": 228.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 50.74999999999999,
-        "likes": 13.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Why Sound Travels Faster Underwater",
-      "format": "short",
-      "metrics": {
-        "views": 637.0,
-        "estimatedMinutesWatched": 116.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 24.3,
-        "likes": 15.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Glass is Invisible to Light But Traps Heat",
-      "format": "long",
-      "metrics": {
-        "views": 1.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 4.0,
-        "averageViewPercentage": 0.98,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "How Carbon's Atomic Shape Creates Diamond and",
-      "format": "short",
-      "metrics": {
-        "views": 76.0,
-        "estimatedMinutesWatched": 9.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 33.02,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Modern Planes Have Bent Wings",
-      "format": "short",
-      "metrics": {
-        "views": 721.0,
-        "estimatedMinutesWatched": 95.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 49.94,
-        "likes": 7.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why Submarine Hulls Are Never Square",
       "format": "short",
       "metrics": {
@@ -398,7 +328,7 @@
       "title": "Why Sunflowers Use the Golden Ratio",
       "format": "short",
       "metrics": {
-        "views": 939.0,
+        "views": 940.0,
         "estimatedMinutesWatched": 68.0,
         "averageViewDuration": 8.0,
         "averageViewPercentage": 22.79,
@@ -440,7 +370,7 @@
       "title": "Why Europa Holds Twice Earth's Water",
       "format": "short",
       "metrics": {
-        "views": 60.0,
+        "views": 59.0,
         "estimatedMinutesWatched": 9.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 28.499999999999996,
@@ -454,10 +384,10 @@
       "title": "Why The Mariana Trench Is So Deep",
       "format": "short",
       "metrics": {
-        "views": 543.0,
-        "estimatedMinutesWatched": 93.0,
-        "averageViewDuration": 20.0,
-        "averageViewPercentage": 66.19,
+        "views": 657.0,
+        "estimatedMinutesWatched": 110.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 62.970000000000006,
         "likes": 6.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -468,11 +398,81 @@
       "title": "Why the Sahara Was Once a Green Paradise",
       "format": "short",
       "metrics": {
-        "views": 140.0,
-        "estimatedMinutesWatched": 23.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 40.1,
+        "views": 180.0,
+        "estimatedMinutesWatched": 27.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 38.04,
         "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Earth's Magnetic Poles Swap Places",
+      "format": "short",
+      "metrics": {
+        "views": 128.0,
+        "estimatedMinutesWatched": 11.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 46.58,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Antarctica is a Desert",
+      "format": "short",
+      "metrics": {
+        "views": 669.0,
+        "estimatedMinutesWatched": 88.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 47.49,
+        "likes": 8.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why the Amazon Has Zero Bridges",
+      "format": "short",
+      "metrics": {
+        "views": 536.0,
+        "estimatedMinutesWatched": 43.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 79.03,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "How Superconductors Lock",
+      "format": "short",
+      "metrics": {
+        "views": 211.0,
+        "estimatedMinutesWatched": 14.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 36.49,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Physics of Perfect Light: How Lasers Work",
+      "format": "long",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 7.64,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -540,7 +540,7 @@
       "title": "Why Sunflowers Use the Golden Ratio",
       "format": "short",
       "metrics": {
-        "views": 939.0,
+        "views": 940.0,
         "estimatedMinutesWatched": 68.0,
         "averageViewDuration": 8.0,
         "averageViewPercentage": 22.79,
