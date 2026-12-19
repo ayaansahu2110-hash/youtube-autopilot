@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T15:34:00.612221+00:00",
-  "competitors_refreshed_at": "2026-12-16T04:02:43.981809+00:00",
+  "generated_at": "2026-12-19T14:51:29.168158+00:00",
+  "competitors_refreshed_at": "2026-12-19T14:51:29.168158+00:00",
   "competitors": [
     {
       "channel_id": "UCuzbLj073kgs--hXQKPB7Eg",
@@ -115,7 +115,7 @@
       "channel_id": "UC9rm7-vnA3KaCqrqHvmmU8A",
       "channel": "Stoic Treasury",
       "subscribers": 1190,
-      "channel_views": 23690,
+      "channel_views": 23696,
       "video_count": 91,
       "high_performing_recent_videos": [
         {
@@ -180,7 +180,7 @@
         },
         {
           "title": "The Stoic Journal: Master Your Mind in 10 Minutes a Day | Stoicism",
-          "views": 260,
+          "views": 262,
           "likes": 1,
           "comments": 0,
           "published_at": "2026-08-14T10:30:38Z",
@@ -200,7 +200,7 @@
         },
         {
           "title": "The Secret to Stoic Discipline: How to Build Unstoppable Willpower | Stoicism",
-          "views": 249,
+          "views": 252,
           "likes": 4,
           "comments": 0,
           "published_at": "2026-08-12T13:15:02Z",
@@ -224,32 +224,12 @@
       "channel_id": "UC8wubAjHYpIdb8fIryRKYuw",
       "channel": "Stoic Momentum",
       "subscribers": 61,
-      "channel_views": 9921,
-      "video_count": 30,
+      "channel_views": 10191,
+      "video_count": 31,
       "high_performing_recent_videos": [
         {
-          "title": "Stop Letting People Control Your Emotions | Marcus Aurelius #shorts",
-          "views": 576,
-          "likes": 29,
-          "comments": 1,
-          "published_at": "2026-12-04T17:34:55Z",
-          "tags": [
-            "Marcus Aurelius",
-            "stoicism",
-            "stoic momentum",
-            "Stoic philosophy",
-            "master your emotions",
-            "control your mind",
-            "emotional control",
-            "stop reacting",
-            "mental strength",
-            "inner peace"
-          ],
-          "description_excerpt": "What if the secret to inner peace is simply refusing to let other people control your emotions?\n\nMarcus Aurelius teaches us a powerful Stoic lesson: You cannot control what people say about you, but you can control how you respond.\n\nStop reacting to every insult. Stop seeking everyone's approval. Protect your peace and take control of your mind.\n\nR"
-        },
-        {
           "title": "BE THAT GUY #motivation #shorts",
-          "views": 479,
+          "views": 478,
           "likes": 13,
           "comments": 1,
           "published_at": "2026-12-13T13:00:15Z",
@@ -277,8 +257,17 @@
           "description_excerpt": "Why do some people dream of success but never take action?\n\nIt's not always laziness. Sometimes, fear of failure, overthinking, and waiting for the perfect moment keep people trapped in the same place.\n\nPsychology reveals why people stay stuck between dreaming and doing.\n\nRemember: Your dreams won't change your life. Your actions will.\n\nStop waitin"
         },
         {
+          "title": "Excellence Is a Choice, Not Chance 🔥 | Motivation #Shorts",
+          "views": 259,
+          "likes": 5,
+          "comments": 0,
+          "published_at": "2026-12-18T13:50:34Z",
+          "tags": [],
+          "description_excerpt": "Excellence doesn't happen by accident. It comes from intention, hard work, smart decisions, and consistent effort. Your choices shape your destiny. Choose excellence. 💪Hashtags:#Motivation #Excellence #Discipline #SuccessMindset #SelfImprovement #Shorts"
+        },
+        {
           "title": "CONSISTENCY IS YOUR SUPERPOWER! Never Give Up 💪🔥 | Stoic Motivation #Shorts",
-          "views": 250,
+          "views": 255,
           "likes": 2,
           "comments": 1,
           "published_at": "2026-12-12T13:00:14Z",
@@ -310,48 +299,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "How Elite Performers Control Emotions Under Pressure",
-      "format": "long",
-      "metrics": {
-        "views": 2.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Acedia: The Stoic Cure for Lockdown",
-      "format": "short",
-      "metrics": {
-        "views": 416.0,
-        "estimatedMinutesWatched": 73.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 65.53,
-        "likes": 3.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Weak Minds Abandon Stoicism",
-      "format": "short",
-      "metrics": {
-        "views": 308.0,
-        "estimatedMinutesWatched": 29.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 33.05,
-        "likes": 3.0,
-        "comments": 0.0,
-        "shares": 1.0,
-        "subscribersGained": 1.0
-      }
-    },
     {
       "title": "Stoic Leadership: Why Marcus Aurelius Never Cracked",
       "format": "short",
@@ -468,7 +415,7 @@
       "title": "The Stoic Death of Automated Command",
       "format": "short",
       "metrics": {
-        "views": 249.0,
+        "views": 250.0,
         "estimatedMinutesWatched": 34.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 61.309999999999995,
@@ -482,7 +429,7 @@
       "title": "Stop Feeding Your Anxiety: The Stoic Rule",
       "format": "short",
       "metrics": {
-        "views": 134.0,
+        "views": 135.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 12.0,
         "averageViewPercentage": 33.86,
@@ -496,7 +443,7 @@
       "title": "Casualties: Unknown: The Stoic Simulation of Mortality",
       "format": "short",
       "metrics": {
-        "views": 141.0,
+        "views": 144.0,
         "estimatedMinutesWatched": 10.0,
         "averageViewDuration": 12.0,
         "averageViewPercentage": 33.95,
@@ -510,10 +457,10 @@
       "title": "Stoic Crisis Survival — Panic vs. The Unbroken Mind",
       "format": "short",
       "metrics": {
-        "views": 95.0,
+        "views": 97.0,
         "estimatedMinutesWatched": 22.0,
-        "averageViewDuration": 95.0,
-        "averageViewPercentage": 383.31,
+        "averageViewDuration": 89.0,
+        "averageViewPercentage": 357.36,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -524,10 +471,10 @@
       "title": "Why Stoicism Hits Differently After 40 | Marcus Aurelius",
       "format": "short",
       "metrics": {
-        "views": 178.0,
+        "views": 182.0,
         "estimatedMinutesWatched": 24.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 59.37,
+        "averageViewPercentage": 58.13,
         "likes": 5.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -538,10 +485,10 @@
       "title": "Control Your Emotions or Be Destroyed | Brutal Stoicism",
       "format": "short",
       "metrics": {
-        "views": 280.0,
+        "views": 281.0,
         "estimatedMinutesWatched": 78.0,
         "averageViewDuration": 37.0,
-        "averageViewPercentage": 104.82000000000001,
+        "averageViewPercentage": 104.03999999999999,
         "likes": 8.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -552,10 +499,10 @@
       "title": "Stoicism and The Austrian Mind: The Blueprint for Unshakeable Agency",
       "format": "long",
       "metrics": {
-        "views": 1.0,
+        "views": 3.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 43.0,
-        "averageViewPercentage": 10.59,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 3.72,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -569,7 +516,7 @@
         "views": 284.0,
         "estimatedMinutesWatched": 34.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 55.03,
+        "averageViewPercentage": 54.730000000000004,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -580,11 +527,53 @@
       "title": "How Stoics Destroy Online Aggression | ApexStoic",
       "format": "short",
       "metrics": {
-        "views": 150.0,
+        "views": 151.0,
         "estimatedMinutesWatched": 15.0,
         "averageViewDuration": 11.0,
         "averageViewPercentage": 35.69,
         "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Seneca's Rule: Stop Buying Emotional Debt",
+      "format": "short",
+      "metrics": {
+        "views": 84.0,
+        "estimatedMinutesWatched": 13.0,
+        "averageViewDuration": 30.0,
+        "averageViewPercentage": 108.74,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Stoic Science: Override Your Biological Weakness",
+      "format": "short",
+      "metrics": {
+        "views": 96.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 94.68,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Master Your Emotions: The Stoic Dichotomy of Control",
+      "format": "long",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -596,7 +585,7 @@
       "title": "Acedia: The Stoic Cure for Lockdown",
       "format": "short",
       "metrics": {
-        "views": 416.0,
+        "views": 418.0,
         "estimatedMinutesWatched": 73.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 65.53,
@@ -610,10 +599,10 @@
       "title": "Control Your Emotions or Be Destroyed | Brutal Stoicism",
       "format": "short",
       "metrics": {
-        "views": 280.0,
+        "views": 281.0,
         "estimatedMinutesWatched": 78.0,
         "averageViewDuration": 37.0,
-        "averageViewPercentage": 104.82000000000001,
+        "averageViewPercentage": 104.03999999999999,
         "likes": 8.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -624,10 +613,10 @@
       "title": "Stoic Crisis Survival — Panic vs. The Unbroken Mind",
       "format": "short",
       "metrics": {
-        "views": 95.0,
+        "views": 97.0,
         "estimatedMinutesWatched": 22.0,
-        "averageViewDuration": 95.0,
-        "averageViewPercentage": 383.31,
+        "averageViewDuration": 89.0,
+        "averageViewPercentage": 357.36,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -655,7 +644,7 @@
         "views": 284.0,
         "estimatedMinutesWatched": 34.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 55.03,
+        "averageViewPercentage": 54.730000000000004,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -664,11 +653,11 @@
     }
   ],
   "monetization": {
-    "subscribers": 10,
+    "subscribers": 11,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.57,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 5938.0,
+    "estimated_shorts_views_90d": 6136.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
