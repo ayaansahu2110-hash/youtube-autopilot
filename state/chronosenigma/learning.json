@@ -1,86 +1,25 @@
 {
-  "generated_at": "2026-12-17T15:23:05.102418+00:00",
-  "competitors_refreshed_at": "2026-12-16T03:56:39.417910+00:00",
+  "generated_at": "2026-12-19T14:38:31.398435+00:00",
+  "competitors_refreshed_at": "2026-12-19T14:38:31.398435+00:00",
   "competitors": [
     {
       "channel_id": "UCSgGR2kXwKCcG5dKxAT0iug",
       "channel": "Viki History",
       "subscribers": 83,
-      "channel_views": 641,
-      "video_count": 3,
-      "high_performing_recent_videos": [
-        {
-          "title": "How Ancient Persia Became Modern Iran in 10 Minutes",
-          "views": 636,
-          "likes": 9,
-          "comments": 0,
-          "published_at": "2026-12-09T09:30:05Z",
-          "tags": [
-            "history of iran",
-            "ancient persia",
-            "persian empire",
-            "iran history in 10 minutes",
-            "cyrus the great",
-            "darius the great",
-            "persepolis",
-            "shahnameh",
-            "ferdowsi",
-            "safavid empire"
-          ],
-          "description_excerpt": "From ancient Susa and Cyrus the Great to the 1953 coup, the 1979 Revolution, and modern Tehran—here is how Persia survived 5,000 years of conquest to become modern Iran, explained in 10 minutes.\n\nBorders shifted, empires fell, and rulers changed from Elamite kings to Shahs to clerics. This 10-minute documentary traces the hidden thread that kept Ir"
-        },
-        {
-          "title": "Why Europe Executed 50,000 \"Witches\" (It Wasn't Hysteria)",
-          "views": 6,
-          "likes": 0,
-          "comments": 0,
-          "published_at": "2026-12-14T18:00:11Z",
-          "tags": [
-            "witch trials history",
-            "european witch hunts",
-            "salem witch trials",
-            "malleus maleficarum",
-            "dark history",
-            "history of witchcraft",
-            "wurzburg witch trials",
-            "matthew hopkins",
-            "witchfinder general",
-            "giles corey"
-          ],
-          "description_excerpt": "Between 1400 and 1775, roughly 50,000 people were executed for witchcraft—not because of random mob hysteria, but because of a self-funding legal machine powered by the printing press, torture, and property confiscation.\n\nStarting at the hanging of Bridget Bishop in Salem (1692), this 10-minute documentary traces how Europe shifted from medieval sk"
-        },
-        {
-          "title": "How One Secret Map Broke the Middle East in 10 Minutes",
-          "views": 3,
-          "likes": 0,
-          "comments": 1,
-          "published_at": "2026-12-15T20:06:15Z",
-          "tags": [
-            "middle east history explained",
-            "sykes picot agreement",
-            "why is the middle east always at war",
-            "middle east borders",
-            "how middle east borders were drawn",
-            "ottoman empire collapse",
-            "1916 secret map",
-            "san remo conference",
-            "balfour declaration",
-            "mcmahon hussein correspondence"
-          ],
-          "description_excerpt": "In 1916, two diplomats secretly carved up the collapsing Ottoman Empire with a pencil—creating borders and rivalries that still shape the modern Middle East. Here is the full story of the Sykes-Picot Agreement and how one secret map reshaped a century, explained in 10 minutes.\n\nStarting at 10 Downing Street in December 1915, this documentary traces"
-        }
-      ]
+      "channel_views": 11,
+      "video_count": 0,
+      "high_performing_recent_videos": []
     },
     {
       "channel_id": "UC7jyOzVRSs3iicofzeSrTdQ",
       "channel": "Beyond the Unknown",
       "subscribers": 4,
-      "channel_views": 531,
+      "channel_views": 532,
       "video_count": 1,
       "high_performing_recent_videos": [
         {
           "title": "The Sahara Was Once a Paradise… What Happened? #Shorts",
-          "views": 531,
+          "views": 532,
           "likes": 15,
           "comments": 0,
           "published_at": "2026-12-07T05:34:18Z",
@@ -103,14 +42,14 @@
     {
       "channel_id": "UC7-j5taX16_vcY9Qj6ZTvMA",
       "channel": "Ancient Civilizations",
-      "subscribers": 0,
-      "channel_views": 1,
+      "subscribers": 1,
+      "channel_views": 3,
       "video_count": 3,
       "high_performing_recent_videos": [
         {
           "title": "How Did Rome Lose Its Republic? | The Rise and Fall of Ancient Rome! #republic ",
-          "views": 1,
-          "likes": 0,
+          "views": 3,
+          "likes": 1,
           "comments": 0,
           "published_at": "2026-12-08T14:23:02Z",
           "tags": [],
@@ -147,37 +86,14 @@
       "video_id": "Y_QtWZDZWDc",
       "text": "Find artifacts, you find Atlantis.",
       "likes": 0
+    },
+    {
+      "video_id": "SOzc_zlKJLs",
+      "text": "They we're hiding from the Nephelium",
+      "likes": 0
     }
   ],
   "own_analytics": [
-    {
-      "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
-      "format": "short",
-      "metrics": {
-        "views": 1261.0,
-        "estimatedMinutesWatched": 345.0,
-        "averageViewDuration": 30.0,
-        "averageViewPercentage": 91.88,
-        "likes": 22.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Australia’s Sunken 'Atlantis' Revealed",
-      "format": "short",
-      "metrics": {
-        "views": 1058.0,
-        "estimatedMinutesWatched": 405.0,
-        "averageViewDuration": 38.0,
-        "averageViewPercentage": 89.49,
-        "likes": 26.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 3.0
-      }
-    },
     {
       "title": "The Brutal Truth: Why James Starkey Was Actually Assassinated",
       "format": "short",
@@ -252,7 +168,7 @@
       "title": "The Calico Paradox: 100,000-Year-Old Mojave Tools?",
       "format": "short",
       "metrics": {
-        "views": 7.0,
+        "views": 8.0,
         "estimatedMinutesWatched": 2.0,
         "averageViewDuration": 38.0,
         "averageViewPercentage": 76.41,
@@ -266,10 +182,10 @@
       "title": "The 5,300-Year-Old Drill That Broke History",
       "format": "short",
       "metrics": {
-        "views": 2.0,
+        "views": 3.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 33.0,
-        "averageViewPercentage": 75.91,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 37.95,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -322,7 +238,7 @@
       "title": "Anthropic's Deleted Robot Blueprint — What Are They Hiding?",
       "format": "short",
       "metrics": {
-        "views": 7.0,
+        "views": 8.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 6.0,
         "averageViewPercentage": 28.7,
@@ -378,10 +294,10 @@
       "title": "Cosmic Rays Reveal Jerusalem's Forbidden Underworld",
       "format": "short",
       "metrics": {
-        "views": 478.0,
-        "estimatedMinutesWatched": 66.0,
+        "views": 486.0,
+        "estimatedMinutesWatched": 68.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 57.85,
+        "averageViewPercentage": 57.75,
         "likes": 7.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -392,10 +308,10 @@
       "title": "The Impossible Mountain Blueprint of 1919",
       "format": "short",
       "metrics": {
-        "views": 1207.0,
-        "estimatedMinutesWatched": 261.0,
+        "views": 1220.0,
+        "estimatedMinutesWatched": 262.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 68.15,
+        "averageViewPercentage": 67.79,
         "likes": 10.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -406,10 +322,10 @@
       "title": "The 11,000-Year-Old Face That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1132.0,
-        "estimatedMinutesWatched": 259.0,
+        "views": 1130.0,
+        "estimatedMinutesWatched": 260.0,
         "averageViewDuration": 22.0,
-        "averageViewPercentage": 65.32,
+        "averageViewPercentage": 65.4,
         "likes": 9.0,
         "comments": 1.0,
         "shares": 1.0,
@@ -420,14 +336,42 @@
       "title": "Fabled Atlantis Metal Recovered From Ancient Greek Shipwreck",
       "format": "short",
       "metrics": {
-        "views": 1315.0,
-        "estimatedMinutesWatched": 274.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 59.540000000000006,
+        "views": 1330.0,
+        "estimatedMinutesWatched": 286.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 60.81999999999999,
         "likes": 16.0,
         "comments": 0.0,
         "shares": 1.0,
-        "subscribersGained": 1.0
+        "subscribersGained": 2.0
+      }
+    },
+    {
+      "title": "The Impossible Engine of Boreas Pass",
+      "format": "short",
+      "metrics": {
+        "views": 929.0,
+        "estimatedMinutesWatched": 226.0,
+        "averageViewDuration": 28.0,
+        "averageViewPercentage": 110.39000000000001,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Atlantis Found? Why Science Says Stop",
+      "format": "short",
+      "metrics": {
+        "views": 392.0,
+        "estimatedMinutesWatched": 62.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 82.4,
+        "likes": 4.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 2.0
       }
     }
   ],
@@ -450,14 +394,28 @@
       "title": "Fabled Atlantis Metal Recovered From Ancient Greek Shipwreck",
       "format": "short",
       "metrics": {
-        "views": 1315.0,
-        "estimatedMinutesWatched": 274.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 59.540000000000006,
+        "views": 1330.0,
+        "estimatedMinutesWatched": 286.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 60.81999999999999,
         "likes": 16.0,
         "comments": 0.0,
         "shares": 1.0,
-        "subscribersGained": 1.0
+        "subscribersGained": 2.0
+      }
+    },
+    {
+      "title": "The Impossible Mountain Blueprint of 1919",
+      "format": "short",
+      "metrics": {
+        "views": 1220.0,
+        "estimatedMinutesWatched": 262.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 67.79,
+        "likes": 10.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     },
     {
@@ -475,30 +433,16 @@
       }
     },
     {
-      "title": "The Impossible Mountain Blueprint of 1919",
+      "title": "The Impossible Engine of Boreas Pass",
       "format": "short",
       "metrics": {
-        "views": 1207.0,
-        "estimatedMinutesWatched": 261.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 68.15,
-        "likes": 10.0,
+        "views": 929.0,
+        "estimatedMinutesWatched": 226.0,
+        "averageViewDuration": 28.0,
+        "averageViewPercentage": 110.39000000000001,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The 11,000-Year-Old Face That Defies History",
-      "format": "short",
-      "metrics": {
-        "views": 1132.0,
-        "estimatedMinutesWatched": 259.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 65.32,
-        "likes": 9.0,
-        "comments": 1.0,
-        "shares": 1.0,
         "subscribersGained": 0.0
       }
     }
@@ -508,7 +452,7 @@
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.4,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 13129.0,
+    "estimated_shorts_views_90d": 14500.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
