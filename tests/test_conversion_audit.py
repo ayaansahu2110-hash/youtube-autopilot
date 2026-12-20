@@ -132,3 +132,6 @@ def test_winner_streak_detection_and_title_hashtag_edge(tmp_path: Path) -> None:
     assert YouTubeUploader._format_upload_title("Why Aerogel Defies Heat", "short") == "Why Aerogel Defies Heat #Shorts"
     assert YouTubeUploader._format_upload_title("Why Aerogel Defies Heat #Science", "short") == "Why Aerogel Defies Heat #Science"
     assert YouTubeUploader._format_upload_title("Deep Dive Documentary", "long") == "Deep Dive Documentary"
+    desc_out = YouTubeUploader._format_upload_description("Verified science story.", "short", "curioaxiom")
+    assert "#Shorts" in desc_out and "#CurioAxiom" in desc_out
+    assert YouTubeUploader._format_upload_description("Story #CustomTag", "short", "curioaxiom") == "Story #CustomTag"

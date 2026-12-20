@@ -196,6 +196,32 @@ class YouTubeUploader:
                 )
         return output
 
+    _PROFILE_HASHTAGS: dict[str, str] = {
+        "bytevexa": "#AI #AITools #CodingAgents #Tech",
+        "curioaxiom": "#Science #Facts #Engineering #CurioAxiom",
+        "wondertales": "#KidsStories #NurseryRhymes #BedtimeStories",
+        "mokshavani": "#Mantra #SanatanDharma #Spiritual #MokshaVani",
+        "apexstoic": "#Stoicism #MarcusAurelius #Discipline #ApexStoic",
+        "chronosenigma": "#AncientMystery #Archaeology #History #ChronosEnigma",
+        "empirepulse": "#Wealth #Geopolitics #Economics #EmpirePulse",
+        "astrapulse": "#Astrology #Zodiac #Horoscope #AstraPulse",
+        "gta6hub": "#GTA6 #GTAVI #RockstarGames #GTA6Hub",
+        "nexttoppers": "#NextToppers #PrashantKirad #ShobhitNirwan #Comedy",
+    }
+
+    @classmethod
+    def _format_upload_description(cls, description: str, video_format: str, channel_profile: str) -> str:
+        """Ensure every upload description includes 3-5 clean niche SEO hashtags."""
+        desc = (description or "").rstrip()
+        if "#" in desc:
+            return desc[:5000]
+        tags = cls._PROFILE_HASHTAGS.get(channel_profile, "")
+        if video_format == "short" and "#shorts" not in tags.lower():
+            tags = f"#Shorts {tags}".strip()
+        if not tags:
+            return desc[:5000]
+        return f"{desc}\n\n{tags}".strip()[:5000]
+
     @staticmethod
     def _format_upload_title(title: str, video_format: str) -> str:
         """Append one clean #Shorts tag on Shorts lacking hashtags (+5% empirical edge, no spam)."""
@@ -250,13 +276,14 @@ class YouTubeUploader:
             "hi" if self.settings.channel_profile in {"mokshavani", "nexttoppers"} else "en"
         )
         final_title = self._format_upload_title(plan.title, plan.format)
+        final_desc = self._format_upload_description(plan.description, plan.format, self.settings.channel_profile)
         youtube = self._service()
         request = youtube.videos().insert(
             part="snippet,status",
             body={
                 "snippet": {
                     "title": final_title,
-                    "description": plan.description[:5000],
+                    "description": final_desc,
                     "tags": plan.tags[:30],
                     "categoryId": self.settings.youtube_category_id,
                     "defaultLanguage": audio_lang,
