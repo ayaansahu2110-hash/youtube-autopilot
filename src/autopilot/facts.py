@@ -2879,8 +2879,8 @@ class FactScriptPlanner(PremiumScriptPlanner):
 
     def create_plan(self, research: ResearchPack, video_format: str) -> VideoPlan:
         plan = super().create_plan(research, video_format)
-        if video_format == "short" and plan.scenes and (len(plan.script.split()) > 108 or len(plan.script.split()) < 72):
-            self._fit_short_narration(plan, target_words=102)
+        if video_format == "short" and plan.scenes and (len(plan.script.split()) > 130 or len(plan.script.split()) < 85):
+            self._fit_short_narration(plan, target_words=118)
         if video_format == "short" and len(plan.scenes) < 22:
             scenes = list(plan.scenes)
             while len(scenes) < 22:
@@ -3092,7 +3092,7 @@ class FactScriptPlanner(PremiumScriptPlanner):
             return max(candidates, key=lambda item: item.score)
 
     def _draft_prompt(self, research: ResearchPack, video_format: str) -> str:
-        words = "85-105 (punchy ~28-33s pace)" if video_format == "short" else "1,000-1,400"
+        words = "92-122 (tight ~30-40s cinematic story)" if video_format == "short" else "1,000-1,400"
         scenes = "20-24" if video_format == "short" else "28-36"
         return f"""You are the senior researcher, writer and visual director for CurioAxiom.
 Create an original cinematic YouTube {video_format} about: {research.topic}
@@ -3153,9 +3153,9 @@ camera_and_lighting, generator_prompt, shot_type_camera_movement, sfx_audio_cue.
 """
 
     def _improve_plan(self, research: ResearchPack, video_format: str, draft: dict) -> dict | None:
-        words = "85-105" if video_format == "short" else "1,200-1,650"
+        words = "92-125" if video_format == "short" else "1,200-1,650"
         scenes = "20-24" if video_format == "short" else "30-38"
-        pace_note = " Keep Shorts tight (~85-102 words, ~28-34s) without losing verified facts." if video_format == "short" else ""
+        pace_note = " Keep Shorts in the 30-42s high-conversion sweet spot (~92-122 words) with concrete evidence and a crisp payoff." if video_format == "short" else ""
         prompt = f"""Act as CurioAxiom's fact-checking executive editor. Rewrite the draft JSON.
 FINAL FORMAT: {video_format}. Preserve {words} spoken words and {scenes} distinct scenes.{pace_note}
 The scenes are the source of truth: their complete narration must match the script.

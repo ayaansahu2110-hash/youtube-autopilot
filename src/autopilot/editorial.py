@@ -92,16 +92,22 @@ class ByteVexaEditorialSystem:
         score = 0.0
         high_value = {
             "launch": 5, "released": 5, "release": 5, "new": 3, "update": 4,
-            "agent": 4, "browser": 5, "video": 4, "image": 4, "voice": 4,
-            "search": 4, "code": 4, "coding": 4, "presentation": 5, "slides": 5,
-            "study": 5, "research": 4, "document": 4, "pdf": 5, "meeting": 5,
-            "email": 5, "phone": 4, "app": 4, "tool": 4,
+            "agent": 6, "agents": 6, "coding": 6, "code": 5, "local": 6,
+            "ollama": 6, "deepseek": 6, "claude": 5, "gemini": 5, "openai": 5,
+            "gpu": 5, "bug": 4, "swarm": 5, "open source": 5, "free": 4,
+            "browser": 4, "video": 4, "image": 4, "voice": 4, "search": 4,
+            "presentation": 5, "slides": 5, "workflow": 5, "app": 3, "tool": 4,
         }
         for term, weight in high_value.items():
             if re.search(rf"\b{re.escape(term)}\b", text):
                 score += weight
-        score -= sum(4 for term in ("funding", "valuation", "lawsuit", "executive", "rumor") if term in text)
-        return max(-12.0, min(18.0, score))
+        low_value = (
+            "funding", "valuation", "lawsuit", "executive", "rumor", "fender",
+            "guitar", "airline", "fare", "formula 1", "polices", "college",
+            "passed college", "tariff", "stock price",
+        )
+        score -= sum(5 for term in low_value if term in text)
+        return max(-15.0, min(25.0, score))
 
     @staticmethod
     def _series_for(text: str) -> str:
@@ -194,9 +200,18 @@ class MokshaVaniEditorialSystem:
 
     @staticmethod
     def is_relevant_topic(title: str) -> bool:
-        return not bool(re.search(
-            r"\b(?:high court|supreme court|court|judge|election|minister|parliament|petition|bail|arrest|ban|lawsuit)\b"
-            r"|हाई कोर्ट|सुप्रीम कोर्ट|अदालत|चुनाव|सरकार|राजनीति",
+        blocked = re.search(
+            r"\b(?:high court|supreme court|court|judge|election|minister|parliament|petition|bail|arrest|ban|lawsuit|"
+            r"muhurat|raksha bandhan|world record|radio app|mobile app|download app|cricket|bollywood|movie)\b"
+            r"|हाई कोर्ट|सुप्रीम कोर्ट|अदालत|चुनाव|सरकार|राजनीति|रेडियो ऐप|बालक|विश्व रिकॉर्ड|मुहूर्त",
+            title, re.IGNORECASE,
+        )
+        if blocked:
+            return False
+        return bool(re.search(
+            r"\b(?:mantra|chalisa|stotram|aarti|shloka|bhajan|hanuman|shiva|mahadev|krishna|rama?|gayatri|"
+            r"mahamrityunjaya|vishnu|gita|bhagavad|vedic|sanskrit|meditation|temple|puja|dhyan|upasana|sutra)\b"
+            r"|मंत्र|चालीसा|स्तोत्र|आरती|श्लोक|भजन|हनुमान|शिव|महादेव|कृष्ण|राम|गायत्री|महामृत्युंजय|विष्णु|गीता|ध्यान|वैदिक",
             title, re.IGNORECASE,
         ))
 
@@ -241,11 +256,15 @@ class MokshaVaniEditorialSystem:
     def relevance_score(self, title: str) -> float:
         text = title.lower()
         score = 0.0
-        good_terms = ("gayatri", "mantra", "bhajan", "shiva", "hanuman", "krishna", "ram", "vedic", "meditation", "chalisa", "stotram")
+        good_terms = (
+            "gayatri", "mantra", "bhajan", "shiva", "mahadev", "hanuman", "krishna", "ram",
+            "vedic", "meditation", "chalisa", "stotram", "mahamrityunjaya", "meaning", "karpura",
+            "मंत्र", "चालीसा", "महामृत्युंजय", "शिव तांडव", "हनुमान", "अर्थ", "रक्षा", "भय",
+        )
         for t in good_terms:
             if t in text:
-                score += 4.0
-        return max(-10.0, min(20.0, score))
+                score += 4.5
+        return max(-10.0, min(25.0, score))
 
 
 class ApexStoicEditorialSystem:
@@ -253,7 +272,14 @@ class ApexStoicEditorialSystem:
 
     @staticmethod
     def is_relevant_topic(title: str) -> bool:
-        return True
+        if re.search(r"\b(?:steam|video game|rated game|gameplay|trailer|movie|netflix|election|crypto|bitcoin)\b", title, re.IGNORECASE):
+            return False
+        return bool(re.search(
+            r"\b(?:stoic|stoicism|marcus aurelius|seneca|epictetus|discipline|emotion|emotions|anxiety|"
+            r"lazy|laziness|burnout|focus|silence|mindset|mental toughness|self-control|anger|overthinking|"
+            r"respect|ego|habits?|memento mori|amor fati|virtue|resilience|fear|stress)\b",
+            title, re.IGNORECASE,
+        ))
 
     def enrich(self, candidate: TopicCandidate, research: ResearchPack, video_format: str = "short") -> ResearchPack:
         brief = self.brief_for(candidate, research, video_format=video_format)
@@ -296,11 +322,15 @@ class ApexStoicEditorialSystem:
     def relevance_score(self, title: str) -> float:
         text = title.lower()
         score = 0.0
-        good_terms = ("stoic", "marcus aurelius", "seneca", "epictetus", "discipline", "emotion", "silence", "mindset", "rules")
+        good_terms = (
+            "stoic", "marcus aurelius", "seneca", "epictetus", "discipline", "emotion", "emotions",
+            "anxiety", "lazy", "burnout", "control", "silence", "mindset", "rules", "formula",
+            "stop being", "kill your", "memento mori", "weak",
+        )
         for t in good_terms:
             if t in text:
-                score += 3.5
-        return max(-10.0, min(20.0, score))
+                score += 4.0
+        return max(-10.0, min(25.0, score))
 
 
 class ChronosEnigmaEditorialSystem:
@@ -308,7 +338,19 @@ class ChronosEnigmaEditorialSystem:
 
     @staticmethod
     def is_relevant_topic(title: str) -> bool:
-        return True
+        if re.search(
+            r"\b(?:yeast|brewing|beer|recipe|altitude anomaly|stock market|election|football|soccer|"
+            r"tomb raider|playstation|ps5|xbox|nintendo|steam|video game|story trailer|gameplay|trailer)\b",
+            title, re.IGNORECASE,
+        ):
+            return False
+        return bool(re.search(
+            r"\b(?:ancient|civilization|civilizations|mystery|mysteries|pyramid|pyramids|ruins|archaeolog\w*|"
+            r"atlantis|sunken|megalith\w*|temple|tunnel|underworld|shipwreck|gobekli|artifact|relic|lost city|"
+            r"egypt\w*|jerusalem|stonehenge|monolith|submerged|underground|catacomb|richat|gunung padang|"
+            r"antikythera|nazca|machu picchu|derinkuyu|bronze age|forbidden)\b",
+            title, re.IGNORECASE,
+        ))
 
     def enrich(self, candidate: TopicCandidate, research: ResearchPack, video_format: str = "short") -> ResearchPack:
         brief = self.brief_for(candidate, research, video_format=video_format)
@@ -351,11 +393,15 @@ class ChronosEnigmaEditorialSystem:
     def relevance_score(self, title: str) -> float:
         text = title.lower()
         score = 0.0
-        good_terms = ("ancient", "civilization", "mystery", "pyramid", "ruins", "archaeology", "atlantis", "anomaly", "megalith")
+        good_terms = (
+            "ancient", "civilization", "mystery", "pyramid", "ruins", "archaeology", "atlantis",
+            "sunken", "underworld", "tunnel", "shipwreck", "forbidden", "impossible", "gobekli",
+            "cosmic ray", "megalith", "lost city", "jerusalem", "derinkuyu", "richat",
+        )
         for t in good_terms:
             if t in text:
-                score += 3.5
-        return max(-10.0, min(20.0, score))
+                score += 4.5
+        return max(-10.0, min(25.0, score))
 
 
 class EmpirePulseEditorialSystem:
@@ -363,7 +409,15 @@ class EmpirePulseEditorialSystem:
 
     @staticmethod
     def is_relevant_topic(title: str) -> bool:
-        return True
+        if re.search(r"\b(?:ikigai|meditation|recipe|gardening|horoscope|anime|dating|self-help)\b", title, re.IGNORECASE):
+            return False
+        return bool(re.search(
+            r"\b(?:billionaire|billionaires|trillion|billion|sovereign|wealth|dynasty|empire|megaproject|"
+            r"yacht|bunker|monopoly|sanction|central bank|tax haven|offshore|qatar|norway|singapore|"
+            r"switzerland|dubai|saudi|capital flight|economy|economic|gdp|gold|reserve|oil|choke point|"
+            r"superpower|oligarch|fortune)\b|\$\d+",
+            title, re.IGNORECASE,
+        ))
 
     def enrich(self, candidate: TopicCandidate, research: ResearchPack, video_format: str = "short") -> ResearchPack:
         brief = self.brief_for(candidate, research, video_format=video_format)
@@ -406,11 +460,17 @@ class EmpirePulseEditorialSystem:
     def relevance_score(self, title: str) -> float:
         text = title.lower()
         score = 0.0
-        good_terms = ("wealth", "billionaire", "economy", "sovereign", "dynasty", "qatar", "singapore", "trillion", "empire", "money")
+        good_terms = (
+            "billionaire", "trillion", "billion", "wealth", "sovereign", "dynasty", "qatar",
+            "norway", "singapore", "switzerland", "yacht", "bunker", "divorce", "abandoned",
+            "empire", "secret", "megaproject", "tax haven", "superpower",
+        )
         for t in good_terms:
             if t in text:
-                score += 3.5
-        return max(-10.0, min(20.0, score))
+                score += 4.0
+        if re.search(r"\$\d+", text):
+            score += 5.0
+        return max(-10.0, min(25.0, score))
 
 
 class AstraPulseEditorialSystem:
@@ -508,12 +568,19 @@ class AstraPulseEditorialSystem:
     def relevance_score(self, title: str) -> float:
         text = title.lower()
         score = 0.0
-        good_terms = ("horoscope", "zodiac", "astrology", "sign", "prediction", "aries", "taurus", "gemini",
-                      "cancer", "leo", "virgo", "libra", "scorpio", "sagittarius", "capricorn", "aquarius", "pisces")
+        good_terms = (
+            "horoscope", "zodiac", "astrology", "sign", "prediction", "aries", "taurus", "gemini",
+            "cancer", "leo", "virgo", "libra", "scorpio", "sagittarius", "capricorn", "aquarius", "pisces",
+            "7th house", "marry", "marriage", "portal", "moon", "ophiuchus", "13th", "intuition",
+            "compatibility", "never", "dark traits",
+        )
         for t in good_terms:
             if t in text:
-                score += 3.0
-        return max(-10.0, min(20.0, score))
+                score += 3.5
+        for bad in ("gardening", "planting", "novel", "book", "recipe", "decor", "fashion", "avengers", "character you are", "disney"):
+            if bad in text:
+                score -= 8.0
+        return max(-12.0, min(25.0, score))
 
 
 class GTA6HubEditorialSystem:
@@ -526,10 +593,10 @@ class GTA6HubEditorialSystem:
 
     @staticmethod
     def is_relevant_topic(title: str) -> bool:
+        if re.search(r"\b(?:price drop|woot|walmart|best buy|deal|discount|coupon|save \$\d+|black friday)\b", title, re.IGNORECASE):
+            return False
         return bool(re.search(
-            r"\b(?:GTA|grand theft auto|GTA\s*6|GTA\s*VI|rockstar|leonida|vice city|jason|lucia"
-            r"|gameplay|easter egg|map|secret|hidden|trick|tip|guide|comparison|graphics"
-            r"|character|mission|update|patch|detail|physics|funny|moments|reaction)\b",
+            r"\b(?:GTA|grand theft auto|GTA\s*6|GTA\s*VI|rockstar|leonida|vice city|jason|lucia)\b",
             title, re.IGNORECASE,
         ))
 
@@ -537,14 +604,14 @@ class GTA6HubEditorialSystem:
         text = title.lower()
         score = 0.0
         good_terms = (
-            "gta", "gta 6", "gta vi", "rockstar", "leonida", "vice city",
-            "jason", "lucia", "easter egg", "secret", "hidden", "map",
-            "physics", "graphics", "gameplay", "tips", "tricks", "mechanics"
+            "gta 6", "gta vi", "secret", "unlock", "hidden", "how to", "wrong", "location",
+            "cutscene", "weapon", "car", "easter egg", "glitch", "prologue", "controls",
+            "rockstar", "leonida", "vice city", "jason", "lucia", "physics", "mechanics",
         )
         for t in good_terms:
             if t in text:
-                score += 3.5
-        return max(-10.0, min(20.0, score))
+                score += 4.0
+        return max(-10.0, min(25.0, score))
 
     def enrich(self, candidate: TopicCandidate, research: ResearchPack, video_format: str = "short") -> ResearchPack:
         brief = self.brief_for(candidate, research, video_format=video_format)

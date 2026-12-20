@@ -17,7 +17,7 @@ class QualityGate:
         warnings: list[str] = []
         words = len(plan.script.split())
 
-        short_min = 52
+        short_min = 76
         short_max = 175 if self.settings.channel_profile in {"curioaxiom", "astrapulse"} else 165
         if plan.format == "short" and not short_min <= words <= short_max:
             errors.append(f"Short script word count {words} is outside premium range {short_min}-{short_max}.")
@@ -33,10 +33,22 @@ class QualityGate:
             warnings.append("Research source count is below production minimum; dry-run allowed.")
 
         normalized_topic = plan.topic.lower().strip()
+        stop_words = {
+            "the", "and", "for", "why", "how", "what", "with", "from", "that", "this",
+            "into", "your", "are", "you", "new", "secret", "hidden", "truth", "gta",
+        }
+        cand_tokens = {w for w in re.findall(r"[a-z0-9]+", normalized_topic) if len(w) >= 3 and w not in stop_words}
         for old in self.state.recent_topics(limit=80):
-            similarity = SequenceMatcher(None, normalized_topic, old.lower().strip()).ratio()
-            if similarity >= 0.86:
-                errors.append(f"Topic is too similar to a recent topic ({similarity:.0%}).")
+            old_norm = old.lower().strip()
+            similarity = SequenceMatcher(None, normalized_topic, old_norm).ratio()
+            old_tokens = {w for w in re.findall(r"[a-z0-9]+", old_norm) if len(w) >= 3 and w not in stop_words}
+            overlap = (
+                len(cand_tokens & old_tokens) / max(1, len(cand_tokens | old_tokens))
+                if cand_tokens and old_tokens
+                else 0.0
+            )
+            if similarity >= 0.80 or (len(cand_tokens & old_tokens) >= 2 and overlap >= 0.65):
+                errors.append(f"Topic is too similar to a recent topic ({max(similarity, overlap):.0%}).")
                 break
 
         # A headline rewrite cannot make a published narration a new story.

@@ -125,7 +125,7 @@ def test_quality_gate_allows_tight_high_retention_scripts(tmp_path: Path) -> Non
     gate = QualityGate(settings, StateStore(settings.state_file))
     scenes = [
         SceneBeat(
-            narration="Specific mechanism explanation words " * 2 + f"beat{i}",
+            narration="Specific mechanism explanation words " * 2 + f"extra context beat{i}",
             visual_query=f"concrete visual beat number {i}",
             purpose="demo" if i == 1 else ("takeaway" if i == 7 else "evidence"),
             visual_mode="motion",
@@ -402,7 +402,7 @@ def test_vidiq_anti_repetition_hooks_render_hook_overlay_and_tight_quality(tmp_p
     gate = QualityGate(Settings(channel_profile="bytevexa", state_file=tmp_path / "h.json", min_research_sources=1), StateStore(tmp_path / "h.json"))
     scenes = [
         SceneBeat(
-            narration="Specific concise mechanism words beat number " + str(i),
+            narration="Specific concise mechanism words explain how this works beat number " + str(i),
             visual_query=f"concrete robotic laboratory beat {i}",
             purpose="core",
             visual_mode="motion",

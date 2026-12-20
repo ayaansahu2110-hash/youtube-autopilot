@@ -29,10 +29,12 @@ class ScriptPlanner:
             for index, item in enumerate(candidates[:12])
         ]
         prompt = (
-            "Choose ONE topic for a premium faceless tech channel. Prioritize a concrete viewer payoff, "
-            "freshness, curiosity, strong source support and visual explainability. Reject vague AI-news "
-            "topics, generic listicles, politics, medical advice, financial promises and celebrity gossip. "
-            "Prefer one specific product change, workflow, capability or practical problem that can be shown visually. "
+            "Choose ONE highest-converting topic for a YouTube channel targeting BOTH views AND new subscribers. "
+            "Prioritize: (1) concrete viewer pain point, curiosity paradox, or actionable secret/how-to unlock; "
+            "(2) specific numbers, comparisons, or proven high-retention mechanisms; "
+            "(3) strong alignment with the channel's exact core niche and top subscriber winners; "
+            "(4) high visual explainability. Reject vague news briefings, off-niche corporate PR, politics, "
+            "medical promises, celebrity gossip, and abstract/poetic titles with no clear payoff. "
             f"Channel niche: {self.settings.channel_niche}. Candidates: {json.dumps(compact)}. "
             "Return JSON only: {\"index\": integer, \"angle\": string}."
         )
@@ -315,8 +317,8 @@ class ScriptPlanner:
         return self._SHORT_HOOK_ARCHETYPES[idx]
 
     def _draft_prompt(self, research: ResearchPack, video_format: str) -> str:
-        target = "58-82 words" if video_format == "short" else "950-1350 words"
-        scene_count = "8-9" if video_format == "short" else "30-36"
+        target = "90-122 words" if video_format == "short" else "950-1350 words"
+        scene_count = "9-11" if video_format == "short" else "30-36"
         hook_name, hook_rule = self._short_archetype(research.topic)
         source_text = research.research_notes[:18000]
         source_catalog = self._source_catalog(research)
@@ -397,7 +399,7 @@ Approved public source pages:
 {source_catalog}
 {learned_block}
 CONTENT STANDARD
-- Script target: {target} (keep Shorts ultra-tight at 18-26 seconds so viewers complete & loop -> 75%+ retention).
+- Script target: {target} (keep Shorts in the 30-42 second sweet spot so viewers get enough watch-time seconds, payoff, and reason to like & subscribe!).
 - COHESION & SIGNATURE SERIES VOICE: Keep the exact same consistent perspective, energy, and detective/authority tone across Shorts and Long-form so viewers recognize {brand} instantly.
 - VARIED HOOK ARCHETYPE FOR THIS VIDEO ({hook_name}): {hook_rule} Never reuse the exact same opening template across uploads.
 - Cover ONE clear idea. Do not cram unrelated concepts together.
@@ -442,7 +444,7 @@ narration, visual_query, purpose, visual_mode, source_url, on_screen_text.
         source_text = research.research_notes[:15000]
         source_catalog = self._source_catalog(research)
         format_rules = (
-            "For Shorts, keep 58-82 total spoken words (ultra-tight 18-26s loop for 75%+ retention) and 8-9 distinct scene beats."
+            "For Shorts, keep 90-122 total spoken words (tight 30-42s story with hook -> twist/mechanism -> payoff + subscribe/comment loop) and 9-11 distinct scene beats."
             if video_format == "short"
             else (
                 "For long-form, keep 1200-1650 spoken words and 32-42 scene beats, targeting an actual "
@@ -699,12 +701,12 @@ Return the complete corrected JSON only, preserving the required top-level keys 
             if text.endswith("```"):
                 text = text[:-3]
         data = json.loads(text.strip())
-        # Accept harmless array shape variation (or single-wrapped object)
+        # Accept harmless single-object array wrapper; reject empty or multi-element non-object arrays.
         if isinstance(data, list):
             if len(data) == 1 and isinstance(data[0], dict) and "scenes" not in data[0] and "title" in data[0]:
                 data = data[0]
             else:
-                data = {"scenes": data}
+                raise ValueError("LLM JSON response must be an object")
         if not isinstance(data, dict):
             raise ValueError("LLM JSON response must be an object")
         return data

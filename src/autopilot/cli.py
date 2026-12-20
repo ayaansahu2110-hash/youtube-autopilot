@@ -593,6 +593,9 @@ def run_all(
     slot = slot.strip().lower()
     dry_run = not live
     for profile, display_name, expected_id, token_path in ALL_CHANNELS:
+        if profile == "wondertales":
+            # Paused to match wondertales.yml (COPPA Made-for-Kids limits reach).
+            continue
         if profile == "nexttoppers":
             try:
                 from autopilot.next_toppers_clipper import NextToppersTrioPipeline

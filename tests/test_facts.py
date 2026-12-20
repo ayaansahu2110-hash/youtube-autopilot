@@ -527,7 +527,7 @@ def test_fact_editor_preserves_short_and_long_length_contract():
     assert "FINAL FORMAT: long" in prompts[0]
     assert "1,200-1,650 spoken words and 30-38 distinct scenes" in prompts[0]
     assert "FINAL FORMAT: short" in prompts[1]
-    assert "85-105 spoken words and 20-24 distinct scenes" in prompts[1]
+    assert "92-125 spoken words and 20-24 distinct scenes" in prompts[1]
 
 
 def test_curio_long_contract_counts_scene_narration() -> None:

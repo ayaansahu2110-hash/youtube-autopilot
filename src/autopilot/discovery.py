@@ -21,6 +21,44 @@ _BROWSER_HEADERS = {
 }
 
 CHANNEL_EVERGREEN_TOPICS: dict[str, list[dict]] = {
+    "bytevexa": [
+        {
+            "title": "Run Local AI Coding Agents Free with Ollama and DeepSeek",
+            "urls": ["https://ollama.com/", "https://en.wikipedia.org/wiki/Large_language_model"],
+            "score": 97.0,
+            "reason": "High-subscriber-conversion hands-on local AI agent workflow matching ByteVexa's top converting videos.",
+        },
+        {
+            "title": "AI Coding Agent Mistakes That Secretly Waste Your API Credits",
+            "urls": ["https://en.wikipedia.org/wiki/Prompt_engineering", "https://en.wikipedia.org/wiki/Artificial_intelligence"],
+            "score": 96.0,
+            "reason": "Proven pain-point hook modeled on ByteVexa's top retention/subscriber Short (98% AVP, 8.6 subs/1k).",
+        },
+        {
+            "title": "How Multi-Agent AI Swarms Build Working Apps Faster Than Solo Models",
+            "urls": ["https://en.wikipedia.org/wiki/Multi-agent_system", "https://en.wikipedia.org/wiki/Software_engineering"],
+            "score": 95.0,
+            "reason": "Follow-up to ByteVexa's top-performing xQc AI swarm Short (540 views).",
+        },
+        {
+            "title": "Context Compression Explained: Cut AI Coding Token Bills in Half",
+            "urls": ["https://en.wikipedia.org/wiki/Large_language_model", "https://en.wikipedia.org/wiki/Data_compression"],
+            "score": 94.0,
+            "reason": "Sequel to ByteVexa's highest-converting long-form video (Billion-Context Hands-On, +2 subs).",
+        },
+        {
+            "title": "Free Open-Source AI Tools That Replace Expensive Monthly Subscriptions",
+            "urls": ["https://en.wikipedia.org/wiki/Open-source_software", "https://en.wikipedia.org/wiki/Artificial_intelligence"],
+            "score": 95.0,
+            "reason": "High-save, high-subscribe practical developer and student value angle.",
+        },
+        {
+            "title": "Why Local GPUs Are Beating Cloud APIs for Daily AI Automation",
+            "urls": ["https://en.wikipedia.org/wiki/Graphics_processing_unit", "https://en.wikipedia.org/wiki/Artificial_intelligence"],
+            "score": 93.0,
+            "reason": "Connects directly to ByteVexa's #1 video topic cluster (GPU + AI automation, 1,068 views).",
+        },
+    ],
     "wondertales": [
         {
             "title": "Five Little Ducklings Splashing in the Lake",
@@ -478,6 +516,24 @@ CHANNEL_EVERGREEN_TOPICS: dict[str, list[dict]] = {
             "score": 93.0,
             "reason": "Automotive deep dive into interior camera views, handling models, and lowrider hydraulics in Vice City.",
         },
+        {
+            "title": "GTA 6: 5 Hidden Settings and Controls You Are Using Wrong",
+            "urls": ["https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI", "https://en.wikipedia.org/wiki/Video_game_interface"],
+            "score": 98.0,
+            "reason": "Directly modeled on GTA6Hub's #1 subscriber converter (+3 subs, 60% AVP).",
+        },
+        {
+            "title": "GTA 6: Secret Weapons and Rare Cars Hidden in Vice City",
+            "urls": ["https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI", "https://en.wikipedia.org/wiki/Miami"],
+            "score": 97.0,
+            "reason": "Directly modeled on GTA6Hub's top view & sub hits (Secret Permanent Camera 1,373v, Scarface Weapon +2 subs).",
+        },
+        {
+            "title": "GTA 6: Secret Cutscenes and Prologue Details Nobody Found",
+            "urls": ["https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI", "https://en.wikipedia.org/wiki/Cutscene"],
+            "score": 96.0,
+            "reason": "Directly modeled on GTA6Hub's 115% AVP hit (7-Minute Secret Cutscene, 1,092v, +2 subs).",
+        },
     ],
 }
 
@@ -541,9 +597,16 @@ class TopicDiscovery:
 
             overlap = len(preferred.intersection(key.split()))
             practical = self.editorial.relevance_score(signal["title"])
-            freshness_points = signal["freshness"] * 27
-            repetition_points = min(18, signal["count"] * 6)
-            base_score = signal.get("curated_score", 45.0 + repetition_points + freshness_points + overlap * 4 + practical)
+            if "curated_score" not in signal and self.settings.channel_profile != "curioaxiom" and practical < 4:
+                # Prevent low-converting tangential RSS news from outscoring high-conversion curated topics.
+                continue
+            freshness_points = signal["freshness"] * 22
+            repetition_points = min(15, signal["count"] * 5)
+            conversion_bonus = min(16.0, overlap * 5.0)
+            if "curated_score" in signal:
+                base_score = float(signal["curated_score"]) + min(8.0, overlap * 2.5) + max(0.0, practical * 0.25)
+            else:
+                base_score = 42.0 + repetition_points + freshness_points + conversion_bonus + practical
             score = min(100.0, base_score)
             urls = [url for url in dict.fromkeys(signal["urls"]) if url]
 

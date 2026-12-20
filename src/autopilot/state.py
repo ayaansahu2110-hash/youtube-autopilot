@@ -172,22 +172,23 @@ class StateStore:
     def performance_terms(self, limit: int = 12) -> list[str]:
         counter: Counter[str] = Counter()
         for item in self.data["videos"]:
-            views = float(item.get("analytics", {}).get("views", 0) or 0)
+            metrics = item.get("analytics") or {}
+            views = float(metrics.get("views", 0) or 0)
             if views <= 0:
                 continue
+            subs = float(metrics.get("subscribersGained", 0) or 0)
+            likes = float(metrics.get("likes", 0) or 0)
+            retention = float(metrics.get("averageViewPercentage", 0) or 0)
+            # Heavily weight subscriber converters and high like/retention videos.
+            weight = views + (subs * 600.0) + (likes * 25.0) + (retention * 4.0)
             words = re.findall(r"[a-z0-9]+", str(item.get("title", "")).lower())
             for word in words:
                 if len(word) >= 3 and word not in STOPWORDS:
-                    counter[word] += max(1, int(views))
+                    counter[word] += max(1, int(weight))
         return [word for word, _ in counter.most_common(limit)]
 
     def top_performers(self, limit: int = 5) -> list[dict[str, Any]]:
-        """Return meaningful channel baselines, weighted for retention and engagement.
-
-        A few raw views alone are a weak signal, especially for a new channel. This
-        deliberately prefers videos that also keep viewers watching and earn real
-        engagement, so future plans learn patterns rather than chase clickbait.
-        """
+        """Return meaningful channel baselines, weighted for views, subscribers, likes, and retention."""
         scored: list[tuple[float, dict[str, Any]]] = []
         for video in self.data["videos"]:
             metrics = video.get("analytics") or {}
@@ -196,10 +197,17 @@ class StateStore:
             likes = float(metrics.get("likes", 0) or 0)
             comments = float(metrics.get("comments", 0) or 0)
             shares = float(metrics.get("shares", 0) or 0)
+            subs = float(metrics.get("subscribersGained", 0) or 0)
             if views <= 0:
                 continue
             engagement_per_100_views = 100 * (likes + comments + shares) / max(views, 1)
-            score = views * (1 + retention / 100) * (1 + engagement_per_100_views / 100)
+            sub_per_1k = 1000 * subs / max(views, 1)
+            score = (
+                views
+                * (1 + min(retention, 120.0) / 100.0)
+                * (1 + engagement_per_100_views / 50.0)
+                * (1 + min(sub_per_1k, 25.0) / 10.0)
+            )
             scored.append((score, video))
         scored.sort(key=lambda item: item[0], reverse=True)
         return [video for _, video in scored[:limit]]
