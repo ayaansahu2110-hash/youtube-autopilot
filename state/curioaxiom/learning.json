@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:26:10.276472+00:00",
+  "generated_at": "2026-12-20T14:42:53.156904+00:00",
   "competitors_refreshed_at": "2026-12-18T15:10:39.240856+00:00",
   "competitors": [
     {
@@ -185,18 +185,7 @@
       ]
     }
   ],
-  "own_comments": [
-    {
-      "video_id": "3wzqvCIJHSM",
-      "text": "❤️",
-      "likes": 0
-    },
-    {
-      "video_id": "3wzqvCIJHSM",
-      "text": "Bro videos voice is missing",
-      "likes": 0
-    }
-  ],
+  "own_comments": [],
   "own_analytics": [
     {
       "title": "Why Submarine Hulls Are Never Square",
@@ -300,7 +289,7 @@
       "title": "Why the Pyramids Were Originally Blinding White",
       "format": "short",
       "metrics": {
-        "views": 975.0,
+        "views": 977.0,
         "estimatedMinutesWatched": 259.0,
         "averageViewDuration": 28.0,
         "averageViewPercentage": 74.53,
@@ -328,7 +317,7 @@
       "title": "Why Sunflowers Use the Golden Ratio",
       "format": "short",
       "metrics": {
-        "views": 940.0,
+        "views": 942.0,
         "estimatedMinutesWatched": 68.0,
         "averageViewDuration": 8.0,
         "averageViewPercentage": 22.79,
@@ -373,7 +362,7 @@
         "views": 59.0,
         "estimatedMinutesWatched": 9.0,
         "averageViewDuration": 13.0,
-        "averageViewPercentage": 28.499999999999996,
+        "averageViewPercentage": 29.07,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -384,10 +373,10 @@
       "title": "Why The Mariana Trench Is So Deep",
       "format": "short",
       "metrics": {
-        "views": 657.0,
-        "estimatedMinutesWatched": 110.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 62.970000000000006,
+        "views": 664.0,
+        "estimatedMinutesWatched": 130.0,
+        "averageViewDuration": 23.0,
+        "averageViewPercentage": 75.44,
         "likes": 6.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -398,10 +387,10 @@
       "title": "Why the Sahara Was Once a Green Paradise",
       "format": "short",
       "metrics": {
-        "views": 180.0,
-        "estimatedMinutesWatched": 27.0,
+        "views": 181.0,
+        "estimatedMinutesWatched": 28.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 38.04,
+        "averageViewPercentage": 37.95,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -412,10 +401,10 @@
       "title": "Why Earth's Magnetic Poles Swap Places",
       "format": "short",
       "metrics": {
-        "views": 128.0,
+        "views": 141.0,
         "estimatedMinutesWatched": 11.0,
         "averageViewDuration": 14.0,
-        "averageViewPercentage": 46.58,
+        "averageViewPercentage": 48.1,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -426,10 +415,10 @@
       "title": "Why Antarctica is a Desert",
       "format": "short",
       "metrics": {
-        "views": 669.0,
-        "estimatedMinutesWatched": 88.0,
+        "views": 712.0,
+        "estimatedMinutesWatched": 94.0,
         "averageViewDuration": 13.0,
-        "averageViewPercentage": 47.49,
+        "averageViewPercentage": 47.34,
         "likes": 8.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -440,10 +429,10 @@
       "title": "Why the Amazon Has Zero Bridges",
       "format": "short",
       "metrics": {
-        "views": 536.0,
-        "estimatedMinutesWatched": 43.0,
+        "views": 797.0,
+        "estimatedMinutesWatched": 71.0,
         "averageViewDuration": 11.0,
-        "averageViewPercentage": 79.03,
+        "averageViewPercentage": 83.46,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -454,11 +443,11 @@
       "title": "How Superconductors Lock",
       "format": "short",
       "metrics": {
-        "views": 211.0,
-        "estimatedMinutesWatched": 14.0,
-        "averageViewDuration": 9.0,
-        "averageViewPercentage": 36.49,
-        "likes": 2.0,
+        "views": 333.0,
+        "estimatedMinutesWatched": 25.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 40.18,
+        "likes": 5.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -512,7 +501,7 @@
       "title": "Why the Pyramids Were Originally Blinding White",
       "format": "short",
       "metrics": {
-        "views": 975.0,
+        "views": 977.0,
         "estimatedMinutesWatched": 259.0,
         "averageViewDuration": 28.0,
         "averageViewPercentage": 74.53,
@@ -537,26 +526,26 @@
       }
     },
     {
-      "title": "Why Sunflowers Use the Golden Ratio",
+      "title": "Why the Amazon Has Zero Bridges",
       "format": "short",
       "metrics": {
-        "views": 940.0,
-        "estimatedMinutesWatched": 68.0,
-        "averageViewDuration": 8.0,
-        "averageViewPercentage": 22.79,
-        "likes": 6.0,
+        "views": 797.0,
+        "estimatedMinutesWatched": 71.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 83.46,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 1.0
+        "subscribersGained": 0.0
       }
     }
   ],
   "monetization": {
-    "subscribers": 23,
+    "subscribers": 24,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 12.02,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 18944.0,
+    "estimated_shorts_views_90d": 21607.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
