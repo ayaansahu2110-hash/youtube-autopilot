@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:38:31.398435+00:00",
+  "generated_at": "2026-12-20T14:49:28.687513+00:00",
   "competitors_refreshed_at": "2026-12-19T14:38:31.398435+00:00",
   "competitors": [
     {
@@ -94,48 +94,6 @@
     }
   ],
   "own_analytics": [
-    {
-      "title": "The Brutal Truth: Why James Starkey Was Actually Assassinated",
-      "format": "short",
-      "metrics": {
-        "views": 2.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Stone Age Temple Mystery: The 11,500-Year-Old Megaliths",
-      "format": "long",
-      "metrics": {
-        "views": 1.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 81.0,
-        "averageViewPercentage": 17.37,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The Hidden Physics That Saved the Great Pyramid",
-      "format": "short",
-      "metrics": {
-        "views": 1.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Egypt's Forgotten Temple Secrets Revealed",
       "format": "short",
@@ -350,10 +308,10 @@
       "title": "The Impossible Engine of Boreas Pass",
       "format": "short",
       "metrics": {
-        "views": 929.0,
-        "estimatedMinutesWatched": 226.0,
-        "averageViewDuration": 28.0,
-        "averageViewPercentage": 110.39000000000001,
+        "views": 1039.0,
+        "estimatedMinutesWatched": 244.0,
+        "averageViewDuration": 27.0,
+        "averageViewPercentage": 106.79,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -364,14 +322,56 @@
       "title": "Atlantis Found? Why Science Says Stop",
       "format": "short",
       "metrics": {
-        "views": 392.0,
-        "estimatedMinutesWatched": 62.0,
+        "views": 420.0,
+        "estimatedMinutesWatched": 66.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 82.4,
-        "likes": 4.0,
+        "averageViewPercentage": 81.7,
+        "likes": 6.0,
+        "comments": 1.0,
+        "shares": 1.0,
+        "subscribersGained": 2.0
+      }
+    },
+    {
+      "title": "The 2,000-Year-Old Computer That Shouldn't Exist",
+      "format": "short",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Giza’s Engineering Paradox #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 2.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 81.93,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Derinkuyu: The Impossible City Beneath Our Feet",
+      "format": "short",
+      "metrics": {
+        "views": 181.0,
+        "estimatedMinutesWatched": 29.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 85.83,
+        "likes": 2.0,
         "comments": 1.0,
         "shares": 0.0,
-        "subscribersGained": 2.0
+        "subscribersGained": 0.0
       }
     }
   ],
@@ -380,7 +380,7 @@
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
       "metrics": {
-        "views": 1261.0,
+        "views": 1262.0,
         "estimatedMinutesWatched": 345.0,
         "averageViewDuration": 30.0,
         "averageViewPercentage": 91.88,
@@ -402,6 +402,20 @@
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 2.0
+      }
+    },
+    {
+      "title": "The Impossible Engine of Boreas Pass",
+      "format": "short",
+      "metrics": {
+        "views": 1039.0,
+        "estimatedMinutesWatched": 244.0,
+        "averageViewDuration": 27.0,
+        "averageViewPercentage": 106.79,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     },
     {
@@ -431,20 +445,6 @@
         "shares": 0.0,
         "subscribersGained": 3.0
       }
-    },
-    {
-      "title": "The Impossible Engine of Boreas Pass",
-      "format": "short",
-      "metrics": {
-        "views": 929.0,
-        "estimatedMinutesWatched": 226.0,
-        "averageViewDuration": 28.0,
-        "averageViewPercentage": 110.39000000000001,
-        "likes": 3.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
     }
   ],
   "monetization": {
@@ -452,7 +452,7 @@
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.4,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 14500.0,
+    "estimated_shorts_views_90d": 14824.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
