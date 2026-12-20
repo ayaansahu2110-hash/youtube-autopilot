@@ -584,6 +584,8 @@ class TopicDiscovery:
             "gta", "zodiac", "sign", "signs", "stoic", "mantra", "kids", "story",
         }
         preferred = set(self.state.performance_terms())
+        streak = self.state.active_winner_streak()
+        streak_tokens = set(streak["tokens"]) if streak else set()
         candidates: list[TopicCandidate] = []
 
         for key, signal in signals.items():
@@ -596,6 +598,7 @@ class TopicDiscovery:
                 continue
 
             overlap = len(preferred.intersection(key.split()))
+            streak_hits = len(streak_tokens.intersection(key.split()))
             practical = self.editorial.relevance_score(signal["title"])
             if "curated_score" not in signal and self.settings.channel_profile != "curioaxiom" and practical < 4:
                 # Prevent low-converting tangential RSS news from outscoring high-conversion curated topics.
@@ -603,10 +606,11 @@ class TopicDiscovery:
             freshness_points = signal["freshness"] * 22
             repetition_points = min(15, signal["count"] * 5)
             conversion_bonus = min(16.0, overlap * 5.0)
+            streak_bonus = 14.0 if streak_hits >= 1 else 0.0
             if "curated_score" in signal:
-                base_score = float(signal["curated_score"]) + min(8.0, overlap * 2.5) + max(0.0, practical * 0.25)
+                base_score = float(signal["curated_score"]) + min(8.0, overlap * 2.5) + max(0.0, practical * 0.25) + streak_bonus
             else:
-                base_score = 42.0 + repetition_points + freshness_points + conversion_bonus + practical
+                base_score = 42.0 + repetition_points + freshness_points + conversion_bonus + practical + streak_bonus
             score = min(100.0, base_score)
             urls = [url for url in dict.fromkeys(signal["urls"]) if url]
 
@@ -618,6 +622,8 @@ class TopicDiscovery:
                     reason = f"Candidate signal for {self.settings.channel_display_name}; practical viewer relevance is moderate."
                 else:
                     reason = f"Candidate signal for {self.settings.channel_display_name}; repeated {signal['count']} time(s)."
+            if streak and streak_hits >= 1:
+                reason = f"WINNER STREAK match ({streak['title'][:42]}): {reason}"
 
             candidates.append(
                 TopicCandidate(

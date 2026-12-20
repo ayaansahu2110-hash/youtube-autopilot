@@ -3105,6 +3105,7 @@ VERIFIED RESEARCH
 RULES
 - Write {words} spoken words and {scenes} scenes in exact narration order.
 - Tell one micro-documentary: Zeigarnik open-loop question (0-2s, speak main topic keyword early) -> escalation -> mechanism/context -> reveal (held to the final 4-6s) -> why it matters + tight engagement loop.
+- TRIPLE HOOK & REACTION-FIRST (ESCAPE 1K-10K JAIL): Pick ONE viewer reaction FIRST (AWE, WOW, WTF, or OMG) and cut any sentence that does not build to it. Make scene 1 comprehensible with the sound OFF using a striking literal visual, urgent verbal hook, and punchy 2-4 word `on_screen_text`.
 - Every factual claim must be supported by the evidence. Never invent precision.
 - Qualify estimates, debated interpretations, simulations and theoretical scenarios.
 - Open with a specific contradiction or consequence; never start with 'Did you know?' or a list.

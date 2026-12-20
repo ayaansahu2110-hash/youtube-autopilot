@@ -111,3 +111,24 @@ def test_state_store_prioritizes_high_subscriber_and_like_converters(tmp_path: P
     assert top[0]["video_id"] == "v2"
     terms = store.performance_terms(limit=4)
     assert "deepseek" in terms or "coding" in terms or "agent" in terms
+
+
+def test_winner_streak_detection_and_title_hashtag_edge(tmp_path: Path) -> None:
+    from autopilot.youtube import YouTubeUploader
+
+    store = StateStore(tmp_path / "history.json")
+    store.data["videos"] = [
+        {"video_id": f"v{i}", "title": f"Regular topic {i}", "analytics": {"views": 100, "subscribersGained": 0}}
+        for i in range(6)
+    ] + [
+        {"video_id": "hit", "title": "GTA 6 Secret Cutscene Location", "analytics": {"views": 1200, "subscribersGained": 3}},
+    ]
+    streak = store.active_winner_streak()
+    assert streak is not None
+    assert streak["video_id"] == "hit"
+    assert "secret" in streak["tokens"]
+    assert "cutscene" in streak["tokens"]
+
+    assert YouTubeUploader._format_upload_title("Why Aerogel Defies Heat", "short") == "Why Aerogel Defies Heat #Shorts"
+    assert YouTubeUploader._format_upload_title("Why Aerogel Defies Heat #Science", "short") == "Why Aerogel Defies Heat #Science"
+    assert YouTubeUploader._format_upload_title("Deep Dive Documentary", "long") == "Deep Dive Documentary"

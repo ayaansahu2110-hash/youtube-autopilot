@@ -312,6 +312,24 @@ class ScriptPlanner:
         ("URGENT INSIDER REVEAL", "Open with a surprising verified number or consequence that directly affects the viewer right now."),
     )
 
+    _SIGNATURE_FORMATS: dict[str, str] = {
+        "curioaxiom": "1-Second Format: 'Why [Extreme Subject] Actually [Impossible Paradox]'. Target reaction: AWE/WOW.",
+        "gta6hub": "1-Second Format: 'GTA 6: Secret [Unlock/Location/Control] You Missed'. Target reaction: OMG/WTF.",
+        "chronosenigma": "1-Second Format: '[Ancient Site]: The Impossible [Physical Anomaly]'. Target reaction: AWE/WTF.",
+        "empirepulse": "1-Second Format: '[Nation/Billionaire]: The $[X] Power Move'. Target reaction: WOW/OMG.",
+        "apexstoic": "1-Second Format: '[Stoic Master Rule]: Stop [Exact Pain Point]'. Target reaction: RELATABLE/INTENSE.",
+        "bytevexa": "1-Second Format: '[AI Agent/Local Tool]: Fix or Replace [Real Task]'. Target reaction: WOW/RELATABLE.",
+        "astrapulse": "1-Second Format: '[Sign/Transit]: The Urgent Truth About [Love/Power/Timing]'. Target reaction: OMG/RELATABLE.",
+        "mokshavani": "1-Second Format: '[Sacred Mantra]: Exact Meaning & Spiritual Power'. Target reaction: AWE/PEACE.",
+        "wondertales": "1-Second Format: Bouncy musical kids rhyme with adorable animal hero. Target reaction: JOY.",
+    }
+
+    def _signature_format_note(self) -> str:
+        return self._SIGNATURE_FORMATS.get(
+            self.settings.channel_profile,
+            "1-Second Format: One instantly clear curiosity premise in frame 1. Target reaction: WOW/AWE.",
+        )
+
     def _short_archetype(self, topic: str) -> tuple[str, str]:
         idx = sum(ord(ch) for ch in (topic or "")) % len(self._SHORT_HOOK_ARCHETYPES)
         return self._SHORT_HOOK_ARCHETYPES[idx]
@@ -399,7 +417,10 @@ Approved public source pages:
 {source_catalog}
 {learned_block}
 CONTENT STANDARD
-- Script target: {target} (keep Shorts in the 30-42 second sweet spot so viewers get enough watch-time seconds, payoff, and reason to like & subscribe!).
+- Script target: {target} (keep Shorts in the 30-42 second sweet spot — cut ANY sentence that does not build to the payoff reaction!).
+- SIGNATURE SERIES FORMAT (77% OF VIEW VARIANCE): {self._signature_format_note()}
+- REACTION-FIRST ENGINE (ESCAPE 1K-10K REACTION JAIL): Viewers share REACTIONS (WOW, WTF, OMG, AWE, LOL, RELATABLE), not dry info. Commit to ONE target emotion before sentence 1; delete any line that doesn't escalate toward that reaction.
+- TRIPLE HOOK (SOUND-OFF FRAME-1 TEST): Design scene 1 so someone scrolling with the sound OFF immediately understands what's strange/exciting within 1 second via (1) striking visual subject, (2) urgent verbal hook, and (3) punchy 2-4 word `on_screen_text` that amplifies (NOT repeats!) the narration.
 - COHESION & SIGNATURE SERIES VOICE: Keep the exact same consistent perspective, energy, and detective/authority tone across Shorts and Long-form so viewers recognize {brand} instantly.
 - VARIED HOOK ARCHETYPE FOR THIS VIDEO ({hook_name}): {hook_rule} Never reuse the exact same opening template across uploads.
 - Cover ONE clear idea. Do not cram unrelated concepts together.

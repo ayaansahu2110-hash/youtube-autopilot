@@ -481,6 +481,19 @@ def learning_context(settings: Settings, max_chars: int = 9000) -> str:
                     "and introduce a fresh proof, example, comparison, limitation or decision every 30-45 seconds."
                 )
 
+    try:
+        from autopilot.state import StateStore
+
+        streak = StateStore(settings.state_file).active_winner_streak()
+        if streak:
+            lines.append(
+                f"ACTIVE WINNER STREAK (next 5 Shorts 2x more likely to hit): "
+                f"Recent breakout '{streak['title']}' (median={streak['median_views']}). "
+                f"Keep the SAME 1-second format and hook energy with a fresh twist on keywords: {', '.join(streak['tokens'][:5])}."
+            )
+    except Exception:
+        pass
+
     winners = data.get("own_winners", [])[:5]
     if winners:
         lines.append(

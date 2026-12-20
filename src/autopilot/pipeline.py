@@ -277,6 +277,14 @@ class AutopilotPipeline:
                 else None
             )
             file_slug = self._slugify_filename(plan.title, fallback="video")
+            scene_labels = [scene.on_screen_text for scene in plan.scenes] if plan.scenes else None
+            if plan.format == "short" and scene_labels:
+                # Sound-off frame-1 text hook: never show a blank or generic label in the first 3s.
+                first_lbl = (scene_labels[0] or "").strip()
+                if not first_lbl or first_lbl.upper() in {"VERIFIED FACT", "INTRO", "HOOK", "FACT"}:
+                    fallback_hook = (plan.thumbnail_text or "").strip()
+                    if fallback_hook:
+                        scene_labels[0] = fallback_hook
             video_path = self.renderer.render(
                 audio_path,
                 run_dir / f"{file_slug}.mp4",
@@ -285,7 +293,7 @@ class AutopilotPipeline:
                 visual_assets=assets,
                 clip_seconds=self.settings.visual_clip_seconds,
                 scene_word_counts=scene_word_counts,
-                scene_labels=[scene.on_screen_text for scene in plan.scenes] if plan.scenes else None,
+                scene_labels=scene_labels,
                 facts_style=self.settings.channel_profile == "curioaxiom",
                 channel_profile=self.settings.channel_profile,
             )
@@ -761,7 +769,12 @@ class AutopilotPipeline:
             return ""
         hook_q = f"What surprised you most about {plan.title}? Drop your take below!"
         if watch_next:
-            return f"{hook_q}\n\n{watch_next}"
+            # 70%+ of viewers watch 3-4 videos before subscribing; give a concrete curiosity reason to click next.
+            bridge = (
+                "If this blew your mind, watch the #1 video below next — "
+                "most viewers miss the biggest twist there too:"
+            )
+            return f"{hook_q}\n\n{bridge}\n{watch_next}"
         return hook_q
 
     @staticmethod

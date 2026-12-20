@@ -197,6 +197,14 @@ class YouTubeUploader:
         return output
 
     @staticmethod
+    def _format_upload_title(title: str, video_format: str) -> str:
+        """Append one clean #Shorts tag on Shorts lacking hashtags (+5% empirical edge, no spam)."""
+        clean = " ".join((title or "").split())
+        if video_format == "short" and "#" not in clean and len(clean) <= 91:
+            return f"{clean} #Shorts"
+        return clean[:100]
+
+    @staticmethod
     def _duration_seconds(iso_duration: str) -> int:
         match = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso_duration)
         if not match:
@@ -241,12 +249,13 @@ class YouTubeUploader:
         audio_lang = getattr(self.settings, "default_audio_language", None) or (
             "hi" if self.settings.channel_profile in {"mokshavani", "nexttoppers"} else "en"
         )
+        final_title = self._format_upload_title(plan.title, plan.format)
         youtube = self._service()
         request = youtube.videos().insert(
             part="snippet,status",
             body={
                 "snippet": {
-                    "title": plan.title[:100],
+                    "title": final_title,
                     "description": plan.description[:5000],
                     "tags": plan.tags[:30],
                     "categoryId": self.settings.youtube_category_id,
