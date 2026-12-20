@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:01:59.933521+00:00",
+  "generated_at": "2026-12-20T15:18:16.134428+00:00",
   "competitors_refreshed_at": "2026-12-19T15:01:59.933521+00:00",
   "competitors": [
     {
@@ -409,8 +409,8 @@
       "title": "Mahamrityunjaya Mantra Meaning | महामृत्युंजय मंत्र का रहस्य",
       "format": "short",
       "metrics": {
-        "views": 62.0,
-        "estimatedMinutesWatched": 7.0,
+        "views": 64.0,
+        "estimatedMinutesWatched": 8.0,
         "averageViewDuration": 15.0,
         "averageViewPercentage": 41.98,
         "likes": 1.0,
@@ -551,9 +551,9 @@
   "monetization": {
     "subscribers": 3,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 1.17,
+    "estimated_long_watch_hours_365d": 1.18,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 3028.0,
+    "estimated_shorts_views_90d": 3031.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
