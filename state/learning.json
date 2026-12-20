@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:23:04.329805+00:00",
+  "generated_at": "2026-12-20T14:53:34.098581+00:00",
   "competitors_refreshed_at": "2026-12-18T15:23:04.329805+00:00",
   "competitors": [
     {
@@ -226,24 +226,10 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "FBI vs AI: The War for Critical Infrastructure",
-      "format": "short",
-      "metrics": {
-        "views": 178.0,
-        "estimatedMinutesWatched": 43.0,
-        "averageViewDuration": 25.0,
-        "averageViewPercentage": 51.68000000000001,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "PTC Just Put AI Inside Your CAD",
       "format": "short",
       "metrics": {
-        "views": 179.0,
+        "views": 180.0,
         "estimatedMinutesWatched": 18.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 34.01,
@@ -397,10 +383,10 @@
       "title": "AI Housefishing: 29% of Apartment Listings Are Fake",
       "format": "long",
       "metrics": {
-        "views": 1.0,
+        "views": 2.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 10.0,
-        "averageViewPercentage": 1.68,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 1.77,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -467,10 +453,10 @@
       "title": "Google AI Ultra: Use Gemini 4 in 7 Coding Agents (No Extra API Fees)",
       "format": "short",
       "metrics": {
-        "views": 40.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 30.0,
-        "averageViewPercentage": 91.41,
+        "views": 48.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 23.0,
+        "averageViewPercentage": 71.87,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -481,7 +467,7 @@
       "title": "How AI Is Cracking Unsolved Math Problems",
       "format": "short",
       "metrics": {
-        "views": 107.0,
+        "views": 109.0,
         "estimatedMinutesWatched": 9.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 40.3,
@@ -495,11 +481,25 @@
       "title": "xQc's AI Swarm: Building Games with 128 Agents",
       "format": "short",
       "metrics": {
-        "views": 351.0,
-        "estimatedMinutesWatched": 53.0,
+        "views": 535.0,
+        "estimatedMinutesWatched": 82.0,
         "averageViewDuration": 16.0,
-        "averageViewPercentage": 39.44,
+        "averageViewPercentage": 39.99,
         "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Gemini Notebook: Build Websites from Research",
+      "format": "short",
+      "metrics": {
+        "views": 5.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 54.25,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -507,6 +507,20 @@
     }
   ],
   "own_winners": [
+    {
+      "title": "xQc's AI Swarm: Building Games with 128 Agents",
+      "format": "short",
+      "metrics": {
+        "views": 535.0,
+        "estimatedMinutesWatched": 82.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 39.99,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
     {
       "title": "Why AI Just Killed The Atari Homebrew Awards",
       "format": "short",
@@ -522,14 +536,14 @@
       }
     },
     {
-      "title": "xQc's AI Swarm: Building Games with 128 Agents",
+      "title": "NVIDIA Kimodo AI vs. Manual Animation: What Changed?",
       "format": "short",
       "metrics": {
-        "views": 351.0,
-        "estimatedMinutesWatched": 53.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 39.44,
-        "likes": 2.0,
+        "views": 187.0,
+        "estimatedMinutesWatched": 26.0,
+        "averageViewDuration": 24.0,
+        "averageViewPercentage": 53.72,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -543,20 +557,6 @@
         "estimatedMinutesWatched": 19.0,
         "averageViewDuration": 18.0,
         "averageViewPercentage": 40.67,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "NVIDIA Kimodo AI vs. Manual Animation: What Changed?",
-      "format": "short",
-      "metrics": {
-        "views": 181.0,
-        "estimatedMinutesWatched": 25.0,
-        "averageViewDuration": 25.0,
-        "averageViewPercentage": 55.49000000000001,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -579,11 +579,11 @@
     }
   ],
   "monetization": {
-    "subscribers": 28,
+    "subscribers": 29,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 30.82,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8436.0,
+    "estimated_shorts_views_90d": 8453.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
