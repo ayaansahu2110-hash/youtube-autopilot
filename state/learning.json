@@ -1,78 +1,38 @@
 {
-  "generated_at": "2026-12-20T14:53:34.098581+00:00",
-  "competitors_refreshed_at": "2026-12-18T15:23:04.329805+00:00",
+  "generated_at": "2026-12-21T18:15:35.235230+00:00",
+  "competitors_refreshed_at": "2026-12-21T18:15:35.235230+00:00",
   "competitors": [
     {
       "channel_id": "UC8qxhdxV0U2NQ9vinFffDJQ",
       "channel": "ICOR with Tom | AI Productivity",
       "subscribers": 114000,
-      "channel_views": 14653965,
-      "video_count": 638,
+      "channel_views": 14671038,
+      "video_count": 644,
       "high_performing_recent_videos": [
         {
-          "title": "Claude Chat and Claude Code are becoming one app",
-          "views": 13528,
-          "likes": 113,
-          "comments": 26,
-          "published_at": "2026-11-26T16:31:17Z",
+          "title": "I Built My Own Productivity App. Why Did I Go Back to Obsidian?",
+          "views": 10825,
+          "likes": 85,
+          "comments": 16,
+          "published_at": "2026-12-18T20:52:59Z",
           "tags": [
-            "ai productivity tools",
-            "claude chat and claude code",
-            "claude code projects",
-            "claude code sessions",
-            "claude cowork",
-            "claude desktop",
-            "claude for work",
-            "claude nested sessions",
-            "claude pinned projects",
-            "claude projects"
-          ],
-          "description_excerpt": "Claude Chat and Claude Code are merging, and projects are the newest piece. Here is how they work now.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=0g7_e0-jCLU&utm_content=description\n\nWATCH THIS NEXT\n• Claude Teams replaced our team's AI setup. What it really costs.: https://www.youtube"
-        },
-        {
-          "title": "Claude Teams replaced our team's AI setup. What it really costs.",
-          "views": 11962,
-          "likes": 79,
-          "comments": 14,
-          "published_at": "2026-11-25T19:57:14Z",
-          "tags": [
-            "ai for teams",
-            "claude api token cost",
-            "claude connectors",
-            "claude design system",
-            "claude for business",
-            "claude for small business",
-            "claude projects for teams",
-            "claude slack integration",
-            "claude tag slack",
-            "claude team plan"
-          ],
-          "description_excerpt": "We moved our company onto Claude Teams. Here is how it works and what Claude Tag in Slack costs.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=rCh0wO-838k&utm_content=description\n\nWATCH THIS NEXT\n• You are using the wrong Claude for work! (Here is proof): https://www.youtube.com/watch?v=P"
-        },
-        {
-          "title": "How I set up Claude Projects so they do the work",
-          "views": 10183,
-          "likes": 106,
-          "comments": 22,
-          "published_at": "2026-11-26T16:31:38Z",
-          "tags": [
+            "2026 recap",
+            "ai agents",
             "ai productivity",
-            "build app with claude",
-            "claude artifacts",
-            "claude desktop",
-            "claude personal plan",
-            "claude project context",
-            "claude project memory",
-            "claude projects",
-            "claude projects explained",
-            "claude scheduled tasks"
+            "chatgpt notes",
+            "claude cowork",
+            "icor for life",
+            "local first notes",
+            "note taking with ai",
+            "obsidian",
+            "obsidian for beginners"
           ],
-          "description_excerpt": "Learn how Claude Projects work and how to build one from scratch, step by step.\n🚀 Start your ICOR® Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=J8l8PhYYzjI&utm_content=description\n\nWATCH THIS NEXT\n• Claude just replaced every productivity app I use.: https://www.youtube.com/watch?v=Wzv_cSUvxgA\n\nABOUT THIS "
+          "description_excerpt": "I built my own productivity app in 2026. So why am I using Obsidian again?\nGet the ICOR for Life vault for free 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=GDShni4l7B4&utm_content=description\n\nWATCH THIS NEXT\n• Obsidian now replaces my planner, CRM and GoodNotes\nhttps://www.youtube.com/watch?v=3vH1WeVAY0E\n\nABOUT THIS "
         },
         {
           "title": "Obsidian now replaces my planner, CRM and GoodNotes",
-          "views": 8463,
-          "likes": 85,
+          "views": 9080,
+          "likes": 99,
           "comments": 23,
           "published_at": "2026-12-10T21:36:00Z",
           "tags": [
@@ -90,39 +50,74 @@
           "description_excerpt": "Is my Obsidian setup real or just LARP? See what is under the hood.\n🚀 Start your ICOR Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=3vH1WeVAY0E&utm_content=description\n\nWATCH THIS NEXT\n• Obsidian is the tool I teach in. Keep the one you have.: https://www.youtube.com/watch?v=UMItyF00isg\n\nABOUT THIS VIDEO\nSo"
         },
         {
-          "title": "Connect ALL Your Email Accounts to Claude (Gmail + Outlook)",
-          "views": 7274,
-          "likes": 42,
-          "comments": 13,
-          "published_at": "2026-11-28T19:45:15Z",
+          "title": "Our Complete Obsidian Productivity System for Professionals - ICOR for Life v3.0",
+          "views": 7337,
+          "likes": 59,
+          "comments": 21,
+          "published_at": "2026-12-09T04:42:23Z",
           "tags": [
-            "add more accounts superhuman claude",
-            "automate invoice collection with ai",
-            "claude desktop email integration",
-            "claude email automation",
-            "claude for business",
-            "claude outlook and gmail",
-            "claude teams email",
-            "connect multiple gmail accounts to claude",
-            "download invoices from email with ai",
-            "superhuman claude connector"
+            "AI agents",
+            "AI for business",
+            "AI productivity",
+            "Claude AI",
+            "Claude Code",
+            "Claude cowork",
+            "Heptabase alternative",
+            "How We Do AI",
+            "ICOR methodology",
+            "Miro MCP"
           ],
-          "description_excerpt": "Connect several Gmail and Outlook accounts to Claude with Superhuman.\n🚀 Start your ICOR Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=zZeoi2b-1C4&utm_content=description\n\nWATCH THIS NEXT\n• Claude Teams replaced our team's AI setup. What it really costs.: https://www.youtube.com/watch?v=rCh0wO-838k\n\nABOUT TH"
+          "description_excerpt": "ICOR for Life 3.0 is out. Today we show it live: the complete ICOR productivity system in Obsidian, in one free download.\n👉 Get ICOR for Life 3.0 for free: https://www.myicor.com/obsidian?utm_source=youtube&utm_medium=live&utm_campaign=icor-for-life-3-launch&utm_content=description\n\nABOUT THIS LIVESTREAM\nICOR for Life 3.0 is the ICOR methodology bu"
+        },
+        {
+          "title": "I Had 300 GB of Files. Why Did I Still Need Obsidian?",
+          "views": 649,
+          "likes": 5,
+          "comments": 1,
+          "published_at": "2026-12-19T11:00:30Z",
+          "tags": [
+            "ai productivity",
+            "file ownership",
+            "local notes",
+            "obsidian",
+            "personal knowledge management"
+          ],
+          "description_excerpt": "I wanted to ask AI for anything in a 300 GB folder. Then I realized I still wanted to see what was in there. That’s where Obsidian came back in.\nICOR for Life 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=ua3kWhRNkAM&utm_content=description\n\nTap the related video under my name for the full story.\n\n#Shorts #Obsidian #Not"
+        },
+        {
+          "title": "Why I Changed My Mind About Obsidian",
+          "views": 304,
+          "likes": 14,
+          "comments": 1,
+          "published_at": "2026-12-21T14:08:41Z",
+          "tags": [
+            "2026 year in review",
+            "ai productivity",
+            "claude and obsidian",
+            "icor for life",
+            "meeting notes",
+            "obsidian",
+            "obsidian plugins",
+            "paco cantero",
+            "personal knowledge management",
+            "productivity system"
+          ],
+          "description_excerpt": "In April I said I didn’t need Obsidian. Five months later I was using it every day. One of you asked if that meant you had to start over, too.\nGet the ICOR for Life vault for free 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=qu5awRMPzt0&utm_content=description\n\nWATCH THIS NEXT\n• Our Complete Obsidian Productivity Syste"
         }
       ]
     },
     {
       "channel_id": "UCcIeotMTE0gZtgcNUnhl2Kw",
       "channel": "The AI Productivity Coach",
-      "subscribers": 45100,
-      "channel_views": 4233798,
-      "video_count": 267,
+      "subscribers": 45300,
+      "channel_views": 4275356,
+      "video_count": 268,
       "high_performing_recent_videos": [
         {
           "title": "Give Me 17 Minutes and I'll Make You Ridiculously Good With Claude (2027)",
-          "views": 2912,
-          "likes": 46,
-          "comments": 5,
+          "views": 2988,
+          "likes": 48,
+          "comments": 6,
           "published_at": "2026-12-06T14:45:33Z",
           "tags": [
             "how to use claude",
@@ -140,8 +135,8 @@
         },
         {
           "title": "I Built a Notion Second Brain for ChatGPT & Claude",
-          "views": 1834,
-          "likes": 27,
+          "views": 2062,
+          "likes": 28,
           "comments": 7,
           "published_at": "2026-12-13T14:45:02Z",
           "tags": [
@@ -160,7 +155,7 @@
         },
         {
           "title": "Me on Claude AI at 2am",
-          "views": 1121,
+          "views": 1139,
           "likes": 12,
           "comments": 3,
           "published_at": "2026-12-12T17:30:07Z",
@@ -173,8 +168,28 @@
           "description_excerpt": "I went to bed early.\n\nDifferent day, admittedly.\n\n#ClaudeAI #AIHumour"
         },
         {
+          "title": "Notion Tutorial: Let AI Build Your Workspace",
+          "views": 1006,
+          "likes": 13,
+          "comments": 1,
+          "published_at": "2026-12-17T14:45:10Z",
+          "tags": [
+            "notion tutorial",
+            "notion tutorial for beginners",
+            "notion setup",
+            "notion workspace",
+            "notion second brain",
+            "notion app tutorial",
+            "how to use notion",
+            "notion for beginners",
+            "chatgpt notion",
+            "claude notion"
+          ],
+          "description_excerpt": "Setting up Notion for the first time? Use Claude or ChatGPT to help you build a personalised Notion workspace for your projects, tasks and ideas.\n\n🧠 Copy the free Notion setup prompt here:\nhttps://aiproductivitycoach.com/notion-second-brain/\n\n🚀 Want to build your own AI agents and systems for work? Join my January 2027 interest list with no commitm"
+        },
+        {
           "title": "Claude AI Tutorial in 60 Seconds",
-          "views": 912,
+          "views": 915,
           "likes": 18,
           "comments": 3,
           "published_at": "2026-12-06T17:30:31Z",
@@ -191,26 +206,6 @@
             "anthropic claude"
           ],
           "description_excerpt": "Claude AI tutorial in 60 seconds. Learn how to get better answers, save time on repeat work and hand over a task you can check.\n\n1. Give Claude your files and tell it what a good answer looks like.\n2. Keep the background in a Claude Project and save the steps you repeat as a Skill.\n3. Give Claude Cowork a task, like drafting a launch brief and budg"
-        },
-        {
-          "title": "Notion Tutorial: Let AI Build Your Workspace",
-          "views": 627,
-          "likes": 10,
-          "comments": 1,
-          "published_at": "2026-12-17T14:45:10Z",
-          "tags": [
-            "notion tutorial",
-            "notion tutorial for beginners",
-            "notion setup",
-            "notion workspace",
-            "notion second brain",
-            "notion app tutorial",
-            "how to use notion",
-            "notion for beginners",
-            "chatgpt notion",
-            "claude notion"
-          ],
-          "description_excerpt": "Setting up Notion for the first time? Use Claude or ChatGPT to help you build a personalised Notion workspace for your projects, tasks and ideas.\n\n🧠 Copy the free Notion setup prompt here:\nhttps://aiproductivitycoach.com/notion-second-brain/\n\n🚀 Want to build your own AI agents and systems for work? Join my January 2027 interest list with no commitm"
         }
       ]
     },
@@ -225,34 +220,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "PTC Just Put AI Inside Your CAD",
-      "format": "short",
-      "metrics": {
-        "views": 180.0,
-        "estimatedMinutesWatched": 18.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 34.01,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "OpenAI Frontier Model Cracks Top UK Cyber Test in 5 Hours",
-      "format": "short",
-      "metrics": {
-        "views": 64.0,
-        "estimatedMinutesWatched": 11.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 37.66,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Vibe Coding: Ship Apps Faster (But Do This First)",
       "format": "short",
@@ -453,10 +420,10 @@
       "title": "Google AI Ultra: Use Gemini 4 in 7 Coding Agents (No Extra API Fees)",
       "format": "short",
       "metrics": {
-        "views": 48.0,
-        "estimatedMinutesWatched": 3.0,
+        "views": 55.0,
+        "estimatedMinutesWatched": 4.0,
         "averageViewDuration": 23.0,
-        "averageViewPercentage": 71.87,
+        "averageViewPercentage": 71.94,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -481,10 +448,10 @@
       "title": "xQc's AI Swarm: Building Games with 128 Agents",
       "format": "short",
       "metrics": {
-        "views": 535.0,
-        "estimatedMinutesWatched": 82.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 39.99,
+        "views": 539.0,
+        "estimatedMinutesWatched": 85.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 41.04,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -495,7 +462,7 @@
       "title": "Gemini Notebook: Build Websites from Research",
       "format": "short",
       "metrics": {
-        "views": 5.0,
+        "views": 9.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 21.0,
         "averageViewPercentage": 54.25,
@@ -504,6 +471,34 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Airlines Are Using AI To Hike Your Fares",
+      "format": "short",
+      "metrics": {
+        "views": 16.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 41.0,
+        "averageViewPercentage": 122.94,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The AI Agent That Passed College: How It Works & Why It Matters",
+      "format": "long",
+      "metrics": {
+        "views": 2.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 3.26,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
     }
   ],
   "own_winners": [
@@ -511,10 +506,10 @@
       "title": "xQc's AI Swarm: Building Games with 128 Agents",
       "format": "short",
       "metrics": {
-        "views": 535.0,
-        "estimatedMinutesWatched": 82.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 39.99,
+        "views": 539.0,
+        "estimatedMinutesWatched": 85.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 41.04,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -536,27 +531,27 @@
       }
     },
     {
-      "title": "NVIDIA Kimodo AI vs. Manual Animation: What Changed?",
+      "title": "PTC Just Put AI Inside Your CAD",
       "format": "short",
       "metrics": {
-        "views": 187.0,
-        "estimatedMinutesWatched": 26.0,
-        "averageViewDuration": 24.0,
-        "averageViewPercentage": 53.72,
+        "views": 180.0,
+        "estimatedMinutesWatched": 18.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 34.01,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 0.0
+        "subscribersGained": 1.0
       }
     },
     {
-      "title": "Roblox AI: Build Games With Text",
+      "title": "NVIDIA Kimodo AI vs. Manual Animation: What Changed?",
       "format": "short",
       "metrics": {
-        "views": 201.0,
-        "estimatedMinutesWatched": 19.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 40.67,
+        "views": 191.0,
+        "estimatedMinutesWatched": 26.0,
+        "averageViewDuration": 24.0,
+        "averageViewPercentage": 53.72,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -581,9 +576,9 @@
   "monetization": {
     "subscribers": 29,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 30.82,
+    "estimated_long_watch_hours_365d": 30.95,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8453.0,
+    "estimated_shorts_views_90d": 8437.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
