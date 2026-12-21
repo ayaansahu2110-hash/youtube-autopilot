@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T15:40:16.143373+00:00",
-  "competitors_refreshed_at": "2026-12-18T15:40:16.143373+00:00",
+  "generated_at": "2026-12-21T18:44:09.884819+00:00",
+  "competitors_refreshed_at": "2026-12-21T18:44:09.884819+00:00",
   "competitors": [
     {
       "channel_id": "UCyXreHxcuAfC80oDlPFyfJQ",
       "channel": "zodiac signs ",
       "subscribers": 28200,
-      "channel_views": 7333159,
+      "channel_views": 7333939,
       "video_count": 649,
       "high_performing_recent_videos": [
         {
@@ -29,7 +29,7 @@
         },
         {
           "title": "The Unmatched Allure of Gemini: The Prettiest Sign in the Zodiac",
-          "views": 157,
+          "views": 158,
           "likes": 2,
           "comments": 0,
           "published_at": "2026-07-07T22:35:04Z",
@@ -59,7 +59,7 @@
     {
       "channel_id": "UCbEOk_5oYJ4x8YygzetSgkQ",
       "channel": "Zodiacs Sign shorts",
-      "subscribers": 39,
+      "subscribers": 38,
       "channel_views": 7933,
       "video_count": 45,
       "high_performing_recent_videos": [
@@ -196,80 +196,10 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "The 13th Zodiac Sign: Is Ophiuchus Your Real Sign?",
-      "format": "short",
-      "metrics": {
-        "views": 163.0,
-        "estimatedMinutesWatched": 28.0,
-        "averageViewDuration": 30.0,
-        "averageViewPercentage": 76.72,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 1.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Why Zodiac Opposites Attract and Destroy Each Other",
-      "format": "long",
-      "metrics": {
-        "views": 3.0,
-        "estimatedMinutesWatched": 8.0,
-        "averageViewDuration": 173.0,
-        "averageViewPercentage": 37.98,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Aries Daily Forecast: Cosmic Alignment & Hidden Power ♈✨",
-      "format": "short",
-      "metrics": {
-        "views": 83.0,
-        "estimatedMinutesWatched": 46.0,
-        "averageViewDuration": 149.0,
-        "averageViewPercentage": 318.01,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Aries: Stop Rushing Your Power",
-      "format": "short",
-      "metrics": {
-        "views": 89.0,
-        "estimatedMinutesWatched": 10.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 39.98,
-        "likes": 3.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "6 Signs Hit Hardest by Retrograde Season",
-      "format": "short",
-      "metrics": {
-        "views": 216.0,
-        "estimatedMinutesWatched": 37.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 57.99999999999999,
-        "likes": 3.0,
-        "comments": 0.0,
-        "shares": 1.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "The Pisces Lunar Eclipse: Why Your Reality Is Suddenly Ending",
       "format": "long",
       "metrics": {
-        "views": 4.0,
+        "views": 5.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 23.0,
         "averageViewPercentage": 4.27,
@@ -381,10 +311,10 @@
       "title": "2026 Solar Eclipse in Leo: Your Fate Changes Now",
       "format": "short",
       "metrics": {
-        "views": 73.0,
+        "views": 76.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 12.0,
-        "averageViewPercentage": 49.87,
+        "averageViewPercentage": 48.9,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -423,7 +353,7 @@
       "title": "Scorpio Forecast: Stop Performing, Start Winning",
       "format": "short",
       "metrics": {
-        "views": 77.0,
+        "views": 79.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 44.95,
@@ -437,10 +367,10 @@
       "title": "The Ann Patchett Novel You Should Read Next, Based on Your Zodiac Sign",
       "format": "long",
       "metrics": {
-        "views": 1.0,
+        "views": 2.0,
         "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 60.0,
-        "averageViewPercentage": 11.25,
+        "averageViewDuration": 44.0,
+        "averageViewPercentage": 8.26,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -451,10 +381,10 @@
       "title": "Jupiter Retrograde: Your Strategic 6-Sign Do-Over",
       "format": "short",
       "metrics": {
-        "views": 13.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 9.0,
-        "averageViewPercentage": 32.99,
+        "views": 21.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 44.69,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -465,11 +395,81 @@
       "title": "Scorpio: Turn Your Workplace Chaos Into Control",
       "format": "short",
       "metrics": {
-        "views": 18.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 63.24999999999999,
+        "views": 23.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 77.42,
         "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Piaget Fire Goat: The 38-Piece Rarity",
+      "format": "short",
+      "metrics": {
+        "views": 7.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 22.63,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Saturn & Neptune Direct: Your Manifestation Window",
+      "format": "short",
+      "metrics": {
+        "views": 8.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 42.07,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Perfect '90s Album for Your Zodiac Sign: A Cosmic Alignment",
+      "format": "long",
+      "metrics": {
+        "views": 24.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 34.0,
+        "averageViewPercentage": 8.25,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Zodiac Gardening: Planting by Birth Chart",
+      "format": "short",
+      "metrics": {
+        "views": 94.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 8.0,
+        "averageViewPercentage": 54.66,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "December 2026 Cold Moon: The Ultimate Zodiac Purge",
+      "format": "short",
+      "metrics": {
+        "views": 250.0,
+        "estimatedMinutesWatched": 123.0,
+        "averageViewDuration": 67.0,
+        "averageViewPercentage": 269.66,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -481,7 +481,7 @@
       "title": "Why Scorpio Intuition Never Misses",
       "format": "short",
       "metrics": {
-        "views": 432.0,
+        "views": 434.0,
         "estimatedMinutesWatched": 51.0,
         "averageViewDuration": 19.0,
         "averageViewPercentage": 55.42,
@@ -492,13 +492,13 @@
       }
     },
     {
-      "title": "Moon Sign: The Subconscious Engine",
+      "title": "December 2026 Cold Moon: The Ultimate Zodiac Purge",
       "format": "short",
       "metrics": {
-        "views": 143.0,
-        "estimatedMinutesWatched": 62.0,
-        "averageViewDuration": 68.0,
-        "averageViewPercentage": 221.8,
+        "views": 250.0,
+        "estimatedMinutesWatched": 123.0,
+        "averageViewDuration": 67.0,
+        "averageViewPercentage": 269.66,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -506,31 +506,17 @@
       }
     },
     {
-      "title": "Aries Daily Forecast: Cosmic Alignment & Hidden Power ♈✨",
+      "title": "The 13th Zodiac Sign: Is Ophiuchus Your Real Sign?",
       "format": "short",
       "metrics": {
-        "views": 83.0,
-        "estimatedMinutesWatched": 46.0,
-        "averageViewDuration": 149.0,
-        "averageViewPercentage": 318.01,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "6 Signs Hit Hardest by Retrograde Season",
-      "format": "short",
-      "metrics": {
-        "views": 216.0,
-        "estimatedMinutesWatched": 37.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 57.99999999999999,
-        "likes": 3.0,
+        "views": 165.0,
+        "estimatedMinutesWatched": 29.0,
+        "averageViewDuration": 31.0,
+        "averageViewPercentage": 77.68,
+        "likes": 2.0,
         "comments": 0.0,
         "shares": 1.0,
-        "subscribersGained": 0.0
+        "subscribersGained": 1.0
       }
     },
     {
@@ -546,14 +532,28 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       }
+    },
+    {
+      "title": "6 Signs Hit Hardest by Retrograde Season",
+      "format": "short",
+      "metrics": {
+        "views": 216.0,
+        "estimatedMinutesWatched": 37.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 57.99999999999999,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 1.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "monetization": {
     "subscribers": 15,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 2.53,
+    "estimated_long_watch_hours_365d": 2.62,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 6057.0,
+    "estimated_shorts_views_90d": 6442.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
