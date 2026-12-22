@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T14:51:29.168158+00:00",
-  "competitors_refreshed_at": "2026-12-19T14:51:29.168158+00:00",
+  "generated_at": "2026-12-22T16:27:11.729764+00:00",
+  "competitors_refreshed_at": "2026-12-22T16:27:11.729764+00:00",
   "competitors": [
     {
       "channel_id": "UCuzbLj073kgs--hXQKPB7Eg",
       "channel": "Essential Stoicism",
       "subscribers": 1560,
-      "channel_views": 256252,
+      "channel_views": 256256,
       "video_count": 345,
       "high_performing_recent_videos": [
         {
@@ -115,7 +115,7 @@
       "channel_id": "UC9rm7-vnA3KaCqrqHvmmU8A",
       "channel": "Stoic Treasury",
       "subscribers": 1190,
-      "channel_views": 23696,
+      "channel_views": 23704,
       "video_count": 91,
       "high_performing_recent_videos": [
         {
@@ -140,7 +140,7 @@
         },
         {
           "title": "The Unseen Stoic Mindset That Leads to Success | Stoicism Philosophy",
-          "views": 391,
+          "views": 395,
           "likes": 15,
           "comments": 0,
           "published_at": "2026-08-19T13:00:37Z",
@@ -200,7 +200,7 @@
         },
         {
           "title": "The Secret to Stoic Discipline: How to Build Unstoppable Willpower | Stoicism",
-          "views": 252,
+          "views": 254,
           "likes": 4,
           "comments": 0,
           "published_at": "2026-08-12T13:15:02Z",
@@ -223,9 +223,9 @@
     {
       "channel_id": "UC8wubAjHYpIdb8fIryRKYuw",
       "channel": "Stoic Momentum",
-      "subscribers": 61,
-      "channel_views": 10191,
-      "video_count": 31,
+      "subscribers": 63,
+      "channel_views": 11368,
+      "video_count": 32,
       "high_performing_recent_videos": [
         {
           "title": "BE THAT GUY #motivation #shorts",
@@ -237,29 +237,9 @@
           "description_excerpt": "Be the guy who embraces hardship, chooses discipline over comfort, and never gives up when life gets difficult.\n\nMost people choose the easy path. But becoming mentally strong requires sacrifice, consistency, courage, and self-discipline.\n\nStop waiting for motivation. Stop making excuses. Start taking responsibility for your life.\n\nRemember: Your g"
         },
         {
-          "title": "You Dream Big, But Never Take Action | The Psychology Behind It #Shorts",
-          "views": 386,
-          "likes": 10,
-          "comments": 1,
-          "published_at": "2026-12-05T12:51:14Z",
-          "tags": [
-            "psychology of success",
-            "dream big take action",
-            "why people don't take action",
-            "psychology facts",
-            "fear of failure",
-            "overthinking",
-            "self discipline",
-            "motivatinal shorts",
-            "success mindset",
-            "personal growth"
-          ],
-          "description_excerpt": "Why do some people dream of success but never take action?\n\nIt's not always laziness. Sometimes, fear of failure, overthinking, and waiting for the perfect moment keep people trapped in the same place.\n\nPsychology reveals why people stay stuck between dreaming and doing.\n\nRemember: Your dreams won't change your life. Your actions will.\n\nStop waitin"
-        },
-        {
           "title": "Excellence Is a Choice, Not Chance 🔥 | Motivation #Shorts",
-          "views": 259,
-          "likes": 5,
+          "views": 269,
+          "likes": 6,
           "comments": 0,
           "published_at": "2026-12-18T13:50:34Z",
           "tags": [],
@@ -286,6 +266,15 @@
           "description_excerpt": "Consistency is the secret behind every great achievement.\n\nKeep going when life gets difficult.\nKeep working when nobody is watching.\nSkip the distractions. Sacrifice comfort. Fight through every obstacle.\n\nNever take your foot off the gas!\n\nRemember, it's hard to beat a person who never gives up.\n\nYour success depends on how consistently you show "
         },
         {
+          "title": "life is not easy 😊 #mindset  #stoicism  #speech #motivational #quotes #usa #shorts",
+          "views": 130,
+          "likes": 3,
+          "comments": 0,
+          "published_at": "2026-12-21T10:30:48Z",
+          "tags": [],
+          "description_excerpt": ""
+        },
+        {
           "title": "How to Train Your Brain to Love Doing Hard Things",
           "views": 115,
           "likes": 7,
@@ -300,76 +289,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Stoic Leadership: Why Marcus Aurelius Never Cracked",
-      "format": "short",
-      "metrics": {
-        "views": 2.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Stop Overthinking: 7 Stoic Rules to Take Back Control",
-      "format": "long",
-      "metrics": {
-        "views": 1.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why You Lose Your Cool (And How Stoics Reclaim It)",
-      "format": "short",
-      "metrics": {
-        "views": 101.0,
-        "estimatedMinutesWatched": 17.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 41.73,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Seneca’s Warning in the AI Age | ApexStoic",
-      "format": "short",
-      "metrics": {
-        "views": 34.0,
-        "estimatedMinutesWatched": 7.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 50.32,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Stop Outsourcing Your Agency to AI",
-      "format": "short",
-      "metrics": {
-        "views": 57.0,
-        "estimatedMinutesWatched": 7.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 41.7,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Stoicism for the Modern Investor",
       "format": "short",
       "metrics": {
@@ -379,6 +298,20 @@
         "averageViewPercentage": 48.36,
         "likes": 1.0,
         "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "How to Stop Emotional Spending: A Stoic Masterclass",
+      "format": "long",
+      "metrics": {
+        "views": 0.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
@@ -443,10 +376,10 @@
       "title": "Casualties: Unknown: The Stoic Simulation of Mortality",
       "format": "short",
       "metrics": {
-        "views": 144.0,
+        "views": 147.0,
         "estimatedMinutesWatched": 10.0,
         "averageViewDuration": 12.0,
-        "averageViewPercentage": 33.95,
+        "averageViewPercentage": 33.28,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -499,7 +432,7 @@
       "title": "Stoicism and The Austrian Mind: The Blueprint for Unshakeable Agency",
       "format": "long",
       "metrics": {
-        "views": 3.0,
+        "views": 4.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 15.0,
         "averageViewPercentage": 3.72,
@@ -541,10 +474,10 @@
       "title": "Seneca's Rule: Stop Buying Emotional Debt",
       "format": "short",
       "metrics": {
-        "views": 84.0,
-        "estimatedMinutesWatched": 13.0,
-        "averageViewDuration": 30.0,
-        "averageViewPercentage": 108.74,
+        "views": 98.0,
+        "estimatedMinutesWatched": 14.0,
+        "averageViewDuration": 26.0,
+        "averageViewPercentage": 95.76,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -555,10 +488,10 @@
       "title": "Stoic Science: Override Your Biological Weakness",
       "format": "short",
       "metrics": {
-        "views": 96.0,
-        "estimatedMinutesWatched": 5.0,
-        "averageViewDuration": 10.0,
-        "averageViewPercentage": 94.68,
+        "views": 123.0,
+        "estimatedMinutesWatched": 7.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 113.69,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -569,30 +502,100 @@
       "title": "Master Your Emotions: The Stoic Dichotomy of Control",
       "format": "long",
       "metrics": {
-        "views": 1.0,
+        "views": 4.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 3.17,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Memento Mori: The Stoic Weapon Against Hesitation",
+      "format": "short",
+      "metrics": {
+        "views": 124.0,
+        "estimatedMinutesWatched": 8.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 44.33,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Brutal Stoic Cure for Laziness",
+      "format": "short",
+      "metrics": {
+        "views": 11.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 35.26,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Stoic Silence: The Tactical Discretion of Masters",
+      "format": "short",
+      "metrics": {
+        "views": 7.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 4.0,
+        "averageViewPercentage": 22.5,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Seneca's Rules: Kill Your Anxiety",
+      "format": "short",
+      "metrics": {
+        "views": 951.0,
+        "estimatedMinutesWatched": 131.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 60.919999999999995,
+        "likes": 21.0,
+        "comments": 0.0,
+        "shares": 3.0,
         "subscribersGained": 0.0
       }
     }
   ],
   "own_winners": [
     {
-      "title": "Acedia: The Stoic Cure for Lockdown",
+      "title": "Seneca's Rules: Kill Your Anxiety",
       "format": "short",
       "metrics": {
-        "views": 418.0,
-        "estimatedMinutesWatched": 73.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 65.53,
-        "likes": 3.0,
+        "views": 951.0,
+        "estimatedMinutesWatched": 131.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 60.919999999999995,
+        "likes": 21.0,
         "comments": 0.0,
-        "shares": 0.0,
+        "shares": 3.0,
         "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Jerry Seinfeld Lives by Marcus Aurelius",
+      "format": "short",
+      "metrics": {
+        "views": 243.0,
+        "estimatedMinutesWatched": 87.0,
+        "averageViewDuration": 37.0,
+        "averageViewPercentage": 77.13,
+        "likes": 7.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 3.0
       }
     },
     {
@@ -610,31 +613,17 @@
       }
     },
     {
-      "title": "Stoic Crisis Survival — Panic vs. The Unbroken Mind",
+      "title": "Acedia: The Stoic Cure for Lockdown",
       "format": "short",
       "metrics": {
-        "views": 97.0,
-        "estimatedMinutesWatched": 22.0,
-        "averageViewDuration": 89.0,
-        "averageViewPercentage": 357.36,
-        "likes": 1.0,
+        "views": 420.0,
+        "estimatedMinutesWatched": 73.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 65.53,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Why Jerry Seinfeld Lives by Marcus Aurelius",
-      "format": "short",
-      "metrics": {
-        "views": 243.0,
-        "estimatedMinutesWatched": 87.0,
-        "averageViewDuration": 37.0,
-        "averageViewPercentage": 77.13,
-        "likes": 7.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 3.0
+        "subscribersGained": 0.0
       }
     },
     {
@@ -653,11 +642,11 @@
     }
   ],
   "monetization": {
-    "subscribers": 11,
+    "subscribers": 13,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.57,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 6136.0,
+    "estimated_shorts_views_90d": 7276.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
