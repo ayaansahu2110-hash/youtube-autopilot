@@ -1,25 +1,46 @@
 {
-  "generated_at": "2026-12-20T14:49:28.687513+00:00",
-  "competitors_refreshed_at": "2026-12-19T14:38:31.398435+00:00",
+  "generated_at": "2026-12-22T16:17:16.677091+00:00",
+  "competitors_refreshed_at": "2026-12-22T16:17:16.677091+00:00",
   "competitors": [
     {
       "channel_id": "UCSgGR2kXwKCcG5dKxAT0iug",
-      "channel": "Viki History",
+      "channel": "Viki Stories",
       "subscribers": 83,
-      "channel_views": 11,
-      "video_count": 0,
-      "high_performing_recent_videos": []
+      "channel_views": 19,
+      "video_count": 1,
+      "high_performing_recent_videos": [
+        {
+          "title": "What Could Cause the Next Pandemic? The Truth About Disease X",
+          "views": 8,
+          "likes": 1,
+          "comments": 0,
+          "published_at": "2026-12-20T17:00:02Z",
+          "tags": [
+            "disease x",
+            "next pandemic",
+            "what causes a pandemic",
+            "h5n1 bird flu",
+            "bird flu outbreak",
+            "nipah virus",
+            "who priority pathogens",
+            "pandemic preparedness",
+            "zoonotic diseases",
+            "candida auris"
+          ],
+          "description_excerpt": "Disease X is the one pathogen on the WHO priority list that has no name — and the most likely cause of the next pandemic may already be spreading. This documentary traces H5N1 bird flu from Texas dairy herds to Antarctica, examines Nipah's brutal 70% death rate, and reveals how a fungus adapted to human body heat. It ends with a disturbing answer: "
+        }
+      ]
     },
     {
       "channel_id": "UC7jyOzVRSs3iicofzeSrTdQ",
       "channel": "Beyond the Unknown",
       "subscribers": 4,
-      "channel_views": 532,
+      "channel_views": 533,
       "video_count": 1,
       "high_performing_recent_videos": [
         {
           "title": "The Sahara Was Once a Paradise… What Happened? #Shorts",
-          "views": 532,
+          "views": 533,
           "likes": 15,
           "comments": 0,
           "published_at": "2026-12-07T05:34:18Z",
@@ -78,50 +99,12 @@
   ],
   "own_comments": [
     {
-      "video_id": "xXITO3LiR-A",
-      "text": "Shiva temple",
-      "likes": 0
-    },
-    {
-      "video_id": "Y_QtWZDZWDc",
-      "text": "Find artifacts, you find Atlantis.",
-      "likes": 0
-    },
-    {
       "video_id": "SOzc_zlKJLs",
       "text": "They we're hiding from the Nephelium",
       "likes": 0
     }
   ],
   "own_analytics": [
-    {
-      "title": "Egypt's Forgotten Temple Secrets Revealed",
-      "format": "short",
-      "metrics": {
-        "views": 1010.0,
-        "estimatedMinutesWatched": 263.0,
-        "averageViewDuration": 24.0,
-        "averageViewPercentage": 55.95,
-        "likes": 15.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Has Atlantis Been Found? The Afar Depression Evidence",
-      "format": "long",
-      "metrics": {
-        "views": 1.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 153.0,
-        "averageViewPercentage": 30.15,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "The Calico Paradox: 100,000-Year-Old Mojave Tools?",
       "format": "short",
@@ -294,7 +277,7 @@
       "title": "Fabled Atlantis Metal Recovered From Ancient Greek Shipwreck",
       "format": "short",
       "metrics": {
-        "views": 1330.0,
+        "views": 1331.0,
         "estimatedMinutesWatched": 286.0,
         "averageViewDuration": 20.0,
         "averageViewPercentage": 60.81999999999999,
@@ -308,10 +291,10 @@
       "title": "The Impossible Engine of Boreas Pass",
       "format": "short",
       "metrics": {
-        "views": 1039.0,
-        "estimatedMinutesWatched": 244.0,
+        "views": 1046.0,
+        "estimatedMinutesWatched": 245.0,
         "averageViewDuration": 27.0,
-        "averageViewPercentage": 106.79,
+        "averageViewPercentage": 106.1,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -322,14 +305,28 @@
       "title": "Atlantis Found? Why Science Says Stop",
       "format": "short",
       "metrics": {
-        "views": 420.0,
+        "views": 421.0,
         "estimatedMinutesWatched": 66.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 81.7,
+        "averageViewPercentage": 81.06,
         "likes": 6.0,
         "comments": 1.0,
         "shares": 1.0,
         "subscribersGained": 2.0
+      }
+    },
+    {
+      "title": "The 145°F Anomaly: How Biology Just Broke Its Heat Limit",
+      "format": "long",
+      "metrics": {
+        "views": 2.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 2.0,
+        "averageViewPercentage": 1.05,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     },
     {
@@ -350,11 +347,11 @@
       "title": "Giza’s Engineering Paradox #Shorts",
       "format": "short",
       "metrics": {
-        "views": 2.0,
+        "views": 3.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 81.93,
-        "likes": 0.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 42.63,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -364,12 +361,26 @@
       "title": "Derinkuyu: The Impossible City Beneath Our Feet",
       "format": "short",
       "metrics": {
-        "views": 181.0,
+        "views": 183.0,
         "estimatedMinutesWatched": 29.0,
         "averageViewDuration": 20.0,
-        "averageViewPercentage": 85.83,
+        "averageViewPercentage": 85.0,
         "likes": 2.0,
         "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The 1908 Altitude Anomaly",
+      "format": "short",
+      "metrics": {
+        "views": 2.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 30.0,
+        "likes": 0.0,
+        "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
@@ -391,10 +402,24 @@
       }
     },
     {
+      "title": "Australia’s Sunken 'Atlantis' Revealed",
+      "format": "short",
+      "metrics": {
+        "views": 1058.0,
+        "estimatedMinutesWatched": 405.0,
+        "averageViewDuration": 38.0,
+        "averageViewPercentage": 89.49,
+        "likes": 26.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 3.0
+      }
+    },
+    {
       "title": "Fabled Atlantis Metal Recovered From Ancient Greek Shipwreck",
       "format": "short",
       "metrics": {
-        "views": 1330.0,
+        "views": 1331.0,
         "estimatedMinutesWatched": 286.0,
         "averageViewDuration": 20.0,
         "averageViewPercentage": 60.81999999999999,
@@ -408,10 +433,10 @@
       "title": "The Impossible Engine of Boreas Pass",
       "format": "short",
       "metrics": {
-        "views": 1039.0,
-        "estimatedMinutesWatched": 244.0,
+        "views": 1046.0,
+        "estimatedMinutesWatched": 245.0,
         "averageViewDuration": 27.0,
-        "averageViewPercentage": 106.79,
+        "averageViewPercentage": 106.1,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -431,28 +456,14 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
-    },
-    {
-      "title": "Australia’s Sunken 'Atlantis' Revealed",
-      "format": "short",
-      "metrics": {
-        "views": 1058.0,
-        "estimatedMinutesWatched": 405.0,
-        "averageViewDuration": 38.0,
-        "averageViewPercentage": 89.49,
-        "likes": 26.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 3.0
-      }
     }
   ],
   "monetization": {
-    "subscribers": 15,
+    "subscribers": 18,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.4,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 14824.0,
+    "estimated_shorts_views_90d": 14840.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
