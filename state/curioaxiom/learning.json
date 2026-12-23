@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:00:20.223232+00:00",
+  "generated_at": "2026-12-23T15:55:35.870600+00:00",
   "competitors_refreshed_at": "2026-12-21T18:01:25.774362+00:00",
   "competitors": [
     {
@@ -208,34 +208,6 @@
   ],
   "own_analytics": [
     {
-      "title": "Can F1 Cars Really Drive Upside Down?",
-      "format": "short",
-      "metrics": {
-        "views": 382.0,
-        "estimatedMinutesWatched": 39.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 32.31,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why F1 Brakes Need 1,200°C Heat to Work",
-      "format": "short",
-      "metrics": {
-        "views": 145.0,
-        "estimatedMinutesWatched": 13.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 22.74,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why the Roman Pantheon Dome Never Collapsed",
       "format": "short",
       "metrics": {
@@ -253,7 +225,7 @@
       "title": "Why the Pyramids Were Originally Blinding White",
       "format": "short",
       "metrics": {
-        "views": 977.0,
+        "views": 978.0,
         "estimatedMinutesWatched": 259.0,
         "averageViewDuration": 28.0,
         "averageViewPercentage": 74.53,
@@ -295,7 +267,7 @@
       "title": "Why Neutron Stars Spin Faster Than Blenders",
       "format": "short",
       "metrics": {
-        "views": 231.0,
+        "views": 232.0,
         "estimatedMinutesWatched": 26.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 36.39,
@@ -393,10 +365,10 @@
       "title": "Why the Amazon Has Zero Bridges",
       "format": "short",
       "metrics": {
-        "views": 840.0,
+        "views": 842.0,
         "estimatedMinutesWatched": 75.0,
         "averageViewDuration": 11.0,
-        "averageViewPercentage": 83.39,
+        "averageViewPercentage": 83.3,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -407,7 +379,7 @@
       "title": "How Superconductors Lock",
       "format": "short",
       "metrics": {
-        "views": 358.0,
+        "views": 359.0,
         "estimatedMinutesWatched": 27.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 40.43,
@@ -435,12 +407,12 @@
       "title": "The Quantum Physics of Laser Coherence",
       "format": "short",
       "metrics": {
-        "views": 436.0,
-        "estimatedMinutesWatched": 51.0,
+        "views": 447.0,
+        "estimatedMinutesWatched": 53.0,
         "averageViewDuration": 13.0,
-        "averageViewPercentage": 42.65,
-        "likes": 4.0,
-        "comments": 0.0,
+        "averageViewPercentage": 43.54,
+        "likes": 5.0,
+        "comments": 1.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
@@ -463,12 +435,12 @@
       "title": "How Light Crosses Oceans",
       "format": "short",
       "metrics": {
-        "views": 820.0,
-        "estimatedMinutesWatched": 105.0,
+        "views": 872.0,
+        "estimatedMinutesWatched": 111.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 116.99,
+        "averageViewPercentage": 114.04,
         "likes": 4.0,
-        "comments": 0.0,
+        "comments": 1.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
@@ -477,18 +449,60 @@
       "title": "Why Aerogel Defies Physics",
       "format": "short",
       "metrics": {
-        "views": 893.0,
-        "estimatedMinutesWatched": 508.0,
-        "averageViewDuration": 49.0,
-        "averageViewPercentage": 274.84,
+        "views": 998.0,
+        "estimatedMinutesWatched": 517.0,
+        "averageViewDuration": 45.0,
+        "averageViewPercentage": 255.06000000000003,
         "likes": 9.0,
         "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Ice Is the Only Solid That Floats on Water",
+      "format": "short",
+      "metrics": {
+        "views": 1051.0,
+        "estimatedMinutesWatched": 120.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 57.91,
+        "likes": 11.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Aerogel Defies Heat",
+      "format": "short",
+      "metrics": {
+        "views": 1039.0,
+        "estimatedMinutesWatched": 97.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 53.52,
+        "likes": 9.0,
+        "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
     }
   ],
   "own_winners": [
+    {
+      "title": "Why Aerogel Defies Physics",
+      "format": "short",
+      "metrics": {
+        "views": 998.0,
+        "estimatedMinutesWatched": 517.0,
+        "averageViewDuration": 45.0,
+        "averageViewPercentage": 255.06000000000003,
+        "likes": 9.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
     {
       "title": "The Boiling Ice Paradox",
       "format": "short",
@@ -504,24 +518,10 @@
       }
     },
     {
-      "title": "Why Aerogel Defies Physics",
-      "format": "short",
-      "metrics": {
-        "views": 893.0,
-        "estimatedMinutesWatched": 508.0,
-        "averageViewDuration": 49.0,
-        "averageViewPercentage": 274.84,
-        "likes": 9.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why the Pyramids Were Originally Blinding White",
       "format": "short",
       "metrics": {
-        "views": 977.0,
+        "views": 978.0,
         "estimatedMinutesWatched": 259.0,
         "averageViewDuration": 28.0,
         "averageViewPercentage": 74.53,
@@ -535,7 +535,7 @@
       "title": "Why Submarine Hulls Are Never Square",
       "format": "short",
       "metrics": {
-        "views": 1227.0,
+        "views": 1228.0,
         "estimatedMinutesWatched": 218.0,
         "averageViewDuration": 17.0,
         "averageViewPercentage": 39.43,
@@ -549,12 +549,12 @@
       "title": "How Light Crosses Oceans",
       "format": "short",
       "metrics": {
-        "views": 820.0,
-        "estimatedMinutesWatched": 105.0,
+        "views": 872.0,
+        "estimatedMinutesWatched": 111.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 116.99,
+        "averageViewPercentage": 114.04,
         "likes": 4.0,
-        "comments": 0.0,
+        "comments": 1.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
