@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:44:09.884819+00:00",
+  "generated_at": "2026-12-23T16:24:34.350902+00:00",
   "competitors_refreshed_at": "2026-12-21T18:44:09.884819+00:00",
   "competitors": [
     {
@@ -196,34 +196,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "The Pisces Lunar Eclipse: Why Your Reality Is Suddenly Ending",
-      "format": "long",
-      "metrics": {
-        "views": 5.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 23.0,
-        "averageViewPercentage": 4.27,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Do You Have Psychic Powers? Your Zodiac Secret Revealed",
-      "format": "short",
-      "metrics": {
-        "views": 202.0,
-        "estimatedMinutesWatched": 22.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 54.510000000000005,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why You Don't Identify With Your Zodiac Sign",
       "format": "short",
       "metrics": {
@@ -283,10 +255,10 @@
       "title": "The Scorpio-Sagittarius Cusp: The Cusp of Revolution",
       "format": "short",
       "metrics": {
-        "views": 52.0,
-        "estimatedMinutesWatched": 7.0,
+        "views": 54.0,
+        "estimatedMinutesWatched": 8.0,
         "averageViewDuration": 24.0,
-        "averageViewPercentage": 63.190000000000005,
+        "averageViewPercentage": 64.98,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -437,10 +409,10 @@
       "title": "The Perfect '90s Album for Your Zodiac Sign: A Cosmic Alignment",
       "format": "long",
       "metrics": {
-        "views": 24.0,
-        "estimatedMinutesWatched": 5.0,
-        "averageViewDuration": 34.0,
-        "averageViewPercentage": 8.25,
+        "views": 30.0,
+        "estimatedMinutesWatched": 7.0,
+        "averageViewDuration": 35.0,
+        "averageViewPercentage": 8.62,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -465,11 +437,39 @@
       "title": "December 2026 Cold Moon: The Ultimate Zodiac Purge",
       "format": "short",
       "metrics": {
-        "views": 250.0,
-        "estimatedMinutesWatched": 123.0,
-        "averageViewDuration": 67.0,
-        "averageViewPercentage": 269.66,
+        "views": 274.0,
+        "estimatedMinutesWatched": 126.0,
+        "averageViewDuration": 62.0,
+        "averageViewPercentage": 251.2,
         "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Mercury in Scorpio: 4 Signs Facing the Ugly Truth",
+      "format": "short",
+      "metrics": {
+        "views": 47.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 45.28,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Aries: The December 20 Cosmic Reset",
+      "format": "short",
+      "metrics": {
+        "views": 108.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 8.0,
+        "averageViewPercentage": 44.92,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -481,11 +481,11 @@
       "title": "Why Scorpio Intuition Never Misses",
       "format": "short",
       "metrics": {
-        "views": 434.0,
-        "estimatedMinutesWatched": 51.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 55.42,
-        "likes": 4.0,
+        "views": 440.0,
+        "estimatedMinutesWatched": 53.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 59.13,
+        "likes": 5.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -495,10 +495,10 @@
       "title": "December 2026 Cold Moon: The Ultimate Zodiac Purge",
       "format": "short",
       "metrics": {
-        "views": 250.0,
-        "estimatedMinutesWatched": 123.0,
-        "averageViewDuration": 67.0,
-        "averageViewPercentage": 269.66,
+        "views": 274.0,
+        "estimatedMinutesWatched": 126.0,
+        "averageViewDuration": 62.0,
+        "averageViewPercentage": 251.2,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -549,13 +549,13 @@
     }
   ],
   "monetization": {
-    "subscribers": 15,
+    "subscribers": 16,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 2.62,
+    "estimated_long_watch_hours_365d": 2.65,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 6442.0,
+    "estimated_shorts_views_90d": 6637.0,
     "shorts_view_target": 10000000,
-    "bottleneck": "shorts_reach",
+    "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
   }
 }
