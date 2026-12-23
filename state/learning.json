@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:15:35.235230+00:00",
+  "generated_at": "2026-12-23T16:24:12.136163+00:00",
   "competitors_refreshed_at": "2026-12-21T18:15:35.235230+00:00",
   "competitors": [
     {
@@ -221,34 +221,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Vibe Coding: Ship Apps Faster (But Do This First)",
-      "format": "short",
-      "metrics": {
-        "views": 149.0,
-        "estimatedMinutesWatched": 12.0,
-        "averageViewDuration": 11.0,
-        "averageViewPercentage": 30.380000000000003,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why 600 Writers Are Testing This New AI Screenwriting Tool",
-      "format": "short",
-      "metrics": {
-        "views": 75.0,
-        "estimatedMinutesWatched": 13.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 48.11,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why Deepfake Detectors Are Shifting From Silicon to Light",
       "format": "long",
       "metrics": {
@@ -308,7 +280,7 @@
       "title": "Turn Claude Into Your Productivity Command Center",
       "format": "short",
       "metrics": {
-        "views": 62.0,
+        "views": 63.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 20.64,
@@ -420,10 +392,10 @@
       "title": "Google AI Ultra: Use Gemini 4 in 7 Coding Agents (No Extra API Fees)",
       "format": "short",
       "metrics": {
-        "views": 55.0,
-        "estimatedMinutesWatched": 4.0,
-        "averageViewDuration": 23.0,
-        "averageViewPercentage": 71.94,
+        "views": 56.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 65.48,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -448,11 +420,11 @@
       "title": "xQc's AI Swarm: Building Games with 128 Agents",
       "format": "short",
       "metrics": {
-        "views": 539.0,
+        "views": 544.0,
         "estimatedMinutesWatched": 85.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 41.04,
-        "likes": 2.0,
+        "averageViewPercentage": 40.72,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -462,7 +434,7 @@
       "title": "Gemini Notebook: Build Websites from Research",
       "format": "short",
       "metrics": {
-        "views": 9.0,
+        "views": 10.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 21.0,
         "averageViewPercentage": 54.25,
@@ -476,10 +448,10 @@
       "title": "Airlines Are Using AI To Hike Your Fares",
       "format": "short",
       "metrics": {
-        "views": 16.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 41.0,
-        "averageViewPercentage": 122.94,
+        "views": 14.0,
+        "estimatedMinutesWatched": 1.0,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 53.39,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -490,14 +462,42 @@
       "title": "The AI Agent That Passed College: How It Works & Why It Matters",
       "format": "long",
       "metrics": {
-        "views": 2.0,
-        "estimatedMinutesWatched": 0.0,
+        "views": 5.0,
+        "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 3.26,
-        "likes": 0.0,
+        "averageViewPercentage": 3.37,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Fender Patches AI Prompt Injection",
+      "format": "short",
+      "metrics": {
+        "views": 68.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 45.39,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "How F1 Actually Polices AI: No Code Scanners",
+      "format": "short",
+      "metrics": {
+        "views": 52.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 8.0,
+        "averageViewPercentage": 23.27,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     }
   ],
@@ -506,11 +506,11 @@
       "title": "xQc's AI Swarm: Building Games with 128 Agents",
       "format": "short",
       "metrics": {
-        "views": 539.0,
+        "views": 544.0,
         "estimatedMinutesWatched": 85.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 41.04,
-        "likes": 2.0,
+        "averageViewPercentage": 40.72,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -520,11 +520,11 @@
       "title": "Why AI Just Killed The Atari Homebrew Awards",
       "format": "short",
       "metrics": {
-        "views": 413.0,
+        "views": 414.0,
         "estimatedMinutesWatched": 94.0,
         "averageViewDuration": 23.0,
         "averageViewPercentage": 51.580000000000005,
-        "likes": 2.0,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 0.0
@@ -534,10 +534,10 @@
       "title": "PTC Just Put AI Inside Your CAD",
       "format": "short",
       "metrics": {
-        "views": 180.0,
+        "views": 182.0,
         "estimatedMinutesWatched": 18.0,
         "averageViewDuration": 14.0,
-        "averageViewPercentage": 34.01,
+        "averageViewPercentage": 33.89,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -548,10 +548,10 @@
       "title": "NVIDIA Kimodo AI vs. Manual Animation: What Changed?",
       "format": "short",
       "metrics": {
-        "views": 191.0,
-        "estimatedMinutesWatched": 26.0,
+        "views": 195.0,
+        "estimatedMinutesWatched": 27.0,
         "averageViewDuration": 24.0,
-        "averageViewPercentage": 53.72,
+        "averageViewPercentage": 52.81,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -576,9 +576,9 @@
   "monetization": {
     "subscribers": 29,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 30.95,
+    "estimated_long_watch_hours_365d": 30.98,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8437.0,
+    "estimated_shorts_views_90d": 8478.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
