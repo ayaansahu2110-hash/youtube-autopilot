@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T16:17:16.677091+00:00",
-  "competitors_refreshed_at": "2026-12-22T16:17:16.677091+00:00",
+  "generated_at": "2026-12-24T16:17:30.125103+00:00",
+  "competitors_refreshed_at": "2026-12-24T16:17:30.125103+00:00",
   "competitors": [
     {
       "channel_id": "UCSgGR2kXwKCcG5dKxAT0iug",
       "channel": "Viki Stories",
       "subscribers": 83,
-      "channel_views": 19,
+      "channel_views": 23,
       "video_count": 1,
       "high_performing_recent_videos": [
         {
           "title": "What Could Cause the Next Pandemic? The Truth About Disease X",
-          "views": 8,
+          "views": 12,
           "likes": 1,
           "comments": 0,
           "published_at": "2026-12-20T17:00:02Z",
@@ -105,62 +105,6 @@
     }
   ],
   "own_analytics": [
-    {
-      "title": "The Calico Paradox: 100,000-Year-Old Mojave Tools?",
-      "format": "short",
-      "metrics": {
-        "views": 8.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 38.0,
-        "averageViewPercentage": 76.41,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The 5,300-Year-Old Drill That Broke History",
-      "format": "short",
-      "metrics": {
-        "views": 3.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 37.95,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "3,000-Year-Old Texas Bison Trap: Ancient Engineering Discovered",
-      "format": "long",
-      "metrics": {
-        "views": 2.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 59.0,
-        "averageViewPercentage": 12.869999999999997,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The Roman Telescope: Cosmic Ruin Paradox",
-      "format": "short",
-      "metrics": {
-        "views": 0.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Yale Study Proves Tree of Life Is Impossible to Untangle",
       "format": "short",
@@ -267,7 +211,7 @@
         "estimatedMinutesWatched": 260.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 65.4,
-        "likes": 9.0,
+        "likes": 8.0,
         "comments": 1.0,
         "shares": 1.0,
         "subscribersGained": 0.0
@@ -281,7 +225,7 @@
         "estimatedMinutesWatched": 286.0,
         "averageViewDuration": 20.0,
         "averageViewPercentage": 60.81999999999999,
-        "likes": 16.0,
+        "likes": 15.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 2.0
@@ -291,10 +235,10 @@
       "title": "The Impossible Engine of Boreas Pass",
       "format": "short",
       "metrics": {
-        "views": 1046.0,
-        "estimatedMinutesWatched": 245.0,
+        "views": 1048.0,
+        "estimatedMinutesWatched": 246.0,
         "averageViewDuration": 27.0,
-        "averageViewPercentage": 106.1,
+        "averageViewPercentage": 106.08999999999999,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -305,10 +249,10 @@
       "title": "Atlantis Found? Why Science Says Stop",
       "format": "short",
       "metrics": {
-        "views": 421.0,
+        "views": 424.0,
         "estimatedMinutesWatched": 66.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 81.06,
+        "averageViewPercentage": 80.95,
         "likes": 6.0,
         "comments": 1.0,
         "shares": 1.0,
@@ -361,10 +305,10 @@
       "title": "Derinkuyu: The Impossible City Beneath Our Feet",
       "format": "short",
       "metrics": {
-        "views": 183.0,
-        "estimatedMinutesWatched": 29.0,
+        "views": 185.0,
+        "estimatedMinutesWatched": 30.0,
         "averageViewDuration": 20.0,
-        "averageViewPercentage": 85.0,
+        "averageViewPercentage": 85.24,
         "likes": 2.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -375,7 +319,7 @@
       "title": "The 1908 Altitude Anomaly",
       "format": "short",
       "metrics": {
-        "views": 2.0,
+        "views": 4.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 9.0,
         "averageViewPercentage": 30.0,
@@ -383,6 +327,62 @@
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Biological Anomaly: Kveik Yeast",
+      "format": "short",
+      "metrics": {
+        "views": 1094.0,
+        "estimatedMinutesWatched": 146.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 50.29,
+        "likes": 10.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Gunung Padang: The Impossible Pyramid",
+      "format": "short",
+      "metrics": {
+        "views": 492.0,
+        "estimatedMinutesWatched": 83.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 44.33,
+        "likes": 5.0,
+        "comments": 0.0,
+        "shares": 1.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Richat Structure: Is the Eye of the Sahara Actually Atlantis?",
+      "format": "long",
+      "metrics": {
+        "views": 2.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 237.0,
+        "averageViewPercentage": 50.3,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Göbekli Tepe: The Engineering Anomaly That Broke History #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 1098.0,
+        "estimatedMinutesWatched": 218.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 58.14,
+        "likes": 9.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
       }
     }
   ],
@@ -405,7 +405,7 @@
       "title": "Australia’s Sunken 'Atlantis' Revealed",
       "format": "short",
       "metrics": {
-        "views": 1058.0,
+        "views": 1059.0,
         "estimatedMinutesWatched": 405.0,
         "averageViewDuration": 38.0,
         "averageViewPercentage": 89.49,
@@ -423,7 +423,7 @@
         "estimatedMinutesWatched": 286.0,
         "averageViewDuration": 20.0,
         "averageViewPercentage": 60.81999999999999,
-        "likes": 16.0,
+        "likes": 15.0,
         "comments": 0.0,
         "shares": 1.0,
         "subscribersGained": 2.0
@@ -433,10 +433,10 @@
       "title": "The Impossible Engine of Boreas Pass",
       "format": "short",
       "metrics": {
-        "views": 1046.0,
-        "estimatedMinutesWatched": 245.0,
+        "views": 1048.0,
+        "estimatedMinutesWatched": 246.0,
         "averageViewDuration": 27.0,
-        "averageViewPercentage": 106.1,
+        "averageViewPercentage": 106.08999999999999,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -461,9 +461,9 @@
   "monetization": {
     "subscribers": 18,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 0.4,
+    "estimated_long_watch_hours_365d": 0.45,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 14840.0,
+    "estimated_shorts_views_90d": 17541.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
