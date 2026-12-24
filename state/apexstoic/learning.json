@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:27:11.729764+00:00",
+  "generated_at": "2026-12-24T16:04:06.032047+00:00",
   "competitors_refreshed_at": "2026-12-22T16:27:11.729764+00:00",
   "competitors": [
     {
@@ -289,48 +289,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Stoicism for the Modern Investor",
-      "format": "short",
-      "metrics": {
-        "views": 128.0,
-        "estimatedMinutesWatched": 15.0,
-        "averageViewDuration": 17.0,
-        "averageViewPercentage": 48.36,
-        "likes": 1.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "How to Stop Emotional Spending: A Stoic Masterclass",
-      "format": "long",
-      "metrics": {
-        "views": 0.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Capricorn: Stifle Your Emotions (Stoic Directive)",
-      "format": "short",
-      "metrics": {
-        "views": 96.0,
-        "estimatedMinutesWatched": 9.0,
-        "averageViewDuration": 17.0,
-        "averageViewPercentage": 47.28,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Stoic Discipline: Why Emotions Destroy Your Golf Game",
       "format": "short",
       "metrics": {
@@ -516,10 +474,10 @@
       "title": "Memento Mori: The Stoic Weapon Against Hesitation",
       "format": "short",
       "metrics": {
-        "views": 124.0,
+        "views": 128.0,
         "estimatedMinutesWatched": 8.0,
-        "averageViewDuration": 11.0,
-        "averageViewPercentage": 44.33,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 45.99,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -544,10 +502,10 @@
       "title": "Stoic Silence: The Tactical Discretion of Masters",
       "format": "short",
       "metrics": {
-        "views": 7.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 4.0,
-        "averageViewPercentage": 22.5,
+        "views": 27.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 60.199999999999996,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -558,13 +516,55 @@
       "title": "Seneca's Rules: Kill Your Anxiety",
       "format": "short",
       "metrics": {
-        "views": 951.0,
-        "estimatedMinutesWatched": 131.0,
+        "views": 1005.0,
+        "estimatedMinutesWatched": 136.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 60.919999999999995,
+        "averageViewPercentage": 60.41,
         "likes": 21.0,
         "comments": 0.0,
         "shares": 3.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Stop Being Lazy: The Brutal Stoic Formula",
+      "format": "short",
+      "metrics": {
+        "views": 729.0,
+        "estimatedMinutesWatched": 136.0,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 89.27,
+        "likes": 7.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Memento Mori: Why Remembering Death Makes You Fearless",
+      "format": "short",
+      "metrics": {
+        "views": 182.0,
+        "estimatedMinutesWatched": 13.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 40.53,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Marcus Aurelius: Stop Being a Hostage to Opinion #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 83.0,
+        "estimatedMinutesWatched": 26.0,
+        "averageViewDuration": 63.0,
+        "averageViewPercentage": 150.96,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
         "subscribersGained": 0.0
       }
     }
@@ -574,10 +574,10 @@
       "title": "Seneca's Rules: Kill Your Anxiety",
       "format": "short",
       "metrics": {
-        "views": 951.0,
-        "estimatedMinutesWatched": 131.0,
+        "views": 1005.0,
+        "estimatedMinutesWatched": 136.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 60.919999999999995,
+        "averageViewPercentage": 60.41,
         "likes": 21.0,
         "comments": 0.0,
         "shares": 3.0,
@@ -585,13 +585,27 @@
       }
     },
     {
+      "title": "Stop Being Lazy: The Brutal Stoic Formula",
+      "format": "short",
+      "metrics": {
+        "views": 729.0,
+        "estimatedMinutesWatched": 136.0,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 89.27,
+        "likes": 7.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
       "title": "Why Jerry Seinfeld Lives by Marcus Aurelius",
       "format": "short",
       "metrics": {
-        "views": 243.0,
+        "views": 244.0,
         "estimatedMinutesWatched": 87.0,
-        "averageViewDuration": 37.0,
-        "averageViewPercentage": 77.13,
+        "averageViewDuration": 36.0,
+        "averageViewPercentage": 76.85,
         "likes": 7.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -616,37 +630,23 @@
       "title": "Acedia: The Stoic Cure for Lockdown",
       "format": "short",
       "metrics": {
-        "views": 420.0,
+        "views": 421.0,
         "estimatedMinutesWatched": 73.0,
         "averageViewDuration": 22.0,
-        "averageViewPercentage": 65.53,
+        "averageViewPercentage": 65.29,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
-    },
-    {
-      "title": "Why Vacations Won't Cure Your Burnout | Brutal Stoic Rule",
-      "format": "short",
-      "metrics": {
-        "views": 284.0,
-        "estimatedMinutesWatched": 34.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 54.730000000000004,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
     }
   ],
   "monetization": {
-    "subscribers": 13,
+    "subscribers": 14,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.57,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 7276.0,
+    "estimated_shorts_views_90d": 8350.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
