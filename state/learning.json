@@ -1,94 +1,19 @@
 {
-  "generated_at": "2026-12-23T16:24:12.136163+00:00",
-  "competitors_refreshed_at": "2026-12-21T18:15:35.235230+00:00",
+  "generated_at": "2026-12-25T16:16:26.186525+00:00",
+  "competitors_refreshed_at": "2026-12-25T16:00:29.252809+00:00",
   "competitors": [
     {
       "channel_id": "UC8qxhdxV0U2NQ9vinFffDJQ",
       "channel": "ICOR with Tom | AI Productivity",
       "subscribers": 114000,
-      "channel_views": 14671038,
-      "video_count": 644,
+      "channel_views": 14684763,
+      "video_count": 647,
       "high_performing_recent_videos": [
         {
-          "title": "I Built My Own Productivity App. Why Did I Go Back to Obsidian?",
-          "views": 10825,
-          "likes": 85,
-          "comments": 16,
-          "published_at": "2026-12-18T20:52:59Z",
-          "tags": [
-            "2026 recap",
-            "ai agents",
-            "ai productivity",
-            "chatgpt notes",
-            "claude cowork",
-            "icor for life",
-            "local first notes",
-            "note taking with ai",
-            "obsidian",
-            "obsidian for beginners"
-          ],
-          "description_excerpt": "I built my own productivity app in 2026. So why am I using Obsidian again?\nGet the ICOR for Life vault for free 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=GDShni4l7B4&utm_content=description\n\nWATCH THIS NEXT\n• Obsidian now replaces my planner, CRM and GoodNotes\nhttps://www.youtube.com/watch?v=3vH1WeVAY0E\n\nABOUT THIS "
-        },
-        {
-          "title": "Obsidian now replaces my planner, CRM and GoodNotes",
-          "views": 9080,
-          "likes": 99,
-          "comments": 23,
-          "published_at": "2026-12-10T21:36:00Z",
-          "tags": [
-            "icor methodology",
-            "obsidian agents.md",
-            "obsidian ai integration",
-            "obsidian and claude",
-            "obsidian crm",
-            "obsidian for busy professionals",
-            "obsidian journal",
-            "obsidian planner",
-            "obsidian plugins",
-            "obsidian productivity system"
-          ],
-          "description_excerpt": "Is my Obsidian setup real or just LARP? See what is under the hood.\n🚀 Start your ICOR Journey (FREE) https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=3vH1WeVAY0E&utm_content=description\n\nWATCH THIS NEXT\n• Obsidian is the tool I teach in. Keep the one you have.: https://www.youtube.com/watch?v=UMItyF00isg\n\nABOUT THIS VIDEO\nSo"
-        },
-        {
-          "title": "Our Complete Obsidian Productivity System for Professionals - ICOR for Life v3.0",
-          "views": 7337,
-          "likes": 59,
-          "comments": 21,
-          "published_at": "2026-12-09T04:42:23Z",
-          "tags": [
-            "AI agents",
-            "AI for business",
-            "AI productivity",
-            "Claude AI",
-            "Claude Code",
-            "Claude cowork",
-            "Heptabase alternative",
-            "How We Do AI",
-            "ICOR methodology",
-            "Miro MCP"
-          ],
-          "description_excerpt": "ICOR for Life 3.0 is out. Today we show it live: the complete ICOR productivity system in Obsidian, in one free download.\n👉 Get ICOR for Life 3.0 for free: https://www.myicor.com/obsidian?utm_source=youtube&utm_medium=live&utm_campaign=icor-for-life-3-launch&utm_content=description\n\nABOUT THIS LIVESTREAM\nICOR for Life 3.0 is the ICOR methodology bu"
-        },
-        {
-          "title": "I Had 300 GB of Files. Why Did I Still Need Obsidian?",
-          "views": 649,
-          "likes": 5,
-          "comments": 1,
-          "published_at": "2026-12-19T11:00:30Z",
-          "tags": [
-            "ai productivity",
-            "file ownership",
-            "local notes",
-            "obsidian",
-            "personal knowledge management"
-          ],
-          "description_excerpt": "I wanted to ask AI for anything in a 300 GB folder. Then I realized I still wanted to see what was in there. That’s where Obsidian came back in.\nICOR for Life 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=ua3kWhRNkAM&utm_content=description\n\nTap the related video under my name for the full story.\n\n#Shorts #Obsidian #Not"
-        },
-        {
           "title": "Why I Changed My Mind About Obsidian",
-          "views": 304,
-          "likes": 14,
-          "comments": 1,
+          "views": 4314,
+          "likes": 45,
+          "comments": 5,
           "published_at": "2026-12-21T14:08:41Z",
           "tags": [
             "2026 year in review",
@@ -103,19 +28,79 @@
             "productivity system"
           ],
           "description_excerpt": "In April I said I didn’t need Obsidian. Five months later I was using it every day. One of you asked if that meant you had to start over, too.\nGet the ICOR for Life vault for free 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=qu5awRMPzt0&utm_content=description\n\nWATCH THIS NEXT\n• Our Complete Obsidian Productivity Syste"
+        },
+        {
+          "title": "I Had 300 GB of Files. Why Did I Still Need Obsidian?",
+          "views": 702,
+          "likes": 6,
+          "comments": 1,
+          "published_at": "2026-12-19T11:00:30Z",
+          "tags": [
+            "ai productivity",
+            "file ownership",
+            "local notes",
+            "obsidian",
+            "personal knowledge management"
+          ],
+          "description_excerpt": "I wanted to ask AI for anything in a 300 GB folder. Then I realized I still wanted to see what was in there. That’s where Obsidian came back in.\nICOR for Life 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=ua3kWhRNkAM&utm_content=description\n\nTap the related video under my name for the full story.\n\n#Shorts #Obsidian #Not"
+        },
+        {
+          "title": "My AI Agent Hired Another Agent. Here’s What That Means.",
+          "views": 319,
+          "likes": 4,
+          "comments": 1,
+          "published_at": "2026-12-21T11:00:15Z",
+          "tags": [
+            "agent workflows",
+            "ai agents",
+            "ai productivity",
+            "building an ai team",
+            "personal ai assistant"
+          ],
+          "description_excerpt": "I told Larry I needed help with my finances. He went to Nolan for a new agent. Here’s what “hiring” actually meant inside my folder.\nICOR for Life 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=nVrkHpbfvuw&utm_content=description\n\nTap the related video under my name for the full story.\n\n#Shorts #AIAgents #Productivity"
+        },
+        {
+          "title": "How Does a ‘Maybe’ Become a Task in Your AI Meeting Notes?",
+          "views": 268,
+          "likes": 2,
+          "comments": 4,
+          "published_at": "2026-12-22T11:00:03Z",
+          "tags": [
+            "action items",
+            "ai meeting notes",
+            "ai note taker",
+            "meeting minutes",
+            "meeting transcripts"
+          ],
+          "description_excerpt": "We spend half a meeting brainstorming and throw most of those ideas out. How does an AI note taker know which ones we agreed to act on?\nICOR for Life 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=o1MyqPOZ2Ss&utm_content=description\n\nTap the related video under my name for the full story.\n\n#Shorts #MeetingNotes #Producti"
+        },
+        {
+          "title": "How I Got Through 200 Paper Documents in Minutes",
+          "views": 251,
+          "likes": 1,
+          "comments": 1,
+          "published_at": "2026-12-20T11:00:11Z",
+          "tags": [
+            "claude cowork",
+            "document scanning",
+            "invoice tracking",
+            "organize documents",
+            "paperless office"
+          ],
+          "description_excerpt": "I wanted to know which invoices I’d paid, which were still open and when they were due. That took a bit more than giving each scan a better filename.\nICOR for Life 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=EuNvjrVDBJM&utm_content=description\n\nTap the related video under my name for the full story.\n\n#Shorts #ClaudeCo"
         }
       ]
     },
     {
       "channel_id": "UCcIeotMTE0gZtgcNUnhl2Kw",
       "channel": "The AI Productivity Coach",
-      "subscribers": 45300,
-      "channel_views": 4275356,
+      "subscribers": 45500,
+      "channel_views": 4317244,
       "video_count": 268,
       "high_performing_recent_videos": [
         {
           "title": "Give Me 17 Minutes and I'll Make You Ridiculously Good With Claude (2027)",
-          "views": 2988,
+          "views": 3033,
           "likes": 48,
           "comments": 6,
           "published_at": "2026-12-06T14:45:33Z",
@@ -135,8 +120,8 @@
         },
         {
           "title": "I Built a Notion Second Brain for ChatGPT & Claude",
-          "views": 2062,
-          "likes": 28,
+          "views": 2201,
+          "likes": 31,
           "comments": 7,
           "published_at": "2026-12-13T14:45:02Z",
           "tags": [
@@ -155,7 +140,7 @@
         },
         {
           "title": "Me on Claude AI at 2am",
-          "views": 1139,
+          "views": 1152,
           "likes": 12,
           "comments": 3,
           "published_at": "2026-12-12T17:30:07Z",
@@ -169,8 +154,8 @@
         },
         {
           "title": "Notion Tutorial: Let AI Build Your Workspace",
-          "views": 1006,
-          "likes": 13,
+          "views": 1093,
+          "likes": 16,
           "comments": 1,
           "published_at": "2026-12-17T14:45:10Z",
           "tags": [
@@ -189,7 +174,7 @@
         },
         {
           "title": "Claude AI Tutorial in 60 Seconds",
-          "views": 915,
+          "views": 922,
           "likes": 18,
           "comments": 3,
           "published_at": "2026-12-06T17:30:31Z",
@@ -220,20 +205,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Why Deepfake Detectors Are Shifting From Silicon to Light",
-      "format": "long",
-      "metrics": {
-        "views": 2.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 9.0,
-        "averageViewPercentage": 1.86,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Stop AI Scrapers With Sans AI",
       "format": "short",
@@ -280,7 +251,7 @@
       "title": "Turn Claude Into Your Productivity Command Center",
       "format": "short",
       "metrics": {
-        "views": 63.0,
+        "views": 64.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 20.64,
@@ -392,7 +363,7 @@
       "title": "Google AI Ultra: Use Gemini 4 in 7 Coding Agents (No Extra API Fees)",
       "format": "short",
       "metrics": {
-        "views": 56.0,
+        "views": 57.0,
         "estimatedMinutesWatched": 3.0,
         "averageViewDuration": 21.0,
         "averageViewPercentage": 65.48,
@@ -420,10 +391,10 @@
       "title": "xQc's AI Swarm: Building Games with 128 Agents",
       "format": "short",
       "metrics": {
-        "views": 544.0,
+        "views": 548.0,
         "estimatedMinutesWatched": 85.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 40.72,
+        "averageViewPercentage": 40.77,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -462,10 +433,10 @@
       "title": "The AI Agent That Passed College: How It Works & Why It Matters",
       "format": "long",
       "metrics": {
-        "views": 5.0,
+        "views": 6.0,
         "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 17.0,
-        "averageViewPercentage": 3.37,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 4.12,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -479,7 +450,7 @@
         "views": 68.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 16.0,
-        "averageViewPercentage": 45.39,
+        "averageViewPercentage": 44.56,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -490,10 +461,24 @@
       "title": "How F1 Actually Polices AI: No Code Scanners",
       "format": "short",
       "metrics": {
-        "views": 52.0,
-        "estimatedMinutesWatched": 3.0,
-        "averageViewDuration": 8.0,
-        "averageViewPercentage": 23.27,
+        "views": 57.0,
+        "estimatedMinutesWatched": 4.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 26.72,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Stop Paying for AI: Run DeepSeek Locally for Free #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 70.0,
+        "estimatedMinutesWatched": 8.0,
+        "averageViewDuration": 24.0,
+        "averageViewPercentage": 58.599999999999994,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -506,10 +491,10 @@
       "title": "xQc's AI Swarm: Building Games with 128 Agents",
       "format": "short",
       "metrics": {
-        "views": 544.0,
+        "views": 548.0,
         "estimatedMinutesWatched": 85.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 40.72,
+        "averageViewPercentage": 40.77,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -534,7 +519,7 @@
       "title": "PTC Just Put AI Inside Your CAD",
       "format": "short",
       "metrics": {
-        "views": 182.0,
+        "views": 183.0,
         "estimatedMinutesWatched": 18.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 33.89,
@@ -542,20 +527,6 @@
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "NVIDIA Kimodo AI vs. Manual Animation: What Changed?",
-      "format": "short",
-      "metrics": {
-        "views": 195.0,
-        "estimatedMinutesWatched": 27.0,
-        "averageViewDuration": 24.0,
-        "averageViewPercentage": 52.81,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
       }
     },
     {
@@ -571,14 +542,28 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Stop the Prototype Paradox: Fix Your AI Code",
+      "format": "short",
+      "metrics": {
+        "views": 169.0,
+        "estimatedMinutesWatched": 24.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 36.83,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "monetization": {
     "subscribers": 29,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 30.98,
+    "estimated_long_watch_hours_365d": 31.0,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8478.0,
+    "estimated_shorts_views_90d": 8470.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
