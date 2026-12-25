@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:48:44.522792+00:00",
+  "generated_at": "2026-12-25T15:52:47.159392+00:00",
   "competitors_refreshed_at": "2026-12-24T15:48:44.522792+00:00",
   "competitors": [
     {
@@ -204,42 +204,8 @@
       ]
     }
   ],
-  "own_comments": [
-    {
-      "video_id": "LxNVipvVt4Q",
-      "text": "Nothings perfect, the light bounces and you will have a little loss",
-      "likes": 1
-    }
-  ],
+  "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Why Sunflowers Use the Golden Ratio",
-      "format": "short",
-      "metrics": {
-        "views": 943.0,
-        "estimatedMinutesWatched": 69.0,
-        "averageViewDuration": 8.0,
-        "averageViewPercentage": 22.79,
-        "likes": 6.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Why Neutron Stars Spin Faster Than Blenders",
-      "format": "short",
-      "metrics": {
-        "views": 232.0,
-        "estimatedMinutesWatched": 26.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 36.39,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Why Jupiter's Storm Won't Die",
       "format": "short",
@@ -398,10 +364,10 @@
       "title": "How Light Crosses Oceans",
       "format": "short",
       "metrics": {
-        "views": 895.0,
-        "estimatedMinutesWatched": 113.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 112.99,
+        "views": 890.0,
+        "estimatedMinutesWatched": 112.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 112.31,
         "likes": 4.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -412,10 +378,10 @@
       "title": "Why Aerogel Defies Physics",
       "format": "short",
       "metrics": {
-        "views": 997.0,
+        "views": 998.0,
         "estimatedMinutesWatched": 517.0,
-        "averageViewDuration": 45.0,
-        "averageViewPercentage": 255.21000000000004,
+        "averageViewDuration": 46.0,
+        "averageViewPercentage": 255.75,
         "likes": 9.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -426,7 +392,7 @@
       "title": "Why Ice Is the Only Solid That Floats on Water",
       "format": "short",
       "metrics": {
-        "views": 1056.0,
+        "views": 1051.0,
         "estimatedMinutesWatched": 120.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 57.93000000000001,
@@ -440,10 +406,10 @@
       "title": "Why Aerogel Defies Heat",
       "format": "short",
       "metrics": {
-        "views": 1045.0,
-        "estimatedMinutesWatched": 97.0,
+        "views": 1053.0,
+        "estimatedMinutesWatched": 98.0,
         "averageViewDuration": 9.0,
-        "averageViewPercentage": 53.349999999999994,
+        "averageViewPercentage": 53.36,
         "likes": 9.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -454,11 +420,11 @@
       "title": "The Physics of Helicopter Stability #Shorts",
       "format": "short",
       "metrics": {
-        "views": 443.0,
-        "estimatedMinutesWatched": 24.0,
+        "views": 572.0,
+        "estimatedMinutesWatched": 32.0,
         "averageViewDuration": 8.0,
-        "averageViewPercentage": 66.92,
-        "likes": 2.0,
+        "averageViewPercentage": 70.39,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -468,10 +434,10 @@
       "title": "The Physics Of Helicopter Spinning",
       "format": "short",
       "metrics": {
-        "views": 707.0,
-        "estimatedMinutesWatched": 109.0,
+        "views": 754.0,
+        "estimatedMinutesWatched": 118.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 41.99,
+        "averageViewPercentage": 42.04,
         "likes": 7.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -491,6 +457,34 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Why Modern Jet Engines Are Massive Fans #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 451.0,
+        "estimatedMinutesWatched": 33.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 134.02,
+        "likes": 4.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why the SR-71 Blackbird Had to Leak Fuel on the #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 971.0,
+        "estimatedMinutesWatched": 97.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 58.040000000000006,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "own_winners": [
@@ -498,10 +492,10 @@
       "title": "Why Aerogel Defies Physics",
       "format": "short",
       "metrics": {
-        "views": 997.0,
+        "views": 998.0,
         "estimatedMinutesWatched": 517.0,
-        "averageViewDuration": 45.0,
-        "averageViewPercentage": 255.21000000000004,
+        "averageViewDuration": 46.0,
+        "averageViewPercentage": 255.75,
         "likes": 9.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -523,20 +517,6 @@
       }
     },
     {
-      "title": "How Light Crosses Oceans",
-      "format": "short",
-      "metrics": {
-        "views": 895.0,
-        "estimatedMinutesWatched": 113.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 112.99,
-        "likes": 4.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why the Pyramids Were Originally Blinding White",
       "format": "short",
       "metrics": {
@@ -548,6 +528,20 @@
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "How Light Crosses Oceans",
+      "format": "short",
+      "metrics": {
+        "views": 890.0,
+        "estimatedMinutesWatched": 112.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 112.31,
+        "likes": 4.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     },
     {
@@ -568,9 +562,9 @@
   "monetization": {
     "subscribers": 24,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 12.02,
+    "estimated_long_watch_hours_365d": 12.27,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 22055.0,
+    "estimated_shorts_views_90d": 28469.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
