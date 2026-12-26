@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:52:47.159392+00:00",
+  "generated_at": "2026-12-26T15:01:25.360663+00:00",
   "competitors_refreshed_at": "2026-12-24T15:48:44.522792+00:00",
   "competitors": [
     {
@@ -207,34 +207,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Why Jupiter's Storm Won't Die",
-      "format": "short",
-      "metrics": {
-        "views": 138.0,
-        "estimatedMinutesWatched": 15.0,
-        "averageViewDuration": 17.0,
-        "averageViewPercentage": 43.43,
-        "likes": 3.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Why Europa Holds Twice Earth's Water",
-      "format": "short",
-      "metrics": {
-        "views": 60.0,
-        "estimatedMinutesWatched": 9.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 28.300000000000004,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Why The Mariana Trench Is So Deep",
       "format": "short",
       "metrics": {
@@ -392,7 +364,7 @@
       "title": "Why Ice Is the Only Solid That Floats on Water",
       "format": "short",
       "metrics": {
-        "views": 1051.0,
+        "views": 1052.0,
         "estimatedMinutesWatched": 120.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 57.93000000000001,
@@ -406,10 +378,10 @@
       "title": "Why Aerogel Defies Heat",
       "format": "short",
       "metrics": {
-        "views": 1053.0,
+        "views": 1059.0,
         "estimatedMinutesWatched": 98.0,
         "averageViewDuration": 9.0,
-        "averageViewPercentage": 53.36,
+        "averageViewPercentage": 53.53,
         "likes": 9.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -420,11 +392,11 @@
       "title": "The Physics of Helicopter Stability #Shorts",
       "format": "short",
       "metrics": {
-        "views": 572.0,
-        "estimatedMinutesWatched": 32.0,
+        "views": 596.0,
+        "estimatedMinutesWatched": 34.0,
         "averageViewDuration": 8.0,
-        "averageViewPercentage": 70.39,
-        "likes": 3.0,
+        "averageViewPercentage": 73.45,
+        "likes": 4.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -434,10 +406,10 @@
       "title": "The Physics Of Helicopter Spinning",
       "format": "short",
       "metrics": {
-        "views": 754.0,
-        "estimatedMinutesWatched": 118.0,
+        "views": 748.0,
+        "estimatedMinutesWatched": 117.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 42.04,
+        "averageViewPercentage": 41.94,
         "likes": 7.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -462,10 +434,10 @@
       "title": "Why Modern Jet Engines Are Massive Fans #Shorts",
       "format": "short",
       "metrics": {
-        "views": 451.0,
-        "estimatedMinutesWatched": 33.0,
+        "views": 522.0,
+        "estimatedMinutesWatched": 37.0,
         "averageViewDuration": 14.0,
-        "averageViewPercentage": 134.02,
+        "averageViewPercentage": 130.93,
         "likes": 4.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -476,11 +448,39 @@
       "title": "Why the SR-71 Blackbird Had to Leak Fuel on the #Shorts",
       "format": "short",
       "metrics": {
-        "views": 971.0,
-        "estimatedMinutesWatched": 97.0,
+        "views": 1015.0,
+        "estimatedMinutesWatched": 100.0,
         "averageViewDuration": 9.0,
-        "averageViewPercentage": 58.040000000000006,
+        "averageViewPercentage": 57.41,
         "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Bridges Must Sway to Survive",
+      "format": "short",
+      "metrics": {
+        "views": 659.0,
+        "estimatedMinutesWatched": 71.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 54.82,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Qin's Bronze Weapons Never Rust",
+      "format": "short",
+      "metrics": {
+        "views": 255.0,
+        "estimatedMinutesWatched": 47.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 54.14,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
