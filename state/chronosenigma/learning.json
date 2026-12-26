@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:17:30.125103+00:00",
+  "generated_at": "2026-12-26T15:16:19.342350+00:00",
   "competitors_refreshed_at": "2026-12-24T16:17:30.125103+00:00",
   "competitors": [
     {
@@ -97,28 +97,8 @@
       ]
     }
   ],
-  "own_comments": [
-    {
-      "video_id": "SOzc_zlKJLs",
-      "text": "They we're hiding from the Nephelium",
-      "likes": 0
-    }
-  ],
+  "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Yale Study Proves Tree of Life Is Impossible to Untangle",
-      "format": "short",
-      "metrics": {
-        "views": 11.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 32.0,
-        "averageViewPercentage": 111.42,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Anthropic's Deleted Robot Blueprint — What Are They Hiding?",
       "format": "short",
@@ -333,10 +313,10 @@
       "title": "The Biological Anomaly: Kveik Yeast",
       "format": "short",
       "metrics": {
-        "views": 1094.0,
-        "estimatedMinutesWatched": 146.0,
+        "views": 1100.0,
+        "estimatedMinutesWatched": 147.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 50.29,
+        "averageViewPercentage": 50.32,
         "likes": 10.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -347,10 +327,10 @@
       "title": "Gunung Padang: The Impossible Pyramid",
       "format": "short",
       "metrics": {
-        "views": 492.0,
-        "estimatedMinutesWatched": 83.0,
+        "views": 497.0,
+        "estimatedMinutesWatched": 86.0,
         "averageViewDuration": 19.0,
-        "averageViewPercentage": 44.33,
+        "averageViewPercentage": 44.58,
         "likes": 5.0,
         "comments": 0.0,
         "shares": 1.0,
@@ -361,8 +341,8 @@
       "title": "Richat Structure: Is the Eye of the Sahara Actually Atlantis?",
       "format": "long",
       "metrics": {
-        "views": 2.0,
-        "estimatedMinutesWatched": 3.0,
+        "views": 4.0,
+        "estimatedMinutesWatched": 4.0,
         "averageViewDuration": 237.0,
         "averageViewPercentage": 50.3,
         "likes": 0.0,
@@ -375,18 +355,46 @@
       "title": "Göbekli Tepe: The Engineering Anomaly That Broke History #Shorts",
       "format": "short",
       "metrics": {
-        "views": 1098.0,
-        "estimatedMinutesWatched": 218.0,
+        "views": 1123.0,
+        "estimatedMinutesWatched": 223.0,
         "averageViewDuration": 20.0,
-        "averageViewPercentage": 58.14,
+        "averageViewPercentage": 58.19,
         "likes": 9.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
       }
+    },
+    {
+      "title": "The Pacific's Forbidden Road #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 865.0,
+        "estimatedMinutesWatched": 89.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 44.8,
+        "likes": 4.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "own_winners": [
+    {
+      "title": "Australia’s Sunken 'Atlantis' Revealed",
+      "format": "short",
+      "metrics": {
+        "views": 1062.0,
+        "estimatedMinutesWatched": 405.0,
+        "averageViewDuration": 38.0,
+        "averageViewPercentage": 89.42,
+        "likes": 26.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 3.0
+      }
+    },
     {
       "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
       "format": "short",
@@ -399,20 +407,6 @@
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Australia’s Sunken 'Atlantis' Revealed",
-      "format": "short",
-      "metrics": {
-        "views": 1059.0,
-        "estimatedMinutesWatched": 405.0,
-        "averageViewDuration": 38.0,
-        "averageViewPercentage": 89.49,
-        "likes": 26.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 3.0
       }
     },
     {
@@ -461,9 +455,9 @@
   "monetization": {
     "subscribers": 18,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 0.45,
+    "estimated_long_watch_hours_365d": 0.47,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 17541.0,
+    "estimated_shorts_views_90d": 18450.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
