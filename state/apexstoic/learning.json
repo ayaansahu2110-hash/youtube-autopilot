@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T16:04:06.032047+00:00",
-  "competitors_refreshed_at": "2026-12-22T16:27:11.729764+00:00",
+  "generated_at": "2026-12-26T15:28:37.090746+00:00",
+  "competitors_refreshed_at": "2026-12-26T15:28:37.090746+00:00",
   "competitors": [
     {
       "channel_id": "UCuzbLj073kgs--hXQKPB7Eg",
@@ -115,7 +115,7 @@
       "channel_id": "UC9rm7-vnA3KaCqrqHvmmU8A",
       "channel": "Stoic Treasury",
       "subscribers": 1190,
-      "channel_views": 23704,
+      "channel_views": 23718,
       "video_count": 91,
       "high_performing_recent_videos": [
         {
@@ -140,8 +140,8 @@
         },
         {
           "title": "The Unseen Stoic Mindset That Leads to Success | Stoicism Philosophy",
-          "views": 395,
-          "likes": 15,
+          "views": 400,
+          "likes": 16,
           "comments": 0,
           "published_at": "2026-08-19T13:00:37Z",
           "tags": [
@@ -160,7 +160,7 @@
         },
         {
           "title": "8 Secrets of High Value People | Stoic Philosophy",
-          "views": 315,
+          "views": 316,
           "likes": 7,
           "comments": 0,
           "published_at": "2026-09-01T13:00:00Z",
@@ -180,7 +180,7 @@
         },
         {
           "title": "The Stoic Journal: Master Your Mind in 10 Minutes a Day | Stoicism",
-          "views": 262,
+          "views": 264,
           "likes": 1,
           "comments": 0,
           "published_at": "2026-08-14T10:30:38Z",
@@ -200,7 +200,7 @@
         },
         {
           "title": "The Secret to Stoic Discipline: How to Build Unstoppable Willpower | Stoicism",
-          "views": 254,
+          "views": 258,
           "likes": 4,
           "comments": 0,
           "published_at": "2026-08-12T13:15:02Z",
@@ -223,8 +223,8 @@
     {
       "channel_id": "UC8wubAjHYpIdb8fIryRKYuw",
       "channel": "Stoic Momentum",
-      "subscribers": 63,
-      "channel_views": 11368,
+      "subscribers": 64,
+      "channel_views": 13096,
       "video_count": 32,
       "high_performing_recent_videos": [
         {
@@ -247,7 +247,7 @@
         },
         {
           "title": "CONSISTENCY IS YOUR SUPERPOWER! Never Give Up 💪🔥 | Stoic Motivation #Shorts",
-          "views": 255,
+          "views": 256,
           "likes": 2,
           "comments": 1,
           "published_at": "2026-12-12T13:00:14Z",
@@ -267,8 +267,8 @@
         },
         {
           "title": "life is not easy 😊 #mindset  #stoicism  #speech #motivational #quotes #usa #shorts",
-          "views": 130,
-          "likes": 3,
+          "views": 152,
+          "likes": 4,
           "comments": 0,
           "published_at": "2026-12-21T10:30:48Z",
           "tags": [],
@@ -288,48 +288,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Stoic Discipline: Why Emotions Destroy Your Golf Game",
-      "format": "short",
-      "metrics": {
-        "views": 163.0,
-        "estimatedMinutesWatched": 14.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 37.29,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The Stoic Death of Automated Command",
-      "format": "short",
-      "metrics": {
-        "views": 250.0,
-        "estimatedMinutesWatched": 34.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 61.309999999999995,
-        "likes": 3.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Stop Feeding Your Anxiety: The Stoic Rule",
-      "format": "short",
-      "metrics": {
-        "views": 135.0,
-        "estimatedMinutesWatched": 13.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 33.86,
-        "likes": 3.0,
-        "comments": 0.0,
-        "shares": 1.0,
-        "subscribersGained": 1.0
-      }
-    },
     {
       "title": "Casualties: Unknown: The Stoic Simulation of Mortality",
       "format": "short",
@@ -502,10 +460,10 @@
       "title": "Stoic Silence: The Tactical Discretion of Masters",
       "format": "short",
       "metrics": {
-        "views": 27.0,
+        "views": 30.0,
         "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 60.199999999999996,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 51.39,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -516,10 +474,10 @@
       "title": "Seneca's Rules: Kill Your Anxiety",
       "format": "short",
       "metrics": {
-        "views": 1005.0,
-        "estimatedMinutesWatched": 136.0,
+        "views": 1011.0,
+        "estimatedMinutesWatched": 137.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 60.41,
+        "averageViewPercentage": 60.13,
         "likes": 21.0,
         "comments": 0.0,
         "shares": 3.0,
@@ -533,7 +491,7 @@
         "views": 729.0,
         "estimatedMinutesWatched": 136.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 89.27,
+        "averageViewPercentage": 89.23,
         "likes": 7.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -544,7 +502,7 @@
       "title": "Memento Mori: Why Remembering Death Makes You Fearless",
       "format": "short",
       "metrics": {
-        "views": 182.0,
+        "views": 183.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 12.0,
         "averageViewPercentage": 40.53,
@@ -558,11 +516,53 @@
       "title": "Marcus Aurelius: Stop Being a Hostage to Opinion #Shorts",
       "format": "short",
       "metrics": {
-        "views": 83.0,
-        "estimatedMinutesWatched": 26.0,
-        "averageViewDuration": 63.0,
-        "averageViewPercentage": 150.96,
+        "views": 84.0,
+        "estimatedMinutesWatched": 27.0,
+        "averageViewDuration": 61.0,
+        "averageViewPercentage": 147.46,
         "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Betrayal: The Stoic Strategy to Stay Unmoved #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 208.0,
+        "estimatedMinutesWatched": 17.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 45.05,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Stoic Silence: The Tactical Disadvantage of Talking #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 160.0,
+        "estimatedMinutesWatched": 18.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 54.16,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "The Law of Emotional Detachment: Amor Fati",
+      "format": "long",
+      "metrics": {
+        "views": 5.0,
+        "estimatedMinutesWatched": 8.0,
+        "averageViewDuration": 129.0,
+        "averageViewPercentage": 33.71,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -574,10 +574,10 @@
       "title": "Seneca's Rules: Kill Your Anxiety",
       "format": "short",
       "metrics": {
-        "views": 1005.0,
-        "estimatedMinutesWatched": 136.0,
+        "views": 1011.0,
+        "estimatedMinutesWatched": 137.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 60.41,
+        "averageViewPercentage": 60.13,
         "likes": 21.0,
         "comments": 0.0,
         "shares": 3.0,
@@ -591,7 +591,7 @@
         "views": 729.0,
         "estimatedMinutesWatched": 136.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 89.27,
+        "averageViewPercentage": 89.23,
         "likes": 7.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -630,7 +630,7 @@
       "title": "Acedia: The Stoic Cure for Lockdown",
       "format": "short",
       "metrics": {
-        "views": 421.0,
+        "views": 423.0,
         "estimatedMinutesWatched": 73.0,
         "averageViewDuration": 22.0,
         "averageViewPercentage": 65.29,
@@ -642,11 +642,11 @@
     }
   ],
   "monetization": {
-    "subscribers": 14,
+    "subscribers": 16,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 0.57,
+    "estimated_long_watch_hours_365d": 0.7,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8350.0,
+    "estimated_shorts_views_90d": 8731.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
