@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T15:16:19.342350+00:00",
-  "competitors_refreshed_at": "2026-12-24T16:17:30.125103+00:00",
+  "generated_at": "2026-12-27T15:38:46.345828+00:00",
+  "competitors_refreshed_at": "2026-12-27T15:38:46.345828+00:00",
   "competitors": [
     {
       "channel_id": "UCSgGR2kXwKCcG5dKxAT0iug",
       "channel": "Viki Stories",
       "subscribers": 83,
-      "channel_views": 23,
+      "channel_views": 34,
       "video_count": 1,
       "high_performing_recent_videos": [
         {
           "title": "What Could Cause the Next Pandemic? The Truth About Disease X",
-          "views": 12,
+          "views": 23,
           "likes": 1,
           "comments": 0,
           "published_at": "2026-12-20T17:00:02Z",
@@ -99,48 +99,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Anthropic's Deleted Robot Blueprint — What Are They Hiding?",
-      "format": "short",
-      "metrics": {
-        "views": 8.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 6.0,
-        "averageViewPercentage": 28.7,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Turkey's 11,000-Year-Old Stone Mystery",
-      "format": "short",
-      "metrics": {
-        "views": 3.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 7.0,
-        "averageViewPercentage": 23.75,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Atlantis: Geological Fluke or Lost Engineering? #Shorts",
-      "format": "short",
-      "metrics": {
-        "views": 3.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 37.0,
-        "averageViewPercentage": 67.45,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Australia’s Lost Underwater World: New Tech Mapping the Deep",
       "format": "long",
@@ -313,10 +271,10 @@
       "title": "The Biological Anomaly: Kveik Yeast",
       "format": "short",
       "metrics": {
-        "views": 1100.0,
+        "views": 1101.0,
         "estimatedMinutesWatched": 147.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 50.32,
+        "averageViewPercentage": 50.35000000000001,
         "likes": 10.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -355,10 +313,10 @@
       "title": "Göbekli Tepe: The Engineering Anomaly That Broke History #Shorts",
       "format": "short",
       "metrics": {
-        "views": 1123.0,
-        "estimatedMinutesWatched": 223.0,
+        "views": 1127.0,
+        "estimatedMinutesWatched": 224.0,
         "averageViewDuration": 20.0,
-        "averageViewPercentage": 58.19,
+        "averageViewPercentage": 58.08,
         "likes": 9.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -369,11 +327,53 @@
       "title": "The Pacific's Forbidden Road #Shorts",
       "format": "short",
       "metrics": {
-        "views": 865.0,
-        "estimatedMinutesWatched": 89.0,
+        "views": 901.0,
+        "estimatedMinutesWatched": 91.0,
         "averageViewDuration": 13.0,
-        "averageViewPercentage": 44.8,
+        "averageViewPercentage": 44.31,
         "likes": 4.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Gunung Padang: The Megalith Hidden Under a Mountain",
+      "format": "short",
+      "metrics": {
+        "views": 8.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 30.0,
+        "averageViewPercentage": 78.75,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Göbekli Tepe: The 12,000-Year-Old Megalith That Broke History",
+      "format": "long",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 43.0,
+        "averageViewPercentage": 17.53,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Atlantis Discovered? The Cadiz Anomaly Explained",
+      "format": "short",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 6.0,
+        "averageViewPercentage": 22.26,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -455,9 +455,9 @@
   "monetization": {
     "subscribers": 18,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 0.47,
+    "estimated_long_watch_hours_365d": 0.53,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 18450.0,
+    "estimated_shorts_views_90d": 18505.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
