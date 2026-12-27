@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:44:44.708949+00:00",
+  "generated_at": "2026-12-27T16:17:26.637810+00:00",
   "competitors_refreshed_at": "2026-12-26T15:44:44.708949+00:00",
   "competitors": [
     {
@@ -365,10 +365,10 @@
       "title": "शांति मंत्र का असली विज्ञान: Om Dyauha Shantihi | MokshaVani",
       "format": "short",
       "metrics": {
-        "views": 149.0,
+        "views": 153.0,
         "estimatedMinutesWatched": 8.0,
         "averageViewDuration": 13.0,
-        "averageViewPercentage": 98.56,
+        "averageViewPercentage": 94.92,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 1.0,
@@ -379,7 +379,7 @@
       "title": "Raksha Bandhan 2026: Correct Muhurat & Grahan Caution",
       "format": "short",
       "metrics": {
-        "views": 120.0,
+        "views": 121.0,
         "estimatedMinutesWatched": 9.0,
         "averageViewDuration": 20.0,
         "averageViewPercentage": 102.09000000000002,
@@ -421,7 +421,7 @@
       "title": "भगवद्गीता इंटरनेट रेडियो ऐप: 700 श्लोकों का शुद्ध पाठ और मानसिक शांति",
       "format": "short",
       "metrics": {
-        "views": 70.0,
+        "views": 71.0,
         "estimatedMinutesWatched": 21.0,
         "averageViewDuration": 37.0,
         "averageViewPercentage": 65.49,
@@ -463,10 +463,10 @@
       "title": "Maha Mrityunjaya Mantra: 11 Healing Benefits Explained #Shorts",
       "format": "short",
       "metrics": {
-        "views": 140.0,
-        "estimatedMinutesWatched": 10.0,
+        "views": 143.0,
+        "estimatedMinutesWatched": 11.0,
         "averageViewDuration": 13.0,
-        "averageViewPercentage": 71.95,
+        "averageViewPercentage": 71.48,
         "likes": 5.0,
         "comments": 0.0,
         "shares": 1.0,
@@ -507,7 +507,7 @@
       "title": "भगवद्गीता इंटरनेट रेडियो ऐप: 700 श्लोकों का शुद्ध पाठ और मानसिक शांति",
       "format": "short",
       "metrics": {
-        "views": 70.0,
+        "views": 71.0,
         "estimatedMinutesWatched": 21.0,
         "averageViewDuration": 37.0,
         "averageViewPercentage": 65.49,
@@ -551,7 +551,7 @@
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 1.4,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 4084.0,
+    "estimated_shorts_views_90d": 4093.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
