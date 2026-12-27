@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:16:26.186525+00:00",
+  "generated_at": "2026-12-27T15:51:35.120565+00:00",
   "competitors_refreshed_at": "2026-12-25T16:00:29.252809+00:00",
   "competitors": [
     {
@@ -206,20 +206,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "Stop AI Scrapers With Sans AI",
-      "format": "short",
-      "metrics": {
-        "views": 96.0,
-        "estimatedMinutesWatched": 14.0,
-        "averageViewDuration": 20.0,
-        "averageViewPercentage": 43.65,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "The Hidden Cost of AI Shopping Agents",
       "format": "short",
       "metrics": {
@@ -251,7 +237,7 @@
       "title": "Turn Claude Into Your Productivity Command Center",
       "format": "short",
       "metrics": {
-        "views": 64.0,
+        "views": 65.0,
         "estimatedMinutesWatched": 5.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 20.64,
@@ -321,8 +307,8 @@
       "title": "I Connected Claude To My Android Apps & It Got Dangerously Smart",
       "format": "short",
       "metrics": {
-        "views": 135.0,
-        "estimatedMinutesWatched": 13.0,
+        "views": 136.0,
+        "estimatedMinutesWatched": 14.0,
         "averageViewDuration": 18.0,
         "averageViewPercentage": 44.02,
         "likes": 1.0,
@@ -349,10 +335,10 @@
       "title": "OpenAI's Dots Phone Agent: Power vs. Cybersecurity Risk",
       "format": "short",
       "metrics": {
-        "views": 21.0,
-        "estimatedMinutesWatched": 1.0,
+        "views": 22.0,
+        "estimatedMinutesWatched": 2.0,
         "averageViewDuration": 12.0,
-        "averageViewPercentage": 24.38,
+        "averageViewPercentage": 22.96,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -363,10 +349,10 @@
       "title": "Google AI Ultra: Use Gemini 4 in 7 Coding Agents (No Extra API Fees)",
       "format": "short",
       "metrics": {
-        "views": 57.0,
+        "views": 58.0,
         "estimatedMinutesWatched": 3.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 65.48,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 59.61,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -391,10 +377,10 @@
       "title": "xQc's AI Swarm: Building Games with 128 Agents",
       "format": "short",
       "metrics": {
-        "views": 548.0,
-        "estimatedMinutesWatched": 85.0,
+        "views": 550.0,
+        "estimatedMinutesWatched": 86.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 40.77,
+        "averageViewPercentage": 40.54,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -475,11 +461,25 @@
       "title": "Stop Paying for AI: Run DeepSeek Locally for Free #Shorts",
       "format": "short",
       "metrics": {
-        "views": 70.0,
+        "views": 76.0,
         "estimatedMinutesWatched": 8.0,
         "averageViewDuration": 24.0,
-        "averageViewPercentage": 58.599999999999994,
+        "averageViewPercentage": 57.61999999999999,
         "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Cut AI Coding Token Bills in Half: Context Compression",
+      "format": "short",
+      "metrics": {
+        "views": 133.0,
+        "estimatedMinutesWatched": 20.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 43.29,
+        "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -491,10 +491,10 @@
       "title": "xQc's AI Swarm: Building Games with 128 Agents",
       "format": "short",
       "metrics": {
-        "views": 548.0,
-        "estimatedMinutesWatched": 85.0,
+        "views": 550.0,
+        "estimatedMinutesWatched": 86.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 40.77,
+        "averageViewPercentage": 40.54,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -519,10 +519,10 @@
       "title": "PTC Just Put AI Inside Your CAD",
       "format": "short",
       "metrics": {
-        "views": 183.0,
-        "estimatedMinutesWatched": 18.0,
+        "views": 189.0,
+        "estimatedMinutesWatched": 19.0,
         "averageViewDuration": 14.0,
-        "averageViewPercentage": 33.89,
+        "averageViewPercentage": 34.99,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -544,14 +544,14 @@
       }
     },
     {
-      "title": "Stop the Prototype Paradox: Fix Your AI Code",
+      "title": "I Connected Claude To My Android Apps & It Got Dangerously Smart",
       "format": "short",
       "metrics": {
-        "views": 169.0,
-        "estimatedMinutesWatched": 24.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 36.83,
-        "likes": 0.0,
+        "views": 136.0,
+        "estimatedMinutesWatched": 14.0,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 44.02,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -561,9 +561,9 @@
   "monetization": {
     "subscribers": 29,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 31.0,
+    "estimated_long_watch_hours_365d": 31.02,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8470.0,
+    "estimated_shorts_views_90d": 8399.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
