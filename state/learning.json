@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-27T15:51:35.120565+00:00",
-  "competitors_refreshed_at": "2026-12-25T16:00:29.252809+00:00",
+  "generated_at": "2026-12-28T19:28:52.748687+00:00",
+  "competitors_refreshed_at": "2026-12-28T19:28:52.748687+00:00",
   "competitors": [
     {
       "channel_id": "UC8qxhdxV0U2NQ9vinFffDJQ",
       "channel": "ICOR with Tom | AI Productivity",
       "subscribers": 114000,
-      "channel_views": 14684763,
-      "video_count": 647,
+      "channel_views": 14693256,
+      "video_count": 648,
       "high_performing_recent_videos": [
         {
           "title": "Why I Changed My Mind About Obsidian",
-          "views": 4314,
-          "likes": 45,
-          "comments": 5,
+          "views": 4798,
+          "likes": 51,
+          "comments": 8,
           "published_at": "2026-12-21T14:08:41Z",
           "tags": [
             "2026 year in review",
@@ -30,8 +30,28 @@
           "description_excerpt": "In April I said I didn’t need Obsidian. Five months later I was using it every day. One of you asked if that meant you had to start over, too.\nGet the ICOR for Life vault for free 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=qu5awRMPzt0&utm_content=description\n\nWATCH THIS NEXT\n• Our Complete Obsidian Productivity Syste"
         },
         {
+          "title": "I Thought Clicking Was Faster. Then I Tried Skydive.",
+          "views": 1811,
+          "likes": 14,
+          "comments": 1,
+          "published_at": "2026-12-27T21:31:42Z",
+          "tags": [
+            "AI agents",
+            "AI productivity",
+            "AI voice control",
+            "ChatGPT Skydive",
+            "ICOR for Life",
+            "Obsidian",
+            "Obsidian canvas",
+            "Obsidian plugins",
+            "Skydive",
+            "Tom Solid"
+          ],
+          "description_excerpt": "I was still explaining how to test our Obsidian plugin when Skydive started taking meeting notes.\nGet the ICOR for Life vault for free 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=07hp7IsoSvg&utm_content=description\n\nWATCH THIS NEXT\n• Obsidian now replaces my planner, CRM and GoodNotes\nhttps://www.youtube.com/watch?v=3"
+        },
+        {
           "title": "I Had 300 GB of Files. Why Did I Still Need Obsidian?",
-          "views": 702,
+          "views": 720,
           "likes": 6,
           "comments": 1,
           "published_at": "2026-12-19T11:00:30Z",
@@ -46,7 +66,7 @@
         },
         {
           "title": "My AI Agent Hired Another Agent. Here’s What That Means.",
-          "views": 319,
+          "views": 325,
           "likes": 4,
           "comments": 1,
           "published_at": "2026-12-21T11:00:15Z",
@@ -61,7 +81,7 @@
         },
         {
           "title": "How Does a ‘Maybe’ Become a Task in Your AI Meeting Notes?",
-          "views": 268,
+          "views": 300,
           "likes": 2,
           "comments": 4,
           "published_at": "2026-12-22T11:00:03Z",
@@ -73,55 +93,20 @@
             "meeting transcripts"
           ],
           "description_excerpt": "We spend half a meeting brainstorming and throw most of those ideas out. How does an AI note taker know which ones we agreed to act on?\nICOR for Life 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=o1MyqPOZ2Ss&utm_content=description\n\nTap the related video under my name for the full story.\n\n#Shorts #MeetingNotes #Producti"
-        },
-        {
-          "title": "How I Got Through 200 Paper Documents in Minutes",
-          "views": 251,
-          "likes": 1,
-          "comments": 1,
-          "published_at": "2026-12-20T11:00:11Z",
-          "tags": [
-            "claude cowork",
-            "document scanning",
-            "invoice tracking",
-            "organize documents",
-            "paperless office"
-          ],
-          "description_excerpt": "I wanted to know which invoices I’d paid, which were still open and when they were due. That took a bit more than giving each scan a better filename.\nICOR for Life 👉 https://www.myicor.com/?utm_source=youtube&utm_medium=video&utm_campaign=EuNvjrVDBJM&utm_content=description\n\nTap the related video under my name for the full story.\n\n#Shorts #ClaudeCo"
         }
       ]
     },
     {
       "channel_id": "UCcIeotMTE0gZtgcNUnhl2Kw",
       "channel": "The AI Productivity Coach",
-      "subscribers": 45500,
-      "channel_views": 4317244,
-      "video_count": 268,
+      "subscribers": 45600,
+      "channel_views": 4355094,
+      "video_count": 269,
       "high_performing_recent_videos": [
         {
-          "title": "Give Me 17 Minutes and I'll Make You Ridiculously Good With Claude (2027)",
-          "views": 3033,
-          "likes": 48,
-          "comments": 6,
-          "published_at": "2026-12-06T14:45:33Z",
-          "tags": [
-            "how to use claude",
-            "claude tutorial",
-            "claude ai tutorial",
-            "claude for beginners",
-            "claude ai",
-            "how to use claude ai",
-            "claude ai tutorial 2027",
-            "claude ai tutorial for beginners",
-            "claude ai for beginners",
-            "anthropic claude"
-          ],
-          "description_excerpt": "Learn how to use Claude AI in 2027. This full tutorial takes you through three levels: get better answers, set up work you can repeat, and delegate a task you can check.\n\n• Get better answers with your own files, the right model, and Claude’s memory and instructions.\n• Build repeatable workflows with Projects, Skills, connectors and Artifacts.\n• Se"
-        },
-        {
           "title": "I Built a Notion Second Brain for ChatGPT & Claude",
-          "views": 2201,
-          "likes": 31,
+          "views": 2320,
+          "likes": 35,
           "comments": 7,
           "published_at": "2026-12-13T14:45:02Z",
           "tags": [
@@ -140,7 +125,7 @@
         },
         {
           "title": "Me on Claude AI at 2am",
-          "views": 1152,
+          "views": 1158,
           "likes": 12,
           "comments": 3,
           "published_at": "2026-12-12T17:30:07Z",
@@ -154,8 +139,8 @@
         },
         {
           "title": "Notion Tutorial: Let AI Build Your Workspace",
-          "views": 1093,
-          "likes": 16,
+          "views": 1114,
+          "likes": 17,
           "comments": 1,
           "published_at": "2026-12-17T14:45:10Z",
           "tags": [
@@ -173,8 +158,28 @@
           "description_excerpt": "Setting up Notion for the first time? Use Claude or ChatGPT to help you build a personalised Notion workspace for your projects, tasks and ideas.\n\n🧠 Copy the free Notion setup prompt here:\nhttps://aiproductivitycoach.com/notion-second-brain/\n\n🚀 Want to build your own AI agents and systems for work? Join my January 2027 interest list with no commitm"
         },
         {
+          "title": "10 Ways to Use AI to Get Ahead at Work in 2027",
+          "views": 938,
+          "likes": 19,
+          "comments": 4,
+          "published_at": "2026-12-27T15:00:22Z",
+          "tags": [
+            "AI at work",
+            "how to use AI at work",
+            "AI for work",
+            "AI at work 2027",
+            "AI productivity",
+            "AI in 2027",
+            "AI tips",
+            "ChatGPT",
+            "Claude AI",
+            "Gemini"
+          ],
+          "description_excerpt": "If you want to get ahead in 2027, learning how to use AI at work matters more than finding another AI tool. In this video, I'll show you 10 practical ways to get more from the AI tools you already use, whether that's ChatGPT, Claude, Gemini or Microsoft Copilot.\n\nWe'll go beyond writing prompts and look at ways to make AI work better for you, from "
+        },
+        {
           "title": "Claude AI Tutorial in 60 Seconds",
-          "views": 922,
+          "views": 930,
           "likes": 18,
           "comments": 3,
           "published_at": "2026-12-06T17:30:31Z",
@@ -205,20 +210,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "The Hidden Cost of AI Shopping Agents",
-      "format": "short",
-      "metrics": {
-        "views": 28.0,
-        "estimatedMinutesWatched": 1.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 60.83,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "AI Agents Finally Get a Physical Reality",
       "format": "short",
@@ -391,8 +382,8 @@
       "title": "Gemini Notebook: Build Websites from Research",
       "format": "short",
       "metrics": {
-        "views": 10.0,
-        "estimatedMinutesWatched": 0.0,
+        "views": 12.0,
+        "estimatedMinutesWatched": 1.0,
         "averageViewDuration": 21.0,
         "averageViewPercentage": 54.25,
         "likes": 1.0,
@@ -447,7 +438,7 @@
       "title": "How F1 Actually Polices AI: No Code Scanners",
       "format": "short",
       "metrics": {
-        "views": 57.0,
+        "views": 58.0,
         "estimatedMinutesWatched": 4.0,
         "averageViewDuration": 10.0,
         "averageViewPercentage": 26.72,
@@ -461,10 +452,10 @@
       "title": "Stop Paying for AI: Run DeepSeek Locally for Free #Shorts",
       "format": "short",
       "metrics": {
-        "views": 76.0,
-        "estimatedMinutesWatched": 8.0,
-        "averageViewDuration": 24.0,
-        "averageViewPercentage": 57.61999999999999,
+        "views": 78.0,
+        "estimatedMinutesWatched": 9.0,
+        "averageViewDuration": 23.0,
+        "averageViewPercentage": 55.22,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -479,6 +470,20 @@
         "estimatedMinutesWatched": 20.0,
         "averageViewDuration": 19.0,
         "averageViewPercentage": 43.29,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why AI Swarms Beat Solo Models at Coding #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 56.0,
+        "estimatedMinutesWatched": 6.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 25.28,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -502,20 +507,6 @@
       }
     },
     {
-      "title": "Why AI Just Killed The Atari Homebrew Awards",
-      "format": "short",
-      "metrics": {
-        "views": 414.0,
-        "estimatedMinutesWatched": 94.0,
-        "averageViewDuration": 23.0,
-        "averageViewPercentage": 51.580000000000005,
-        "likes": 3.0,
-        "comments": 0.0,
-        "shares": 1.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "PTC Just Put AI Inside Your CAD",
       "format": "short",
       "metrics": {
@@ -527,6 +518,20 @@
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why AI Just Killed The Atari Homebrew Awards",
+      "format": "short",
+      "metrics": {
+        "views": 233.0,
+        "estimatedMinutesWatched": 57.0,
+        "averageViewDuration": 27.0,
+        "averageViewPercentage": 60.41,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     },
     {
@@ -563,7 +568,7 @@
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 31.02,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8399.0,
+    "estimated_shorts_views_90d": 8458.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
