@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:30:15.866209+00:00",
+  "generated_at": "2026-12-28T19:17:45.430516+00:00",
   "competitors_refreshed_at": "2026-12-27T15:30:15.866209+00:00",
   "competitors": [
     {
@@ -198,34 +198,6 @@
   ],
   "own_analytics": [
     {
-      "title": "Why Earth's Magnetic Poles Swap Places",
-      "format": "short",
-      "metrics": {
-        "views": 140.0,
-        "estimatedMinutesWatched": 11.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 46.58,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Antarctica is a Desert",
-      "format": "short",
-      "metrics": {
-        "views": 715.0,
-        "estimatedMinutesWatched": 95.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 47.24,
-        "likes": 8.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
       "title": "Why the Amazon Has Zero Bridges",
       "format": "short",
       "metrics": {
@@ -313,10 +285,10 @@
       "title": "Why Aerogel Defies Physics",
       "format": "short",
       "metrics": {
-        "views": 998.0,
+        "views": 999.0,
         "estimatedMinutesWatched": 517.0,
-        "averageViewDuration": 46.0,
-        "averageViewPercentage": 255.75,
+        "averageViewDuration": 45.0,
+        "averageViewPercentage": 255.29999999999998,
         "likes": 9.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -327,10 +299,10 @@
       "title": "Why Ice Is the Only Solid That Floats on Water",
       "format": "short",
       "metrics": {
-        "views": 1052.0,
+        "views": 1054.0,
         "estimatedMinutesWatched": 120.0,
         "averageViewDuration": 13.0,
-        "averageViewPercentage": 57.93000000000001,
+        "averageViewPercentage": 57.92,
         "likes": 11.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -425,10 +397,10 @@
       "title": "Why Bridges Must Sway to Survive",
       "format": "short",
       "metrics": {
-        "views": 879.0,
-        "estimatedMinutesWatched": 93.0,
+        "views": 899.0,
+        "estimatedMinutesWatched": 94.0,
         "averageViewDuration": 14.0,
-        "averageViewPercentage": 53.16,
+        "averageViewPercentage": 52.33,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -439,10 +411,10 @@
       "title": "Why Qin's Bronze Weapons Never Rust",
       "format": "short",
       "metrics": {
-        "views": 370.0,
-        "estimatedMinutesWatched": 70.0,
+        "views": 375.0,
+        "estimatedMinutesWatched": 73.0,
         "averageViewDuration": 23.0,
-        "averageViewPercentage": 55.33,
+        "averageViewPercentage": 55.47,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -453,10 +425,10 @@
       "title": "The 2,000-Year-Old Analog Computer",
       "format": "short",
       "metrics": {
-        "views": 375.0,
-        "estimatedMinutesWatched": 72.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 39.43,
+        "views": 513.0,
+        "estimatedMinutesWatched": 95.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 36.46,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -467,11 +439,39 @@
       "title": "Why Roman Concrete Gets Stronger Underwater",
       "format": "short",
       "metrics": {
-        "views": 473.0,
-        "estimatedMinutesWatched": 67.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 123.68,
+        "views": 532.0,
+        "estimatedMinutesWatched": 83.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 137.12,
         "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Terracotta Army Weapons Never Rusted #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 706.0,
+        "estimatedMinutesWatched": 89.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 42.53,
+        "likes": 5.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Bridges Must Sway #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 888.0,
+        "estimatedMinutesWatched": 58.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 57.49999999999999,
+        "likes": 4.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -483,10 +483,10 @@
       "title": "Why Aerogel Defies Physics",
       "format": "short",
       "metrics": {
-        "views": 998.0,
+        "views": 999.0,
         "estimatedMinutesWatched": 517.0,
-        "averageViewDuration": 46.0,
-        "averageViewPercentage": 255.75,
+        "averageViewDuration": 45.0,
+        "averageViewPercentage": 255.29999999999998,
         "likes": 9.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -551,13 +551,13 @@
     }
   ],
   "monetization": {
-    "subscribers": 26,
+    "subscribers": 25,
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 12.27,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 30592.0,
+    "estimated_shorts_views_90d": 32410.0,
     "shorts_view_target": 10000000,
-    "bottleneck": "shorts_reach",
+    "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
   }
 }
