@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-27T15:38:46.345828+00:00",
-  "competitors_refreshed_at": "2026-12-27T15:38:46.345828+00:00",
+  "generated_at": "2026-12-29T16:47:24.272562+00:00",
+  "competitors_refreshed_at": "2026-12-29T16:47:24.272562+00:00",
   "competitors": [
     {
       "channel_id": "UCSgGR2kXwKCcG5dKxAT0iug",
       "channel": "Viki Stories",
       "subscribers": 83,
-      "channel_views": 34,
+      "channel_views": 38,
       "video_count": 1,
       "high_performing_recent_videos": [
         {
           "title": "What Could Cause the Next Pandemic? The Truth About Disease X",
-          "views": 23,
+          "views": 27,
           "likes": 1,
           "comments": 0,
           "published_at": "2026-12-20T17:00:02Z",
@@ -99,48 +99,6 @@
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Australia’s Lost Underwater World: New Tech Mapping the Deep",
-      "format": "long",
-      "metrics": {
-        "views": 0.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Cosmic Rays Reveal Jerusalem's Forbidden Underworld",
-      "format": "short",
-      "metrics": {
-        "views": 486.0,
-        "estimatedMinutesWatched": 68.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 57.75,
-        "likes": 7.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 2.0
-      }
-    },
-    {
-      "title": "The Impossible Mountain Blueprint of 1919",
-      "format": "short",
-      "metrics": {
-        "views": 1220.0,
-        "estimatedMinutesWatched": 262.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 67.79,
-        "likes": 10.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "The 11,000-Year-Old Face That Defies History",
       "format": "short",
@@ -271,10 +229,10 @@
       "title": "The Biological Anomaly: Kveik Yeast",
       "format": "short",
       "metrics": {
-        "views": 1101.0,
-        "estimatedMinutesWatched": 147.0,
+        "views": 1102.0,
+        "estimatedMinutesWatched": 148.0,
         "averageViewDuration": 15.0,
-        "averageViewPercentage": 50.35000000000001,
+        "averageViewPercentage": 50.34,
         "likes": 10.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -327,7 +285,7 @@
       "title": "The Pacific's Forbidden Road #Shorts",
       "format": "short",
       "metrics": {
-        "views": 901.0,
+        "views": 900.0,
         "estimatedMinutesWatched": 91.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 44.31,
@@ -341,10 +299,10 @@
       "title": "Gunung Padang: The Megalith Hidden Under a Mountain",
       "format": "short",
       "metrics": {
-        "views": 8.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 30.0,
-        "averageViewPercentage": 78.75,
+        "views": 16.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 23.0,
+        "averageViewPercentage": 60.51,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -355,7 +313,7 @@
       "title": "Göbekli Tepe: The 12,000-Year-Old Megalith That Broke History",
       "format": "long",
       "metrics": {
-        "views": 1.0,
+        "views": 2.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 43.0,
         "averageViewPercentage": 17.53,
@@ -369,10 +327,52 @@
       "title": "Atlantis Discovered? The Cadiz Anomaly Explained",
       "format": "short",
       "metrics": {
+        "views": 18.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 47.51,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Bimini Road: Atlantis Found Beneath The Bahamas? #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 2.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 2.0,
+        "averageViewPercentage": 7.5,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Great Pyramid: The Impossible Engineering Mystery",
+      "format": "short",
+      "metrics": {
+        "views": 1041.0,
+        "estimatedMinutesWatched": 155.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 51.97999999999999,
+        "likes": 8.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Egypt's Forbidden Engineering: The Great Pyramid's Hidden Corridor",
+      "format": "short",
+      "metrics": {
         "views": 1.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 6.0,
-        "averageViewPercentage": 22.26,
+        "averageViewDuration": 32.0,
+        "averageViewPercentage": 94.76,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -455,9 +455,9 @@
   "monetization": {
     "subscribers": 18,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 0.53,
+    "estimated_long_watch_hours_365d": 0.6,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 18505.0,
+    "estimated_shorts_views_90d": 19578.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
