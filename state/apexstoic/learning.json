@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T15:28:37.090746+00:00",
-  "competitors_refreshed_at": "2026-12-26T15:28:37.090746+00:00",
+  "generated_at": "2026-12-29T16:55:36.434336+00:00",
+  "competitors_refreshed_at": "2026-12-29T16:55:36.434336+00:00",
   "competitors": [
     {
       "channel_id": "UCuzbLj073kgs--hXQKPB7Eg",
       "channel": "Essential Stoicism",
       "subscribers": 1560,
-      "channel_views": 256256,
+      "channel_views": 256257,
       "video_count": 345,
       "high_performing_recent_videos": [
         {
@@ -115,7 +115,7 @@
       "channel_id": "UC9rm7-vnA3KaCqrqHvmmU8A",
       "channel": "Stoic Treasury",
       "subscribers": 1190,
-      "channel_views": 23718,
+      "channel_views": 23732,
       "video_count": 91,
       "high_performing_recent_videos": [
         {
@@ -140,7 +140,7 @@
         },
         {
           "title": "The Unseen Stoic Mindset That Leads to Success | Stoicism Philosophy",
-          "views": 400,
+          "views": 403,
           "likes": 16,
           "comments": 0,
           "published_at": "2026-08-19T13:00:37Z",
@@ -180,7 +180,7 @@
         },
         {
           "title": "The Stoic Journal: Master Your Mind in 10 Minutes a Day | Stoicism",
-          "views": 264,
+          "views": 266,
           "likes": 1,
           "comments": 0,
           "published_at": "2026-08-14T10:30:38Z",
@@ -200,7 +200,7 @@
         },
         {
           "title": "The Secret to Stoic Discipline: How to Build Unstoppable Willpower | Stoicism",
-          "views": 258,
+          "views": 261,
           "likes": 4,
           "comments": 0,
           "published_at": "2026-08-12T13:15:02Z",
@@ -222,14 +222,41 @@
     },
     {
       "channel_id": "UC8wubAjHYpIdb8fIryRKYuw",
-      "channel": "Stoic Momentum",
-      "subscribers": 64,
-      "channel_views": 13096,
-      "video_count": 32,
+      "channel": "HAPPY HAPPY",
+      "subscribers": 116,
+      "channel_views": 24561,
+      "video_count": 35,
       "high_performing_recent_videos": [
         {
+          "title": "SHE MOVES EXACTLY LIKE A DOLL... it's almost impossible to believe #shorts",
+          "views": 16974,
+          "likes": 245,
+          "comments": 0,
+          "published_at": "2026-12-29T06:05:46Z",
+          "tags": [],
+          "description_excerpt": ""
+        },
+        {
+          "title": "CRAZIEST 4D CINEMA 📽️ MOMENTS 😱😱 #shorts",
+          "views": 6262,
+          "likes": 82,
+          "comments": 0,
+          "published_at": "2026-12-27T05:48:38Z",
+          "tags": [],
+          "description_excerpt": ""
+        },
+        {
+          "title": "WHAT'S FAKE ABOUT THESE 4D THREATERS!!😱😱😱 #shorts",
+          "views": 1626,
+          "likes": 19,
+          "comments": 1,
+          "published_at": "2026-12-27T22:01:11Z",
+          "tags": [],
+          "description_excerpt": ""
+        },
+        {
           "title": "BE THAT GUY #motivation #shorts",
-          "views": 478,
+          "views": 482,
           "likes": 13,
           "comments": 1,
           "published_at": "2026-12-13T13:00:15Z",
@@ -238,154 +265,18 @@
         },
         {
           "title": "Excellence Is a Choice, Not Chance 🔥 | Motivation #Shorts",
-          "views": 269,
+          "views": 271,
           "likes": 6,
           "comments": 0,
           "published_at": "2026-12-18T13:50:34Z",
           "tags": [],
           "description_excerpt": "Excellence doesn't happen by accident. It comes from intention, hard work, smart decisions, and consistent effort. Your choices shape your destiny. Choose excellence. 💪Hashtags:#Motivation #Excellence #Discipline #SuccessMindset #SelfImprovement #Shorts"
-        },
-        {
-          "title": "CONSISTENCY IS YOUR SUPERPOWER! Never Give Up 💪🔥 | Stoic Motivation #Shorts",
-          "views": 256,
-          "likes": 2,
-          "comments": 1,
-          "published_at": "2026-12-12T13:00:14Z",
-          "tags": [
-            "consistency motivation",
-            "never give up motivation",
-            "consistency is key",
-            "powerful motivational speech",
-            "discipline mindset",
-            "success motivation",
-            "stay consistent",
-            "motivational shorts",
-            "stoic motivation",
-            "self discipline"
-          ],
-          "description_excerpt": "Consistency is the secret behind every great achievement.\n\nKeep going when life gets difficult.\nKeep working when nobody is watching.\nSkip the distractions. Sacrifice comfort. Fight through every obstacle.\n\nNever take your foot off the gas!\n\nRemember, it's hard to beat a person who never gives up.\n\nYour success depends on how consistently you show "
-        },
-        {
-          "title": "life is not easy 😊 #mindset  #stoicism  #speech #motivational #quotes #usa #shorts",
-          "views": 152,
-          "likes": 4,
-          "comments": 0,
-          "published_at": "2026-12-21T10:30:48Z",
-          "tags": [],
-          "description_excerpt": ""
-        },
-        {
-          "title": "How to Train Your Brain to Love Doing Hard Things",
-          "views": 115,
-          "likes": 7,
-          "comments": 0,
-          "published_at": "2026-12-07T12:00:37Z",
-          "tags": [],
-          "description_excerpt": "To watch full video 👉  https://youtu.be/npuOGMLSfsw"
         }
       ]
     }
   ],
   "own_comments": [],
   "own_analytics": [
-    {
-      "title": "Casualties: Unknown: The Stoic Simulation of Mortality",
-      "format": "short",
-      "metrics": {
-        "views": 147.0,
-        "estimatedMinutesWatched": 10.0,
-        "averageViewDuration": 12.0,
-        "averageViewPercentage": 33.28,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Stoic Crisis Survival — Panic vs. The Unbroken Mind",
-      "format": "short",
-      "metrics": {
-        "views": 97.0,
-        "estimatedMinutesWatched": 22.0,
-        "averageViewDuration": 89.0,
-        "averageViewPercentage": 357.36,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Why Stoicism Hits Differently After 40 | Marcus Aurelius",
-      "format": "short",
-      "metrics": {
-        "views": 182.0,
-        "estimatedMinutesWatched": 24.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 58.13,
-        "likes": 5.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Control Your Emotions or Be Destroyed | Brutal Stoicism",
-      "format": "short",
-      "metrics": {
-        "views": 281.0,
-        "estimatedMinutesWatched": 78.0,
-        "averageViewDuration": 37.0,
-        "averageViewPercentage": 104.03999999999999,
-        "likes": 8.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Stoicism and The Austrian Mind: The Blueprint for Unshakeable Agency",
-      "format": "long",
-      "metrics": {
-        "views": 4.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 3.72,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Vacations Won't Cure Your Burnout | Brutal Stoic Rule",
-      "format": "short",
-      "metrics": {
-        "views": 284.0,
-        "estimatedMinutesWatched": 34.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 54.730000000000004,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "How Stoics Destroy Online Aggression | ApexStoic",
-      "format": "short",
-      "metrics": {
-        "views": 151.0,
-        "estimatedMinutesWatched": 15.0,
-        "averageViewDuration": 11.0,
-        "averageViewPercentage": 35.69,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "Seneca's Rule: Stop Buying Emotional Debt",
       "format": "short",
@@ -404,10 +295,10 @@
       "title": "Stoic Science: Override Your Biological Weakness",
       "format": "short",
       "metrics": {
-        "views": 123.0,
+        "views": 125.0,
         "estimatedMinutesWatched": 7.0,
         "averageViewDuration": 12.0,
-        "averageViewPercentage": 113.69,
+        "averageViewPercentage": 113.53,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -432,7 +323,7 @@
       "title": "Memento Mori: The Stoic Weapon Against Hesitation",
       "format": "short",
       "metrics": {
-        "views": 128.0,
+        "views": 129.0,
         "estimatedMinutesWatched": 8.0,
         "averageViewDuration": 12.0,
         "averageViewPercentage": 45.99,
@@ -460,10 +351,10 @@
       "title": "Stoic Silence: The Tactical Discretion of Masters",
       "format": "short",
       "metrics": {
-        "views": 30.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 10.0,
-        "averageViewPercentage": 51.39,
+        "views": 34.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 56.16,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -488,10 +379,10 @@
       "title": "Stop Being Lazy: The Brutal Stoic Formula",
       "format": "short",
       "metrics": {
-        "views": 729.0,
+        "views": 731.0,
         "estimatedMinutesWatched": 136.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 89.23,
+        "averageViewPercentage": 89.29,
         "likes": 7.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -502,7 +393,7 @@
       "title": "Memento Mori: Why Remembering Death Makes You Fearless",
       "format": "short",
       "metrics": {
-        "views": 183.0,
+        "views": 188.0,
         "estimatedMinutesWatched": 13.0,
         "averageViewDuration": 12.0,
         "averageViewPercentage": 40.53,
@@ -530,10 +421,10 @@
       "title": "Betrayal: The Stoic Strategy to Stay Unmoved #Shorts",
       "format": "short",
       "metrics": {
-        "views": 208.0,
-        "estimatedMinutesWatched": 17.0,
+        "views": 213.0,
+        "estimatedMinutesWatched": 18.0,
         "averageViewDuration": 12.0,
-        "averageViewPercentage": 45.05,
+        "averageViewPercentage": 46.59,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -544,10 +435,10 @@
       "title": "Stoic Silence: The Tactical Disadvantage of Talking #Shorts",
       "format": "short",
       "metrics": {
-        "views": 160.0,
-        "estimatedMinutesWatched": 18.0,
+        "views": 163.0,
+        "estimatedMinutesWatched": 19.0,
         "averageViewDuration": 20.0,
-        "averageViewPercentage": 54.16,
+        "averageViewPercentage": 55.04,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -563,6 +454,104 @@
         "averageViewDuration": 129.0,
         "averageViewPercentage": 33.71,
         "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Epictetus: Destroy the Need for Approval",
+      "format": "short",
+      "metrics": {
+        "views": 129.0,
+        "estimatedMinutesWatched": 11.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 47.61,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Marcus Aurelius: Stop Begging for Approval",
+      "format": "short",
+      "metrics": {
+        "views": 149.0,
+        "estimatedMinutesWatched": 23.0,
+        "averageViewDuration": 24.0,
+        "averageViewPercentage": 71.93,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Stop Auditioning for People Who Don't Matter #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 69.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 63.24000000000001,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Stoic Discipline: 3 Rules to Master Your Life #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 90.0,
+        "estimatedMinutesWatched": 14.0,
+        "averageViewDuration": 27.0,
+        "averageViewPercentage": 62.99,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "10 Marcus Aurelius Rules for Unshakeable Leadership",
+      "format": "long",
+      "metrics": {
+        "views": 18.0,
+        "estimatedMinutesWatched": 9.0,
+        "averageViewDuration": 47.0,
+        "averageViewPercentage": 11.96,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Stoic Brutality: Why Betrayal Means Nothing",
+      "format": "short",
+      "metrics": {
+        "views": 167.0,
+        "estimatedMinutesWatched": 31.0,
+        "averageViewDuration": 24.0,
+        "averageViewPercentage": 65.74,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Brutal Truth About Silence",
+      "format": "short",
+      "metrics": {
+        "views": 294.0,
+        "estimatedMinutesWatched": 36.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 96.96,
+        "likes": 4.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -588,28 +577,14 @@
       "title": "Stop Being Lazy: The Brutal Stoic Formula",
       "format": "short",
       "metrics": {
-        "views": 729.0,
+        "views": 731.0,
         "estimatedMinutesWatched": 136.0,
         "averageViewDuration": 18.0,
-        "averageViewPercentage": 89.23,
+        "averageViewPercentage": 89.29,
         "likes": 7.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Jerry Seinfeld Lives by Marcus Aurelius",
-      "format": "short",
-      "metrics": {
-        "views": 244.0,
-        "estimatedMinutesWatched": 87.0,
-        "averageViewDuration": 36.0,
-        "averageViewPercentage": 76.85,
-        "likes": 7.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 3.0
       }
     },
     {
@@ -639,14 +614,28 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Why Vacations Won't Cure Your Burnout | Brutal Stoic Rule",
+      "format": "short",
+      "metrics": {
+        "views": 284.0,
+        "estimatedMinutesWatched": 34.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 54.730000000000004,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
     }
   ],
   "monetization": {
     "subscribers": 16,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 0.7,
+    "estimated_long_watch_hours_365d": 0.88,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8731.0,
+    "estimated_shorts_views_90d": 9654.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
