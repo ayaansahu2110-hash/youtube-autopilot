@@ -18,7 +18,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.347223+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.039415+00:00"
     },
     {
       "video_id": "_sd7bLRor_o",
@@ -173,7 +173,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.419660+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.101146+00:00"
     },
     {
       "video_id": "rOXhektjpHg",
@@ -273,7 +273,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.368786+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.055267+00:00"
     },
     {
       "video_id": "5R3YR8lO-hQ",
@@ -444,7 +444,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.427776+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.110309+00:00"
     },
     {
       "video_id": "_FozGQGjT74",
@@ -492,17 +492,17 @@
       "script_preview": "",
       "created_at": "2026-10-10T17:18:44Z",
       "analytics": {
-        "views": 0.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 24.47,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-18T15:10:39.196915+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.108034+00:00"
     },
     {
       "video_id": "SN6_j-wBvuE",
@@ -522,7 +522,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.363404+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.048469+00:00"
     },
     {
       "video_id": "OhnIA4OlnXs",
@@ -541,7 +541,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.360712+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.046225+00:00"
     },
     {
       "video_id": "kvotNIjf1Y8",
@@ -955,7 +955,7 @@
       "script_preview": "A spacecraft returning home hits the atmosphere as a wall of fire. To survive, it must endure 7,000 degrees Fahrenheit. This heat isn't just friction; it's the violent compression of gas against the craft's blunt face. Engineers at NASA's Ames Research Center discovered that the safest strategy is to feed the fire. By using ablative shields like PICA, the outer shell is engineered to char and physically erode away, carrying extreme energy into the atmosphere rather than into the capsule. While emerging designs test non-ablative radiative cooling, for current missions, the sacrifice of the shie",
       "created_at": "2026-11-08T07:50:39.925434+00:00",
       "analytics": {
-        "views": 4.0,
+        "views": 3.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -964,7 +964,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.339144+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.034877+00:00"
     },
     {
       "video_id": "o03IgW76gqY",
@@ -1040,7 +1040,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.352635+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.041709+00:00"
     },
     {
       "video_id": "0q-37YxUNg8",
@@ -1099,7 +1099,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.376912+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.096480+00:00"
     },
     {
       "video_id": "8ngSj-m7ttc",
@@ -1158,7 +1158,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.422381+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.103452+00:00"
     },
     {
       "video_id": "oQSjZlECwvw",
@@ -1208,7 +1208,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.379577+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.098845+00:00"
     },
     {
       "video_id": "QjpHso8Sh-8",
@@ -1228,7 +1228,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.371514+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.059808+00:00"
     },
     {
       "video_id": "UdPN1QxyZEo",
@@ -1323,7 +1323,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.344515+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.037145+00:00"
     },
     {
       "video_id": "oYYGDkkrql4",
@@ -1343,16 +1343,16 @@
       "script_preview": "Beneath the surface, a fire can burn for centuries. In abandoned coal mines, the ground becomes a furnace. It starts with a flicker. A lightning strike or spontaneous oxidation. Once ignited, the seams create their own weather. Subsidence opens massive cracks. These act as chimneys. Drawing oxygen deep into the dark. These fissures feed the flames. Turning earth into a toxic engine. We see the warning. Scorched rocks and plumes of sulfur dioxide. USGS documents these fires. But long-term behavior remains elusive. It is a geological trap that refuses to die.",
       "created_at": "2026-11-27T21:11:21.113184+00:00",
       "analytics": {
-        "views": 17.0,
+        "views": 15.0,
         "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 41.42,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 46.6,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.328345+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.023492+00:00"
     },
     {
       "video_id": "Nmlq5kzjkSE",
@@ -1381,7 +1381,7 @@
       "script_preview": "",
       "created_at": "2026-11-28T13:22:42Z",
       "analytics": {
-        "views": 2.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
         "averageViewDuration": 0.0,
         "averageViewPercentage": 0.0,
@@ -1391,7 +1391,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.358037+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.057543+00:00"
     },
     {
       "video_id": "UPlgcnxN16A",
@@ -1410,7 +1410,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.374224+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.062055+00:00"
     },
     {
       "video_id": "8sHIbAwY--E",
@@ -1420,17 +1420,17 @@
       "script_preview": "",
       "created_at": "2026-11-29T13:12:26Z",
       "analytics": {
-        "views": 7.0,
+        "views": 1.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 5.0,
-        "averageViewPercentage": 13.16,
-        "likes": 1.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.331072+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.052991+00:00"
     },
     {
       "video_id": "e8BaMmO0NPE",
@@ -1460,17 +1460,17 @@
       "script_preview": "",
       "created_at": "2026-11-29T19:18:05Z",
       "analytics": {
-        "views": 7.0,
+        "views": 4.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 4.0,
-        "averageViewPercentage": 11.05,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.333742+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.030325+00:00"
     },
     {
       "video_id": "wtQ-cgrxVhw",
@@ -1480,17 +1480,17 @@
       "script_preview": "",
       "created_at": "2026-11-30T06:43:25Z",
       "analytics": {
-        "views": 34.0,
-        "estimatedMinutesWatched": 8.0,
-        "averageViewDuration": 30.0,
-        "averageViewPercentage": 52.86,
-        "likes": 2.0,
+        "views": 18.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 21.68,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.325656+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.021231+00:00"
     },
     {
       "video_id": "iGAqfVN--JA",
@@ -1509,7 +1509,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.226974+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.870116+00:00"
     },
     {
       "video_id": "t0VolEcxbyQ",
@@ -1528,7 +1528,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.272182+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.971842+00:00"
     },
     {
       "video_id": "vRdQoip5wOU",
@@ -1547,7 +1547,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.341828+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.032604+00:00"
     },
     {
       "video_id": "BaRLTKzimJ4",
@@ -1566,7 +1566,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.314828+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.012120+00:00"
     },
     {
       "video_id": "FqXewXfc748",
@@ -1586,7 +1586,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.261473+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.965208+00:00"
     },
     {
       "video_id": "11eZeFuQEHQ",
@@ -1606,7 +1606,7 @@
         "subscribersGained": 1.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.224270+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.867888+00:00"
     },
     {
       "video_id": "GANhJRWegEw",
@@ -1626,7 +1626,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.355335+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.043958+00:00"
     },
     {
       "video_id": "XB4ouPyBiao",
@@ -1645,7 +1645,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.298766+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.996324+00:00"
     },
     {
       "video_id": "3wzqvCIJHSM",
@@ -1664,7 +1664,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.221286+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.865274+00:00"
     },
     {
       "video_id": "yuMAyDeRjZA",
@@ -1684,7 +1684,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.288129+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.987443+00:00"
     },
     {
       "video_id": "4iwTEH38-Yg",
@@ -1703,7 +1703,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.306903+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.002959+00:00"
     },
     {
       "video_id": "_ZVzP0rEi3w",
@@ -1722,7 +1722,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.296112+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.994111+00:00"
     },
     {
       "video_id": "RGRp7LLKE6o",
@@ -1741,7 +1741,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.240145+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.947271+00:00"
     },
     {
       "video_id": "HMxWFzINmnA",
@@ -1760,7 +1760,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.245407+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.951704+00:00"
     },
     {
       "video_id": "H-afdyYzNdE",
@@ -1779,7 +1779,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.242768+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.949478+00:00"
     },
     {
       "video_id": "DgkTGx6GUEg",
@@ -1798,7 +1798,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.301447+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.998544+00:00"
     },
     {
       "video_id": "lUTImwiwowg",
@@ -1817,7 +1817,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.425084+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.105761+00:00"
     },
     {
       "video_id": "5ls_rmXmomc",
@@ -1836,7 +1836,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.312190+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.007369+00:00"
     },
     {
       "video_id": "htkidx-Gebs",
@@ -1855,7 +1855,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.322947+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.016706+00:00"
     },
     {
       "video_id": "lISuI8ep2yg",
@@ -1874,7 +1874,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.269517+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.969628+00:00"
     },
     {
       "video_id": "B1UJzJiUvBk",
@@ -1893,7 +1893,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.304212+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.000749+00:00"
     },
     {
       "video_id": "R9DEt_YIZJg",
@@ -1912,7 +1912,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.309543+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.005171+00:00"
     },
     {
       "video_id": "HPny-oDcGbM",
@@ -1931,7 +1931,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.264117+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.967414+00:00"
     },
     {
       "video_id": "U8hWalWhxgo",
@@ -1950,7 +1950,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.255975+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.958315+00:00"
     },
     {
       "video_id": "pUd-_5cRDqc",
@@ -1969,7 +1969,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.293437+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.991890+00:00"
     },
     {
       "video_id": "b0WtDr7iud4",
@@ -1988,7 +1988,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.366112+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.050742+00:00"
     },
     {
       "video_id": "csteS3MZzRQ",
@@ -1998,7 +1998,7 @@
       "script_preview": "",
       "created_at": "2026-12-18T13:30:26Z",
       "analytics": {
-        "views": 455.0,
+        "views": 456.0,
         "estimatedMinutesWatched": 53.0,
         "averageViewDuration": 13.0,
         "averageViewPercentage": 43.54,
@@ -2008,7 +2008,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.285491+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.985228+00:00"
     },
     {
       "video_id": "S8JV7ImQ9xs",
@@ -2027,7 +2027,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.320209+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.014414+00:00"
     },
     {
       "video_id": "LxNVipvVt4Q",
@@ -2047,7 +2047,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.250667+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.956109+00:00"
     },
     {
       "video_id": "3Bg48UAkdSM",
@@ -2057,7 +2057,7 @@
       "script_preview": "This material is 99.8% air, yet it ignores a blowtorch. How does a ghost-like solid defy physics? It is silica aerogel. Inside, its structure is a labyrinth of pores smaller than the mean free path of air molecules. When heat tries to move, it collides with the solid framework before it can travel anywhere. Convection and conduction are crushed at the nanoscale. It acts like a thermal wall, trapping temperature differentials of over a thousand degrees. It is not just insulation; it is a structural deadlock for energy. Why does the void hold the heat?",
       "created_at": "2026-12-19T14:42:32.573697+00:00",
       "analytics": {
-        "views": 999.0,
+        "views": 1000.0,
         "estimatedMinutesWatched": 517.0,
         "averageViewDuration": 45.0,
         "averageViewPercentage": 255.29999999999998,
@@ -2066,7 +2066,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.237531+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.945065+00:00"
     },
     {
       "video_id": "JJ-7mwd-eZ0",
@@ -2086,7 +2086,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.232251+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.940594+00:00"
     },
     {
       "video_id": "Uk4eLJZrJbw",
@@ -2106,7 +2106,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.229622+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.935931+00:00"
     },
     {
       "video_id": "V2VwsWen7-E",
@@ -2126,7 +2126,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.274863+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.974065+00:00"
     },
     {
       "video_id": "ZTOx43_BCv0",
@@ -2145,7 +2145,7 @@
         "shares": 0.0,
         "subscribersGained": 1.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.258802+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.962979+00:00"
     },
     {
       "video_id": "a7V1A9SIwi8",
@@ -2164,7 +2164,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.336472+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:49.028079+00:00"
     },
     {
       "video_id": "5G9iVgXKdX0",
@@ -2184,7 +2184,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.280183+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.980713+00:00"
     },
     {
       "video_id": "Y6hyi_f-Xg8",
@@ -2204,7 +2204,7 @@
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.234919+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.942832+00:00"
     },
     {
       "video_id": "orjxFx4tryg",
@@ -2214,7 +2214,7 @@
       "script_preview": "Why don't suspension bridges snap in gales? Total rigidity seems strong, but invites catastrophe. In 1940, Tacoma Narrows twisted and collapsed. Torsional flutter trapped destructive wind energy. Modern bridges are designed to move. Aerodynamic deck vents bleed wind pressure. Open steel trusses let airflow pass through. Streamlined profiles eliminate dangerous structural lift. Flexible cable geometry redistributes tensile stresses. Massive concrete anchor blocks absorb dynamic loads. Internal tuned mass dampers act as counterweights. They swing out-of-phase to absorb kinetic vibrations. Contro",
       "created_at": "2026-12-23T16:03:39.976524+00:00",
       "analytics": {
-        "views": 899.0,
+        "views": 898.0,
         "estimatedMinutesWatched": 94.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 52.33,
@@ -2223,7 +2223,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.248053+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.953906+00:00"
     },
     {
       "video_id": "Qelqms-1reU",
@@ -2233,7 +2233,7 @@
       "script_preview": "How did Qin Dynasty weapons survive two millennia without rusting? Unearthed near the Terracotta Army, these bronze swords remained pristine while iron artifacts nearby dissolved. Chemical analysis from the British Museum confirms ancient smiths achieved remarkable alloy purity. Yet, the real breakthrough was environmental. Organic tree lacquer used on wooden crossbolts created an accidental waterproof barrier, sealing the metal from humidity. Smithsonian researchers note the surrounding alkaline loess soil further protected the blades, arresting corrosion in a low-oxygen vacuum. It wasn’t int",
       "created_at": "2026-12-23T16:13:48.128652+00:00",
       "analytics": {
-        "views": 375.0,
+        "views": 376.0,
         "estimatedMinutesWatched": 73.0,
         "averageViewDuration": 23.0,
         "averageViewPercentage": 55.47,
@@ -2242,7 +2242,7 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.290776+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.989673+00:00"
     },
     {
       "video_id": "4nn1U-_1SHQ",
@@ -2252,16 +2252,16 @@
       "script_preview": "A 2,000-year-old bronze gear from a Mediterranean shipwreck shouldn't exist. In 1901, sponge divers hauled this encrusted fragment from deep water off Antikythera. Decades later, three-dimensional X-ray tomography revealed thirty precision gear trains with triangular teeth. It functions as an ancient analog computer. By turning a hand-operated bronze crank, Hellenistic astronomers calculated the moon's variable orbital speed. Additional dial faces tracked the Metonic cycle... ...allowing creators to predict solar eclipses and schedule athletic games. This engineering mirrors modern clockwork, ",
       "created_at": "2026-12-24T15:57:00.686436+00:00",
       "analytics": {
-        "views": 513.0,
+        "views": 512.0,
         "estimatedMinutesWatched": 95.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 36.46,
+        "averageViewPercentage": 36.31,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.282836+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.982909+00:00"
     },
     {
       "video_id": "tHTZpIxcWWw",
@@ -2271,16 +2271,16 @@
       "script_preview": "Why does Roman concrete grow stronger in the ocean while ours decays? Our modern cement crumbles in saltwater within decades. But Roman piers survive two millennia. Researchers found the secret isn't just in the mix, it’s in the chemical reaction. When seawater hit their unique volcanic ash and lime mortar, it didn't just sit there. It triggered a continuous pozzolanic reaction. Over centuries, this created rare tobermorite crystal plates. These minerals interlocked, physically binding the concrete together tighter over time. It’s a self-healing geological bridge. But we still don't know if we",
       "created_at": "2026-12-24T16:03:17.230041+00:00",
       "analytics": {
-        "views": 532.0,
-        "estimatedMinutesWatched": 83.0,
+        "views": 554.0,
+        "estimatedMinutesWatched": 87.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 137.12,
-        "likes": 1.0,
-        "comments": 0.0,
+        "averageViewPercentage": 136.49,
+        "likes": 2.0,
+        "comments": 1.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
-      "analytics_updated_at": "2026-12-28T19:17:45.277530+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.978487+00:00"
     },
     {
       "video_id": "ACtHV0AQaBQ",
@@ -2290,17 +2290,17 @@
       "script_preview": "",
       "created_at": "2026-12-25T13:13:57Z",
       "analytics": {
-        "views": 706.0,
-        "estimatedMinutesWatched": 89.0,
+        "views": 774.0,
+        "estimatedMinutesWatched": 98.0,
         "averageViewDuration": 14.0,
-        "averageViewPercentage": 42.53,
+        "averageViewPercentage": 41.9,
         "likes": 5.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.266751+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.960764+00:00"
     },
     {
       "video_id": "vPGOfcdsY5A",
@@ -2310,17 +2310,17 @@
       "script_preview": "",
       "created_at": "2026-12-25T13:30:21Z",
       "analytics": {
-        "views": 888.0,
-        "estimatedMinutesWatched": 58.0,
-        "averageViewDuration": 9.0,
-        "averageViewPercentage": 57.49999999999999,
+        "views": 1057.0,
+        "estimatedMinutesWatched": 131.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 138.53,
         "likes": 4.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       },
       "source": "youtube_sync",
-      "analytics_updated_at": "2026-12-28T19:17:45.253325+00:00"
+      "analytics_updated_at": "2026-12-29T16:40:48.938355+00:00"
     },
     {
       "video_id": "5ewtKBgSvEg",
@@ -2329,7 +2329,17 @@
       "format": "short",
       "script_preview": "Every map on Earth needs only four colors. But for over a century, mathematicians couldn't prove it. The problem wasn't logic; it was sheer volume. In 1976, Appel and Haken didn't just write a proof; they brute-forced it. They fed 1,936 distinct map configurations into a room-sized computer. Over one thousand hours of processing proved the impossible. It changed math forever: we had moved from pure human deduction to algorithmic certainty. We’ve traded elegance for exhaustion. Is math still math if a human can't follow the proof? Tell me what you think below.",
       "created_at": "2026-12-26T15:09:38.488214+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 555.0,
+        "estimatedMinutesWatched": 108.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 59.95,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      },
+      "analytics_updated_at": "2026-12-29T16:40:48.976268+00:00"
     },
     {
       "video_id": "kMOksw6gtRg",
@@ -2338,7 +2348,17 @@
       "format": "short",
       "script_preview": "Why does a number nobody can break keep your money safe? Every digital transaction you make hides behind a ghost. Computers multiply two massive prime numbers in microseconds, yet reversing that—prime factorization—can take eons. This is the RSA trapdoor. NIST guidelines confirm this asymmetry remains the bedrock of global banking. But primes are irregular; the Riemann Hypothesis suggests a secret order to their chaos. While we rely on this complexity, current proofs remain incomplete. We built our digital world on a mountain we haven't fully climbed. Is it a foundation, or just a beautiful, f",
       "created_at": "2026-12-26T15:15:11.426889+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 52.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 6.0,
+        "averageViewPercentage": 31.34,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      },
+      "analytics_updated_at": "2026-12-29T16:40:49.018958+00:00"
     },
     {
       "video_id": "CyxoQG025-Y",
@@ -2347,7 +2367,17 @@
       "format": "long",
       "script_preview": "Inside the hushed, sterile environment of a Formula 1 garage, a multi-million dollar machine sits completely motionless. Yet, despite the cold ambient air, the tires are visibly burning with heat, shielded by mysterious, glowing, high-voltage thermal blankets. Long before a Formula 1 car even makes contact with the abrasive track surface, the tires undergo a rigorous preparation phase. This process is not merely a suggestion, but a fundamental requirement for the vehicle to function safely. Each wheel is cocooned in complex, high-voltage electric blankets that wrap tightly around the rubber. T",
       "created_at": "2026-12-26T15:42:40.313081+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 11.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 5.87,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      },
+      "analytics_updated_at": "2026-12-29T16:40:49.025802+00:00"
     },
     {
       "video_id": "uw_-ouUl2h8",
@@ -2395,6 +2425,16 @@
       "script_preview": "On Venus, the sun rises in the west. This isn't just a quirk; it’s a cosmic braking event. Most planets spin with their birth momentum, yet Venus rotates in reverse. Scientists identify its crushing carbon dioxide atmosphere as the primary mechanism. Thick, relentless storm circulation creates constant friction against the rocky surface, exerting a sustained atmospheric torque. Over billions of years, this drag acted like a persistent planetary brake, eventually flipping the planet's rotation. While theories regarding ancient giant impacts remain, the role of atmospheric torque is empirically ",
       "created_at": "2026-12-28T19:35:41.590476+00:00",
       "analytics": {}
+    },
+    {
+      "video_id": "peVTtQkbdkM",
+      "topic": "The Math Protecting Your Bank Account #Shorts",
+      "title": "The Math Protecting Your Bank Account #Shorts",
+      "format": "short",
+      "script_preview": "",
+      "created_at": "2026-12-29T13:30:22Z",
+      "analytics": {},
+      "source": "youtube_sync"
     }
   ],
   "topics": [
@@ -3162,6 +3202,27 @@
       "title": "Why Venus Spins Backwards",
       "format": "short",
       "created_at": "2026-12-28T19:35:41.590476+00:00"
+    },
+    {
+      "topic": "Why Venus Spins Backwards #Shorts",
+      "title": "Why Venus Spins Backwards #Shorts",
+      "format": "short",
+      "created_at": "2026-12-28T22:00:06Z",
+      "source": "youtube_sync"
+    },
+    {
+      "topic": "Why Saturn's Moon Has Lakes of Liquid Gas #Shorts",
+      "title": "Why Saturn's Moon Has Lakes of Liquid Gas #Shorts",
+      "format": "short",
+      "created_at": "2026-12-28T22:00:09Z",
+      "source": "youtube_sync"
+    },
+    {
+      "topic": "The Math Protecting Your Bank Account #Shorts",
+      "title": "The Math Protecting Your Bank Account #Shorts",
+      "format": "short",
+      "created_at": "2026-12-29T13:30:22Z",
+      "source": "youtube_sync"
     }
   ]
 }
