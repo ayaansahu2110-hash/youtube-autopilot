@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:40:49.112600+00:00",
+  "generated_at": "2026-12-30T16:21:00.605516+00:00",
   "competitors_refreshed_at": "2026-12-29T16:40:49.112600+00:00",
   "competitors": [
     {
@@ -198,34 +198,6 @@
   ],
   "own_analytics": [
     {
-      "title": "The Quantum Physics of Laser Coherence",
-      "format": "short",
-      "metrics": {
-        "views": 456.0,
-        "estimatedMinutesWatched": 53.0,
-        "averageViewDuration": 13.0,
-        "averageViewPercentage": 43.54,
-        "likes": 5.0,
-        "comments": 1.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "How Light Crosses The Ocean",
-      "format": "short",
-      "metrics": {
-        "views": 66.0,
-        "estimatedMinutesWatched": 33.0,
-        "averageViewDuration": 92.0,
-        "averageViewPercentage": 204.8,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "How Light Crosses Oceans",
       "format": "short",
       "metrics": {
@@ -243,10 +215,10 @@
       "title": "Why Aerogel Defies Physics",
       "format": "short",
       "metrics": {
-        "views": 1000.0,
+        "views": 1001.0,
         "estimatedMinutesWatched": 517.0,
         "averageViewDuration": 45.0,
-        "averageViewPercentage": 255.29999999999998,
+        "averageViewPercentage": 254.93,
         "likes": 9.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -369,10 +341,10 @@
       "title": "Why Qin's Bronze Weapons Never Rust",
       "format": "short",
       "metrics": {
-        "views": 376.0,
+        "views": 375.0,
         "estimatedMinutesWatched": 73.0,
         "averageViewDuration": 23.0,
-        "averageViewPercentage": 55.47,
+        "averageViewPercentage": 55.78999999999999,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -383,10 +355,10 @@
       "title": "The 2,000-Year-Old Analog Computer",
       "format": "short",
       "metrics": {
-        "views": 512.0,
+        "views": 511.0,
         "estimatedMinutesWatched": 95.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 36.31,
+        "averageViewPercentage": 36.4,
         "likes": 2.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -411,10 +383,10 @@
       "title": "Why Terracotta Army Weapons Never Rusted #Shorts",
       "format": "short",
       "metrics": {
-        "views": 774.0,
+        "views": 775.0,
         "estimatedMinutesWatched": 98.0,
         "averageViewDuration": 14.0,
-        "averageViewPercentage": 41.9,
+        "averageViewPercentage": 41.87,
         "likes": 5.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -425,10 +397,10 @@
       "title": "Why Bridges Must Sway #Shorts",
       "format": "short",
       "metrics": {
-        "views": 1057.0,
-        "estimatedMinutesWatched": 131.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 138.53,
+        "views": 1053.0,
+        "estimatedMinutesWatched": 130.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 137.36,
         "likes": 4.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -439,11 +411,11 @@
       "title": "The Day Math Broke: The Four Color Theorem",
       "format": "short",
       "metrics": {
-        "views": 555.0,
-        "estimatedMinutesWatched": 108.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 59.95,
-        "likes": 2.0,
+        "views": 599.0,
+        "estimatedMinutesWatched": 115.0,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 57.95,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -453,28 +425,56 @@
       "title": "Why Prime Numbers Keep Your Money Safe",
       "format": "short",
       "metrics": {
-        "views": 52.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 6.0,
-        "averageViewPercentage": 31.34,
-        "likes": 0.0,
+        "views": 120.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 7.0,
+        "averageViewPercentage": 34.81,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 0.0
+        "subscribersGained": 1.0
       }
     },
     {
       "title": "The Physics of F1 Tire Warmers",
       "format": "long",
       "metrics": {
-        "views": 11.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 5.87,
-        "likes": 1.0,
+        "views": 29.0,
+        "estimatedMinutesWatched": 4.0,
+        "averageViewDuration": 24.0,
+        "averageViewPercentage": 6.460000000000001,
+        "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "The 2,000-Year-Old Analog Computer #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 1085.0,
+        "estimatedMinutesWatched": 140.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 56.74,
+        "likes": 17.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why F1 Drivers Endure Six Gs",
+      "format": "short",
+      "metrics": {
+        "views": 435.0,
+        "estimatedMinutesWatched": 24.0,
+        "averageViewDuration": 8.0,
+        "averageViewPercentage": 43.51,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     }
   ],
@@ -483,10 +483,10 @@
       "title": "Why Bridges Must Sway #Shorts",
       "format": "short",
       "metrics": {
-        "views": 1057.0,
-        "estimatedMinutesWatched": 131.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 138.53,
+        "views": 1053.0,
+        "estimatedMinutesWatched": 130.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 137.36,
         "likes": 4.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -497,10 +497,10 @@
       "title": "Why Aerogel Defies Physics",
       "format": "short",
       "metrics": {
-        "views": 1000.0,
+        "views": 1001.0,
         "estimatedMinutesWatched": 517.0,
         "averageViewDuration": 45.0,
-        "averageViewPercentage": 255.29999999999998,
+        "averageViewPercentage": 254.93,
         "likes": 9.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -536,17 +536,17 @@
       }
     },
     {
-      "title": "How Light Crosses Oceans",
+      "title": "The 2,000-Year-Old Analog Computer #Shorts",
       "format": "short",
       "metrics": {
-        "views": 890.0,
-        "estimatedMinutesWatched": 112.0,
-        "averageViewDuration": 17.0,
-        "averageViewPercentage": 112.31,
-        "likes": 4.0,
-        "comments": 1.0,
+        "views": 1085.0,
+        "estimatedMinutesWatched": 140.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 56.74,
+        "likes": 17.0,
+        "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 0.0
+        "subscribersGained": 1.0
       }
     }
   ],
