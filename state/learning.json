@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:28:52.748687+00:00",
+  "generated_at": "2026-12-30T17:05:07.356993+00:00",
   "competitors_refreshed_at": "2026-12-28T19:28:52.748687+00:00",
   "competitors": [
     {
@@ -211,20 +211,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "AI Agents Finally Get a Physical Reality",
-      "format": "short",
-      "metrics": {
-        "views": 105.0,
-        "estimatedMinutesWatched": 7.0,
-        "averageViewDuration": 9.0,
-        "averageViewPercentage": 27.46,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Turn Claude Into Your Productivity Command Center",
       "format": "short",
       "metrics": {
@@ -368,10 +354,10 @@
       "title": "xQc's AI Swarm: Building Games with 128 Agents",
       "format": "short",
       "metrics": {
-        "views": 550.0,
+        "views": 551.0,
         "estimatedMinutesWatched": 86.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 40.54,
+        "averageViewPercentage": 40.62,
         "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -452,7 +438,7 @@
       "title": "Stop Paying for AI: Run DeepSeek Locally for Free #Shorts",
       "format": "short",
       "metrics": {
-        "views": 78.0,
+        "views": 77.0,
         "estimatedMinutesWatched": 9.0,
         "averageViewDuration": 23.0,
         "averageViewPercentage": 55.22,
@@ -480,11 +466,25 @@
       "title": "Why AI Swarms Beat Solo Models at Coding #Shorts",
       "format": "short",
       "metrics": {
-        "views": 56.0,
-        "estimatedMinutesWatched": 6.0,
+        "views": 67.0,
+        "estimatedMinutesWatched": 8.0,
         "averageViewDuration": 12.0,
-        "averageViewPercentage": 25.28,
+        "averageViewPercentage": 25.989999999999995,
         "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Local AI vs Cloud: Stop Paying Token Taxes",
+      "format": "short",
+      "metrics": {
+        "views": 36.0,
+        "estimatedMinutesWatched": 4.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 44.48,
+        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -496,53 +496,11 @@
       "title": "xQc's AI Swarm: Building Games with 128 Agents",
       "format": "short",
       "metrics": {
-        "views": 550.0,
+        "views": 551.0,
         "estimatedMinutesWatched": 86.0,
         "averageViewDuration": 17.0,
-        "averageViewPercentage": 40.54,
+        "averageViewPercentage": 40.62,
         "likes": 3.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "PTC Just Put AI Inside Your CAD",
-      "format": "short",
-      "metrics": {
-        "views": 189.0,
-        "estimatedMinutesWatched": 19.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 34.99,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "Why AI Just Killed The Atari Homebrew Awards",
-      "format": "short",
-      "metrics": {
-        "views": 233.0,
-        "estimatedMinutesWatched": 57.0,
-        "averageViewDuration": 27.0,
-        "averageViewPercentage": 60.41,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "FBI vs AI: The War for Critical Infrastructure",
-      "format": "short",
-      "metrics": {
-        "views": 178.0,
-        "estimatedMinutesWatched": 43.0,
-        "averageViewDuration": 25.0,
-        "averageViewPercentage": 51.68000000000001,
-        "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -561,14 +519,56 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Vibe Coding: Ship Apps Faster (But Do This First)",
+      "format": "short",
+      "metrics": {
+        "views": 150.0,
+        "estimatedMinutesWatched": 12.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 30.380000000000003,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Cut AI Coding Token Bills in Half: Context Compression",
+      "format": "short",
+      "metrics": {
+        "views": 133.0,
+        "estimatedMinutesWatched": 20.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 43.29,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "PTC Just Put AI Inside Your CAD",
+      "format": "short",
+      "metrics": {
+        "views": 136.0,
+        "estimatedMinutesWatched": 13.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 32.55,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "monetization": {
     "subscribers": 29,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 31.02,
+    "estimated_long_watch_hours_365d": 31.03,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 8458.0,
+    "estimated_shorts_views_90d": 8432.0,
     "shorts_view_target": 10000000,
     "bottleneck": "shorts_reach",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
