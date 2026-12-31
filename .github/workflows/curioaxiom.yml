@@ -1,8 +1,10 @@
-name: CurioAxiom Facts Pipeline
+name: CurioAxiom Facts Pipeline (LEGACY - Manual Fallback Only)
 
 on:
-  schedule:
-    - cron: "30 8 * * *"   # 14:00 Asia/Kolkata (after 08:00 UTC quota reset)
+  # Disabled: CurioAxiom production moved to the local ICIV Flow continuous
+  # talking-character pipeline (scripts/install_daily_curioaxiom_task.ps1).
+  # schedule:
+  #   - cron: "30 8 * * *"   # 14:00 Asia/Kolkata (after 08:00 UTC quota reset)
   workflow_dispatch:
     inputs:
       slot:
