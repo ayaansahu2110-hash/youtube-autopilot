@@ -1,0 +1,5 @@
+﻿$ErrorActionPreference = 'Continue'
+Set-Location 'E:\youtube-autopilot'
+"$(Get-Date -Format o) [START] iciv.comment_worker" | Add-Content 'E:\youtube-autopilot\logs\comment_worker.log'
+& 'E:\youtube-autopilot\.venv\Scripts\python.exe' -m iciv.comment_worker *>> 'E:\youtube-autopilot\logs\comment_worker.log'
+"$(Get-Date -Format o) [DONE] exit=$LASTEXITCODE" | Add-Content 'E:\youtube-autopilot\logs\comment_worker.log'

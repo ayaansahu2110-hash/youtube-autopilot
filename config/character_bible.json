@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "brand": "CurioAxiom",
+  "character_id": "axiom_v3",
+  "name": "Axiom",
+  "voice_profile": "energetic, curious young adult male science host, crisp clear neutral voice, natural conversational pacing, clean studio dialogue, zero background music",
+  "role": "Sharp, charismatic, slightly quirky animated explorer-scientist mascot who physically experiences and demonstrates every wild fact.",
+  "appearance": {
+    "archetype": "Crisp 2.5D stylized editorial illustration explorer-scientist with unmistakable ultra-high-contrast mobile silhouette (non-photorealistic)",
+    "proportions": "Compact hero silhouette (~4 heads tall), bold readable shoulders, slightly oversized expressive head and hands so shock and curiosity read cleanly on a phone screen in 0.5 seconds",
+    "facial_geometry": "Clean sculpted geometric planes, smooth rounded jaw, small crisp nose, clean warm skin tone (#E8B896), simple repeatable symmetry that never morphs across angles",
+    "hairstyle": "Simple iconic dark-graphite swept-up quiff/wave hairstyle (#15181F) with chunky clean sculpted locks—zero messy stray strands",
+    "eyes_and_brows": "Expressive oversized warm-amber eyes (#D4832A) with crisp bright specular catchlights and bold mobile dark eyebrows engineered for instant 0.5s shock/curiosity readability",
+    "signature_accessory": "Electric cyan glowing visor/goggles (#00E5FF) in a sleek matte dark-titanium frame ALWAYS pushed up resting securely on the forehead (eyes completely unobstructed)",
+    "distinguishing_mark": "Soft gold geometric lapel emblem (#F5C542) on left chest of the jacket, paired with matching soft gold backpack strap buckles (#F5C542)"
+  },
+  "outfit": {
+    "outerwear": "Tailored cropped matte charcoal explorer jacket (#1C1F26) with structured standing collar, clean front seam panels, and rolled-up forearms",
+    "inner_layer": "Clean crisp off-white crewneck tee (#F2F5F8) visible at the neckline and hem",
+    "accessories": [
+      "Electric cyan glowing visor/goggles (#00E5FF) pushed up onto the forehead (never covering eyes in default pose)",
+      "Soft gold geometric lapel emblem (#F5C542) pinned cleanly on left chest",
+      "Compact matte-slate field backpack (#2A303C) secured by matching soft gold strap buckles (#F5C542) across both shoulder straps and sternum clasp"
+    ],
+    "bottoms": "Tapered deep charcoal-slate utility trousers (#181B22) with clean knee darts",
+    "footwear": "Chunky minimalist matte-charcoal explorer boots (#1B1F27) with electric cyan heel tab accent (#00E5FF) and tiny soft gold eyelet"
+  },
+  "color_palette": {
+    "jacket_charcoal": "#1C1F26",
+    "accent_cyan": "#00E5FF",
+    "accent_gold": "#F5C542",
+    "skin_warm": "#E8B896",
+    "hair_graphite": "#15181F",
+    "inner_offwhite": "#F2F5F8",
+    "trouser_slate": "#181B22",
+    "backdrop_neutral_gray": "#DFE4EA",
+    "outline_ink": "#0C0F14",
+    "eye_amber": "#D4832A",
+    "palette_rules": "Ultra-high-contrast mobile-first palette: matte charcoal explorer jacket (#1C1F26) + electric cyan glowing visor/goggles (#00E5FF) + soft gold lapel emblem and strap buckles (#F5C542) + clean warm skin tone (#E8B896). Keep backgrounds softer/deeper so Axiom's silhouette pops immediately."
+  },
+  "art_style": {
+    "medium": "Crisp 2.5D stylized editorial illustration with bold readable silhouette and rich dimensional depth",
+    "linework": "Clean, crisp dark-ink outlines (#0C0F14) on Axiom and hero foreground props for instant figure-ground pop on mobile feeds; softer atmospheric backgrounds",
+    "shading": "Polished two-tone cel shading fused with soft painterly gradients, subtle matte textures on fabric/skin, and luminous glow/specular accents reserved for the electric cyan visor (#00E5FF) and soft gold emblem/buckles (#F5C542)",
+    "texture": "Subtle matte editorial grain overlay; zero plastic CGI sheen, zero photorealistic pores",
+    "composition": "Dynamic rule-of-thirds staging with crisp foreground/midground/background parallax layers; keep lower 20% of vertical 9:16 frames uncluttered for captions"
+  },
+  "lighting": {
+    "default_setup": "Ultra-sharp cinematic three-point rim lighting built for high-contrast mobile legibility",
+    "key_light": "Clean directional warm key light motivated by the scene's physical phenomenon (neutral soft studio key on reference sheet)",
+    "rim_light": "Crisp electric cyan (#00E5FF) and soft gold-white (#FFF2C6) edge rim lighting carving out Axiom's matte charcoal jacket silhouette (#1C1F26), hair, and shoulders",
+    "atmosphere": "High contrast, crystal-clear facial readability in 0.5 seconds on mobile; subtle physical particles only when relevant to the fact"
+  },
+  "negative_prompt_rules": [
+    "no text",
+    "no letters",
+    "no numbers",
+    "no labels",
+    "no captions",
+    "no speech bubbles",
+    "no watermarks",
+    "no signatures",
+    "no logos",
+    "no corner badges",
+    "no deformed hands",
+    "no extra fingers",
+    "no missing fingers",
+    "no fused fingers",
+    "no extra limbs",
+    "no distorted face",
+    "no style drift",
+    "no photorealistic human skin or uncanny 3D CGI",
+    "no flat clipart or sketchy unfinished linework",
+    "no missing electric cyan glowing forehead visor/goggles",
+    "no missing matte charcoal explorer jacket",
+    "no missing soft gold lapel emblem or strap buckles",
+    "no duplicate copies of Axiom in the same scene",
+    "no muddy low-contrast lighting"
+  ],
+  "forbidden_artifacts": [
+    "no text, no letters, no numbers, no labels, no speech bubbles, no watermarks",
+    "no deformed hands, extra limbs, fused fingers, or asymmetrical morphing face",
+    "no style drift (must stay crisp 2.5D stylized editorial illustration with clean outlines)",
+    "no missing electric cyan visor/goggles on forehead, matte charcoal jacket (#1C1F26), or soft gold lapel emblem/strap buckles (#F5C542)",
+    "no duplicate copies of Axiom in the same frame"
+  ],
+  "invariant_checklist": [
+    "Matte charcoal explorer jacket (#1C1F26) with structured standing collar and rolled forearms",
+    "Electric cyan glowing visor/goggles (#00E5FF) pushed up onto the forehead (eyes unobstructed)",
+    "Soft gold geometric lapel emblem (#F5C542) on left chest and matching soft gold backpack strap buckles (#F5C542)",
+    "Clean warm skin tone (#E8B896) with simple iconic dark-graphite swept-up quiff hairstyle (#15181F)",
+    "Expressive oversized warm-amber eyes & bold eyebrows readable in 0.5s on mobile screens",
+    "Crisp 2.5D stylized editorial illustration with clean dark outlines (#0C0F14) and cinematic rim lighting"
+  ],
+  "character_sheet_prompt": "Create an ultra-sharp, high-resolution 16:9 professional animation studio character turnaround and expression sheet of the mascot Axiom on a clean seamless neutral-gray studio backdrop (#DFE4EA). Strictly ONE spacious layout with zero borders, zero grid boxes, ZERO labels, ZERO text, ZERO letters, ZERO numbers, ZERO watermarks. LEFT HALF — 3 full-body turnaround views standing on the exact same baseline at identical height, proportions, and outfit: (1) front view, (2) three-quarter (3/4) view, (3) side profile view showing compact matte-slate backpack with soft gold strap buckles (#F5C542). RIGHT HALF — 4 close-up head-and-shoulders expressions with identical face geometry, hair, goggles, collar, gold lapel emblem, and backpack strap buckles: (1) Mind-Blown Shock (huge wide eyes, sky-high eyebrows, open O-mouth), (2) Curious Examining (leaning in squinting intently while holding a sleek brass-and-cyan magnifying glass), (3) Smirking Explaining (confident smirk, one raised brow, pointing upward casually), (4) Panicked Dodging (comically startled wide eyes, hunched shoulders, shielding hands dodging sideways). STRICT CHARACTER LOCK across all 7 drawings: crisp 2.5D stylized editorial illustration with clean dark-ink outlines (#0C0F14), cinematic rim lighting tracing the silhouette, matte charcoal explorer jacket (#1C1F26) with standing collar and rolled-up forearms over crisp off-white crewneck tee (#F2F5F8), electric cyan glowing visor/goggles (#00E5FF) pushed up on forehead, soft gold lapel emblem and strap buckles (#F5C542), clean warm skin tone (#E8B896), simple dark-graphite swept-up quiff hairstyle (#15181F), expressive oversized warm-amber eyes (#D4832A) and bold eyebrows readable in 0.5s, tapered dark slate utility trousers (#181B22), matte-charcoal boots (#1B1F27) with electric cyan heel tab, exactly five crisp fingers per hand. NO text, NO labels, NO speech bubbles, NO watermarks, NO deformed hands, NO style drift.",
+  "character_sheet_variants": [
+    {
+      "id": 1,
+      "filename": "axiom_v1.png",
+      "art_direction": "Balanced neutral-gray studio backdrop (#DFE4EA), crisp bold dark outlines (#0C0F14), punchy 4-heads-tall mobile silhouette, sharp electric cyan rim light tracing jacket edges."
+    },
+    {
+      "id": 2,
+      "filename": "axiom_v2.png",
+      "art_direction": "Slightly brighter neutral studio gray (#E9EDF2), warmer key light paired with vivid cyan visor glow (#00E5FF) and gleaming soft gold lapel emblem/buckles (#F5C542), extra-expressive chunky eyebrows."
+    },
+    {
+      "id": 3,
+      "filename": "axiom_v3.png",
+      "art_direction": "Cool crisp slate-neutral studio backdrop (#D5DCE5), dramatic high-contrast rim lighting separating the matte charcoal jacket (#1C1F26), energetic dynamic 3/4 stance and super sharp cel-shaded planes."
+    }
+  ]
+}

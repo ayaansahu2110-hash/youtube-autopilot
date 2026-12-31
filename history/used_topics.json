@@ -1,0 +1,827 @@
+{
+  "schema_version": "1.0",
+  "channel": "CurioAxiom",
+  "updated_at": "2026-12-31T13:49:23.809900+00:00",
+  "topics": [
+    {
+      "topic": "Why Formula 1 Brakes Glow Red",
+      "format": "short",
+      "created_at": "2026-08-30T06:36:07Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Airplane Windows Are Round",
+      "format": "short",
+      "created_at": "2026-08-30T09:29:24Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "A Year of Surprising Science from NASA's InSight Mars Mission",
+      "format": "short",
+      "created_at": "2026-08-30T09:56:16.166510+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Nancy Grace Roman Space Telescope",
+      "format": "short",
+      "created_at": "2026-08-31T03:45:13.165343+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Roman Science",
+      "format": "short",
+      "created_at": "2026-09-01T13:46:02.071086+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Venus is Hotter Than Mercury",
+      "format": "short",
+      "created_at": "2026-09-02T14:48:29Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Physics of Falling Forever",
+      "format": "short",
+      "created_at": "2026-09-02T15:50:44Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Astronauts Float in Orbit",
+      "format": "short",
+      "created_at": "2026-09-12T09:48:50.246520+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Astronauts Never Stop Falling",
+      "format": "short",
+      "created_at": "2026-09-12T09:49:16Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why is the Ocean Salty?",
+      "format": "short",
+      "created_at": "2026-09-14T13:07:52Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Spacecraft Heat Shields Burn On Purpose",
+      "format": "short",
+      "created_at": "2026-09-14T13:17:46Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Spacecraft Must Burn to Survive",
+      "format": "short",
+      "created_at": "2026-09-14T18:21:55Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Ocean Water Is Salty",
+      "format": "short",
+      "created_at": "2026-09-15T15:23:01Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Heat Shields Burn on Purpose",
+      "format": "short",
+      "created_at": "2026-09-16T14:47:21Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Sky Changes Color",
+      "format": "short",
+      "created_at": "2026-09-17T14:32:50Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Deep Ocean Can Crush a Submarine",
+      "format": "short",
+      "created_at": "2026-09-17T14:49:59.130644+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why The Deep Ocean Crushes Submarines",
+      "format": "short",
+      "created_at": "2026-09-17T14:50:27Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Lightning Is Hotter Than the Sun's Surface",
+      "format": "short",
+      "created_at": "2026-09-18T11:52:21.956778+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Lightning Is 5x Hotter Than the Sun",
+      "format": "short",
+      "created_at": "2026-09-18T11:52:48Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Moon Moves Earth's Oceans",
+      "format": "short",
+      "created_at": "2026-09-18T16:46:49.142713+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Gravitational Pulse of the Tides",
+      "format": "short",
+      "created_at": "2026-09-18T16:47:20Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Moon Changes Shape Without Changing Its Shape",
+      "format": "short",
+      "created_at": "2026-09-19T18:18:21.650384+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Moon Changes Shape",
+      "format": "short",
+      "created_at": "2026-09-19T18:18:48Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Jet Trails Sometimes Linger for Hours",
+      "format": "short",
+      "created_at": "2026-09-24T12:13:56.717052+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Physics of Persistent Contrails",
+      "format": "short",
+      "created_at": "2026-09-24T12:14:26Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why a Hurricane Has a Calm Eye",
+      "format": "short",
+      "created_at": "2026-09-25T13:58:06.061959+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Physics of the Hurricane Eye",
+      "format": "short",
+      "created_at": "2026-09-25T13:58:33Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Rivers Never Flow Straight",
+      "format": "long",
+      "created_at": "2026-10-07T12:57:13Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Glacier Ice Looks Blue",
+      "format": "short",
+      "created_at": "2026-10-07T13:03:45.615839+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Glacier Ice Is Deep Blue",
+      "format": "short",
+      "created_at": "2026-10-07T13:04:09Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Physics of Aurora Colors",
+      "format": "short",
+      "created_at": "2026-10-10T17:18:44Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Chemistry of Aurora Colors",
+      "format": "short",
+      "created_at": "2026-10-10T17:26:25Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Geysers Erupt Instead of Flowing Steadily",
+      "format": "short",
+      "created_at": "2026-10-10T19:03:27.781541+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Physics of Geyser Eruptions",
+      "format": "short",
+      "created_at": "2026-10-10T19:03:54Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why a Compass Does Not Point to True North",
+      "format": "short",
+      "created_at": "2026-10-10T19:09:51.873485+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Compass Paradox",
+      "format": "short",
+      "created_at": "2026-10-10T19:10:18Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Cooling Lava Forms Stone Columns",
+      "format": "short",
+      "created_at": "2026-10-14T12:35:20.052493+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Lava Forms Perfect Stone Columns",
+      "format": "short",
+      "created_at": "2026-10-14T12:35:51Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Fog Hugs The Ground",
+      "format": "short",
+      "created_at": "2026-10-14T14:04:21Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Glaciers Carve U-Shaped Valleys",
+      "format": "short",
+      "created_at": "2026-10-15T12:13:30Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Autumn Leaves Reveal Hidden Colors",
+      "format": "short",
+      "created_at": "2026-10-15T12:49:50.843494+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Leaves Are Actually Stripping Their Mask",
+      "format": "short",
+      "created_at": "2026-10-15T12:50:24Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Mars Has Blue Sunsets",
+      "format": "short",
+      "created_at": "2026-10-16T12:01:21Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why NASA spacecraft heat shields char during atmospheric reentry",
+      "format": "short",
+      "created_at": "2026-11-08T07:50:39.925434+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Formula 1 brakes glow red-hot at 1,000°C without melting",
+      "format": "short",
+      "created_at": "2026-11-08T08:45:50.469996+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why commercial airplane passenger windows are strictly oval and have a tiny hole",
+      "format": "short",
+      "created_at": "2026-11-08T09:36:18.189814+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why astronauts float in the International Space Station despite Earth's gravity being 90 percent",
+      "format": "short",
+      "created_at": "2026-11-08T10:01:31.191170+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Atmospheric Reentry: How Spacecraft Survive 3,000°C Plasma Without Melting",
+      "format": "long",
+      "created_at": "2026-11-08T14:07:52.697194+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Sky Is Blue but Sunsets Are Red",
+      "format": "short",
+      "created_at": "2026-11-09T12:05:08.877770+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Sunsets turn Red while the Sky stays Blue",
+      "format": "short",
+      "created_at": "2026-11-09T12:38:28Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Moon Pulls Earth's Oceans",
+      "format": "short",
+      "created_at": "2026-11-13T11:40:30Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Rivers Must Meander",
+      "format": "short",
+      "created_at": "2026-11-13T11:48:59Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Leaves Change Color: The Hidden Chemistry",
+      "format": "long",
+      "created_at": "2026-11-13T12:09:32Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Rivers Carve S-Bends",
+      "format": "short",
+      "created_at": "2026-11-15T06:52:52.162365+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Saturn's Rings Are Disappearing",
+      "format": "long",
+      "created_at": "2026-11-25T08:52:14Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Webb's Mirrors are Gold",
+      "format": "short",
+      "created_at": "2026-11-25T09:00:24Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Total Solar Eclipses Will Eventually",
+      "format": "long",
+      "created_at": "2026-11-25T09:23:44Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Webb's Mirrors Are Made of Gold",
+      "format": "short",
+      "created_at": "2026-11-25T09:35:26Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the James Webb Space Telescope Uses Gold Mirrors",
+      "format": "short",
+      "created_at": "2026-11-25T22:09:41.423094+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Black Holes Emit Blinding Beams of Light",
+      "format": "short",
+      "created_at": "2026-11-25T22:14:40.070180+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Mercury Has Craters Filled With Ice Despite Extreme Heat",
+      "format": "short",
+      "created_at": "2026-11-26T22:09:10.105964+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Earth's Core Spins at a Different Speed Than the Crust",
+      "format": "short",
+      "created_at": "2026-11-26T22:12:28.622316+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Tsunamis Travel at the Speed of Jet Airplanes",
+      "format": "long",
+      "created_at": "2026-11-26T22:30:45.171953+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why NASA Coated the Webb Telescope in Pure Gold",
+      "format": "unknown",
+      "created_at": "2026-11-27T12:59:21Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Underground Coal Fires Can Burn for Decades",
+      "format": "short",
+      "created_at": "2026-11-27T21:11:21.113184+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Dead Sea Allows People to Float Effortlessly",
+      "format": "short",
+      "created_at": "2026-11-27T21:16:12.489963+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Iceland Is Tearing Itself Apart",
+      "format": "short",
+      "created_at": "2026-11-28T13:22:42Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Iceland Has So Many Active Volcanoes and Hot Springs",
+      "format": "short",
+      "created_at": "2026-11-28T19:34:33.978410+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Physics of a Deep Sea Implosion",
+      "format": "long",
+      "created_at": "2026-11-29T13:55:49Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Lightning Is Hotter Than the Sun",
+      "format": "short",
+      "created_at": "2026-11-29T19:18:05Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "NASA's Ohalo III: Farming on Mars",
+      "format": "short",
+      "created_at": "2026-11-30T06:43:25Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Boiling Water Can Freeze Faster Than Cold Water",
+      "format": "short",
+      "created_at": "2026-12-07T12:40:50.694541+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Sound Travels Much Faster Underwater Than in Air",
+      "format": "short",
+      "created_at": "2026-12-07T13:16:47.814184+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Glass Is Transparent to Visible Light but Blocks Infrared",
+      "format": "long",
+      "created_at": "2026-12-07T13:39:14.763343+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Diamonds and Pencil Graphite Have Completely Different Properties",
+      "format": "short",
+      "created_at": "2026-12-08T11:14:47.282384+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Modern Planes Have Bent Wings",
+      "format": "short",
+      "created_at": "2026-12-08T17:30:23Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Submarine Hulls Are Never Square",
+      "format": "short",
+      "created_at": "2026-12-09T17:30:22Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Kingfisher Protocol: Decoding the Shinkansen",
+      "format": "long",
+      "created_at": "2026-12-09T17:30:25Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Bullet Trains Have Long Duckbill Noses",
+      "format": "short",
+      "created_at": "2026-12-09T23:42:31.384988+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Formula 1 Cars Generate Enough Downforce to Drive Upside Down",
+      "format": "short",
+      "created_at": "2026-12-09T23:49:32.223359+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Can F1 Cars Really Drive Upside Down?",
+      "format": "short",
+      "created_at": "2026-12-10T17:30:06Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Formula 1 Brake Discs Can Glow at Over One Thousand Degrees",
+      "format": "short",
+      "created_at": "2026-12-11T01:57:23.743136+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Roman Pantheon's Giant Concrete Dome Never Collapsed",
+      "format": "short",
+      "created_at": "2026-12-11T02:04:30.895687+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Ancient Egyptian Pyramids Were Originally Bright White and Reflected Sun",
+      "format": "short",
+      "created_at": "2026-12-12T01:57:47.336647+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Honeybees Build Hexagonal Honeycomb Instead of Squares or Circles",
+      "format": "short",
+      "created_at": "2026-12-12T02:03:08.850401+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Golden Ratio Appears Repeatedly in Sunflower Seeds and Pinecones",
+      "format": "short",
+      "created_at": "2026-12-13T00:29:59.256776+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Neutron Stars Spin Hundreds of Times Per Second",
+      "format": "short",
+      "created_at": "2026-12-13T00:44:45.112391+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Sun's Corona Is Millions of Degrees Hotter Than Its Surface",
+      "format": "long",
+      "created_at": "2026-12-13T01:33:05.240408+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Jupiter's Great Red Spot Has Lasted for Hundreds of Years",
+      "format": "short",
+      "created_at": "2026-12-14T00:07:04.149886+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Europa's Subsurface Ocean Might Have Twice Earth's Water",
+      "format": "short",
+      "created_at": "2026-12-14T00:16:53.075350+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Mariana Trench Is the Deepest Place on Earth",
+      "format": "short",
+      "created_at": "2026-12-15T05:37:50.057570+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Sahara Desert Was Once Green and Filled With Lakes",
+      "format": "short",
+      "created_at": "2026-12-15T05:45:14.406714+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Earth's Magnetic Poles Swap Places",
+      "format": "short",
+      "created_at": "2026-12-16T03:59:47.251094+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Antarctica Is Classified as the World's Largest Desert",
+      "format": "short",
+      "created_at": "2026-12-16T04:05:45.393018+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Amazon River Has No Bridges",
+      "format": "short",
+      "created_at": "2026-12-16T19:20:27.628550+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Superconductors Float on Magnets",
+      "format": "short",
+      "created_at": "2026-12-16T19:26:00.448613+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Lasers Produce Pure Monochromatic Coherent Light",
+      "format": "long",
+      "created_at": "2026-12-16T19:42:40.367106+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Quantum Physics of Laser Coherence",
+      "format": "short",
+      "created_at": "2026-12-18T13:30:26Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Fiber Optic Cables Carry Internet Data Across Oceans Without Loss",
+      "format": "short",
+      "created_at": "2026-12-18T15:18:23.183171+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "How Light Crosses Oceans",
+      "format": "short",
+      "created_at": "2026-12-19T13:30:08Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Aerogel Can Insulate Against Fire and Cold Despite Being Mostly Air",
+      "format": "short",
+      "created_at": "2026-12-19T14:42:32.573697+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Ice Is the Only Solid That Floats on Water",
+      "format": "short",
+      "created_at": "2026-12-20T12:56:19Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Aerogel Defies Heat",
+      "format": "short",
+      "created_at": "2026-12-20T13:30:11Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Physics of Helicopter Stability #Shorts",
+      "format": "short",
+      "created_at": "2026-12-21T06:42:22Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Helicopters Require a Tail Rotor",
+      "format": "short",
+      "created_at": "2026-12-21T06:42:32.048279+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Engineering Secret of Efficient Flight",
+      "format": "long",
+      "created_at": "2026-12-21T22:00:24Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Physics Of Helicopter Spinning #Shorts",
+      "format": "short",
+      "created_at": "2026-12-21T22:00:30Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Modern Jet Engines Are Massive Fans #Shorts",
+      "format": "short",
+      "created_at": "2026-12-22T06:42:09Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Modern Jet Engines Use High-Bypass Turbofans",
+      "format": "short",
+      "created_at": "2026-12-22T06:42:16.346426+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the SR-71 Blackbird Leaked Fuel on the Runway",
+      "format": "short",
+      "created_at": "2026-12-22T13:50:52.003747+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the SR-71 Blackbird Had to Leak Fuel on the #Shorts",
+      "format": "short",
+      "created_at": "2026-12-22T17:30:12Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Bridges Must Sway to Survive #Shorts",
+      "format": "short",
+      "created_at": "2026-12-23T22:00:06Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Qin's Bronze Weapons Never Rust #Shorts",
+      "format": "short",
+      "created_at": "2026-12-23T22:00:21Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The 2,000-Year-Old Analog Computer #Shorts",
+      "format": "short",
+      "created_at": "2026-12-24T17:30:21Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Roman Concrete Gets Stronger Underwater #Shorts",
+      "format": "short",
+      "created_at": "2026-12-24T22:00:08Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Bridges Must Sway #Shorts",
+      "format": "short",
+      "created_at": "2026-12-25T06:45:36Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Suspension Bridges Have Flexible Decks That Move in the Wind",
+      "format": "short",
+      "created_at": "2026-12-25T06:45:53.261265+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Terracotta Army Weapons Never Rusted #Shorts",
+      "format": "short",
+      "created_at": "2026-12-25T13:13:57Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Terracotta Army Weapons Remained Rust-Free for Over Two Millennia",
+      "format": "short",
+      "created_at": "2026-12-25T13:14:13.478657+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Day Math Broke: The Four Color Theorem #Shorts",
+      "format": "short",
+      "created_at": "2026-12-26T17:30:13Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Prime Numbers Keep Your Money Safe #Shorts",
+      "format": "short",
+      "created_at": "2026-12-26T17:30:16Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Physics of F1 Tire Warmers",
+      "format": "long",
+      "created_at": "2026-12-26T17:30:19Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Antikythera Mechanism Is Considered the World's First Analog Computer",
+      "format": "short",
+      "created_at": "2026-12-27T11:28:29.657974+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why F1 Drivers Endure Six Gs #Shorts",
+      "format": "short",
+      "created_at": "2026-12-27T17:30:06Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why the Four Color Theorem Required a Supercomputer to Prove",
+      "format": "short",
+      "created_at": "2026-12-28T06:46:40.337818+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Proof That Broke Math #Shorts",
+      "format": "short",
+      "created_at": "2026-12-28T13:30:13Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Venus Spins Backwards #Shorts",
+      "format": "short",
+      "created_at": "2026-12-28T22:00:06Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Saturn's Moon Has Lakes of Liquid Gas #Shorts",
+      "format": "short",
+      "created_at": "2026-12-28T22:00:09Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Prime Numbers Form the Foundation of Modern Digital Cryptography",
+      "format": "short",
+      "created_at": "2026-12-29T06:46:43.898094+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Math Protecting Your Bank Account #Shorts",
+      "format": "short",
+      "created_at": "2026-12-29T13:30:22Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Formula 1 Tires Are Pre-Heated in Electric Blankets",
+      "format": "short",
+      "created_at": "2026-12-30T07:06:29.889107+00:00",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "The Physics of F1 Tire Blankets #Shorts",
+      "format": "short",
+      "created_at": "2026-12-30T13:30:09Z",
+      "source": "legacy_curioaxiom_history"
+    },
+    {
+      "topic": "Why Liquid Helium Climbs Up Container Walls",
+      "format": "shorts",
+      "run_id": "iciv_20261231_050135_35ef5e",
+      "created_at": "2026-12-31T05:01:50.108282+00:00",
+      "source": "iciv_pipeline"
+    },
+    {
+      "topic": "The 100-Ton Steel Ball That Saves Skyscrapers From Typhoons",
+      "format": "shorts",
+      "run_id": "iciv_20261231_111134_5a5898",
+      "created_at": "2026-12-31T11:11:51.559349+00:00",
+      "source": "iciv_pipeline"
+    },
+    {
+      "topic": "Why Damascus Steel Blades Slice Through Gunbarrels",
+      "format": "shorts",
+      "run_id": "iciv_20261231_131437_c9b0bf",
+      "created_at": "2026-12-31T13:15:02.177238+00:00",
+      "source": "iciv_pipeline"
+    },
+    {
+      "topic": "How Ancient Damascus Steel Blades Cut Through Gunbarrels",
+      "format": "shorts",
+      "run_id": "iciv_20261231_131437_c9b0bf",
+      "created_at": "2026-12-31T13:49:23.809900+00:00",
+      "source": "iciv_pipeline"
+    }
+  ]
+}

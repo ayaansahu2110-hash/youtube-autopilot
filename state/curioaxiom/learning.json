@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:21:00.605516+00:00",
+  "generated_at": "2026-12-31T13:14:52.853746+00:00",
   "competitors_refreshed_at": "2026-12-29T16:40:49.112600+00:00",
   "competitors": [
     {
@@ -198,17 +198,31 @@
   ],
   "own_analytics": [
     {
-      "title": "How Light Crosses Oceans",
+      "title": "The 2,000-Year-Old Analog Computer",
       "format": "short",
       "metrics": {
-        "views": 890.0,
-        "estimatedMinutesWatched": 112.0,
-        "averageViewDuration": 17.0,
-        "averageViewPercentage": 112.31,
-        "likes": 4.0,
-        "comments": 1.0,
+        "views": 1114.0,
+        "estimatedMinutesWatched": 147.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 58.160000000000004,
+        "likes": 17.0,
+        "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 0.0
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "The 2,000-Year-Old Analog Computer #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 1122.0,
+        "estimatedMinutesWatched": 147.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 36.52,
+        "likes": 18.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
       }
     },
     {
@@ -221,6 +235,62 @@
         "averageViewPercentage": 254.93,
         "likes": 9.0,
         "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Can an F1 Car Drive Upside Down?",
+      "format": "short",
+      "metrics": {
+        "views": 1270.0,
+        "estimatedMinutesWatched": 135.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 29.969999999999995,
+        "likes": 13.0,
+        "comments": 2.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why the Pyramids Were Originally Blinding White",
+      "format": "short",
+      "metrics": {
+        "views": 979.0,
+        "estimatedMinutesWatched": 259.0,
+        "averageViewDuration": 28.0,
+        "averageViewPercentage": 74.53,
+        "likes": 10.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why Bridges Must Sway #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 1053.0,
+        "estimatedMinutesWatched": 130.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 137.36,
+        "likes": 5.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Bridges Must Sway",
+      "format": "short",
+      "metrics": {
+        "views": 1050.0,
+        "estimatedMinutesWatched": 130.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 137.36,
+        "likes": 4.0,
+        "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
@@ -254,55 +324,27 @@
       }
     },
     {
-      "title": "The Physics of Helicopter Stability #Shorts",
+      "title": "Why Sunflowers Use the Golden Ratio",
       "format": "short",
       "metrics": {
-        "views": 595.0,
-        "estimatedMinutesWatched": 33.0,
+        "views": 943.0,
+        "estimatedMinutesWatched": 69.0,
         "averageViewDuration": 8.0,
-        "averageViewPercentage": 73.29,
-        "likes": 4.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "The Physics Of Helicopter Spinning",
-      "format": "short",
-      "metrics": {
-        "views": 748.0,
-        "estimatedMinutesWatched": 117.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 41.94,
-        "likes": 7.0,
+        "averageViewPercentage": 22.79,
+        "likes": 6.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
       }
     },
     {
-      "title": "The Engineering Secret of Efficient Flight",
-      "format": "long",
-      "metrics": {
-        "views": 5.0,
-        "estimatedMinutesWatched": 9.0,
-        "averageViewDuration": 109.0,
-        "averageViewPercentage": 34.18,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Modern Jet Engines Are Massive Fans #Shorts",
+      "title": "How Light Crosses Oceans",
       "format": "short",
       "metrics": {
-        "views": 522.0,
-        "estimatedMinutesWatched": 38.0,
-        "averageViewDuration": 14.0,
-        "averageViewPercentage": 129.76,
+        "views": 890.0,
+        "estimatedMinutesWatched": 112.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 112.31,
         "likes": 4.0,
         "comments": 1.0,
         "shares": 0.0,
@@ -324,6 +366,90 @@
       }
     },
     {
+      "title": "Why the SR-71 Blackbird Had to Leak Fuel on the",
+      "format": "short",
+      "metrics": {
+        "views": 1008.0,
+        "estimatedMinutesWatched": 100.0,
+        "averageViewDuration": 9.0,
+        "averageViewPercentage": 57.63,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Physics Of Helicopter Spinning",
+      "format": "short",
+      "metrics": {
+        "views": 748.0,
+        "estimatedMinutesWatched": 117.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 41.94,
+        "likes": 7.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "The Physics Of Helicopter Spinning #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 748.0,
+        "estimatedMinutesWatched": 117.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 41.94,
+        "likes": 7.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why Antarctica is a Desert",
+      "format": "short",
+      "metrics": {
+        "views": 715.0,
+        "estimatedMinutesWatched": 95.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 47.24,
+        "likes": 8.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "The Physics of F1 Tire Blankets #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 985.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 12.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why the Amazon Has Zero Bridges",
+      "format": "short",
+      "metrics": {
+        "views": 842.0,
+        "estimatedMinutesWatched": 75.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 83.3,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
       "title": "Why Bridges Must Sway to Survive",
       "format": "short",
       "metrics": {
@@ -338,43 +464,29 @@
       }
     },
     {
-      "title": "Why Qin's Bronze Weapons Never Rust",
+      "title": "Why Bridges Must Sway to Survive #Shorts",
       "format": "short",
       "metrics": {
-        "views": 375.0,
-        "estimatedMinutesWatched": 73.0,
-        "averageViewDuration": 23.0,
-        "averageViewPercentage": 55.78999999999999,
-        "likes": 1.0,
+        "views": 898.0,
+        "estimatedMinutesWatched": 94.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 52.33,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
     },
     {
-      "title": "The 2,000-Year-Old Analog Computer",
+      "title": "Why Honeycomb Is Always Hexagonal",
       "format": "short",
       "metrics": {
-        "views": 511.0,
-        "estimatedMinutesWatched": 95.0,
-        "averageViewDuration": 17.0,
-        "averageViewPercentage": 36.4,
+        "views": 917.0,
+        "estimatedMinutesWatched": 59.0,
+        "averageViewDuration": 11.0,
+        "averageViewPercentage": 22.39,
         "likes": 2.0,
         "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Why Roman Concrete Gets Stronger Underwater",
-      "format": "short",
-      "metrics": {
-        "views": 554.0,
-        "estimatedMinutesWatched": 87.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 136.49,
-        "likes": 2.0,
-        "comments": 1.0,
         "shares": 0.0,
         "subscribersGained": 0.0
       }
@@ -394,14 +506,126 @@
       }
     },
     {
-      "title": "Why Bridges Must Sway #Shorts",
+      "title": "Why Terracotta Army Weapons Never Rusted",
       "format": "short",
       "metrics": {
-        "views": 1053.0,
+        "views": 775.0,
+        "estimatedMinutesWatched": 98.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 41.87,
+        "likes": 5.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why The Mariana Trench Is So Deep",
+      "format": "short",
+      "metrics": {
+        "views": 665.0,
         "estimatedMinutesWatched": 130.0,
+        "averageViewDuration": 23.0,
+        "averageViewPercentage": 75.44,
+        "likes": 6.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Roman Concrete Gets Stronger Underwater #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 556.0,
+        "estimatedMinutesWatched": 87.0,
         "averageViewDuration": 21.0,
-        "averageViewPercentage": 137.36,
+        "averageViewPercentage": 136.49,
+        "likes": 2.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Roman Concrete Gets Stronger Underwater",
+      "format": "short",
+      "metrics": {
+        "views": 554.0,
+        "estimatedMinutesWatched": 87.0,
+        "averageViewDuration": 21.0,
+        "averageViewPercentage": 136.49,
+        "likes": 2.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Modern Jet Engines Are Massive Fans #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 522.0,
+        "estimatedMinutesWatched": 38.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 129.76,
         "likes": 4.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Modern Jet Engines Are Massive Fans",
+      "format": "short",
+      "metrics": {
+        "views": 522.0,
+        "estimatedMinutesWatched": 38.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 129.76,
+        "likes": 4.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Physics of Helicopter Stability #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 597.0,
+        "estimatedMinutesWatched": 33.0,
+        "averageViewDuration": 8.0,
+        "averageViewPercentage": 73.29,
+        "likes": 4.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Physics of Helicopter Stability",
+      "format": "short",
+      "metrics": {
+        "views": 595.0,
+        "estimatedMinutesWatched": 33.0,
+        "averageViewDuration": 8.0,
+        "averageViewPercentage": 73.29,
+        "likes": 4.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Day Math Broke: The Four Color Theorem #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 603.0,
+        "estimatedMinutesWatched": 116.0,
+        "averageViewDuration": 18.0,
+        "averageViewPercentage": 57.769999999999996,
+        "likes": 3.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 0.0
@@ -422,43 +646,71 @@
       }
     },
     {
-      "title": "Why Prime Numbers Keep Your Money Safe",
+      "title": "Why F1 Drivers Endure Six Gs #Shorts",
       "format": "short",
       "metrics": {
-        "views": 120.0,
-        "estimatedMinutesWatched": 5.0,
-        "averageViewDuration": 7.0,
-        "averageViewPercentage": 34.81,
+        "views": 638.0,
+        "estimatedMinutesWatched": 34.0,
+        "averageViewDuration": 8.0,
+        "averageViewPercentage": 46.15,
         "likes": 1.0,
         "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 1.0
+        "subscribersGained": 0.0
       }
     },
     {
-      "title": "The Physics of F1 Tire Warmers",
-      "format": "long",
-      "metrics": {
-        "views": 29.0,
-        "estimatedMinutesWatched": 4.0,
-        "averageViewDuration": 24.0,
-        "averageViewPercentage": 6.460000000000001,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "The 2,000-Year-Old Analog Computer #Shorts",
+      "title": "The Quantum Physics of Laser Coherence",
       "format": "short",
       "metrics": {
-        "views": 1085.0,
-        "estimatedMinutesWatched": 140.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 56.74,
-        "likes": 17.0,
+        "views": 456.0,
+        "estimatedMinutesWatched": 53.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 43.54,
+        "likes": 5.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Proof That Broke Math #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 420.0,
+        "estimatedMinutesWatched": 27.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 60.23,
+        "likes": 2.0,
         "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "How Superconductors Lock",
+      "format": "short",
+      "metrics": {
+        "views": 360.0,
+        "estimatedMinutesWatched": 27.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 40.43,
+        "likes": 5.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Jupiter's Storm Won't Die",
+      "format": "short",
+      "metrics": {
+        "views": 138.0,
+        "estimatedMinutesWatched": 15.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 43.43,
+        "likes": 3.0,
+        "comments": 1.0,
         "shares": 0.0,
         "subscribersGained": 1.0
       }
@@ -476,21 +728,343 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Why Qin's Bronze Weapons Never Rust",
+      "format": "short",
+      "metrics": {
+        "views": 375.0,
+        "estimatedMinutesWatched": 73.0,
+        "averageViewDuration": 23.0,
+        "averageViewPercentage": 55.78999999999999,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Qin's Bronze Weapons Never Rust #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 375.0,
+        "estimatedMinutesWatched": 73.0,
+        "averageViewDuration": 23.0,
+        "averageViewPercentage": 55.78999999999999,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Can F1 Cars Really Drive Upside Down?",
+      "format": "short",
+      "metrics": {
+        "views": 382.0,
+        "estimatedMinutesWatched": 39.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 32.31,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Proof That Broke Math",
+      "format": "short",
+      "metrics": {
+        "views": 326.0,
+        "estimatedMinutesWatched": 27.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 60.23,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Bullet Trains Have Duckbill Noses",
+      "format": "short",
+      "metrics": {
+        "views": 259.0,
+        "estimatedMinutesWatched": 38.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 47.12,
+        "likes": 6.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Prime Numbers Keep Your Money Safe",
+      "format": "short",
+      "metrics": {
+        "views": 120.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 7.0,
+        "averageViewPercentage": 34.81,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why Prime Numbers Keep Your Money Safe #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 120.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 7.0,
+        "averageViewPercentage": 34.81,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why the Roman Pantheon Dome Never Collapsed",
+      "format": "short",
+      "metrics": {
+        "views": 264.0,
+        "estimatedMinutesWatched": 57.0,
+        "averageViewDuration": 23.0,
+        "averageViewPercentage": 56.8,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Physics of F1 Tire Warmers",
+      "format": "long",
+      "metrics": {
+        "views": 44.0,
+        "estimatedMinutesWatched": 5.0,
+        "averageViewDuration": 25.0,
+        "averageViewPercentage": 6.529999999999999,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Why Neutron Stars Spin Faster Than Blenders",
+      "format": "short",
+      "metrics": {
+        "views": 232.0,
+        "estimatedMinutesWatched": 27.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 36.35,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why the Sahara Was Once a Green Paradise",
+      "format": "short",
+      "metrics": {
+        "views": 181.0,
+        "estimatedMinutesWatched": 28.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 37.95,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why F1 Brakes Need 1,200°C Heat to Work",
+      "format": "short",
+      "metrics": {
+        "views": 145.0,
+        "estimatedMinutesWatched": 13.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 22.74,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Earth's Magnetic Poles Swap Places",
+      "format": "short",
+      "metrics": {
+        "views": 140.0,
+        "estimatedMinutesWatched": 11.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 46.58,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Venus Spins Backwards #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 90.0,
+        "estimatedMinutesWatched": 23.0,
+        "averageViewDuration": 70.0,
+        "averageViewPercentage": 415.86,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Saturn's Moon Has Lakes of Liquid Gas #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 93.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 51.35000000000001,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "How Light Crosses The Ocean",
+      "format": "short",
+      "metrics": {
+        "views": 66.0,
+        "estimatedMinutesWatched": 33.0,
+        "averageViewDuration": 92.0,
+        "averageViewPercentage": 204.8,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Solar Flares Can Blackout Earth #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 53.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Europa Holds Twice Earth's Water",
+      "format": "short",
+      "metrics": {
+        "views": 60.0,
+        "estimatedMinutesWatched": 9.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 28.300000000000004,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Skyscraper’s 660-Ton Shock Absorber",
+      "format": "short",
+      "metrics": {
+        "views": 8.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 1.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Kingfisher Protocol: Decoding the Shinkansen",
+      "format": "long",
+      "metrics": {
+        "views": 2.0,
+        "estimatedMinutesWatched": 2.0,
+        "averageViewDuration": 89.0,
+        "averageViewPercentage": 29.45,
+        "likes": 1.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Math Protecting Your Bank Account #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 51.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "Why Liquid Helium Climbs Up Container Walls",
+      "format": "short",
+      "metrics": {
+        "views": 0.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "own_winners": [
     {
-      "title": "Why Bridges Must Sway #Shorts",
+      "title": "The 2,000-Year-Old Analog Computer",
       "format": "short",
       "metrics": {
-        "views": 1053.0,
-        "estimatedMinutesWatched": 130.0,
-        "averageViewDuration": 21.0,
-        "averageViewPercentage": 137.36,
-        "likes": 4.0,
+        "views": 1114.0,
+        "estimatedMinutesWatched": 147.0,
+        "averageViewDuration": 16.0,
+        "averageViewPercentage": 58.160000000000004,
+        "likes": 17.0,
         "comments": 0.0,
         "shares": 0.0,
-        "subscribersGained": 0.0
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "The 2,000-Year-Old Analog Computer #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 1122.0,
+        "estimatedMinutesWatched": 147.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 36.52,
+        "likes": 18.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
       }
     },
     {
@@ -508,42 +1082,28 @@
       }
     },
     {
-      "title": "The Boiling Ice Paradox",
+      "title": "Can an F1 Car Drive Upside Down?",
       "format": "short",
       "metrics": {
-        "views": 1223.0,
-        "estimatedMinutesWatched": 228.0,
-        "averageViewDuration": 19.0,
-        "averageViewPercentage": 50.74999999999999,
+        "views": 1270.0,
+        "estimatedMinutesWatched": 135.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 29.969999999999995,
         "likes": 13.0,
-        "comments": 0.0,
+        "comments": 2.0,
         "shares": 0.0,
-        "subscribersGained": 1.0
+        "subscribersGained": 0.0
       }
     },
     {
       "title": "Why the Pyramids Were Originally Blinding White",
       "format": "short",
       "metrics": {
-        "views": 978.0,
+        "views": 979.0,
         "estimatedMinutesWatched": 259.0,
         "averageViewDuration": 28.0,
         "averageViewPercentage": 74.53,
         "likes": 10.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "The 2,000-Year-Old Analog Computer #Shorts",
-      "format": "short",
-      "metrics": {
-        "views": 1085.0,
-        "estimatedMinutesWatched": 140.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 56.74,
-        "likes": 17.0,
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
@@ -559,5 +1119,151 @@
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
+  },
+  "learning_context": {
+    "updated_at": "2026-12-31T13:14:52.853746+00:00",
+    "source": "youtube_api_live",
+    "total_videos_analyzed": 60,
+    "top_5": [
+      {
+        "title": "The 2,000-Year-Old Analog Computer",
+        "format": "short",
+        "views": 1114,
+        "likes": 17,
+        "comments": 0,
+        "avg_view_pct": 58.2,
+        "avg_view_sec": 16.0,
+        "subs_gained": 1,
+        "score": 1930.77,
+        "hook_pattern": "Concrete-number marvel ('The [Number]-[Unit] [Unexpected Object]')"
+      },
+      {
+        "title": "The 2,000-Year-Old Analog Computer #Shorts",
+        "format": "short",
+        "views": 1122,
+        "likes": 18,
+        "comments": 0,
+        "avg_view_pct": 36.5,
+        "avg_view_sec": 17.0,
+        "subs_gained": 1,
+        "score": 1875.41,
+        "hook_pattern": "Concrete-number marvel ('The [Number]-[Unit] [Unexpected Object]')"
+      },
+      {
+        "title": "Why Aerogel Defies Physics",
+        "format": "short",
+        "views": 1001,
+        "likes": 9,
+        "comments": 1,
+        "avg_view_pct": 254.9,
+        "avg_view_sec": 45.0,
+        "subs_gained": 0,
+        "score": 1741.53,
+        "hook_pattern": "Counterintuitive contradiction ('Why [Subject] Must/Defies/Never [Action]')"
+      },
+      {
+        "title": "Can an F1 Car Drive Upside Down?",
+        "format": "short",
+        "views": 1270,
+        "likes": 13,
+        "comments": 2,
+        "avg_view_pct": 30.0,
+        "avg_view_sec": 10.0,
+        "subs_gained": 0,
+        "score": 1725.87,
+        "hook_pattern": "Tight curiosity-gap reveal"
+      },
+      {
+        "title": "Why the Pyramids Were Originally Blinding White",
+        "format": "short",
+        "views": 979,
+        "likes": 10,
+        "comments": 0,
+        "avg_view_pct": 74.5,
+        "avg_view_sec": 28.0,
+        "subs_gained": 1,
+        "score": 1684.38,
+        "hook_pattern": "Direct 'Why' mystery targeting a concrete physical mechanism"
+      }
+    ],
+    "bottom_5": [
+      {
+        "title": "Why Liquid Helium Climbs Up Container Walls",
+        "format": "short",
+        "views": 0,
+        "likes": 0,
+        "comments": 1,
+        "avg_view_pct": 0.0,
+        "avg_view_sec": 0.0,
+        "subs_gained": 0,
+        "score": 35.0,
+        "hook_pattern": "Direct 'Why' mystery targeting a concrete physical mechanism"
+      },
+      {
+        "title": "The Math Protecting Your Bank Account #Shorts",
+        "format": "short",
+        "views": 51,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": 0.0,
+        "avg_view_sec": 0.0,
+        "subs_gained": 0,
+        "score": 51.0,
+        "hook_pattern": "Tight curiosity-gap reveal"
+      },
+      {
+        "title": "The Skyscraper’s 660-Ton Shock Absorber",
+        "format": "short",
+        "views": 8,
+        "likes": 1,
+        "comments": 1,
+        "avg_view_pct": 0.0,
+        "avg_view_sec": 0.0,
+        "subs_gained": 0,
+        "score": 63.0,
+        "hook_pattern": "Tight curiosity-gap reveal"
+      },
+      {
+        "title": "Why Europa Holds Twice Earth's Water",
+        "format": "short",
+        "views": 60,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": 28.3,
+        "avg_view_sec": 13.0,
+        "subs_gained": 0,
+        "score": 65.94,
+        "hook_pattern": "Direct 'Why' mystery targeting a concrete physical mechanism"
+      },
+      {
+        "title": "Why Solar Flares Can Blackout Earth #Shorts",
+        "format": "short",
+        "views": 53,
+        "likes": 1,
+        "comments": 0,
+        "avg_view_pct": 0.0,
+        "avg_view_sec": 0.0,
+        "subs_gained": 0,
+        "score": 73.0,
+        "hook_pattern": "Direct 'Why' mystery targeting a concrete physical mechanism"
+      }
+    ],
+    "preferred_domains": [
+      "engineering paradoxes & extreme structures",
+      "ancient history & lost engineering",
+      "counterintuitive physics & materials"
+    ],
+    "winning_hook_patterns": [
+      "Concrete-number marvel ('The [Number]-[Unit] [Unexpected Object]')",
+      "Counterintuitive contradiction ('Why [Subject] Must/Defies/Never [Action]')",
+      "Tight curiosity-gap reveal"
+    ],
+    "avoid_patterns": [
+      "Deprioritize lower-retention sub-topics unless given a hyper-concrete visual hook: mathematics & abstract puzzles, deep space & planetary extremes",
+      "Avoid repeating low-traction angle: 'Why Liquid Helium Climbs Up Container Walls' (0 views)",
+      "Avoid repeating low-traction angle: 'The Math Protecting Your Bank Account #Shorts' (51 views)",
+      "Avoid repeating low-traction angle: 'The Skyscraper’s 660-Ton Shock Absorber' (8 views)"
+    ],
+    "summary_for_llm": "PROVEN TOP PERFORMERS ON CURIOAXIOM:\n- \"The 2,000-Year-Old Analog Computer\" (1114 views, 17 likes, 58.2% retention)\n- \"The 2,000-Year-Old Analog Computer #Shorts\" (1122 views, 18 likes, 36.5% retention)\n- \"Why Aerogel Defies Physics\" (1001 views, 9 likes, 254.9% retention)\n- \"Can an F1 Car Drive Upside Down?\" (1270 views, 13 likes, 30.0% retention)\n- \"Why the Pyramids Were Originally Blinding White\" (979 views, 10 likes, 74.5% retention)\nWINNING SUB-TOPICS: engineering paradoxes & extreme structures, ancient history & lost engineering, counterintuitive physics & materials\nWINNING HOOK STRUCTURES: Concrete-number marvel ('The [Number]-[Unit] [Unexpected Object]'); Counterintuitive contradiction ('Why [Subject] Must/Defies/Never [Action]'); Tight curiosity-gap reveal\nUNDERPERFORMERS / PATTERNS TO AVOID:\n- Deprioritize lower-retention sub-topics unless given a hyper-concrete visual hook: mathematics & abstract puzzles, deep space & planetary extremes\n- Avoid repeating low-traction angle: 'Why Liquid Helium Climbs Up Container Walls' (0 views)\n- Avoid repeating low-traction angle: 'The Math Protecting Your Bank Account #Shorts' (51 views)\n- Avoid repeating low-traction angle: 'The Skyscraper’s 660-Ton Shock Absorber' (8 views)"
   }
 }

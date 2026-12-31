@@ -658,296 +658,6 @@
       "analytics_updated_at": "2026-12-26T15:01:25.288772+00:00"
     },
     {
-      "video_id": "VwzE41erxjY",
-      "topic": "Why Venus is Hotter Than Mercury",
-      "title": "Why Venus is Hotter Than Mercury",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-02T14:48:29Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "N1fheI9ReKQ",
-      "topic": "The Physics of Falling Forever",
-      "title": "The Physics of Falling Forever",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-02T15:50:44Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "tXzKJN-Sxds",
-      "topic": "Why Astronauts Never Stop Falling",
-      "title": "Why Astronauts Never Stop Falling",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-12T09:49:16Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "gXh8hCzY7Vg",
-      "topic": "Why is the Ocean Salty?",
-      "title": "Why is the Ocean Salty?",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-14T13:07:52Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "rOXhektjpHg",
-      "topic": "Why Spacecraft Heat Shields Burn On Purpose",
-      "title": "Why Spacecraft Heat Shields Burn On Purpose",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-14T13:17:46Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "bT9UdwBKLks",
-      "topic": "Why Is the Ocean Salty?",
-      "title": "Why Is the Ocean Salty?",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-14T13:28:06Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "wDtG3Hpjs6s",
-      "topic": "Why Is The Ocean Salty?",
-      "title": "Why Is The Ocean Salty?",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-14T18:16:27Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "RurypNkFZeY",
-      "topic": "Why Spacecraft Must Burn to Survive",
-      "title": "Why Spacecraft Must Burn to Survive",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-14T18:21:55Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "EiZc33RD3Rg",
-      "topic": "Why Is The Ocean Salty?",
-      "title": "Why Is The Ocean Salty?",
-      "format": "long",
-      "script_preview": "",
-      "created_at": "2026-09-15T12:14:11Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "5R3YR8lO-hQ",
-      "topic": "Why Ocean Water Is Salty",
-      "title": "Why Ocean Water Is Salty",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-15T15:23:01Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "yFb4e4FzPrk",
-      "topic": "Why Heat Shields Burn on Purpose",
-      "title": "Why Heat Shields Burn on Purpose",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-16T14:47:21Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "BaavNS7Uw_4",
-      "topic": "Why the Sky Changes Color",
-      "title": "Why the Sky Changes Color",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-17T14:32:50Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "SDh0T-bNHK8",
-      "topic": "Why The Deep Ocean Crushes Submarines",
-      "title": "Why The Deep Ocean Crushes Submarines",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-17T14:50:27Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "Op35DrqSUHg",
-      "topic": "Why Lightning Is 5x Hotter Than the Sun",
-      "title": "Why Lightning Is 5x Hotter Than the Sun",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-18T11:52:48Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "G-LNKStFd7U",
-      "topic": "The Gravitational Pulse of the Tides",
-      "title": "The Gravitational Pulse of the Tides",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-18T16:47:20Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "6yh1NsZCPsQ",
-      "topic": "Why the Moon Changes Shape",
-      "title": "Why the Moon Changes Shape",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-19T18:18:48Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "--3apYN5otg",
-      "topic": "The Physics of Persistent Contrails",
-      "title": "The Physics of Persistent Contrails",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-24T12:14:26Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "HjLB3AwxGSk",
-      "topic": "The Physics of the Hurricane Eye",
-      "title": "The Physics of the Hurricane Eye",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-09-25T13:58:33Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "_FozGQGjT74",
-      "topic": "Why Rivers Never Flow Straight",
-      "title": "Why Rivers Never Flow Straight",
-      "format": "long",
-      "script_preview": "",
-      "created_at": "2026-10-07T12:57:13Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "Rylu0UCrO4w",
-      "topic": "Why Glacier Ice Is Deep Blue",
-      "title": "Why Glacier Ice Is Deep Blue",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-10-07T13:04:09Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "lxeeZUi6oEg",
-      "topic": "The Physics of Aurora Colors",
-      "title": "The Physics of Aurora Colors",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-10-10T17:18:44Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "SN6_j-wBvuE",
-      "topic": "The Chemistry of Aurora Colors",
-      "title": "The Chemistry of Aurora Colors",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-10-10T17:26:25Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "OhnIA4OlnXs",
-      "topic": "The Physics of Geyser Eruptions",
-      "title": "The Physics of Geyser Eruptions",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-10-10T19:03:54Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "kvotNIjf1Y8",
-      "topic": "The Compass Paradox",
-      "title": "The Compass Paradox",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-10-10T19:10:18Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "a70qCFSCLbs",
-      "topic": "Why Lava Forms Perfect Stone Columns",
-      "title": "Why Lava Forms Perfect Stone Columns",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-10-14T12:35:51Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "NOj4lQEiw1c",
-      "topic": "Why Fog Hugs The Ground",
-      "title": "Why Fog Hugs The Ground",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-10-14T14:04:21Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "wueMOwf3mik",
-      "topic": "Why Glaciers Carve U-Shaped Valleys",
-      "title": "Why Glaciers Carve U-Shaped Valleys",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-10-15T12:13:30Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "uGgQ_Xhczsc",
-      "topic": "Why Leaves Are Actually Stripping Their Mask",
-      "title": "Why Leaves Are Actually Stripping Their Mask",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-10-15T12:50:24Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
-      "video_id": "Fde4y2jHOts",
-      "topic": "Why Mars Has Blue Sunsets",
-      "title": "Why Mars Has Blue Sunsets",
-      "format": "short",
-      "script_preview": "",
-      "created_at": "2026-10-16T12:01:21Z",
-      "analytics": {},
-      "source": "youtube_sync"
-    },
-    {
       "video_id": "AEfWq7K4-xM",
       "topic": "Why NASA spacecraft heat shields char during atmospheric reentry",
       "title": "Why Heat Shields Must Burn",
@@ -2113,7 +1823,7 @@
       "topic": "The Physics of Helicopter Stability #Shorts",
       "title": "The Physics of Helicopter Stability #Shorts",
       "format": "short",
-      "script_preview": "",
+      "script_preview": "If a helicopter’s tail rotor fails, it becomes a death trap. Why? According to Newton’s Third Law, every action has an equal reaction. As the engine spins the main rotor blades clockwise, an equal reactive torque forces the fuselage to rotate counter-clockwise. This relentless twisting is physically unstoppable by the pilot alone. The tail rotor functions as a vertical lever, generating horizontal thrust to anchor the fuselage against this rotational torque. Through variable-pitch adjustments, the system fine-tunes this force against fluctuating engine power demands. Without this mechanical co",
       "created_at": "2026-12-21T13:30:21Z",
       "analytics": {
         "views": 595.0,
@@ -2171,7 +1881,7 @@
       "topic": "Why Modern Jet Engines Are Massive Fans #Shorts",
       "title": "Why Modern Jet Engines Are Massive Fans #Shorts",
       "format": "short",
-      "script_preview": "",
+      "script_preview": "A pure turbojet is a furnace that wastes power. To fly across oceans, engineers needed a radical rethink. Modern turbofans don't just burn fuel; they act like air-moving pumps. By adding a massive front fan, engines push eighty percent of incoming air around the hot core, rather than through it. NASA confirms this bypass effect maximizes efficiency by matching exhaust velocity to aircraft speed. It’s a mechanism that slashes fuel consumption by over thirty percent, making long-range flight feasible. But here is the caveat. Engines have grown so large that we are reaching the physical limit of ",
       "created_at": "2026-12-22T13:30:10Z",
       "analytics": {
         "views": 522.0,
@@ -2191,7 +1901,7 @@
       "topic": "Why the SR-71 Blackbird Had to Leak Fuel on the #Shorts",
       "title": "Why the SR-71 Blackbird Had to Leak Fuel on the #Shorts",
       "format": "short",
-      "script_preview": "",
+      "script_preview": "Before launch, the world’s fastest jet bled fuel directly onto the tarmac. The SR-71 Blackbird sat, leaking beneath its titanium belly. Crews treated the hazard as standard protocol. At Mach three point two, skin friction heated titanium panels beyond three hundred degrees Celsius. Titanium expands significantly under such thermal stress. Tight ground-level seams would have buckled the fuselage mid-flight, so engineers intentionally designed expansion gaps into the airframe. The jet wept fuel at rest, allowing heat to seal those gaps during cruise. Smithsonian research confirms specialized JP-",
       "created_at": "2026-12-22T13:50:19Z",
       "analytics": {
         "views": 1008.0,
@@ -2287,7 +1997,7 @@
       "topic": "Why Terracotta Army Weapons Never Rusted #Shorts",
       "title": "Why Terracotta Army Weapons Never Rusted #Shorts",
       "format": "short",
-      "script_preview": "",
+      "script_preview": "Two thousand year old bronze swords emerged completely rust-free. Researchers once suspected ancient chromium technology. Microscopic analysis revealed a surprising twin defense. Qin smiths forged bronze of extraordinary purity. Yet metal alone could not prevent decay. Artisans painted wooden bolts with natural tree lacquer. This organic sap formed a waterproof barrier, shielding bronze blades from moisture. Outside, compact alkaline loess soil sealed pits in a low-oxygen environment. This halted galvanic corrosion for centuries. British Museum tests confirmed lacquer preservation, while Smith",
       "created_at": "2026-12-25T13:13:57Z",
       "analytics": {
         "views": 775.0,
@@ -2307,7 +2017,7 @@
       "topic": "Why Bridges Must Sway #Shorts",
       "title": "Why Bridges Must Sway #Shorts",
       "format": "short",
-      "script_preview": "",
+      "script_preview": "Why does a billion-ton bridge sway in the breeze? If it were rigid, it would snap. After the Tacoma Narrows collapse in 1940, engineers identified torsional flutter as a primary danger. Today, modern suspension bridges use open steel aerodynamic trusses to slice through wind. The deck is designed to move, allowing kinetic energy to dissipate harmlessly. NIST research confirms that cable geometry dynamically redistributes tensile stresses into anchor blocks, while aerodynamic vents bleed off boundary-layer pressure. These structures operate as giant, tuned springs, absorbing force rather than r",
       "created_at": "2026-12-25T13:30:21Z",
       "analytics": {
         "views": 1053.0,
@@ -2384,7 +2094,7 @@
       "topic": "The 2,000-Year-Old Analog Computer #Shorts",
       "title": "The 2,000-Year-Old Analog Computer #Shorts",
       "format": "short",
-      "script_preview": "",
+      "script_preview": "A 2,000-year-old shipwreck hid the impossible. Divers recovered this corroded bronze lump, expecting debris. Instead, X-ray tomography revealed thirty precision gear trains. This is the Antikythera Mechanism, the world’s first analog computer. Its epicyclic gearing calculated the Moon’s variable orbital speed with mechanical precision. Hellenistic engineers used its dial faces to predict solar eclipses and track the four-year Olympic cycle, technology centuries ahead of European clockwork. Yet, we cannot verify if this was a solitary genius’s invention or evidence of a lost, widespread traditi",
       "created_at": "2026-12-27T13:30:29Z",
       "analytics": {
         "views": 1085.0,
@@ -2423,9 +2133,18 @@
       "topic": "The Proof That Broke Math #Shorts",
       "title": "The Proof That Broke Math #Shorts",
       "format": "short",
-      "script_preview": "",
+      "script_preview": "Maps are simple, right? Four colors, no neighbors touching. But for a century, this basic geometry defied every proof. Then in 1976, mathematicians Appel and Haken changed the rules. They couldn't solve it with logic alone, so they turned to the era's cutting-edge tech. They fed 1,936 distinct map configurations into a computer. After one thousand hours of relentless calculation, the machine validated the claim. It shattered the tradition that math requires human-verifiable steps. Today, this remains a landmark, yet it forces a difficult debate: if a proof relies on code no person can manually",
       "created_at": "2026-12-28T13:30:13Z",
-      "analytics": {},
+      "analytics": {
+        "views": 326.0,
+        "estimatedMinutesWatched": 27.0,
+        "averageViewDuration": 12.0,
+        "averageViewPercentage": 60.23,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      },
       "source": "youtube_sync"
     },
     {
@@ -2435,7 +2154,16 @@
       "format": "short",
       "script_preview": "On Saturn's moon Titan, vast seas carve frozen valleys, but contain zero liquid water. Instead, liquid methane flows across the surface at minus two hundred ninety degrees. How can gas exist as liquid lakes? Cassini radar revealed a dense nitrogen atmosphere with surface pressure fifty percent higher than Earth's. Under this heavy sky, cryogenic temperatures freeze water into rock, allowing methane gas to condense and rain down in seasonal storms. ESA's Huygens probe landed on Titan's soggy hydrocarbon ground, confirming a full weather cycle. Yet scientists still debate how Titan constantly re",
       "created_at": "2026-12-28T19:30:48.692486+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 60.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 51.35000000000001,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     },
     {
       "video_id": "-RKGos58goU",
@@ -2444,14 +2172,23 @@
       "format": "short",
       "script_preview": "On Venus, the sun rises in the west. This isn't just a quirk; it’s a cosmic braking event. Most planets spin with their birth momentum, yet Venus rotates in reverse. Scientists identify its crushing carbon dioxide atmosphere as the primary mechanism. Thick, relentless storm circulation creates constant friction against the rocky surface, exerting a sustained atmospheric torque. Over billions of years, this drag acted like a persistent planetary brake, eventually flipping the planet's rotation. While theories regarding ancient giant impacts remain, the role of atmospheric torque is empirically ",
       "created_at": "2026-12-28T19:35:41.590476+00:00",
-      "analytics": {}
+      "analytics": {
+        "views": 85.0,
+        "estimatedMinutesWatched": 23.0,
+        "averageViewDuration": 70.0,
+        "averageViewPercentage": 415.86,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     },
     {
       "video_id": "peVTtQkbdkM",
       "topic": "The Math Protecting Your Bank Account #Shorts",
       "title": "The Math Protecting Your Bank Account #Shorts",
       "format": "short",
-      "script_preview": "",
+      "script_preview": "Your bank balance is secured by a mathematical problem that no supercomputer can currently solve. Modern encryption, specifically RSA, relies on two massive prime numbers multiplied together. Today’s hardware calculates the product in microseconds, yet reversing the process to find those original factors requires centuries of compute time. This asymmetric 'trapdoor' function serves as the bedrock of digital banking. While the Prime Number Theorem maps these sequences, global financial integrity rests on the fact that no shortcut to prime factorization exists. It is the invisible gate protectin",
       "created_at": "2026-12-29T13:30:22Z",
       "analytics": {},
       "source": "youtube_sync"
@@ -2461,7 +2198,7 @@
       "topic": "The Physics of F1 Tire Blankets #Shorts",
       "title": "The Physics of F1 Tire Blankets #Shorts",
       "format": "short",
-      "script_preview": "",
+      "script_preview": "Why do F1 teams shroud million-dollar wheels in electric blankets? It is not for show. These tires are sophisticated viscoelastic polymers. At ambient temperatures, the rubber is effectively inert. Below eighty degrees Celsius, the polymer chain mobility is restricted, causing the tire to lack essential hysteretic friction. If a car hits the track cold, the rubber behaves like a hard, brittle plastic rather than a grip-generating contact patch. Heating elements bake these compounds to exactly eighty degrees, physically unlocking molecular bonding before the wheels even turn. You are not just w",
       "created_at": "2026-12-30T13:30:09Z",
       "analytics": {},
       "source": "youtube_sync"
@@ -2483,6 +2220,36 @@
       "script_preview": "1954: The calm, vast surface of the Mediterranean Sea masks a chilling mystery. Below these tranquil waters lies the shattered remains of a technological marvel, marking a tragic turning point in the history of commercial aviation engineering. British aviation pioneers were left stunned as the de Havilland Comet, the world’s very first commercial jetliner, began suffering a series of inexplicable and terrifying mid-air disintegrations that defied all conventional understanding of aeronautical safety at the time. The wreckage scattered across the ocean floor offered silent, haunting testimony t",
       "created_at": "2026-12-30T16:45:27.707513+00:00",
       "analytics": {}
+    },
+    {
+      "video_id": "FMqrgg4EfnI",
+      "topic": "Why Liquid Helium Climbs Up Container Walls",
+      "title": "Why Liquid Helium Climbs Up Container Walls",
+      "format": "short",
+      "script_preview": "This liquid defies gravity, creeping right up solid glass walls. It leaks right through tightly sealed containers like they aren't even there. Drop the temperature below two-point-seventeen Kelvin... ...and ordinary helium completely transforms. It enters a bizarre quantum state known as a superfluid. In this realm, the liquid loses every single drop of internal friction. Zero viscosity means absolute freedom of movement. Suddenly, capillary action and surface tension completely overpower gravity. A microscopic thin film forms... ...and creeps silently up the inner wall of the glass beaker. It",
+      "created_at": "2026-12-31T10:06:31.002032+00:00",
+      "analytics": {},
+      "source": "iciv_upload"
+    },
+    {
+      "video_id": "Y9enm6YjBeo",
+      "topic": "The 100-Ton Steel Ball That Saves Skyscrapers From Typhoons",
+      "title": "The Skyscraper’s 660-Ton Shock Absorber",
+      "format": "short",
+      "script_preview": "A massive six hundred ton swinging steel ball is hidden inside this skyscraper to prevent disaster. When hurricane force winds slam the tower, this heavy pendulum swings in the exact opposite direction. It absorbs all that kinetic energy and converts it into gentle motion instead of violent sway. This active physics counter force literally out muscles nature inside an inhabited building everyday. Engineering turns raw destruction into pure balance right above our heads every single time.",
+      "created_at": "2026-12-31T11:58:54.694454+00:00",
+      "analytics": {},
+      "source": "iciv_upload"
+    },
+    {
+      "video_id": "nsjCsSzewZo",
+      "topic": "How Ancient Damascus Steel Blades Cut Through Gunbarrels",
+      "title": "Ancient Blades Had Nano-Rebar",
+      "format": "short",
+      "script_preview": "This historic sword is slicing a modern rifle barrel in half with unbelievable ease. Ancient smiths forged these legendary blades from special wootz steel imported directly from ancient India. Inside this metal matrix microscopic carbon nanotubes and cementite nanowires formed natural rebar networks. These ancient smiths accidentally pioneered true nanotechnology centuries before anyone even invented electron microscopes. Modern science only recently figured out how to recreate this exact atomic structure today.",
+      "created_at": "2026-12-31T13:49:23.897004+00:00",
+      "analytics": {},
+      "source": "iciv_upload"
     }
   ],
   "topics": [
@@ -3290,6 +3057,61 @@
       "title": "The Geometry of Flight: Why Windows Must Be Round",
       "format": "long",
       "created_at": "2026-12-30T16:45:27.707513+00:00"
+    },
+    {
+      "topic": "The Engineering Secret of Efficient Flight",
+      "title": "The Engineering Secret of Efficient Flight",
+      "format": "long",
+      "created_at": "2026-12-21T22:00:24Z",
+      "source": "youtube_sync"
+    },
+    {
+      "topic": "Why the SR-71 Blackbird Leaked Fuel on the Runway",
+      "title": "Why the SR-71 Blackbird Had to Leak Fuel on the",
+      "format": "short",
+      "created_at": "2026-12-22T13:50:52.003747+00:00"
+    },
+    {
+      "topic": "The Physics of F1 Tire Warmers",
+      "title": "The Physics of F1 Tire Warmers",
+      "format": "long",
+      "created_at": "2026-12-26T17:30:19Z",
+      "source": "youtube_sync"
+    },
+    {
+      "topic": "Why Solar Flares Can Blackout Earth #Shorts",
+      "title": "Why Solar Flares Can Blackout Earth #Shorts",
+      "format": "short",
+      "created_at": "2026-12-30T22:00:24Z",
+      "source": "youtube_sync"
+    },
+    {
+      "topic": "The Geometry of Flight: Why Windows Must Be Round",
+      "title": "The Geometry of Flight: Why Windows Must Be Round",
+      "format": "long",
+      "created_at": "2026-12-30T22:00:26Z",
+      "source": "youtube_sync"
+    },
+    {
+      "topic": "Why Liquid Helium Climbs Up Container Walls",
+      "title": "Why Liquid Helium Climbs Up Container Walls",
+      "format": "short",
+      "created_at": "2026-12-31T10:06:31.002032+00:00",
+      "source": "iciv_upload"
+    },
+    {
+      "topic": "The 100-Ton Steel Ball That Saves Skyscrapers From Typhoons",
+      "title": "The Skyscraper’s 660-Ton Shock Absorber",
+      "format": "short",
+      "created_at": "2026-12-31T11:58:54.694454+00:00",
+      "source": "iciv_upload"
+    },
+    {
+      "topic": "How Ancient Damascus Steel Blades Cut Through Gunbarrels",
+      "title": "Ancient Blades Had Nano-Rebar",
+      "format": "short",
+      "created_at": "2026-12-31T13:49:23.897004+00:00",
+      "source": "iciv_upload"
     }
   ]
 }
