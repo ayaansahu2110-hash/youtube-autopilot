@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:47:24.272562+00:00",
+  "generated_at": "2026-12-31T16:45:09.064357+00:00",
   "competitors_refreshed_at": "2026-12-29T16:47:24.272562+00:00",
   "competitors": [
     {
@@ -100,48 +100,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "The 11,000-Year-Old Face That Defies History",
-      "format": "short",
-      "metrics": {
-        "views": 1130.0,
-        "estimatedMinutesWatched": 260.0,
-        "averageViewDuration": 22.0,
-        "averageViewPercentage": 65.4,
-        "likes": 8.0,
-        "comments": 1.0,
-        "shares": 1.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "Fabled Atlantis Metal Recovered From Ancient Greek Shipwreck",
-      "format": "short",
-      "metrics": {
-        "views": 1331.0,
-        "estimatedMinutesWatched": 286.0,
-        "averageViewDuration": 20.0,
-        "averageViewPercentage": 60.81999999999999,
-        "likes": 15.0,
-        "comments": 0.0,
-        "shares": 1.0,
-        "subscribersGained": 2.0
-      }
-    },
-    {
-      "title": "The Impossible Engine of Boreas Pass",
-      "format": "short",
-      "metrics": {
-        "views": 1048.0,
-        "estimatedMinutesWatched": 246.0,
-        "averageViewDuration": 27.0,
-        "averageViewPercentage": 106.08999999999999,
-        "likes": 3.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Atlantis Found? Why Science Says Stop",
       "format": "short",
       "metrics": {
@@ -229,7 +187,7 @@
       "title": "The Biological Anomaly: Kveik Yeast",
       "format": "short",
       "metrics": {
-        "views": 1102.0,
+        "views": 1103.0,
         "estimatedMinutesWatched": 148.0,
         "averageViewDuration": 15.0,
         "averageViewPercentage": 50.34,
@@ -299,7 +257,7 @@
       "title": "Gunung Padang: The Megalith Hidden Under a Mountain",
       "format": "short",
       "metrics": {
-        "views": 16.0,
+        "views": 17.0,
         "estimatedMinutesWatched": 3.0,
         "averageViewDuration": 23.0,
         "averageViewPercentage": 60.51,
@@ -327,7 +285,7 @@
       "title": "Atlantis Discovered? The Cadiz Anomaly Explained",
       "format": "short",
       "metrics": {
-        "views": 18.0,
+        "views": 23.0,
         "estimatedMinutesWatched": 3.0,
         "averageViewDuration": 14.0,
         "averageViewPercentage": 47.51,
@@ -341,10 +299,10 @@
       "title": "Bimini Road: Atlantis Found Beneath The Bahamas? #Shorts",
       "format": "short",
       "metrics": {
-        "views": 2.0,
+        "views": 5.0,
         "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 2.0,
-        "averageViewPercentage": 7.5,
+        "averageViewDuration": 3.0,
+        "averageViewPercentage": 9.65,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -355,10 +313,10 @@
       "title": "Great Pyramid: The Impossible Engineering Mystery",
       "format": "short",
       "metrics": {
-        "views": 1041.0,
-        "estimatedMinutesWatched": 155.0,
+        "views": 1063.0,
+        "estimatedMinutesWatched": 159.0,
         "averageViewDuration": 14.0,
-        "averageViewPercentage": 51.97999999999999,
+        "averageViewPercentage": 52.07000000000001,
         "likes": 8.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -378,37 +336,51 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Australia’s Sunken Empire: The Hidden Continent #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 687.0,
+        "estimatedMinutesWatched": 145.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 62.25000000000001,
+        "likes": 4.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The £5.5bn Shipwreck Britain Left Behind",
+      "format": "short",
+      "metrics": {
+        "views": 64.0,
+        "estimatedMinutesWatched": 3.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 41.08,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "The Underground Migration: Jerusalem's Tunneling Bones #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 478.0,
+        "estimatedMinutesWatched": 93.0,
+        "averageViewDuration": 19.0,
+        "averageViewPercentage": 49.22,
+        "likes": 4.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "own_winners": [
-    {
-      "title": "Australia’s Sunken 'Atlantis' Revealed",
-      "format": "short",
-      "metrics": {
-        "views": 1062.0,
-        "estimatedMinutesWatched": 405.0,
-        "averageViewDuration": 38.0,
-        "averageViewPercentage": 89.42,
-        "likes": 26.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 3.0
-      }
-    },
-    {
-      "title": "Jerusalem’s Impossible Tunnel: The Void That Defies History",
-      "format": "short",
-      "metrics": {
-        "views": 1262.0,
-        "estimatedMinutesWatched": 345.0,
-        "averageViewDuration": 30.0,
-        "averageViewPercentage": 91.88,
-        "likes": 22.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
     {
       "title": "Fabled Atlantis Metal Recovered From Ancient Greek Shipwreck",
       "format": "short",
@@ -450,6 +422,34 @@
         "shares": 0.0,
         "subscribersGained": 0.0
       }
+    },
+    {
+      "title": "Göbekli Tepe: The Engineering Anomaly That Broke History #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 1127.0,
+        "estimatedMinutesWatched": 224.0,
+        "averageViewDuration": 20.0,
+        "averageViewPercentage": 58.08,
+        "likes": 9.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "The 11,000-Year-Old Face That Defies History",
+      "format": "short",
+      "metrics": {
+        "views": 1130.0,
+        "estimatedMinutesWatched": 260.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 65.4,
+        "likes": 8.0,
+        "comments": 1.0,
+        "shares": 1.0,
+        "subscribersGained": 0.0
+      }
     }
   ],
   "monetization": {
@@ -457,7 +457,7 @@
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 0.6,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 19578.0,
+    "estimated_shorts_views_90d": 20845.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
