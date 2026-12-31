@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:13:35.730101+00:00",
+  "generated_at": "2026-12-31T17:09:56.351047+00:00",
   "competitors_refreshed_at": "2026-12-29T17:13:35.730101+00:00",
   "competitors": [
     {
@@ -322,34 +322,6 @@
   "own_comments": [],
   "own_analytics": [
     {
-      "title": "The Swiss Wealth Secret: Mastering Complexity",
-      "format": "short",
-      "metrics": {
-        "views": 31.0,
-        "estimatedMinutesWatched": 3.0,
-        "averageViewDuration": 15.0,
-        "averageViewPercentage": 34.6,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "SpaceX and the Institutional Money Machine",
-      "format": "long",
-      "metrics": {
-        "views": 1.0,
-        "estimatedMinutesWatched": 0.0,
-        "averageViewDuration": 0.0,
-        "averageViewPercentage": 0.0,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
       "title": "Zuckerberg’s Yacht: The $3B Divorce Weapon",
       "format": "short",
       "metrics": {
@@ -381,10 +353,10 @@
       "title": "C&A's Billionaire Pivot: The End of Dynastic Control",
       "format": "short",
       "metrics": {
-        "views": 27.0,
+        "views": 28.0,
         "estimatedMinutesWatched": 3.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 40.04,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 36.99,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -560,6 +532,20 @@
       }
     },
     {
+      "title": "Why Switzerland Is The World's Richest Fortress",
+      "format": "long",
+      "metrics": {
+        "views": 1.0,
+        "estimatedMinutesWatched": 0.0,
+        "averageViewDuration": 0.0,
+        "averageViewPercentage": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
       "title": "Why Billionaires Pay $70K for Social Access",
       "format": "short",
       "metrics": {
@@ -577,8 +563,8 @@
       "title": "How Qatar Weaponized Gas to Buy the World",
       "format": "short",
       "metrics": {
-        "views": 459.0,
-        "estimatedMinutesWatched": 24.0,
+        "views": 460.0,
+        "estimatedMinutesWatched": 25.0,
         "averageViewDuration": 8.0,
         "averageViewPercentage": 58.050000000000004,
         "likes": 0.0,
@@ -599,6 +585,20 @@
         "comments": 0.0,
         "shares": 0.0,
         "subscribersGained": 1.0
+      }
+    },
+    {
+      "title": "Monaco: The $160B Wealth Extraction Engine #Shorts",
+      "format": "short",
+      "metrics": {
+        "views": 141.0,
+        "estimatedMinutesWatched": 7.0,
+        "averageViewDuration": 10.0,
+        "averageViewPercentage": 52.22,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
       }
     }
   ],
@@ -663,8 +663,8 @@
       "title": "How Qatar Weaponized Gas to Buy the World",
       "format": "short",
       "metrics": {
-        "views": 459.0,
-        "estimatedMinutesWatched": 24.0,
+        "views": 460.0,
+        "estimatedMinutesWatched": 25.0,
         "averageViewDuration": 8.0,
         "averageViewPercentage": 58.050000000000004,
         "likes": 0.0,
@@ -679,7 +679,7 @@
     "subscriber_target": 1000,
     "estimated_long_watch_hours_365d": 1.75,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 9502.0,
+    "estimated_shorts_views_90d": 9647.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
