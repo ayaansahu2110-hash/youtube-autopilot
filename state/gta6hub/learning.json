@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:26:56.594084+00:00",
+  "generated_at": "2027-01-01T16:49:00.802080+00:00",
   "competitors_refreshed_at": "2026-12-31T16:26:56.594084+00:00",
   "competitors": [
     {
@@ -280,79 +280,14 @@
       "video_id": "C9u1mXi1OtM",
       "text": "Ai slop",
       "likes": 0
+    },
+    {
+      "video_id": "_cxjNLeh2bU",
+      "text": "But what if I already knew that now it or was never a secret",
+      "likes": 0
     }
   ],
   "own_analytics": [
-    {
-      "title": "GTA 6 Hidden Garage: $51,000 Payout Without Firing A Single Shot",
-      "format": "long",
-      "metrics": {
-        "views": 33.0,
-        "estimatedMinutesWatched": 40.0,
-        "averageViewDuration": 80.0,
-        "averageViewPercentage": 21.35,
-        "likes": 1.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 1.0
-      }
-    },
-    {
-      "title": "GTA 6 - How To Get Jason's HIDDEN Car Back!",
-      "format": "short",
-      "metrics": {
-        "views": 1254.0,
-        "estimatedMinutesWatched": 213.0,
-        "averageViewDuration": 16.0,
-        "averageViewPercentage": 60.51,
-        "likes": 17.0,
-        "comments": 0.0,
-        "shares": 1.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "GTA 6: 5 Secret Locations Hidden in Plain Sight",
-      "format": "short",
-      "metrics": {
-        "views": 929.0,
-        "estimatedMinutesWatched": 162.0,
-        "averageViewDuration": 20.0,
-        "averageViewPercentage": 70.43,
-        "likes": 15.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 3.0
-      }
-    },
-    {
-      "title": "GTA 6: The 7-Minute Climb Secret That Changes Everything!",
-      "format": "long",
-      "metrics": {
-        "views": 28.0,
-        "estimatedMinutesWatched": 22.0,
-        "averageViewDuration": 62.0,
-        "averageViewPercentage": 16.78,
-        "likes": 0.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
-    {
-      "title": "GTA 6: Secret Retro Portal UNLOCKED!",
-      "format": "short",
-      "metrics": {
-        "views": 549.0,
-        "estimatedMinutesWatched": 41.0,
-        "averageViewDuration": 8.0,
-        "averageViewPercentage": 41.9,
-        "likes": 2.0,
-        "comments": 0.0,
-        "shares": 0.0,
-        "subscribersGained": 0.0
-      }
-    },
     {
       "title": "GTA 6: 7 Secret Prologue Details Nobody Found (Shocking Discovery)",
       "format": "long",
@@ -539,10 +474,10 @@
       "title": "GTA 6 Fans: This Mod Just Beat Rockstar #Shorts",
       "format": "short",
       "metrics": {
-        "views": 17.0,
-        "estimatedMinutesWatched": 2.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 39.56,
+        "views": 20.0,
+        "estimatedMinutesWatched": 4.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 48.24,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -553,10 +488,80 @@
       "title": "GTA 6 - How To Find Secret Vice City Easter Eggs!",
       "format": "short",
       "metrics": {
-        "views": 155.0,
-        "estimatedMinutesWatched": 29.0,
-        "averageViewDuration": 18.0,
-        "averageViewPercentage": 56.43,
+        "views": 184.0,
+        "estimatedMinutesWatched": 34.0,
+        "averageViewDuration": 17.0,
+        "averageViewPercentage": 54.2,
+        "likes": 1.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "GTA 6 Glitch Lets You Play After Death!",
+      "format": "short",
+      "metrics": {
+        "views": 519.0,
+        "estimatedMinutesWatched": 130.0,
+        "averageViewDuration": 22.0,
+        "averageViewPercentage": 63.84000000000001,
+        "likes": 1.0,
+        "comments": 1.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "GTA 6: 2 Secret Locations & Permanent Stat Upgrades",
+      "format": "short",
+      "metrics": {
+        "views": 141.0,
+        "estimatedMinutesWatched": 11.0,
+        "averageViewDuration": 13.0,
+        "averageViewPercentage": 59.29,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "GTA 6 Hid a Terrifying Jaws Secret!",
+      "format": "short",
+      "metrics": {
+        "views": 81.0,
+        "estimatedMinutesWatched": 13.0,
+        "averageViewDuration": 14.0,
+        "averageViewPercentage": 48.67,
+        "likes": 2.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "GTA 6: Rockstar Scrapped The Postgame For THIS Reason",
+      "format": "short",
+      "metrics": {
+        "views": 130.0,
+        "estimatedMinutesWatched": 18.0,
+        "averageViewDuration": 15.0,
+        "averageViewPercentage": 83.79,
+        "likes": 3.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribersGained": 0.0
+      }
+    },
+    {
+      "title": "GTA 6: The Real Faces Behind Jason & Lucia Revealed (Hidden Secrets)",
+      "format": "long",
+      "metrics": {
+        "views": 13.0,
+        "estimatedMinutesWatched": 11.0,
+        "averageViewDuration": 43.0,
+        "averageViewPercentage": 10.56,
         "likes": 0.0,
         "comments": 0.0,
         "shares": 0.0,
@@ -639,9 +644,9 @@
   "monetization": {
     "subscribers": 37,
     "subscriber_target": 1000,
-    "estimated_long_watch_hours_365d": 2.42,
+    "estimated_long_watch_hours_365d": 2.62,
     "watch_hour_target": 4000,
-    "estimated_shorts_views_90d": 49278.0,
+    "estimated_shorts_views_90d": 50202.0,
     "shorts_view_target": 10000000,
     "bottleneck": "long_form_watch_hours",
     "note": "Directional estimate; YouTube Studio Earn tab is authoritative."
