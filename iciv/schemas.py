@@ -8,7 +8,7 @@ from typing import Any, Literal
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 FormatType = Literal["shorts", "long"]
-VideoModeType = Literal["25d_stills", "flow_continuous"]
+VideoModeType = Literal["25d_stills", "flow_continuous", "cloud_puppet"]
 CameraShotType = Literal["wide", "medium", "close-up", "macro", "dutch-angle"]
 MotionPresetType = Literal[
     "zoom_in_fast",

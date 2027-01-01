@@ -1,0 +1,178 @@
+name: CurioAxiom ICIV Cloud Puppet Short
+
+on:
+  schedule:
+    # 03:20 UTC = 08:50 Asia/Kolkata (buffer for GitHub Actions cron queue before 10:00 AM IST publish).
+    - cron: "20 3 * * *"
+  workflow_dispatch:
+    inputs:
+      privacy:
+        description: "YouTube privacy status (ignored when scheduling for 10:00 AM IST)"
+        required: false
+        default: "public"
+        type: choice
+        options: [public, unlisted, private]
+      dry_run:
+        description: "Dry run (skip upload and history mutation)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: curioaxiom-iciv-cloud
+  cancel-in-progress: false
+
+jobs:
+  produce-cloud-short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CHANNEL_PROFILE: curioaxiom
+      CHANNEL_DISPLAY_NAME: CurioAxiom
+      EXPECTED_YOUTUBE_CHANNEL_ID: UCpddoAgL5DCidscCMx4WMHQ
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      YOUTUBE_CLIENT_SECRETS_B64: ${{ secrets.YOUTUBE_CLIENT_SECRETS_B64 }}
+      YOUTUBE_TOKEN_B64: ${{ secrets.CURIOAXIOM_YOUTUBE_TOKEN_B64 }}
+      TEMP_WORK_DIR: /tmp/curioaxiom_iciv_work
+      ICIV_MUSIC: bgm
+      ICIV_TTS_VOICE: en-US-AndrewNeural
+      ICIV_TTS_RATE: "+8%"
+      ICIV_WHISPER_MODEL: base.en
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Preflight required secrets
+        shell: bash
+        run: |
+          if [ -z "$GEMINI_API_KEY" ] || [ -z "$YOUTUBE_CLIENT_SECRETS_B64" ] || [ -z "$YOUTUBE_TOKEN_B64" ]; then
+            echo "::error::Missing required secrets (GEMINI_API_KEY, YOUTUBE_CLIENT_SECRETS_B64, CURIOAXIOM_YOUTUBE_TOKEN_B64)."
+            exit 1
+          fi
+          if [ -n "$CLOUDFLARE_ACCOUNT_ID" ] && [ -n "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "Cloudflare FLUX.2 image provider enabled."
+          else
+            echo "Cloudflare secrets not configured yet; using Pexels/procedural fallback cleanly."
+          fi
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-liberation2
+
+      - name: Install Python dependencies (with ICIV extras)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[iciv]" python-dotenv
+
+      - name: Cache Rhubarb Lip Sync binary
+        id: cache-rhubarb
+        uses: actions/cache@v4
+        with:
+          path: .tools/rhubarb
+          key: rhubarb-linux-v1.14.0
+
+      - name: Install Rhubarb Lip Sync (if not cached)
+        if: steps.cache-rhubarb.outputs.cache-hit != 'true'
+        run: python scripts/install_rhubarb.py
+
+      - name: Cache faster-whisper base.en model
+        uses: actions/cache@v4
+        with:
+          path: /tmp/curioaxiom_iciv_work/iciv/models
+          key: faster-whisper-base-en-v1
+
+      - name: Restore CurioAxiom YouTube OAuth credentials
+        shell: bash
+        run: |
+          mkdir -p secrets
+          python - <<'PY'
+          import base64, os, pathlib
+          pathlib.Path("secrets/client_secret.json").write_bytes(base64.b64decode(os.environ["YOUTUBE_CLIENT_SECRETS_B64"]))
+          pathlib.Path("secrets/youtube_token_curioaxiom.json").write_bytes(base64.b64decode(os.environ["YOUTUBE_TOKEN_B64"]))
+          PY
+
+      - name: Verify daily 10:00 AM IST idempotency guard
+        id: guard
+        shell: bash
+        run: |
+          STATUS=$(python - <<'PY'
+          import json
+          from datetime import datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+
+          ist = ZoneInfo("Asia/Kolkata")
+          today = datetime.now(ist).date().isoformat()
+          p = Path("state/curioaxiom/history.json")
+          hits = []
+          if p.is_file():
+              data = json.loads(p.read_text(encoding="utf-8"))
+              for v in data.get("videos", []):
+                  pub = str(v.get("publish_at") or "")
+                  if not pub:
+                      continue
+                  try:
+                      dt = datetime.fromisoformat(pub.replace("Z", "+00:00")).astimezone(ist)
+                      if dt.date().isoformat() == today:
+                          hits.append(str(v.get("video_id") or "unknown"))
+                  except ValueError:
+                      continue
+          print("SKIP:" + ",".join(hits) if hits else "RUN")
+          PY
+          )
+          echo "guard_status=$STATUS" >> "$GITHUB_OUTPUT"
+          echo "Idempotency check: $STATUS"
+
+      - name: Run CurioAxiom ICIV Cloud Puppet pipeline
+        if: steps.guard.outputs.guard_status == 'RUN'
+        shell: bash
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          PRIVACY: ${{ inputs.privacy }}
+        run: |
+          mkdir -p "$TEMP_WORK_DIR"
+          if [ "$DRY_RUN" = "true" ]; then
+            python -m iciv.pipeline --stage all --format shorts --video-mode cloud_puppet --image-provider auto --sync-analytics --dry-run
+          else
+            python -m iciv.pipeline --stage all --format shorts --video-mode cloud_puppet --image-provider auto --sync-analytics --upload --privacy "${PRIVACY:-public}" --publish-at-ist "10:00" --post-comment
+          fi
+
+      - name: Persist CurioAxiom histories and comment queue
+        if: always() && steps.guard.outputs.guard_status == 'RUN' && inputs.dry_run != true
+        shell: bash
+        run: |
+          git config user.name "curioaxiom-autopilot-bot"
+          git config user.email "curioaxiom-autopilot-bot@users.noreply.github.com"
+          git add history/used_topics.json state/curioaxiom/history.json state/curioaxiom/learning.json state/curioaxiom/pending_comments.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update CurioAxiom cloud puppet state [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: Upload run metadata artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: curioaxiom-cloud-puppet-${{ github.run_id }}
+          path: |
+            runs/*/idea.json
+            runs/*/storyboard.json
+            runs/*/render_manifest.json
+            runs/*/packaging.json
+            runs/*/upload_receipt.json
+            runs/*/thumbnail_16x9.jpg
+          retention-days: 7

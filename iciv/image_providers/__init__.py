@@ -1,29 +1,36 @@
 """Choose an image backend once per stage and persist unresolved manual requests."""
 
 import logging
+import os
 from pathlib import Path
 
 from .base import ImageProvider, ImageQuotaUnavailable, ProviderUnavailable
 from .batch_drop import BatchDropProvider, Job
 
-PROVIDERS = ("auto", "clipflow", "batch_drop", "gemini_api")
+PROVIDERS = ("auto", "cloudflare_flux", "pexels_fallback", "clipflow", "batch_drop", "gemini_api")
 GRID_MODES = ("auto", "1x1", "2x2")
 logger = logging.getLogger(__name__)
 
 
 class ImageSession:
-    def __init__(self, cfg, run_id, *, client=None, provider=None):
+    def __init__(self, cfg, run_id, *, client=None, provider=None, prefer_cloud: bool = False):
         self.cfg = cfg
         self.queue = BatchDropProvider(cfg.run_dir(run_id))
         self.work = cfg.run_temp_dir(run_id) / "image_jobs"
         self.work.mkdir(parents=True, exist_ok=True)
         self.reference = cfg.character_sheet_path
+        self.prefer_cloud = prefer_cloud
         choice = provider or cfg.image_provider
         self.auto = choice == "auto"
         if self.auto:
             from iciv.gemini_client import vertex_enabled
 
-            if self.queue.pending():
+            if prefer_cloud:
+                if os.getenv("CLOUDFLARE_ACCOUNT_ID") and os.getenv("CLOUDFLARE_API_TOKEN"):
+                    choice = "cloudflare_flux"
+                else:
+                    choice = "pexels_fallback"
+            elif self.queue.pending():
                 choice = "batch_drop"
             elif client is not None or cfg.gemini_api_key or vertex_enabled():
                 choice = "gemini_api"
@@ -32,6 +39,14 @@ class ImageSession:
         self.backend: ImageProvider
         if choice == "batch_drop":
             self.backend = self.queue
+        elif choice == "cloudflare_flux":
+            from .cloudflare_flux import CloudflareFluxProvider
+
+            self.backend = CloudflareFluxProvider()
+        elif choice == "pexels_fallback":
+            from .pexels_fallback import PexelsFallbackProvider
+
+            self.backend = PexelsFallbackProvider()
         elif choice == "gemini_api":
             from .gemini_api import GeminiAPIProvider
 
@@ -58,6 +73,15 @@ class ImageSession:
                     job.prompt, self.reference, job.aspect_ratio, path
                 )
             except ProviderUnavailable as exc:
+                if self.prefer_cloud or (self.auto and type(self.backend).__name__ == "CloudflareFluxProvider"):
+                    from .pexels_fallback import PexelsFallbackProvider
+
+                    logger.warning("Switching from %s to pexels_fallback: %s", type(self.backend).__name__, exc)
+                    self.backend.close()
+                    self.backend = PexelsFallbackProvider()
+                    return path, self.backend.generate(
+                        job.prompt, self.reference, job.aspect_ratio, path
+                    )
                 if not self.auto and not isinstance(exc, ImageQuotaUnavailable):
                     raise
                 logger.warning("Switching to batch_drop: %s", exc)

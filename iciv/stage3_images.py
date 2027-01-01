@@ -205,8 +205,9 @@ def run_stage3_images(
     grid_mode: str | None = None,
 ) -> ImagesManifest:
     cfg = settings or get_settings()
-    sheet = require_character_sheet(cfg)
     story = load_storyboard(run_id, cfg)
+    is_cloud_puppet = story.video_mode == "cloud_puppet"
+    sheet = cfg.character_sheet_path if is_cloud_puppet else require_character_sheet(cfg)
     bible = load_character_bible(cfg)
     folder = cfg.scenes_dir(run_id)
     manifest = ImagesManifest(
@@ -232,7 +233,13 @@ def run_stage3_images(
         save_images_manifest(manifest, cfg)
         previous = manifest.model_copy(deep=True)
 
-    with ImageSession(cfg, run_id, client=client, provider=image_provider) as session:
+    with ImageSession(
+        cfg,
+        run_id,
+        client=client,
+        provider=image_provider,
+        prefer_cloud=is_cloud_puppet,
+    ) as session:
         queue = session.queue
         retries = {j.scene_ids[0] for j in queue.pending("retry")}
         needed = set()
@@ -260,7 +267,23 @@ def run_stage3_images(
             if exists and (i in passed or (not force and i not in retries)):
                 continue
             needed.add(i)
-        jobs = _plan(needed, story, bible, grid_mode or cfg.grid_mode, queue, scene_ids)
+        if is_cloud_puppet:
+            # Cloud puppet renders crisp single 4:3 fact cards (Axiom is animated live on top).
+            jobs = [
+                Job(
+                    f"scene_{scene.scene_id:02d}.png",
+                    [scene.scene_id],
+                    "4:3",
+                    (
+                        f"Hero subject: {scene.fact_visual_anchor}. {scene.image_prompt} "
+                        "No character, no text, no letters, no numbers, no labels, no watermark."
+                    ),
+                )
+                for scene in story.scenes
+                if scene.scene_id in needed
+            ]
+        else:
+            jobs = _plan(needed, story, bible, grid_mode or cfg.grid_mode, queue, scene_ids)
         if session.backend is queue:
             queue.jobs.update({j.filename: j for j in jobs})
         if queue.jobs:

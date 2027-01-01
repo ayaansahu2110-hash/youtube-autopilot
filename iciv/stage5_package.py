@@ -253,6 +253,60 @@ def _wrap_hook_lines(
     return lines[:3]
 
 
+def _compose_cloud_puppet_raw_thumbnail(
+    run_dir: Path, cfg: ICIVSettings, out_path: Path
+) -> Path:
+    """Compose a 1280x720 high-CTR hero base image from Axiom's shocked rig pose + best fact image."""
+    import cv2
+    import numpy as np
+    from PIL import ImageFilter
+
+    scene_files = sorted((run_dir / "scenes").glob("scene_*.png"))
+    best_scene: Path | None = None
+    best_score = -1.0
+    for p in scene_files:
+        try:
+            arr = cv2.imread(str(p))
+            if arr is None:
+                continue
+            gray = cv2.cvtColor(arr, cv2.COLOR_BGR2GRAY)
+            score = float(cv2.Laplacian(gray, cv2.CV_64F).var()) + float(gray.std()) * 2.0
+            if score > best_score:
+                best_score = score
+                best_scene = p
+        except Exception:
+            continue
+
+    canvas = Image.new("RGBA", (1280, 720), (16, 20, 28, 255))
+    if best_scene is not None:
+        with Image.open(best_scene) as sc:
+            bg = ImageOps.fit(sc.convert("RGB"), (1280, 720), method=Image.Resampling.LANCZOS)
+        # Keep the right two-thirds vivid, darken left side slightly so Axiom pops immediately.
+        bg_arr = np.asarray(bg, dtype=np.float32)
+        grad = np.clip(np.linspace(0.32, 0.96, 1280, dtype=np.float32), 0.3, 1.0)[None, :, None]
+        bg_graded = Image.fromarray(np.clip(bg_arr * grad, 0, 255).astype(np.uint8)).convert("RGBA")
+        canvas = bg_graded
+
+    # Soft cyan rim aura on left third behind Axiom's shocked face.
+    aura = Image.new("RGBA", (1280, 720), (0, 0, 0, 0))
+    ImageDraw.Draw(aura).ellipse([40, 40, 560, 680], fill=(0, 229, 255, 115))
+    aura = aura.filter(ImageFilter.GaussianBlur(radius=65))
+    canvas = Image.alpha_composite(canvas, aura)
+
+    shocked_path = cfg.assets_dir / "axiom_rig" / "pose_shocked.png"
+    if shocked_path.is_file():
+        with Image.open(shocked_path) as ax:
+            ax_rgba = ax.convert("RGBA")
+        target_h = 690
+        new_w = int(round(ax_rgba.width * (target_h / ax_rgba.height)))
+        ax_rgba = ax_rgba.resize((new_w, target_h), Image.Resampling.LANCZOS)
+        canvas.alpha_composite(ax_rgba, (max(0, 275 - new_w // 2), 720 - target_h + 12))
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    canvas.convert("RGB").save(out_path, format="PNG")
+    return out_path
+
+
 def _save_jpeg_under_limit(
     img: Image.Image, out_path: Path, max_bytes: int = MAX_THUMB_BYTES
 ) -> int:
@@ -506,11 +560,54 @@ def run_stage5_package(
             queue.jobs[job.filename] = job
             queue.save(cfg.character_sheet_path)
     if not metadata_only:
-        character_sheet = require_character_sheet(cfg)
+        # In cloud_puppet mode, skip requiring character_sheet.png if absent (uses axiom_rig!).
+        if storyboard.video_mode == "cloud_puppet":
+            character_sheet = cfg.character_sheet_path if cfg.character_sheet_path.is_file() else (cfg.assets_dir / "axiom_rig" / "pose_shocked.png")
+        else:
+            character_sheet = require_character_sheet(cfg)
         # Task 5: In flow_continuous mode, if thumbnail_raw.png isn't provided separately,
         # extract the sharpest peak-expression hero frame directly from clip_01.mp4!
         clip_01 = run_dir / "flow_clips" / "clip_01.mp4"
         if (
+            not raw_thumb_path.is_file()
+            and not (run_dir / "inbox" / "thumbnail_raw.png").is_file()
+            and storyboard.video_mode == "cloud_puppet"
+        ):
+            _compose_cloud_puppet_raw_thumbnail(run_dir, cfg, raw_thumb_path)
+            thumb_model = "cloud_puppet_rig_composite"
+            logger.info("[Stage 5] Composed hero thumbnail from Axiom rig + best scene -> %s", raw_thumb_path.name)
+            for revision in range(2):
+                b16, b9 = composite_thumbnail_typography(
+                    raw_thumb_path,
+                    hook_text,
+                    thumb_16x9_path,
+                    cover_9x16_path,
+                    accent_color=accent_color,
+                    no_thumb_text=no_thumb_text,
+                )
+                if skip_qc:
+                    break
+                gemini = gemini or GeminiClient(cfg)
+                qc, _ = _qc_thumbnail(
+                    gemini,
+                    thumb_16x9_path,
+                    character_sheet,
+                    selected_title,
+                    hook_text,
+                    idea,
+                    storyboard,
+                )
+                fact_accuracy = qc.fact_accuracy
+                qc_score = qc.overall_score
+                qc_min_score = qc.min_score
+                qc_notes = qc.corrective_notes or "; ".join(qc.issues)
+                if fact_accuracy >= 7 or revision:
+                    break
+                hook_text = _correct_hook(gemini, qc, hook_text, idea, storyboard)
+            saved_16x9 = str(thumb_16x9_path)
+            saved_9x16 = str(cover_9x16_path)
+            metadata_only = True
+        elif (
             not raw_thumb_path.is_file()
             and not (run_dir / "inbox" / "thumbnail_raw.png").is_file()
             and storyboard.video_mode == "flow_continuous"

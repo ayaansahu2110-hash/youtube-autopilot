@@ -82,9 +82,9 @@ def build_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument(
         "--video-mode",
-        choices=("flow_continuous", "25d_stills"),
+        choices=("cloud_puppet", "flow_continuous", "25d_stills"),
         default="flow_continuous",
-        help="Storyboard/render mode: flow_continuous (Google Flow lip-synced, default) or 25d_stills (legacy).",
+        help="Storyboard/render mode: cloud_puppet (free GitHub Actions + Rhubarb lip-sync), flow_continuous (Google Flow), or 25d_stills (legacy).",
     )
     parser.add_argument(
         "--topic-hint",
@@ -372,20 +372,21 @@ def _run(argv: list[str] | None = None) -> int:
         return 0
 
     if stage in ("all", "images") and not resume_package and video_mode != "flow_continuous":
-        sheet_ok, sheet_path = check_character_sheet(settings)
-        if not sheet_ok:
-            print(
-                f"[BLOCKED] Missing reference image: {sheet_path}\n"
-                "Generate it first with: python -m iciv.pipeline --generate-character-sheet\n"
-                "or place your approved mascot turnaround PNG at assets/character_sheet.png."
-            )
-            return 2
+        if video_mode != "cloud_puppet":
+            sheet_ok, sheet_path = check_character_sheet(settings)
+            if not sheet_ok:
+                print(
+                    f"[BLOCKED] Missing reference image: {sheet_path}\n"
+                    "Generate it first with: python -m iciv.pipeline --generate-character-sheet\n"
+                    "or place your approved mascot turnaround PNG at assets/character_sheet.png."
+                )
+                return 2
         img_manifest = run_stage3_images(run_id, force=args.force, settings=settings)
         print(f"[OK] Stage 3 Images -> {len(img_manifest.scenes)} scenes saved.")
         if waiting("scene", "grid", "retry"):
             return 0
 
-        if not args.skip_qc:
+        if not args.skip_qc and video_mode != "cloud_puppet":
             qc_results = run_stage3b_vision_qc(run_id, settings=settings)
             print(f"[OK] Stage 3b Vision QC -> {len(qc_results)} evaluations completed.")
 

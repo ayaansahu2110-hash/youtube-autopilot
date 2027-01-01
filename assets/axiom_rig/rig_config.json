@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "character_id": "axiom_v3",
+  "source_sheet": "assets/character_sheet.png",
+  "outline_color": "#1C1F26",
+  "default_pose": "explaining",
+  "blink_interval_sec": [
+    3.2,
+    4.8
+  ],
+  "blink_duration_sec": 0.14,
+  "visemes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "X"
+  ],
+  "mouth_files": {
+    "A": "mouths/A.png",
+    "B": "mouths/B.png",
+    "C": "mouths/C.png",
+    "D": "mouths/D.png",
+    "E": "mouths/E.png",
+    "F": "mouths/F.png",
+    "G": "mouths/G.png",
+    "H": "mouths/H.png",
+    "X": "mouths/X.png"
+  },
+  "eye_files": {
+    "half": "eyes/blink_half.png",
+    "closed": "eyes/blink_closed.png"
+  },
+  "poses": {
+    "explaining": {
+      "file": "pose_explaining.png",
+      "width": 404,
+      "height": 600,
+      "skin_mask_color": "#EBB78F",
+      "mouth": {
+        "x": 201,
+        "y": 280,
+        "width": 70,
+        "height": 52,
+        "cover_width": 78,
+        "cover_height": 38,
+        "tilt_deg": 0.0
+      },
+      "eyes": [
+        {
+          "x": 160,
+          "y": 212,
+          "width": 54,
+          "height": 52,
+          "tilt_deg": 0.0
+        },
+        {
+          "x": 243,
+          "y": 212,
+          "width": 54,
+          "height": 52,
+          "tilt_deg": 0.0
+        }
+      ]
+    },
+    "shocked": {
+      "file": "pose_shocked.png",
+      "width": 455,
+      "height": 600,
+      "skin_mask_color": "#EBB78D",
+      "mouth": {
+        "x": 230,
+        "y": 336,
+        "width": 84,
+        "height": 68,
+        "cover_width": 84,
+        "cover_height": 78,
+        "tilt_deg": 0.0
+      },
+      "eyes": [
+        {
+          "x": 184,
+          "y": 239,
+          "width": 62,
+          "height": 62,
+          "tilt_deg": 0.0
+        },
+        {
+          "x": 278,
+          "y": 239,
+          "width": 62,
+          "height": 62,
+          "tilt_deg": 0.0
+        }
+      ]
+    },
+    "curious": {
+      "file": "pose_curious.png",
+      "width": 581,
+      "height": 600,
+      "skin_mask_color": "#E4B48C",
+      "mouth": {
+        "x": 234,
+        "y": 340,
+        "width": 64,
+        "height": 48,
+        "cover_width": 58,
+        "cover_height": 34,
+        "tilt_deg": -7.0
+      },
+      "eyes": [
+        {
+          "x": 284,
+          "y": 245,
+          "width": 68,
+          "height": 56,
+          "tilt_deg": -7.0
+        }
+      ]
+    },
+    "smirk": {
+      "file": "pose_smirk.png",
+      "width": 521,
+      "height": 600,
+      "skin_mask_color": "#E9B48C",
+      "mouth": {
+        "x": 278,
+        "y": 304,
+        "width": 82,
+        "height": 58,
+        "cover_width": 116,
+        "cover_height": 54,
+        "tilt_deg": -14.0
+      },
+      "eyes": [
+        {
+          "x": 213,
+          "y": 238,
+          "width": 58,
+          "height": 46,
+          "tilt_deg": -11.0
+        },
+        {
+          "x": 301,
+          "y": 223,
+          "width": 62,
+          "height": 46,
+          "tilt_deg": -11.0
+        }
+      ]
+    }
+  }
+}

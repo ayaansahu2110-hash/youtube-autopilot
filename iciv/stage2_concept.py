@@ -112,9 +112,20 @@ def _build_storyboard_prompt(
     video_format: FormatType,
     repair_issues: list[str] | None = None,
     learning_context: dict[str, Any] | None = None,
+    *,
+    cloud_puppet: bool = False,
 ) -> str:
     t = _format_targets(video_format)
-    style_lock = format_character_style_lock(bible)
+    style_lock = (
+        "CHARACTER NOTE (CLOUD PUPPET MODE):\n"
+        "- Axiom himself is animated LIVE in the foreground using his reusable talking puppet rig.\n"
+        "- Therefore, EVERY `image_prompt` MUST depict ONLY the concrete scientific/historical "
+        "phenomenon, apparatus, place, or diagram-free visual metaphor — DO NOT draw Axiom inside `image_prompt`!\n"
+        "- Set `character_expression` using one of these exact moods so the live rig picks the best pose: "
+        "'shocked', 'curious', 'explaining', or 'smirk'.\n"
+        if cloud_puppet
+        else format_character_style_lock(bible)
+    )
     w = idea.winner
     repair_block = ""
     if repair_issues:
@@ -675,7 +686,11 @@ def run_stage2_concept(
 
     draft, model_used = gemini.generate_structured(
         prompt=_build_storyboard_prompt(
-            idea, bible, chosen_format, learning_context=learning_context
+            idea,
+            bible,
+            chosen_format,
+            learning_context=learning_context,
+            cloud_puppet=(video_mode == "cloud_puppet"),
         ),
         response_schema=_StoryboardLLMResponse,
         system_instruction=_SYSTEM_INSTRUCTION,
@@ -695,6 +710,7 @@ def run_stage2_concept(
                 chosen_format,
                 repair_issues=issues,
                 learning_context=learning_context,
+                cloud_puppet=(video_mode == "cloud_puppet"),
             ),
             response_schema=_StoryboardLLMResponse,
             system_instruction=_SYSTEM_INSTRUCTION,
@@ -718,6 +734,7 @@ def run_stage2_concept(
     spec = StoryboardSpec(
         run_id=run_id,
         format=chosen_format,
+        video_mode=video_mode,
         aspect_ratio=t["aspect_ratio"],
         model_used=model_used,
         dry_run=dry_run,

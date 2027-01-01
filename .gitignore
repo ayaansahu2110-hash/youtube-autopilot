@@ -18,3 +18,4 @@ client_secret*.json
 .test-*
 scratch/
 logs/
+.tools/

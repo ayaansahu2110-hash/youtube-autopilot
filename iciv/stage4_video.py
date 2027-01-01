@@ -168,12 +168,19 @@ def run_stage4_video(
                 + " ".join(manifest.notes)
             )
         if engine is None:
-            from iciv.video_tools.renderer import render_with_2_5d_engine
-
             width, height = map(int, manifest.resolution.split("x"))
-            meta = render_with_2_5d_engine(
-                board, images, output, temp_dir, settings=cfg, fps=fps, size=(width, height)
-            )
+            if board.video_mode == "cloud_puppet":
+                from iciv.video_tools.cloud_puppet_renderer import render_with_cloud_puppet_engine
+
+                meta = render_with_cloud_puppet_engine(
+                    board, images, output, temp_dir, settings=cfg, fps=fps, size=(width, height)
+                )
+            else:
+                from iciv.video_tools.renderer import render_with_2_5d_engine
+
+                meta = render_with_2_5d_engine(
+                    board, images, output, temp_dir, settings=cfg, fps=fps, size=(width, height)
+                )
         else:
             before = output.stat() if output.is_file() else None
             meta = engine(board, images, output, temp_dir) or {}
